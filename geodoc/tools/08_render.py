@@ -2,7 +2,7 @@
 """Paso 8 — Render por escenas con caché + montaje final.
 
   python3 -I tools/08_render.py public/work/X [--fps 30] [--uhd] [--only s004,s005] [--concurrency 2] [--scale 1]
-                                [--shard i/N --chunks-only]   (reparto entre máquinas en GitHub Actions)
+                                [--shard i/N --chunks-only] [--adopt]   (reparto entre máquinas en GitHub Actions)
 
 * Cada escena se renderiza como un trozo independiente (out/X/chunks/<id>_<hash>.mp4). El hash incluye
   la escena, sus vecinas (por las transiciones), meta y el código de src/: si cambias UNA escena,
@@ -24,9 +24,76 @@ def src_hash():
         if p.is_file(): h.update(p.read_bytes())
     return h.hexdigest()[:10]
 
-def run(cmd):
+def run(cmd, timeout=None):
     print("$", " ".join(cmd)[:220], flush=True)
-    return subprocess.run(cmd).returncode
+    try: return subprocess.run(cmd, timeout=timeout).returncode
+    except subprocess.TimeoutExpired:
+        print("  (tiempo agotado: se aborta este intento)", flush=True)
+        subprocess.run(["pkill", "-9", "-f", "chrome-headless-shell.real"]); return 124
+
+ENC = ["-c:v", "libx264", "-crf", "16", "-preset", "medium", "-profile:v", "high", "-color_primaries", "bt709",
+       "-color_trc", "bt709", "-colorspace", "bt709", "-color_range", "tv", "-video_track_timescale", "90000"]
+
+def split_render(base, out, f0, f1, props, br, scale, conc, head=30):
+    """Plan B: el navegador puede caer en los primeros fotogramas de una escena que entra desde un vídeo real
+    (transición vídeo->globo). Esos fotogramas se hacen uno a uno con `remotion still` y el resto con render."""
+    tmp = out.parent / f"_split_{out.stem}"; subprocess.run(["rm", "-rf", str(tmp)]); tmp.mkdir()
+    h1 = min(f1, f0 + head - 1)
+    for f in range(f0, h1 + 1):
+        cmd = ["npx", "remotion", "still", "build", "GeoDoc", str(tmp / f"{f}.png"), f"--frame={f}", f"--props={props}",
+               "--gl=swangle", "--image-format=png", f"--scale={scale}", "--log=error"] + ([f"--browser-executable={br}"] if br else [])
+        if run(cmd, timeout=300): return False
+    a = tmp / "a.mp4"
+    if run(["ffmpeg", "-v", "error", "-y", "-framerate", str(base), "-start_number", str(f0), "-i", str(tmp / "%d.png"),
+            "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p"] + ENC + [str(a)]): return False
+    parts = [a]
+    if h1 < f1:
+        b = tmp / "b.mp4"
+        cmd = ["npx", "remotion", "render", "build", "GeoDoc", str(b), f"--props={props}", f"--frames={h1 + 1}-{f1}", "--muted",
+               "--codec=h264", "--crf=16", "--x264-preset=medium", "--pixel-format=yuv420p", "--color-space=bt709", "--gl=swangle",
+               f"--concurrency={conc}", f"--scale={scale}", "--log=error", "--timeout=120000"] + ([f"--browser-executable={br}"] if br else [])
+        if run(cmd, timeout=(f1 - h1) * 6 + 300): return False
+        parts.append(b)
+    (tmp / "l.txt").write_text("".join(f"file '{x}'\n" for x in parts))
+    if run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "l.txt"), "-c", "copy", str(out)]): return False
+    subprocess.run(["rm", "-rf", str(tmp)]); return True
+
+SEG = 120   # fotogramas por proceso de navegador: Chrome (GL por software) acumula memoria en escenas largas
+
+def render_range(out, a, b, props, br, scale, conc, to):
+    cmd = ["npx", "remotion", "render", "build", "GeoDoc", str(out), f"--props={props}", f"--frames={a}-{b}", "--muted",
+           "--codec=h264", "--crf=16", "--x264-preset=medium", "--pixel-format=yuv420p", "--color-space=bt709", "--gl=swangle",
+           f"--concurrency={conc}", f"--scale={scale}", "--log=error", f"--timeout={to}"] + ([f"--browser-executable={br}"] if br else [])
+    return run(cmd, timeout=(b - a + 1) * 6 + 300) == 0
+
+def render_scene(fps, out, f0, f1, props, br, scale, conc, sid):
+    n = f1 - f0 + 1
+    if n <= SEG + 40:
+        for cc in [conc, "1"]:
+            if render_range(out, f0, f1, props, br, scale, cc, 600000): return True
+            print(f"reintento de {sid}", flush=True)
+            if n > 40:   # trozo más pequeño = el navegador se reinicia antes de agotar la memoria
+                h = f0 + n // 2
+                tmp = out.parent / f"_half_{out.stem}"; tmp.mkdir(exist_ok=True)
+                pa, pb = tmp / "a.mp4", tmp / "b.mp4"
+                if (pa.exists() or render_scene(fps, pa, f0, h - 1, props, br, scale, conc, sid + "a")) and \
+                   render_scene(fps, pb, h, f1, props, br, scale, conc, sid + "b"):
+                    (tmp / "l.txt").write_text(f"file '{pa}'\nfile '{pb}'\n")
+                    if not run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "l.txt"), "-c", "copy", str(out)]):
+                        subprocess.run(["rm", "-rf", str(tmp)]); return True
+                return False
+        print(f"plan B (fotogramas sueltos al inicio) para {sid}", flush=True)
+        return split_render(fps, out, f0, f1, props, br, scale, "1")
+    k = -(-n // SEG); step = -(-n // k)
+    tmp = out.parent / f"_seg_{out.stem}"; tmp.mkdir(exist_ok=True); parts = []
+    for j in range(k):
+        a, b = f0 + j * step, min(f1, f0 + (j + 1) * step - 1)
+        part = tmp / f"p{j:02d}_{a}_{b}.mp4"; parts.append(part)
+        if part.exists(): continue
+        if not render_scene(fps, part, a, b, props, br, scale, conc, f"{sid}[{j}]"): return False
+    (tmp / "l.txt").write_text("".join(f"file '{x}'\n" for x in parts))
+    if run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "l.txt"), "-c", "copy", str(out)]): return False
+    subprocess.run(["rm", "-rf", str(tmp)]); return True
 
 def main(a):
     work = Path(a[0]); name = work.name
@@ -53,17 +120,13 @@ def main(a):
         hh = hashlib.sha1(key.encode()).hexdigest()[:10]
         out = chunks / f"{s['id']}_{hh}.mp4"
         files.append(out)
+        if "--adopt" in a and not out.exists():   # conserva trozos ya hechos tras un cambio menor de código
+            prev = [p for p in chunks.glob(f"{s['id']}_*.mp4")]
+            if prev: prev[0].rename(out)
         if out.exists() and (not only or s["id"] not in only): continue
         if only and s["id"] not in only: continue
         for old in chunks.glob(f"{s['id']}_*.mp4"): old.unlink()
-        ok = False
-        for attempt, cc in enumerate([conc, "1", "1"]):   # reintentos con menos pestañas (memoria / arranque en frío)
-            cmd = ["npx", "remotion", "render", "build", "GeoDoc", str(out), f"--props={props}", f"--frames={f0}-{f1}", "--muted",
-                   "--codec=h264", "--crf=16", "--x264-preset=slow", "--pixel-format=yuv420p", "--color-space=bt709", "--gl=swangle",
-                   f"--concurrency={cc}", f"--scale={scale}", "--log=error", "--timeout=600000"]
-            if br: cmd.append(f"--browser-executable={br}")
-            if run(cmd) == 0: ok = True; break
-            print(f"reintento {attempt + 1} de {s['id']}", flush=True)
+        ok = render_scene(fps, out, f0, f1, props, br, scale, conc, s["id"])
         if not ok: print(f"ERROR al renderizar {s['id']} (se sigue con las demás)"); failed = True
     if "--chunks-only" in a:
         print("trozos listos" + (" (con fallos)" if failed else "")); sys.exit(4 if failed else 0)
