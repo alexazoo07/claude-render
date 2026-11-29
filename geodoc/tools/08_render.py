@@ -45,6 +45,7 @@ def main(a):
     br = os.environ.get("BR", "")
     sh = src_hash(); sc = sb["scenes"]; total = round(sb["meta"]["duration"] * fps)
     files = []
+    failed = False
     for i, s in enumerate(sc):
         f0 = round(s["start"] * fps); f1 = (round(sc[i + 1]["start"] * fps) if i + 1 < len(sc) else total) - 1
         if f1 < f0: continue
@@ -55,12 +56,17 @@ def main(a):
         if out.exists() and (not only or s["id"] not in only): continue
         if only and s["id"] not in only: continue
         for old in chunks.glob(f"{s['id']}_*.mp4"): old.unlink()
-        cmd = ["npx", "remotion", "render", "build", "GeoDoc", str(out), f"--props={props}", f"--frames={f0}-{f1}", "--muted",
-               "--codec=h264", "--crf=16", "--x264-preset=slow", "--pixel-format=yuv420p", "--color-space=bt709", "--gl=swangle",
-               f"--concurrency={conc}", f"--scale={scale}", "--log=error", "--timeout=240000"]
-        if br: cmd.append(f"--browser-executable={br}")
-        if run(cmd): print(f"ERROR al renderizar {s['id']}"); sys.exit(2)
-    if "--chunks-only" in a: print("trozos listos"); return
+        ok = False
+        for attempt, cc in enumerate([conc, "1", "1"]):   # reintentos con menos pestañas (memoria / arranque en frío)
+            cmd = ["npx", "remotion", "render", "build", "GeoDoc", str(out), f"--props={props}", f"--frames={f0}-{f1}", "--muted",
+                   "--codec=h264", "--crf=16", "--x264-preset=slow", "--pixel-format=yuv420p", "--color-space=bt709", "--gl=swangle",
+                   f"--concurrency={cc}", f"--scale={scale}", "--log=error", "--timeout=600000"]
+            if br: cmd.append(f"--browser-executable={br}")
+            if run(cmd) == 0: ok = True; break
+            print(f"reintento {attempt + 1} de {s['id']}", flush=True)
+        if not ok: print(f"ERROR al renderizar {s['id']} (se sigue con las demás)"); failed = True
+    if "--chunks-only" in a:
+        print("trozos listos" + (" (con fallos)" if failed else "")); sys.exit(4 if failed else 0)
     missing = [f for f in files if not f.exists()]
     if missing: print("Faltan trozos:", [m.name for m in missing]); sys.exit(3)
     lst = chunks / "list.txt"; lst.write_text("".join(f"file '{f.name}'\n" for f in files))
