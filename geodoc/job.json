@@ -1,1 +1,1 @@
-{"project": "mexico", "mode": "fetch", "args": "f131=pixabay:341601 f132=pixabay:29722 f133=pixabay:29879", "id": "fe5"}
+{"project": "mexico", "mode": "render", "machines": 20, "fps": 60, "args": "--until 123.9", "id": "r7"}

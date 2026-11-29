@@ -103,7 +103,7 @@ def main(a):
     scale = "2" if "--uhd" in a else (a[a.index("--scale") + 1] if "--scale" in a else "1")
     only = set(a[a.index("--only") + 1].split(",")) if "--only" in a else None
     shard = tuple(map(int, a[a.index("--shard") + 1].split("/"))) if "--shard" in a else None   # i/N (nube)
-    if shard: only = {s["id"] for k, s in enumerate(sb["scenes"]) if k % shard[1] == shard[0]}
+    if shard: only = {s["id"] for k, s in enumerate([x for x in sb["scenes"] if "--until" not in a or x["start"] < float(a[a.index("--until") + 1])]) if k % shard[1] == shard[0]}
     if fps != sb["meta"]["fps"]:
         sb["meta"]["fps"] = fps
     props = ROOT / "out" / name / "props.json"; props.parent.mkdir(parents=True, exist_ok=True)
@@ -111,6 +111,9 @@ def main(a):
     chunks = ROOT / "out" / name / f"chunks_{fps}_{scale}"; chunks.mkdir(parents=True, exist_ok=True)
     br = os.environ.get("BR", "")
     sh = src_hash(); sc = sb["scenes"]; total = round(sb["meta"]["duration"] * fps)
+    if "--until" in a:   # solo un tramo inicial (pruebas / entregas parciales)
+        T = float(a[a.index("--until") + 1]); keep = [s for s in sc if s["start"] < T]
+        total = round(keep[-1]["end"] * fps); sc = keep
     files = []
     failed = False
     for i, s in enumerate(sc):
@@ -139,7 +142,7 @@ def main(a):
     title = re.sub(r'[\\/:*?"<>|]+', "", sb["meta"]["title"]).strip() or name
     final = ROOT / "out" / name / f"{title}.mp4"
     if run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-            "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-shortest", "-movflags", "+faststart",
+            "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-t", f"{total / fps:.3f}", "-movflags", "+faststart",
             "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", str(final)]): sys.exit(5)
     p = json.loads(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-show_entries",
                                    "stream=codec_name,width,height,r_frame_rate,nb_read_packets,sample_rate,color_space:format=duration",
