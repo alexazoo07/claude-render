@@ -1,0 +1,16 @@
+name: collect198
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: {description: 'sim198 run id', required: true}
+permissions: {contents: write, actions: read}
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          gh run download ${{ inputs.run_id }} -R ${{ github.repository }} -D res
+          mkdir -p out && python3 -c "import json,glob; R=[]; [R.extend(json.load(open(f))) for f in glob.glob('res/*/*.json')]; json.dump(R,open('out/all.json','w')); print(len(R))"
+          cd out && git init -q && git checkout -q -b sim198-out && git add . && git -c user.name=bot -c user.email=bot@x commit -qm sims
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" sim198-out
+        env: {GH_TOKEN: '${{ github.token }}'}
