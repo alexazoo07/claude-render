@@ -4,6 +4,7 @@ from engine import *
 import character as chm
 
 FPS = 60
+STYLE = os.environ.get('LV_STYLE', 'openmoji')
 HERE2 = os.path.dirname(os.path.abspath(__file__))
 TL = json.load(open(os.path.join(HERE2, 'out', 'timeline.json')))
 END = TL['total'] + 0.4
@@ -66,25 +67,29 @@ def init(D):
     w = World(D)
     for iso in LATAM + ['USA', 'CAN']:
         S[iso] = w.shape(iso, frac=0.01)
-    for f in glob.glob(os.path.join(HERE2, 'objs', '*.png')):
+    def norm(st): return cv2.resize(st, None, fx=256 / max(st.shape[:2]), fy=256 / max(st.shape[:2]), interpolation=cv2.INTER_AREA)
+    for f in glob.glob(os.path.join(HERE2, 'ic', STYLE, '*.png')):
         k = os.path.basename(f)[:-4]
-        st = sticker(load_rgba(f), 9, maxside=300)
-        IC[k] = cv2.resize(st, None, fx=256 / max(st.shape[:2]), fy=256 / max(st.shape[:2]), interpolation=cv2.INTER_AREA)
-    ph = load_rgba(os.path.join(HERE2, 'objs', 'factory_photo.jpg'))
-    ph = cv2.resize(ph, (360, int(360 * ph.shape[0] / ph.shape[1])), interpolation=cv2.INTER_AREA)
-    fr = np.full((ph.shape[0] + 28, ph.shape[1] + 28, 4), 255, np.uint8); fr[14:-14, 14:-14] = ph
-    st = sticker(fr, 3)
-    IC['factory'] = cv2.resize(st, None, fx=256 / max(st.shape[:2]), fy=256 / max(st.shape[:2]), interpolation=cv2.INTER_AREA)
+        a = load_rgba(f); ys, xs = np.nonzero(a[..., 3] > 10); a = a[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+        IC[k] = norm(sticker(a, 7, maxside=300))
+    rock = load_rgba(os.path.join(HERE2, 'ic', STYLE, 'rock.png')).astype(np.float32)
+    ys, xs = np.nonzero(rock[..., 3] > 10); rock = rock[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+    g = rock[..., :3].mean(-1, keepdims=True) / 255
+    cu = np.where(g < 0.25, rock[..., :3], np.clip(g * np.array([235, 130, 70]) * 1.25, 0, 255))
+    IC['copper'] = norm(sticker(np.concatenate([cu, rock[..., 3:]], -1).astype(np.uint8), 7, maxside=300))
+    IC['avocado_half'] = IC['avocado']
     for k in ('corona', 'modelo', 'flag_mx', 'flag_us', 'flag_cn', 'flag_ca', 'flag_br'):
         LG[k] = sticker(load_rgba(os.path.join(HERE2, 'assets', k + '.png')), 9, maxside=300)
     ep = os.path.join(HERE2, 'out', 'env.npy')
-    env = np.load(ep) if os.path.exists(ep) else chm.envelope(os.path.join(HERE2, 'out', 'voice48.wav'))
+    env = np.load(ep) if os.path.exists(ep) else chm.features(os.path.join(HERE2, 'out', 'voice48.wav'))
     PR = chm.Presenter(env, x=255, y=1052, scale=0.92)
     PR.vis = [(0.0, cs('tres') - 0.3), (cs('recorrer') + 0.1, cs('aguacate') - 0.1),
               (cs('fabricas') - 0.1, cs('productos') - 0.2), (cs('proveedor') - 0.1, END + 5)]
-    PR.poses = [(0, 'wave'), (cs('spoiler') - 0.1, 'talk'), (cs('cerca'), 'open'), (cs('recorrer') + 0.2, 'point'),
-                (cs('mexico') + 0.1, 'point'), (cs('fabricas'), 'talk2'), (wt('fabricas', 'fábricas') - 0.1, 'point'),
-                (cs('proveedor'), 'talk'), (cs('brasil') + 0.3, 'point')]
+    PR.poses = [(0, 'wave'), (cs('spoiler') - 0.1, 'auto'), (cs('cerca'), 'open'), (cs('cerca') + 1.0, 'auto'), (cs('recorrer') + 0.2, 'point'),
+                (cs('mexico') + 0.1, 'point'), (cs('fabricas'), 'shrug'), (wt('fabricas', 'fábricas') - 0.1, 'point'),
+                (cs('proveedor'), 'count'), (cs('proveedor') + 1.2, 'auto'), (cs('brasil') + 0.3, 'point')]
+    PR.moods = [(0, 'happy'), (cs('spoiler'), 'curious'), (cs('cerca'), 'happy'), (cs('fabricas'), 'serious'),
+                (wt('fabricas', 'fábricas'), 'happy'), (cs('proveedor'), 'surprised'), (cs('proveedor') + 2.0, 'happy')]
 
 
 def P(t, a, b): return min(max((t - a) / (b - a), 0.0), 1.0)
@@ -189,6 +194,62 @@ def arc(p0, p1, h=0.25, n=80):
     return (1 - s) ** 2 * p0 + 2 * (1 - s) * s * (mid + nrm * h) + s ** 2 * p1
 
 
+
+def arrow_head(img, tip, prev, col, size=26, alpha=1.0):
+    d = np.array(tip, float) - np.array(prev, float); n = np.linalg.norm(d)
+    if n < 1e-3: return
+    d /= n; nrm = np.array([-d[1], d[0]])
+    tri = np.array([tip + d * size * 0.4, tip - d * size + nrm * size * 0.62, tip - d * size - nrm * size * 0.62], np.float32)
+    fill_polys(img, [tri + [3, 4]], (0, 0, 0), 0.3 * alpha)
+    fill_polys(img, [tri], (255, 255, 255), alpha)
+    inner = tri.mean(0) + (tri - tri.mean(0)) * 0.62
+    fill_polys(img, [inner.astype(np.float32)], col, alpha)
+
+
+def flow(img, cam, a_ll, b_ll, t, t0, t1=1e9, col=GOLD, label=None, icon=None, bend=0.28, width=7, dur=0.9, lab_side=-1):
+    """animated export arrow: grows from a to b, arrowhead, travelling dashes + icon, label at b"""
+    if t < t0 or t > t1 + 0.4: return
+    al = 1 - P(t, t1, t1 + 0.4)
+    p0 = cam.project(np.array(a_ll, float))[0]; p1 = cam.project(np.array(b_ll, float))[0]
+    pts = arc(p0, p1, bend, 90)
+    g = eout(P(t, t0, t0 + dur)); k = max(2, int(g * (len(pts) - 1)) + 1)
+    part = pts[:k].astype(np.float32)
+    glow_lines(img, [part + [2, 3]], (0, 0, 0), width + 4, 0.0, False, 0.25 * al, sig=4)
+    glow_lines(img, [part], (255, 255, 255), width + 5, 0.4, False, al, sig=6)
+    glow_lines(img, [part], col, width, 0.6, False, al, gcol=col, sig=6)
+    if g >= 1:
+        dashed(img, pts, (255, 255, 255), 3, 14, 26, 1.0, (t - t0) * 160, 0.8 * al)
+    arrow_head(img, part[-1], part[max(0, k - 6)], col, 30, al)
+    if icon is not None and g >= 1:
+        ph = ((t - t0 - dur) * 0.45) % 1.0
+        q = pts[int(ph * (len(pts) - 1))]
+        place(img, IC[icon], q[0], q[1], 92 / 256, al * min(1, ph * 6, (1 - ph) * 6))
+    if label and g > 0.6:
+        lx = min(max(p1[0], 130), W - 130); ly = min(max(p1[1] + lab_side * 42, 48), H - 48)
+        pill(img, label, lx, ly, al * P(t, t0 + dur * 0.6, t0 + dur * 0.6 + 0.3), 30, col)
+
+
+def ripple(img, cam, ll, t, t0, col=(255, 255, 255), n=3, rmax=160):
+    if t < t0 or t > t0 + 2.2: return
+    c = cam.project(np.array(ll, float))[0]
+    for i in range(n):
+        s = (t - t0 - i * 0.35) / 1.3
+        if 0 < s < 1:
+            r = rmax * eout(s); a = (1 - s) * 0.9
+            circ = np.stack([c[0] + r * np.cos(np.linspace(0, 6.3, 80)), c[1] + r * np.sin(np.linspace(0, 6.3, 80))], -1).astype(np.float32)
+            glow_lines(img, [circ], col, 4, 0.6, True, a, sig=6)
+
+
+def burst(img, x, y, t, t0, col=GOLD, n=12, r0=70, r1=170):
+    s = P(t, t0, t0 + 0.5)
+    if s <= 0 or s >= 1: return
+    segs = []
+    for i in range(n):
+        a = i / n * 2 * np.pi + 0.2
+        ra, rb = r0 + (r1 - r0) * eout(s) * 0.55, r0 + (r1 - r0) * eout(s)
+        segs.append(np.array([[x + ra * np.cos(a), y + ra * np.sin(a)], [x + rb * np.cos(a), y + rb * np.sin(a)]], np.float32))
+    glow_lines(img, segs, col, 6, 0.8, False, 1 - s, gcol=col, sig=5)
+
 # ---------------------------------------------------------------------------
 LL = dict(MEX=(-102.5, 23.5), MICH=(-101.9, 19.3), BRA=(-50, -11), CHL=(-70.5, -27), COL=(-73.5, 4.5), ECU=(-78.5, -1.5),
           PER=(-75.2, -10), BOL=(-64.8, -16.5), ARG=(-64.5, -34.5), URY=(-56.0, -32.8), PRY=(-58.3, -23.5), USA=(-98, 39.5),
@@ -214,7 +275,7 @@ def cams():
             (T('brasil') - 0.2, T('brasil') + 1.0, (-53, -13, 62, 1230))]
 
 
-def frame(t):
+def frame1(t):
     global CAMS
     if CAMS is None: CAMS = cams()
     cam = cam_track(t, CAMS)
@@ -239,8 +300,8 @@ def frame(t):
     if a > 0: pill(img, 'MIRA A TU ALREDEDOR', 1300, 960, a, 40)
     # ---------- three everyday things
     end3 = T('despensa') + 0.6
-    for key, word, ll, lab in [('coffeesack', 'café', LL['BRA'], 'CAFÉ'), ('avocado', 'aguacate', LL['MEX'], 'AGUACATE'),
-                               ('coil', 'cobre', LL['CHL'], 'COBRE')]:
+    for key, word, ll, lab in [('coffee', 'café', LL['BRA'], 'CAFÉ'), ('avocado', 'aguacate', LL['MEX'], 'AGUACATE'),
+                               ('copper', 'cobre', LL['CHL'], 'COBRE')]:
         icon_at(img, cam, key, ll, t, wt('tres', word) - 0.05, end3, 250, lab)
     if t > wt('tres', 'cables') and t < end3 + 0.4:
         xy, _ = cam.project(np.array(LL['CHL'], float))
@@ -251,12 +312,12 @@ def frame(t):
     endd = T('recorrer') + 0.2
     for i, (k, ll) in enumerate([('banana', LL['ECU']), ('corn', LL['ARG']), ('cow', LL['URY']), ('coffee', LL['COL']), ('banana', LL['GTM'])]):
         icon_at(img, cam, k, ll, t, t_d - 0.3 + i * 0.12, endd, 205)
-    for i, (k, ll) in enumerate([('gold', LL['PER']), ('pickaxe', LL['BOL']), ('ore', (-69.5, -23))]):
+    for i, (k, ll) in enumerate([('gold', LL['PER']), ('pickaxe', LL['BOL']), ('copper', (-69.5, -23))]):
         icon_at(img, cam, k, ll, t, t_m - 0.1 + i * 0.12, endd, 205)
     a = win(t, t_d, endd, 0.25, 0.3)
-    if a > 0: pill(img, 'DESPENSA DEL MUNDO', 700, 110, a, 38, (120, 230, 140))
+    if a > 0: pill(img, 'DESPENSA DEL MUNDO', 720, 1000, a, 38, (120, 230, 140))
     a = win(t, t_m, endd, 0.25, 0.3)
-    if a > 0: pill(img, 'Y SU GRAN MINA', 1220, 110, a, 38, GOLD)
+    if a > 0: pill(img, 'Y SU GRAN MINA', 1220, 1000, a, 38, GOLD)
     # route
     t_r = wt('recorrer', 'país')
     a = win(t, T('recorrer') + 0.3, T('mexico') + 0.3, 0.3, 0.4)
@@ -280,7 +341,7 @@ def frame(t):
         a = 1 - P(t, end_ag, end_ag + 0.35)
         xy, _ = cam.project(np.array(LL['MICH'], float))
         place(img, IC['medal'], xy[0] + 185, xy[1] - 110, pop(t, wt('aguacate', 'mayor')) * 130 / 256, a, rot=8)
-        pill(img, 'N.º 1 DEL MUNDO EN AGUACATE', 960, 110, a * P(t, wt('aguacate', 'mayor'), wt('aguacate', 'mayor') + 0.3), 40, GOLD)
+        pill(img, 'N.º 1 DEL MUNDO EN AGUACATE', 1420, 110, a * P(t, wt('aguacate', 'mayor'), wt('aguacate', 'mayor') + 0.3), 40, GOLD)
     # 4 of 10 card
     t4 = wt('diez', 'cuatro')
     a = win(t, t4 - 0.1, end_ag, 0.3, 0.3)
@@ -298,7 +359,7 @@ def frame(t):
     t_b = wt('cerveza', 'cerveza'); end_b = T('fabricas') + 0.2
     icon_at(img, cam, 'beer', (-101, 24.5), t, t_b - 0.15, end_b, 330)
     a = win(t, t_b, end_b, 0.3, 0.3)
-    if a > 0: pill(img, 'N.º 1 DEL MUNDO EN CERVEZA', 960, 110, a, 40, GOLD)
+    if a > 0: pill(img, 'N.º 1 DEL MUNDO EN CERVEZA', 960, 1000, a, 40, GOLD)
     icon_at(img, cam, 'corona', (-108.5, 29.5), t, wt('cerveza', 'corona') - 0.05, end_b, 260, src=LG)
     icon_at(img, cam, 'modelo', (-94.5, 19.5), t, wt('cerveza', 'modelo') - 0.05, end_b, 210, src=LG)
     # field vs factory
@@ -377,6 +438,26 @@ def frame(t):
     if a > 0:
         place(img, LG['flag_br'], 1240, 115, pop(t, t_br - 0.2) * 0.55, a)
         big(img, 'BRASIL', 1240, 215, a, 92, (90, 220, 120))
+    # ---------- export arrows, ripples, bursts
+    t3 = {k: wt('tres', k) for k in ('café', 'aguacate', 'cobre')}
+    flow(img, cam, LL['BRA'], (-22, 22), t, t3['café'] + 0.35, end3, (60, 200, 255), 'EUROPA', 'coffee', 0.22)
+    flow(img, cam, LL['MEX'], (-82, 30), t, t3['aguacate'] + 0.35, end3, (90, 220, 120), 'EE. UU.', 'avocado', 0.3, lab_side=1)
+    flow(img, cam, LL['CHL'], (-128, -8), t, t3['cobre'] + 0.35, end3, (70, 140, 240), 'CHINA', 'copper', 0.25, lab_side=1)
+    td = wt('despensa', 'planeta') - 0.6
+    flow(img, cam, (-62, -15), (-100, 28), t, td, endd - 0.3, GOLD, 'EE. UU.', 'package', -0.3, lab_side=1)
+    flow(img, cam, (-50, -10), (-22, 20), t, td + 0.15, endd - 0.3, GOLD, 'EUROPA', 'ship', 0.25)
+    flow(img, cam, (-72, -30), (-125, -12), t, td + 0.3, endd - 0.3, GOLD, 'ASIA', 'ship', -0.25, lab_side=1)
+    flow(img, cam, LL['MICH'], (-99, 31.5), t, wt('diez', 'salen') - 0.2, end_ag, (90, 220, 120), 'EE. UU.', 'avocado', 0.3, lab_side=1)
+    flow(img, cam, (-101, 25.5), (-99, 32), t, wt('cerveza', 'mayor'), end_b, GOLD, 'EE. UU.', 'beer', -0.3, lab_side=1)
+    flow(img, cam, (-99, 23), (-86, 27), t, wt('cerveza', 'mayor') + 0.3, end_b, GOLD, 'EUROPA', 'beer', -0.25, lab_side=1)
+    ripple(img, cam, LL['MEX'], t, t_mx - 0.1, (120, 255, 150))
+    ripple(img, cam, LL['USA'], t, t_cl, (255, 200, 120))
+    ripple(img, cam, LL['BRA'], t, t_br - 0.2, (120, 230, 255))
+    ripple(img, cam, LL['MICH'], t, t_ag - 0.1, (120, 255, 150), 2, 120)
+    burst(img, 1350, 330, t, wt('diez', 'salen'))
+    burst(img, 1150 + 340, 420, t, T('ocho') + 2.2)
+    xy_m = cam.project(np.array(LL['MICH'], float))[0]
+    burst(img, xy_m[0] + 185, xy_m[1] - 110, t, wt('aguacate', 'mayor'), GOLD, 10, 50, 120)
     # presenter
     PR.draw(img, t)
     # fade in/out
@@ -400,3 +481,21 @@ def sfx_events():
     ev += [(T('proveedor') + 0.2, 'swish')] + [(wt('proveedor', x) - 0.1, 'pop') for x in ('méxico', 'china', 'canadá')]
     ev += [(T('brasil') - 0.2, 'whoosh'), (wt('brasil', 'brasil') - 0.2, 'hit')]
     return ev
+
+
+def cam_speed(t, h=1 / 120):
+    a, b = cam_track(t - h, CAMS), cam_track(t + h, CAMS)
+    dl = abs(a.lon - b.lon) * a.sx * D2R + abs(a.my - b.my) * a.sx
+    return dl + abs(math.log(a.span / b.span)) * 900
+
+
+def frame(t):
+    global CAMS
+    if CAMS is None: CAMS = cams()
+    v = cam_speed(t)
+    if v < 6: return frame1(t)
+    n = 3 if v < 25 else 5
+    acc = 0
+    for k in range(n):
+        acc = acc + frame1(t + (k - (n - 1) / 2) / (FPS * n) * 1.6)
+    return acc / n
