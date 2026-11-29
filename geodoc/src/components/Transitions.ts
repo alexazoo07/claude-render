@@ -32,15 +32,17 @@ export const enterStyle = (tr: Transition | undefined, u: number): React.CSSProp
 };
 
 // efecto sobre el mapa en el cruce (para whip/blur/zoomThrough entre escenas de mapa)
+// IMPORTANTE: nada de `transform` aquí: un transform CSS cambiante sobre el lienzo WebGL (swangle) tumba Chrome en render
+// secuencial (en `still` no pasa). El movimiento del cruce lo da la cámara.
 export const mapFx = (tr: Transition | undefined, u: number): React.CSSProperties => {
   const k = Math.sin(Math.PI * clamp(u));
   switch (tr?.type) {
     case 'whip':
-      return {filter: `blur(${k * 16}px)`, transform: `translateX(${-k * 3}%)`};
+      return {filter: `blur(${k * 4}px) brightness(${1 + k * 0.15})`};
     case 'blur':
-      return {filter: `blur(${k * 10}px)`};
+      return {filter: `blur(${k * 3.5}px)`};
     case 'zoomThrough':
-      return {transform: `scale(${1 + k * 0.25})`, filter: `blur(${k * 8}px)`};
+      return {filter: `blur(${k * 4}px) brightness(${1 + k * 0.1})`};
     case 'timeWarp':
       return {filter: `sepia(${k * 0.7}) brightness(${1 + k * 0.2})`};
     default:

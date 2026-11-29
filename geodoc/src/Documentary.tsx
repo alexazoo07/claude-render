@@ -333,7 +333,7 @@ export const Documentary: React.FC<{storyboard: Storyboard}> = ({storyboard: sb0
   const fx: React.CSSProperties = tin && uIn >= 0 && uIn <= 1 ? mapFx(tin, uIn) : {};
   // desenfoque de movimiento proporcional a la velocidad aparente de la cámara (vuelos rápidos fluidos)
   const spd = (camAt as any).speed ? (camAt as any).speed(t) : 0;
-  const mb = Math.max(0, Math.min(4.5, (spd - 0.9) * 1.6));
+  const mb = Math.max(0, Math.min(fx.filter ? 1.5 : 4, (spd - 0.9) * 1.6)); // blur total acotado (ver Transitions.ts)
   if (mb > 0.15) fx.filter = `${fx.filter ?? ''} blur(${mb.toFixed(2)}px)`.trim();
 
   const sub = sb.meta.burnSubtitles && (sb as any).subtitleCues ? <SubtitleBurn cues={(sb as any).subtitleCues} t={t} /> : null;
