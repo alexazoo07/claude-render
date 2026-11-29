@@ -1,0 +1,445 @@
+{
+"model": "sonic-3",
+"lines": [
+{
+"id": "h_esp",
+"voice": "d813d699-27f0-4231-83b4-6bd1bce106ba",
+"text": "¡El mundo entero es mío!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "h_arg",
+"voice": "06cce9d4-865f-4ebc-ae1d-c72b0ab7f646",
+"text": "¿Todo? Todavía falto yo, che.",
+"language": "es",
+"emotion": [
+"determined"
+],
+"speed": 1.08
+},
+{
+"id": "r_esp",
+"voice": "d813d699-27f0-4231-83b4-6bd1bce106ba",
+"text": "Normal. Soy la favorita.",
+"language": "es",
+"emotion": [
+"contempt"
+],
+"speed": 1.08
+},
+{
+"id": "c1_vct",
+"voice": "c9251f0b-3097-4771-bfe9-b77a9bbdb5d1",
+"text": "¡Uno menos en el Caribe!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "c1_che",
+"voice": "dff81230-ff75-49a4-af44-f6b2f43500d8",
+"text": "Liechtenstein... ya es suizo.",
+"language": "es",
+"emotion": [
+"content"
+],
+"speed": 1.08
+},
+{
+"id": "c1_deu",
+"voice": "4ad22058-7cb6-402c-a115-196cbfc25dce",
+"text": "Luxemburgo, cero. Siguiente.",
+"language": "es",
+"emotion": [
+"calm"
+],
+"speed": 1.08
+},
+{
+"id": "c2_smr",
+"voice": "ee16f140-f6dc-490e-a1ed-c1d537ea0086",
+"text": "¡Mil setecientos años de historia!",
+"language": "es",
+"emotion": [
+"sad"
+],
+"speed": 1.08
+},
+{
+"id": "c2_eng",
+"voice": "34d923aa-c3b5-4f21-aac7-2c1f12730d4b",
+"text": "Irlanda del Norte... welcome home.",
+"language": "es",
+"emotion": [
+"content"
+],
+"speed": 1.08
+},
+{
+"id": "c2_ury",
+"voice": "27b45b29-7194-49a6-ac2d-3766a18b1452",
+"text": "¡Pará! ¡Tengo dos Mundiales, eh!",
+"language": "es",
+"emotion": [
+"angry"
+],
+"speed": 1.08
+},
+{
+"id": "c2_arg",
+"voice": "06cce9d4-865f-4ebc-ae1d-c72b0ab7f646",
+"text": "Y ahora cero provincias, hermano.",
+"language": "es",
+"emotion": [
+"sarcastic"
+],
+"speed": 1.08
+},
+{
+"id": "c2_col",
+"voice": "7c1ecd2d-1c83-4d5d-a25c-b3820a274a2e",
+"text": "¡Panamá vuelve a casa, parce!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "c2_esp",
+"voice": "d813d699-27f0-4231-83b4-6bd1bce106ba",
+"text": "Andorra, te vienes conmigo.",
+"language": "es",
+"emotion": [
+"content"
+],
+"speed": 1.08
+},
+{
+"id": "c3_dnk",
+"voice": "a466f9e2-28eb-4bb7-925c-8e8984950700",
+"text": "¿Cuatro estrellas? No te sirvieron.",
+"language": "es",
+"emotion": [
+"sarcastic"
+],
+"speed": 1.08
+},
+{
+"id": "c3_deu",
+"voice": "4ad22058-7cb6-402c-a115-196cbfc25dce",
+"text": "Das ist... ¡imposible!",
+"language": "es",
+"emotion": [
+"surprised"
+],
+"speed": 1.08
+},
+{
+"id": "c4_nor",
+"voice": "0caedb75-417f-4e36-9b64-c21354cb94c8",
+"text": "¡Seis goles! ¡Gracias, Haaland!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "c4_mex",
+"voice": "b0689631-eee7-4a6c-bb86-195f1d267c2e",
+"text": "¡Ándale, Centroamérica, vente pa'cá!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "c4_chl",
+"voice": "079e3a17-5545-4bc5-93e3-e11df6fe37b8",
+"text": "¡Ya po! ¡No es justo!",
+"language": "es",
+"emotion": [
+"angry"
+],
+"speed": 1.08
+},
+{
+"id": "c4_arg",
+"voice": "06cce9d4-865f-4ebc-ae1d-c72b0ab7f646",
+"text": "Uruguay, Chile... ¿quién sigue?",
+"language": "es",
+"emotion": [
+"confident"
+],
+"speed": 1.08
+},
+{
+"id": "c4_prt",
+"voice": "6a360542-a117-4ed5-9e09-e8bf9b05eabb",
+"text": "¡Esto es un robo, pá!",
+"language": "es",
+"emotion": [
+"angry"
+],
+"speed": 1.08
+},
+{
+"id": "c4_esp",
+"voice": "d813d699-27f0-4231-83b4-6bd1bce106ba",
+"text": "Por fin, la península unida.",
+"language": "es",
+"emotion": [
+"content"
+],
+"speed": 1.08
+},
+{
+"id": "c4_col",
+"voice": "7c1ecd2d-1c83-4d5d-a25c-b3820a274a2e",
+"text": "¡Ahora sí: la Gran Colombia!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "c5_ind",
+"voice": "910fb75e-1d20-4840-ac63-ac6b26a71bdc",
+"text": "¿Omán? ¿En serio?",
+"language": "es",
+"emotion": [
+"surprised"
+],
+"speed": 1.08
+},
+{
+"id": "c5_kor",
+"voice": "89f4372f-1f73-4b85-8e1e-5d24ed8bc826",
+"text": "Annyeong, China.",
+"language": "es",
+"emotion": [
+"calm"
+],
+"speed": 1.08
+},
+{
+"id": "c5_mex",
+"voice": "b0689631-eee7-4a6c-bb86-195f1d267c2e",
+"text": "¡Qué frío hace aquí, güey!",
+"language": "es",
+"emotion": [
+"surprised"
+],
+"speed": 1.08
+},
+{
+"id": "c5_usa",
+"voice": "6cb8801d-259a-4bdc-978f-b45808d58cd3",
+"text": "No, no, no... ¡soy Estados Unidos!",
+"language": "es",
+"emotion": [
+"panicked"
+],
+"speed": 1.08
+},
+{
+"id": "c5_mex2",
+"voice": "b0689631-eee7-4a6c-bb86-195f1d267c2e",
+"text": "Y ahora el norte es mío.",
+"language": "es",
+"emotion": [
+"confident"
+],
+"speed": 1.08
+},
+{
+"id": "c5_bra",
+"voice": "07b6f895-78b9-4921-8e10-8a21c99c2e8a",
+"text": "¡Tengo cinco estrellas!",
+"language": "es",
+"emotion": [
+"angry"
+],
+"speed": 1.08
+},
+{
+"id": "c5_arg",
+"voice": "06cce9d4-865f-4ebc-ae1d-c72b0ab7f646",
+"text": "Y yo tengo toda Sudamérica.",
+"language": "es",
+"emotion": [
+"confident"
+],
+"speed": 1.08
+},
+{
+"id": "c5_eng",
+"voice": "34d923aa-c3b5-4f21-aac7-2c1f12730d4b",
+"text": "It's coming home... y Roma también.",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "c5_col",
+"voice": "7c1ecd2d-1c83-4d5d-a25c-b3820a274a2e",
+"text": "¡Parce, Norteamérica es mía!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "c5_mex3",
+"voice": "b0689631-eee7-4a6c-bb86-195f1d267c2e",
+"text": "¡No manches!",
+"language": "es",
+"emotion": [
+"surprised"
+],
+"speed": 1.08
+},
+{
+"id": "c6_fra",
+"voice": "d9f4af15-c402-4f50-bbda-d8823d028d6a",
+"text": "Mon Dieu... ¿seis goles?",
+"language": "es",
+"emotion": [
+"sad"
+],
+"speed": 1.08
+},
+{
+"id": "c6_eng",
+"voice": "34d923aa-c3b5-4f21-aac7-2c1f12730d4b",
+"text": "Europa es nuestra.",
+"language": "es",
+"emotion": [
+"proud"
+],
+"speed": 1.08
+},
+{
+"id": "c6_esp",
+"voice": "d813d699-27f0-4231-83b4-6bd1bce106ba",
+"text": "África entera... ¡olé!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "c6_col",
+"voice": "7c1ecd2d-1c83-4d5d-a25c-b3820a274a2e",
+"text": "De Bogotá a Tokio, parce.",
+"language": "es",
+"emotion": [
+"proud"
+],
+"speed": 1.08
+},
+{
+"id": "c7_col",
+"voice": "7c1ecd2d-1c83-4d5d-a25c-b3820a274a2e",
+"text": "¡Nooo! ¡Tan cerca!",
+"language": "es",
+"emotion": [
+"sad"
+],
+"speed": 1.08
+},
+{
+"id": "c7_esp",
+"voice": "d813d699-27f0-4231-83b4-6bd1bce106ba",
+"text": "Lo siento, Colombia.",
+"language": "es",
+"emotion": [
+"calm"
+],
+"speed": 1.08
+},
+{
+"id": "c7_eng",
+"voice": "34d923aa-c3b5-4f21-aac7-2c1f12730d4b",
+"text": "Football's not coming home...",
+"language": "es",
+"emotion": [
+"sad"
+],
+"speed": 1.08
+},
+{
+"id": "c8_esp",
+"voice": "d813d699-27f0-4231-83b4-6bd1bce106ba",
+"text": "¿Argentina? Si solo te queda una esquina.",
+"language": "es",
+"emotion": [
+"contempt"
+],
+"speed": 1.08
+},
+{
+"id": "c8_arg",
+"voice": "06cce9d4-865f-4ebc-ae1d-c72b0ab7f646",
+"text": "Con una esquina me alcanza.",
+"language": "es",
+"emotion": [
+"determined"
+],
+"speed": 1.08
+},
+{
+"id": "c8_esp2",
+"voice": "d813d699-27f0-4231-83b4-6bd1bce106ba",
+"text": "¡Eh, eh! ¡Devuélveme eso!",
+"language": "es",
+"emotion": [
+"anxious"
+],
+"speed": 1.08
+},
+{
+"id": "c8_arg2",
+"voice": "06cce9d4-865f-4ebc-ae1d-c72b0ab7f646",
+"text": "¡Vamos, Argentina! ¡Campeones del mundo!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "c8_esp3",
+"voice": "d813d699-27f0-4231-83b4-6bd1bce106ba",
+"text": "¡Pero si era la favorita!",
+"language": "es",
+"emotion": [
+"sad"
+],
+"speed": 1.08
+},
+{
+"id": "end_arg",
+"voice": "06cce9d4-865f-4ebc-ae1d-c72b0ab7f646",
+"text": "¿Y tu selección? ¿Hasta dónde llegó?",
+"language": "es",
+"emotion": [
+"curious"
+],
+"speed": 1.08
+}
+]
+}
