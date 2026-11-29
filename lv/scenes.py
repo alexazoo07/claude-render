@@ -290,8 +290,8 @@ def frame(t):
         for i in range(10):
             ti = t4 + 0.1 + i * 0.09
             sc = pop(t, ti) * 92 / 256
-            ic = IC['avocado'] if i < 4 else (IC['avocado'] * np.array([0.35, 0.35, 0.35, 1], np.float32))
-            place(img, ic, x0 + 90 + i * 111, y0 + 90, sc * 1.15, a)
+            ic = IC['avocado_half'] if i < 4 else (IC['avocado_half'] * np.array([0.35, 0.35, 0.35, 1], np.float32))
+            place(img, ic, x0 + 90 + i * 111, y0 + 92, sc * 1.25, a)
         put_text(img, '4 DE CADA 10 AGUACATES EXPORTADOS SON MEXICANOS', 960, y0 + 196, 34, 700, WHITE, alpha=a * P(t, wt('diez', 'exportan'), wt('diez', 'exportan') + 0.3), shadow=False)
         big(img, '40 %', 1350, 330, a * P(t, wt('diez', 'salen') - 0.3, wt('diez', 'salen')), 130, GOLD)
     # beer
@@ -314,7 +314,7 @@ def frame(t):
             glow_lines(img, [np.array([[xy[0] - 70, xy[1] - 70], [xy[0] - 70 + 140 * s, xy[1] - 70 + 140 * s]], np.float32)], (60, 60, 240), 12, 0.6, False, a)
     icon_at(img, cam, 'factory', (-99, 21.8), t, t_f - 0.1, end_f, 360)
     # products
-    t_p = T('productos'); end_p = T('cliente') + 2.2
+    t_p = T('productos'); end_p = T('ocho') + 1.2
     prods = [('car', 'coches', (-106.5, 28.5), 'COCHES'), ('truck', 'camiones', (-98.5, 27.5), 'CAMIONES'),
              ('laptop', 'ordenadores', (-104, 21.0), 'ORDENADORES'), ('tv', 'televisores', (-96.5, 19.0), 'TELEVISORES')]
     t_cl = wt('cliente', 'estados')
