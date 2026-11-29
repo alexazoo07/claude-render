@@ -509,7 +509,7 @@
    "id": "f101",
    "start": 31.6,
    "end": 35.4,
-   "type": "map",
+   "type": "footage",
    "concept": "Ciudad de México",
    "text": "(interludio)",
    "layers": [],
@@ -549,13 +549,19 @@
     "type": "dissolve",
     "dur": 0.35
    },
-   "patch": "mexico_f101"
+   "patch": "mexico_f101",
+   "media": {
+    "src": "assets/clips/f101_pixabay_148317.mp4",
+    "type": "video",
+    "assetId": "pixabay:148317",
+    "caption": "Ciudad de México"
+   }
   },
   {
    "id": "f102",
    "start": 35.4,
    "end": 39.29,
-   "type": "map",
+   "type": "footage",
    "concept": "paisaje de México",
    "text": "(interludio)",
    "layers": [],
@@ -582,6 +588,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f102_pixabay_181373.mp4",
+    "type": "video",
+    "assetId": "pixabay:181373"
    }
   },
   {
@@ -715,7 +726,7 @@
    "id": "f103",
    "start": 43.8,
    "end": 48.91,
-   "type": "map",
+   "type": "footage",
    "concept": "Gerardus Mercator",
    "text": "La culpa la tiene este señor. Gerardus Mercator.",
    "layers": [
@@ -759,6 +770,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f103_pixabay_30088.mp4",
+    "type": "video",
+    "assetId": "pixabay:30088"
    }
   },
   {
@@ -1013,7 +1029,7 @@
    "id": "f104",
    "start": 79.8,
    "end": 82.65,
-   "type": "map",
+   "type": "footage",
    "concept": "escuelas",
    "text": "en las escuelas, en internet y en los teléfonos.",
    "layers": [
@@ -1059,13 +1075,18 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f104_pixabay_215475.mp4",
+    "type": "video",
+    "assetId": "pixabay:215475"
    }
   },
   {
    "id": "f105",
    "start": 82.65,
    "end": 86.2,
-   "type": "map",
+   "type": "footage",
    "concept": "mapas en el móvil",
    "text": "(interludio)",
    "layers": [],
@@ -1091,13 +1112,18 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f105_pixabay_130652.mp4",
+    "type": "video",
+    "assetId": "pixabay:130652"
    }
   },
   {
    "id": "f106",
    "start": 86.2,
    "end": 89.6,
-   "type": "map",
+   "type": "footage",
    "concept": "globo terráqueo",
    "text": "(interludio)",
    "layers": [],
@@ -1123,6 +1149,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f106_pixabay_9536.mp4",
+    "type": "video",
+    "assetId": "pixabay:9536"
    }
   },
   {
@@ -1657,7 +1688,7 @@
    "id": "f107",
    "start": 131.38,
    "end": 134.7,
-   "type": "map",
+   "type": "footage",
    "concept": "Alaska",
    "text": "(interludio)",
    "layers": [],
@@ -1683,13 +1714,18 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f107_pixabay_22512.mp4",
+    "type": "video",
+    "assetId": "pixabay:22512"
    }
   },
   {
    "id": "f108",
    "start": 134.7,
    "end": 137.9,
-   "type": "map",
+   "type": "footage",
    "concept": "Groenlandia",
    "text": "(interludio)",
    "layers": [],
@@ -1715,6 +1751,12 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f108_pixabay_238346.mp4",
+    "type": "video",
+    "assetId": "pixabay:238346",
+    "caption": "Groenlandia"
    }
   },
   {
@@ -1967,7 +2009,7 @@
    "id": "f109",
    "start": 159.51,
    "end": 164.76,
-   "type": "map",
+   "type": "footage",
    "concept": "Europa: ciudades",
    "text": "Si sumas la superficie de España, Francia, Alemania, Italia y Reino Unido",
    "layers": [
@@ -2018,6 +2060,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f109_pixabay_35259.mp4",
+    "type": "video",
+    "assetId": "pixabay:35259"
    }
   },
   {
@@ -2721,7 +2768,7 @@
    "id": "f110",
    "start": 195.47,
    "end": 198.9,
-   "type": "map",
+   "type": "footage",
    "concept": "Europa",
    "text": "(interludio)",
    "layers": [],
@@ -2747,13 +2794,18 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f110_pixabay_272520.mp4",
+    "type": "video",
+    "assetId": "pixabay:272520"
    }
   },
   {
    "id": "f111",
    "start": 198.9,
    "end": 202.3,
-   "type": "map",
+   "type": "footage",
    "concept": "Europa 2",
    "text": "(interludio)",
    "layers": [],
@@ -2779,6 +2831,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f111_pixabay_21439.mp4",
+    "type": "video",
+    "assetId": "pixabay:21439"
    }
   },
   {
@@ -3230,7 +3287,7 @@
    "id": "f112",
    "start": 236.3,
    "end": 239.6,
-   "type": "map",
+   "type": "footage",
    "concept": "Texas",
    "text": "que allí presumen de que todo es enorme,",
    "layers": [],
@@ -3257,6 +3314,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f112_pixabay_70856.mp4",
+    "type": "video",
+    "assetId": "pixabay:70856"
    }
   },
   {
@@ -4512,7 +4574,7 @@
    "id": "f114",
    "start": 254.16,
    "end": 257.8,
-   "type": "map",
+   "type": "footage",
    "concept": "Latinoamérica",
    "text": "(interludio)",
    "layers": [],
@@ -4538,13 +4600,18 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f114_pixabay_53493.mp4",
+    "type": "video",
+    "assetId": "pixabay:53493"
    }
   },
   {
    "id": "f115",
    "start": 257.8,
    "end": 261.4,
-   "type": "map",
+   "type": "footage",
    "concept": "Andes",
    "text": "(interludio)",
    "layers": [],
@@ -4570,6 +4637,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f115_pixabay_191181.mp4",
+    "type": "video",
+    "assetId": "pixabay:191181"
    }
   },
   {
@@ -5021,7 +5093,7 @@
    "id": "f116",
    "start": 290.8,
    "end": 294.4,
-   "type": "map",
+   "type": "footage",
    "concept": "Sudamérica",
    "text": "(interludio)",
    "layers": [],
@@ -5047,13 +5119,18 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f116_pixabay_216402.mp4",
+    "type": "video",
+    "assetId": "pixabay:216402"
    }
   },
   {
    "id": "f117",
    "start": 294.4,
    "end": 297.6,
-   "type": "map",
+   "type": "footage",
    "concept": "océano",
    "text": "(interludio)",
    "layers": [],
@@ -5079,6 +5156,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f117_pixabay_201417.mp4",
+    "type": "video",
+    "assetId": "pixabay:201417"
    }
   },
   {
@@ -5239,7 +5321,7 @@
    "id": "f118",
    "start": 305.0,
    "end": 307.3,
-   "type": "map",
+   "type": "footage",
    "concept": "Tokio",
    "text": "cabe más de cinco veces...",
    "layers": [],
@@ -5265,6 +5347,12 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f118_pixabay_256109.mp4",
+    "type": "video",
+    "assetId": "pixabay:256109",
+    "caption": "Tokio, Japón"
    }
   },
   {
@@ -5438,7 +5526,7 @@
    "id": "f119",
    "start": 317.21,
    "end": 320.7,
-   "type": "map",
+   "type": "footage",
    "concept": "Oriente Medio",
    "text": "(interludio)",
    "layers": [],
@@ -5464,13 +5552,18 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f119_pixabay_163793.mp4",
+    "type": "video",
+    "assetId": "pixabay:163793"
    }
   },
   {
    "id": "f120",
    "start": 320.7,
    "end": 323.8,
-   "type": "map",
+   "type": "footage",
    "concept": "carretera larga",
    "text": "(interludio)",
    "layers": [],
@@ -5496,6 +5589,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f120_pixabay_87253.mp4",
+    "type": "video",
+    "assetId": "pixabay:87253"
    }
   },
   {
@@ -6525,7 +6623,7 @@
    "id": "f121",
    "start": 364.78,
    "end": 368.4,
-   "type": "map",
+   "type": "footage",
    "concept": "costa mexicana",
    "text": "(interludio)",
    "layers": [],
@@ -6551,13 +6649,19 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f121_pixabay_147319.mp4",
+    "type": "video",
+    "assetId": "pixabay:147319",
+    "caption": "Caribe mexicano"
    }
   },
   {
    "id": "f122",
    "start": 368.4,
    "end": 371.9,
-   "type": "map",
+   "type": "footage",
    "concept": "Pacífico mexicano",
    "text": "(interludio)",
    "layers": [],
@@ -6583,6 +6687,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f122_pixabay_272830.mp4",
+    "type": "video",
+    "assetId": "pixabay:272830"
    }
   },
   {
@@ -7726,7 +7835,7 @@
    "id": "f123",
    "start": 418.13,
    "end": 421.6,
-   "type": "map",
+   "type": "footage",
    "concept": "océano",
    "text": "(interludio)",
    "layers": [],
@@ -7752,13 +7861,18 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f123_pixabay_276522.mp4",
+    "type": "video",
+    "assetId": "pixabay:276522"
    }
   },
   {
    "id": "f124",
    "start": 421.6,
    "end": 425.0,
-   "type": "map",
+   "type": "footage",
    "concept": "ballenas Baja California",
    "text": "(interludio)",
    "layers": [],
@@ -7784,6 +7898,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f124_pixabay_387962.mp4",
+    "type": "video",
+    "assetId": "pixabay:387962"
    }
   },
   {
@@ -8038,7 +8157,7 @@
    "id": "f125",
    "start": 448.14,
    "end": 451.6,
-   "type": "map",
+   "type": "footage",
    "concept": "México",
    "text": "(interludio)",
    "layers": [],
@@ -8064,13 +8183,19 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f125_pixabay_148311.mp4",
+    "type": "video",
+    "assetId": "pixabay:148311",
+    "caption": "Ciudad de México"
    }
   },
   {
    "id": "f126",
    "start": 451.6,
    "end": 455.0,
-   "type": "map",
+   "type": "footage",
    "concept": "México paisaje",
    "text": "(interludio)",
    "layers": [],
@@ -8096,6 +8221,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.35
+   },
+   "media": {
+    "src": "assets/clips/f126_pixabay_7266.mp4",
+    "type": "video",
+    "assetId": "pixabay:7266"
    }
   },
   {
