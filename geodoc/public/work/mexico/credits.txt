@@ -25,6 +25,9 @@ CRÉDITOS DE IMÁGENES Y VÍDEO
 • MrTatheer / Pixabay (Pixabay Content License) — https://pixabay.com/videos/id-387962/ — Licencia: https://pixabay.com/service/license-summary/
 • antonlukin / Pixabay (Pixabay Content License) — https://pixabay.com/videos/id-148311/ — Licencia: https://pixabay.com/service/license-summary/
 • Coverr-Free-Footage / Pixabay (Pixabay Content License) — https://pixabay.com/videos/id-7266/ — Licencia: https://pixabay.com/service/license-summary/
+• TonyDias7 / Pixabay (Pixabay Content License) — https://pixabay.com/videos/id-341601/ — Licencia: https://pixabay.com/service/license-summary/
+• caelan / Pixabay (Pixabay Content License) — https://pixabay.com/videos/id-29722/ — Licencia: https://pixabay.com/service/license-summary/
+• conolan / Pixabay (Pixabay Content License) — https://pixabay.com/videos/id-29879/ — Licencia: https://pixabay.com/service/license-summary/
 
 Mapas: Natural Earth (dominio público). Relieve y batimetría: Terrain Tiles en AWS Open Data (Mapzen, datos SRTM/GMTED/ETOPO/NOAA).
 Imágenes satelitales: NASA Blue Marble / NASA GIBS (NASA Earth Observatory).

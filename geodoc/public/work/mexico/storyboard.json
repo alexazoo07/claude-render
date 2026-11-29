@@ -881,7 +881,7 @@
    "id": "f131",
    "start": 49.835,
    "end": 53.225,
-   "type": "map",
+   "type": "footage",
    "concept": "barcos 1569",
    "text": "En 1569 dibujó un mapa pensado para que los barcos...",
    "layers": [
@@ -919,6 +919,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.3
+   },
+   "media": {
+    "src": "assets/clips/f131_pixabay_341601.mp4",
+    "type": "video",
+    "assetId": "pixabay:341601"
    }
   },
   {
@@ -1359,7 +1364,7 @@
    "id": "f132",
    "start": 78.929,
    "end": 82.529,
-   "type": "map",
+   "type": "footage",
    "concept": "400 años",
    "text": "Más de 400 años después seguimos usando ese mapa",
    "layers": [
@@ -1398,6 +1403,11 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.3
+   },
+   "media": {
+    "src": "assets/clips/f132_pixabay_29722.mp4",
+    "type": "video",
+    "assetId": "pixabay:29722"
    }
   },
   {
@@ -1439,7 +1449,7 @@
    "id": "f133",
    "start": 83.389,
    "end": 84.229,
-   "type": "map",
+   "type": "footage",
    "concept": "internet",
    "text": "en internet",
    "layers": [],
@@ -1465,6 +1475,12 @@
    "transitionOut": {
     "type": "dissolve",
     "dur": 0.3
+   },
+   "media": {
+    "src": "assets/clips/f133_pixabay_29879.mp4",
+    "type": "video",
+    "assetId": "pixabay:29879",
+    "caption": "Internet"
    }
   },
   {

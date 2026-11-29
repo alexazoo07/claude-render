@@ -399,6 +399,54 @@
    "attribution": "Coverr-Free-Footage / Pixabay (Pixabay Content License)",
    "generic": false,
    "status": "approved"
+  },
+  {
+   "file": "assets/clips/f131_pixabay_341601.mp4",
+   "original_url": "https://cdn.pixabay.com/video/2026/03/22/341601_medium.mp4",
+   "page": "https://pixabay.com/videos/id-341601/",
+   "author": "TonyDias7",
+   "author_url": "https://pixabay.com/users/TonyDias7-26930749/",
+   "platform": "pixabay",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "downloaded": "2026-11-29",
+   "scene": "f131",
+   "modifications": "recorte 1.00s+4.4s, reencuadre 16:9 1920x1080, 60 fps, sin audio, corrección de color suave",
+   "attribution": "TonyDias7 / Pixabay (Pixabay Content License)",
+   "generic": false,
+   "status": "approved"
+  },
+  {
+   "file": "assets/clips/f132_pixabay_29722.mp4",
+   "original_url": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.mp4",
+   "page": "https://pixabay.com/videos/id-29722/",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "platform": "pixabay",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "downloaded": "2026-11-29",
+   "scene": "f132",
+   "modifications": "recorte 1.00s+4.6s, reencuadre 16:9 1920x1080, 60 fps, sin audio, corrección de color suave",
+   "attribution": "caelan / Pixabay (Pixabay Content License)",
+   "generic": false,
+   "status": "approved"
+  },
+  {
+   "file": "assets/clips/f133_pixabay_29879.mp4",
+   "original_url": "https://cdn.pixabay.com/video/2019/12/06/29879-377759955_medium.mp4",
+   "page": "https://pixabay.com/videos/id-29879/",
+   "author": "conolan",
+   "author_url": "https://pixabay.com/users/conolan-4525104/",
+   "platform": "pixabay",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "downloaded": "2026-11-29",
+   "scene": "f133",
+   "modifications": "recorte 12.75s+1.8s, reencuadre 16:9 1920x1080, 60 fps, sin audio, corrección de color suave",
+   "attribution": "conolan / Pixabay (Pixabay Content License)",
+   "generic": false,
+   "status": "approved"
   }
  ]
 }
