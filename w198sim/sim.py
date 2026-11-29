@@ -23,7 +23,7 @@ def run(seed, log=False, maxday=4000):
     def strength(o):
         n=max(1,len(cells[o]))
         if n>peak[o]: peak[o]=n
-        return T[o]['elo']+110*math.log10(n)-260*(1-n/peak[o])
+        return 1500+(T[o]['elo']-1500)*0.6+120*math.log10(n)-260*(1-n/peak[o])
     def take(w,l,k):
         # loser cells adjacent to winner, closest to loser capital first
         cap=capc[l]; cx,cy=cent[cap]
@@ -59,7 +59,7 @@ def run(seed, log=False, maxday=4000):
             wts=[n**0.5*math.exp((sa-strength(b))/350) for b,n in opts]
             b=R.choices([o for o,_ in opts],weights=wts)[0]
             sb=strength(b)
-            E=1/(1+10**(-(sa-sb)/400))
+            E=1/(1+10**(-(sa-sb)/650))
             la=1.3*math.exp(1.6*(E-0.5)); lb=1.3*math.exp(1.6*(0.5-E))
             def pois(l):
                 L=math.exp(-l);k=0;p_=1
