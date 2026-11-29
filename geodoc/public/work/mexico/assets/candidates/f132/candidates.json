@@ -1,0 +1,290 @@
+{
+ "scene": "f132",
+ "queries": [
+  "antique world globe",
+  "old world map vintage",
+  "vintage globe rotating",
+  "old atlas map pages"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "207982",
+   "preview_video": "https://cdn.pixabay.com/video/2024/04/14/207982_tiny.mp4",
+   "title": "book, paper, old, pages, antique, vintage, wood, retro, bible, literature, leather, object, civilization",
+   "page": "https://pixabay.com/videos/id-207982/",
+   "url": "https://cdn.pixabay.com/video/2024/04/14/207982_medium.mp4",
+   "w": 2560,
+   "h": 1080,
+   "dur": 7,
+   "thumb": "https://cdn.pixabay.com/video/2024/04/14/207982_medium.jpg",
+   "author": "TungArt7",
+   "author_url": "https://pixabay.com/users/TungArt7-38741244/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/04/14/207982_medium.jpg"
+   ],
+   "score": 0.727,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "57307",
+   "preview_video": "https://cdn.pixabay.com/video/2020/11/25/57307-484331149_tiny.mp4",
+   "title": "vinyl, lp, turntable, analog, retro, sound, record, music, audio, album, classic, old, media, vintage, stereo, gramophone, technology, soundtrack",
+   "page": "https://pixabay.com/videos/id-57307/",
+   "url": "https://cdn.pixabay.com/video/2020/11/25/57307-484331149_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 30,
+   "thumb": "https://cdn.pixabay.com/video/2020/11/25/57307-484331149_medium.jpg",
+   "author": "padrinan",
+   "author_url": "https://pixabay.com/users/padrinan-1694659/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/11/25/57307-484331149_medium.jpg"
+   ],
+   "score": 0.691,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "134051",
+   "preview_video": "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_tiny.mp4",
+   "title": "map, cashew nuts, nuts, world, cashew, countries",
+   "page": "https://pixabay.com/videos/id-134051/",
+   "url": "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_medium.mp4",
+   "w": 2730,
+   "h": 1439,
+   "dur": 28,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_medium.jpg",
+   "author": "Glitztk",
+   "author_url": "https://pixabay.com/users/Glitztk-30457936/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_medium.jpg"
+   ],
+   "score": 0.691,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30091",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_tiny.mp4",
+   "title": "china, map, globe, shiva, earth, country, continent, asia, travel, geography, world, borders, chinese, global, planet, india, japan, australia, international, korea",
+   "page": "https://pixabay.com/videos/id-30091/",
+   "url": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.jpg"
+   ],
+   "score": 0.671,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "29722",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_tiny.mp4",
+   "title": "africa, map, world, warm, light, maps, continent, earth, globe, europe, cartography, international, geography, asia, planet, land, blue, sea, ocean, global, sphere, country",
+   "page": "https://pixabay.com/videos/id-29722/",
+   "url": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 27,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.jpg"
+   ],
+   "score": 0.671,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30089",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_tiny.mp4",
+   "title": "australia, map, geography, earth, world, globe, asia, africa, global, europe, planet, international, compass, continent, cartography, south, antarctica, ocean, sea, country, continents",
+   "page": "https://pixabay.com/videos/id-30089/",
+   "url": "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_medium.jpg"
+   ],
+   "score": 0.671,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "33237",
+   "preview_video": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_tiny.mp4",
+   "title": "map, world, medieval, old map",
+   "page": "https://pixabay.com/videos/id-33237/",
+   "url": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.jpg",
+   "author": "tarlamu",
+   "author_url": "https://pixabay.com/users/tarlamu-2185247/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.jpg"
+   ],
+   "score": 0.671,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "15629",
+   "preview_video": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_tiny.mp4",
+   "title": "alarm, clock, watch, time, retro, vintage",
+   "page": "https://pixabay.com/videos/id-15629/",
+   "url": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_medium.mp4",
+   "w": 2732,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_medium.jpg",
+   "author": "wastedgeneration",
+   "author_url": "https://pixabay.com/users/wastedgeneration-3184449/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_medium.jpg"
+   ],
+   "score": 0.654,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "15791",
+   "preview_video": "https://cdn.pixabay.com/video/2018/04/24/15791-266806373_tiny.mp4",
+   "title": "metal, cubes, background, rotation, 3d, rotating, texture, motion, beautiful wallpaper, movement",
+   "page": "https://pixabay.com/videos/id-15791/",
+   "url": "https://cdn.pixabay.com/video/2018/04/24/15791-266806373_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2018/04/24/15791-266806373_medium.jpg",
+   "author": "couponblaze",
+   "author_url": "https://pixabay.com/users/couponblaze-1872164/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/04/24/15791-266806373_medium.jpg"
+   ],
+   "score": 0.654,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "85161",
+   "preview_video": "https://cdn.pixabay.com/video/2021/08/15/85161-587617835_tiny.mp4",
+   "title": "rocks, cliffs, mountains, fog, floating, peak, summit, arctic, rotating, scandinavia, lighthouse, island",
+   "page": "https://pixabay.com/videos/id-85161/",
+   "url": "https://cdn.pixabay.com/video/2021/08/15/85161-587617835_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2021/08/15/85161-587617835_medium.jpg",
+   "author": "md579",
+   "author_url": "https://pixabay.com/users/md579-22245022/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/08/15/85161-587617835_medium.jpg"
+   ],
+   "score": 0.654,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "37001",
+   "preview_video": "https://cdn.pixabay.com/video/2020/04/23/37001-413229378_tiny.mp4",
+   "title": "milano, italia, map, city",
+   "page": "https://pixabay.com/videos/id-37001/",
+   "url": "https://cdn.pixabay.com/video/2020/04/23/37001-413229378_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2020/04/23/37001-413229378_medium.jpg",
+   "author": "NikoJimsheleishvili",
+   "author_url": "https://pixabay.com/users/NikoJimsheleishvili-14110960/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/04/23/37001-413229378_medium.jpg"
+   ],
+   "score": 0.654,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "203449",
+   "preview_video": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_tiny.mp4",
+   "title": "forest, trees, sunlight, old forest, dark, woods, moss, pacific northwest, light, shine, rays, old, dark forest, green, beautiful, 4k video, sun, morning, nature",
+   "page": "https://pixabay.com/videos/id-203449/",
+   "url": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_medium.jpg",
+   "author": "JoshuaWoroniecki",
+   "author_url": "https://pixabay.com/users/JoshuaWoroniecki-12734309/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/03/08/203449-921267347_medium.jpg"
+   ],
+   "score": 0.654,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "scene": "f133",
+ "queries": [
+  "laptop world map",
+  "laptop browsing internet map",
+  "computer screen world map"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "1058",
+   "preview_video": "https://cdn.pixabay.com/video/2015/10/16/1058-142621439_tiny.mp4",
+   "title": "laptop, notebook, student, studying, typing, writing, computer, technology, business, screen, laptop screen, office, internet, computer technology, computer screen, work, mobile, communication, woman, girl, female",
+   "page": "https://pixabay.com/videos/id-1058/",
+   "url": "https://cdn.pixabay.com/video/2015/10/16/1058-142621439_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2015/10/16/1058-142621439_medium.jpg",
+   "author": "Coverr-Free-Footage",
+   "author_url": "https://pixabay.com/users/Coverr-Free-Footage-1281706/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2015/10/16/1058-142621439_medium.jpg"
+   ],
+   "score": 0.75,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "134051",
+   "preview_video": "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_tiny.mp4",
+   "title": "map, cashew nuts, nuts, world, cashew, countries",
+   "page": "https://pixabay.com/videos/id-134051/",
+   "url": "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_medium.mp4",
+   "w": 2730,
+   "h": 1439,
+   "dur": 28,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_medium.jpg",
+   "author": "Glitztk",
+   "author_url": "https://pixabay.com/users/Glitztk-30457936/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "205519",
+   "preview_video": "https://cdn.pixabay.com/video/2024/03/24/205519-927335684_tiny.mp4",
+   "title": "alert, alarm, war, danger, risk, worried, panic, disaster, conflict, screen, computer, monitor",
+   "page": "https://pixabay.com/videos/id-205519/",
+   "url": "https://cdn.pixabay.com/video/2024/03/24/205519-927335684_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 16,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/24/205519-927335684_medium.jpg",
+   "author": "conte_public",
+   "author_url": "https://pixabay.com/users/conte_public-41658361/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/03/24/205519-927335684_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "29879",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/06/29879-377759955_tiny.mp4",
+   "title": "mapping, google maps, location, map, pin, google, navigation, position, traffic, search, laptop, internet, website, research, online, planning, route, driving, distance",
+   "page": "https://pixabay.com/videos/id-29879/",
+   "url": "https://cdn.pixabay.com/video/2019/12/06/29879-377759955_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 23,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/06/29879-377759955_medium.jpg",
+   "author": "conolan",
+   "author_url": "https://pixabay.com/users/conolan-4525104/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/06/29879-377759955_medium.jpg"
+   ],
+   "score": 0.703,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "10822",
+   "preview_video": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_tiny.mp4",
+   "title": "keyboard, typing, writing, notebook, computer, technology, laptop, business, internet, work, office, person, hand, communication, working, using, connection, pc, information, desktop, web, workplace",
+   "page": "https://pixabay.com/videos/id-10822/",
+   "url": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_medium.jpg",
+   "author": "Coverr-Free-Footage",
+   "author_url": "https://pixabay.com/users/Coverr-Free-Footage-1281706/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_medium.jpg"
+   ],
+   "score": 0.703,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "39892",
+   "preview_video": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_tiny.mp4",
+   "title": "office, laptop, business, computer, notebook, work, the internet, table, technology, company, launch, student, team, corporate, plan",
+   "page": "https://pixabay.com/videos/id-39892/",
+   "url": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_medium.jpg",
+   "author": "AlexKopeykin",
+   "author_url": "https://pixabay.com/users/AlexKopeykin-6178059/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/05/23/39892-423345743_medium.jpg"
+   ],
+   "score": 0.703,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "33237",
+   "preview_video": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_tiny.mp4",
+   "title": "map, world, medieval, old map",
+   "page": "https://pixabay.com/videos/id-33237/",
+   "url": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.jpg",
+   "author": "tarlamu",
+   "author_url": "https://pixabay.com/users/tarlamu-2185247/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30088",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/11/30088-379047807_tiny.mp4",
+   "title": "antarctica, map, global, international, earth, world, oceania",
+   "page": "https://pixabay.com/videos/id-30088/",
+   "url": "https://cdn.pixabay.com/video/2019/12/11/30088-379047807_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 16,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/11/30088-379047807_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/11/30088-379047807_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "29722",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_tiny.mp4",
+   "title": "africa, map, world, warm, light, maps, continent, earth, globe, europe, cartography, international, geography, asia, planet, land, blue, sea, ocean, global, sphere, country",
+   "page": "https://pixabay.com/videos/id-29722/",
+   "url": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 27,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30091",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_tiny.mp4",
+   "title": "china, map, globe, shiva, earth, country, continent, asia, travel, geography, world, borders, chinese, global, planet, india, japan, australia, international, korea",
+   "page": "https://pixabay.com/videos/id-30091/",
+   "url": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "3188",
+   "preview_video": "https://cdn.pixabay.com/video/2016/05/12/3188-166339073_tiny.mp4",
+   "title": "computer keyboard, typing, white, keyboard, computer, technology, business, office, internet, communication, fingers, hands, fast, text, messaging",
+   "page": "https://pixabay.com/videos/id-3188/",
+   "url": "https://cdn.pixabay.com/video/2016/05/12/3188-166339073_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2016/05/12/3188-166339073_medium.jpg",
+   "author": "Coverr-Free-Footage",
+   "author_url": "https://pixabay.com/users/Coverr-Free-Footage-1281706/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/05/12/3188-166339073_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "141482",
+   "preview_video": "https://cdn.pixabay.com/video/2022/12/03/141482-777708179_tiny.mp4",
+   "title": "business, office, laptop, technology, network, internet, digital, marketing",
+   "page": "https://pixabay.com/videos/id-141482/",
+   "url": "https://cdn.pixabay.com/video/2022/12/03/141482-777708179_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 16,
+   "thumb": "https://cdn.pixabay.com/video/2022/12/03/141482-777708179_medium.jpg",
+   "author": "u_9cdufm6xxs",
+   "author_url": "https://pixabay.com/users/u_9cdufm6xxs-31781072/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/12/03/141482-777708179_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

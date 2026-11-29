@@ -1,0 +1,290 @@
+{
+ "scene": "f131",
+ "queries": [
+  "sailing ship ocean",
+  "tall ship sailing sea",
+  "old sailing ship waves",
+  "sailboat ocean aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "341601",
+   "preview_video": "https://cdn.pixabay.com/video/2026/03/22/341601_tiny.mp4",
+   "title": "sailboat, boat, ship, sea, water, sailing, sunset, landscape, ocean, dusk, waves, sail, sun, vessel",
+   "page": "https://pixabay.com/videos/id-341601/",
+   "url": "https://cdn.pixabay.com/video/2026/03/22/341601_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 37,
+   "thumb": "https://cdn.pixabay.com/video/2026/03/22/341601_medium.jpg",
+   "author": "TonyDias7",
+   "author_url": "https://pixabay.com/users/TonyDias7-26930749/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/03/22/341601_medium.jpg"
+   ],
+   "score": 0.839,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "338901",
+   "preview_video": "https://cdn.pixabay.com/video/2026/03/08/338901_tiny.mp4",
+   "title": "sunset, sky, dusk, sun, twilight, beach, sea, ocean, horizon, clouds, sailboat, ship, sailing, water, landscape, aerial, drone, outdoors",
+   "page": "https://pixabay.com/videos/id-338901/",
+   "url": "https://cdn.pixabay.com/video/2026/03/08/338901_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 38,
+   "thumb": "https://cdn.pixabay.com/video/2026/03/08/338901_medium.jpg",
+   "author": "TonyDias7",
+   "author_url": "https://pixabay.com/users/TonyDias7-26930749/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/03/08/338901_medium.jpg"
+   ],
+   "score": 0.839,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "38371",
+   "preview_video": "https://cdn.pixabay.com/video/2020/05/06/38371-417769948_tiny.mp4",
+   "title": "boat, sea, water, ship, sky, aerial, ocean, tourism, beach, yacht, miami, sailboat, port, coast, vacation, luxury, bay, sun, florida, east-coast, flying",
+   "page": "https://pixabay.com/videos/id-38371/",
+   "url": "https://cdn.pixabay.com/video/2020/05/06/38371-417769948_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2020/05/06/38371-417769948_medium.jpg",
+   "author": "Vroyx",
+   "author_url": "https://pixabay.com/users/Vroyx-10505145/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/05/06/38371-417769948_medium.jpg"
+   ],
+   "score": 0.802,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "332782",
+   "preview_video": "https://cdn.pixabay.com/video/2026/02/05/332782_tiny.mp4",
+   "title": "drone, aerial, sunset, golden hour, phuket, thailand, ocean, sea, bay, yacht, sailboat, island, viewpoint, travel, vacation, landscape, nature, tropical, reflection, evening",
+   "page": "https://pixabay.com/videos/id-332782/",
+   "url": "https://cdn.pixabay.com/video/2026/02/05/332782_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 5,
+   "thumb": "https://cdn.pixabay.com/video/2026/02/05/332782_medium.jpg",
+   "author": "FlyMore",
+   "author_url": "https://pixabay.com/users/FlyMore-54449842/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/02/05/332782_medium.jpg"
+   ],
+   "score": 0.802,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "332785",
+   "preview_video": "https://cdn.pixabay.com/video/2026/02/05/332785_tiny.mp4",
+   "title": "drone, aerial, sunset, golden hour, phuket, thailand, ocean, sea, bay, yacht, sailboat, island, viewpoint, travel, vacation, landscape, nature, tropical, reflection, evening",
+   "page": "https://pixabay.com/videos/id-332785/",
+   "url": "https://cdn.pixabay.com/video/2026/02/05/332785_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2026/02/05/332785_medium.jpg",
+   "author": "FlyMore",
+   "author_url": "https://pixabay.com/users/FlyMore-54449842/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/02/05/332785_medium.jpg"
+   ],
+   "score": 0.802,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "33014",
+   "preview_video": "https://cdn.pixabay.com/video/2020/02/28/33014-395456435_tiny.mp4",
+   "title": "port, yachts, water, sea, boat, marina, ship, regatta, sailboat, reflection, ships, sailing, summer, travel, drone, with drone, from above",
+   "page": "https://pixabay.com/videos/id-33014/",
+   "url": "https://cdn.pixabay.com/video/2020/02/28/33014-395456435_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2020/02/28/33014-395456435_medium.jpg",
+   "author": "Airvideopl",
+   "author_url": "https://pixabay.com/users/Airvideopl-1994049/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/02/28/33014-395456435_medium.jpg"
+   ],
+   "score": 0.765,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "252608",
+   "preview_video": "https://cdn.pixabay.com/video/2025/01/14/252608_tiny.mp4",
+   "title": "the sailboat masc, yacht aerial view, yacht seen drone 4k, boat, drone, nature, sailboat, sea, beach, ocean, environment, port, luxury yacht, luxury yacht seen from drone, aerial view, luxury boat, holiday",
+   "page": "https://pixabay.com/videos/id-252608/",
+   "url": "https://cdn.pixabay.com/video/2025/01/14/252608_medium.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2025/01/14/252608_medium.jpg",
+   "author": "ThomaLutfpv",
+   "author_url": "https://pixabay.com/users/ThomaLutfpv-41986546/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/01/14/252608_medium.jpg"
+   ],
+   "score": 0.765,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "91783",
+   "preview_video": "https://cdn.pixabay.com/video/2021/10/12/91783-636709200_tiny.mp4",
+   "title": "boat, sailing boat, ocean, sailing, water, wind, beach, anchor, water sport, ship, sailing yacht, france, cote d'azur",
+   "page": "https://pixabay.com/videos/id-91783/",
+   "url": "https://cdn.pixabay.com/video/2021/10/12/91783-636709200_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 19,
+   "thumb": "https://cdn.pixabay.com/video/2021/10/12/91783-636709200_medium.jpg",
+   "author": "xat-ch",
+   "author_url": "https://pixabay.com/users/xat-ch-12531001/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/10/12/91783-636709200_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "175876",
+   "preview_video": "https://cdn.pixabay.com/video/2023/08/13/175876-854230219_tiny.mp4",
+   "title": "sailboats, water, castle, sea castle, lake, traunsee, austria, sailing regatta, castle venue, nature",
+   "page": "https://pixabay.com/videos/id-175876/",
+   "url": "https://cdn.pixabay.com/video/2023/08/13/175876-854230219_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 28,
+   "thumb": "https://cdn.pixabay.com/video/2023/08/13/175876-854230219_medium.jpg",
+   "author": "NickyPe",
+   "author_url": "https://pixabay.com/users/NickyPe-10327513/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/08/13/175876-854230219_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "1103",
+   "preview_video": "https://cdn.pixabay.com/video/2015/10/19/1103-143052501_tiny.mp4",
+   "title": "buoy, harbor, port, water, ocean, nautical, float, marine, sailing, maritime, safety, navigation, equipment, marker, ship, yacht, sea, boat, logistics, cargo, vessel, 132543586",
+   "page": "https://pixabay.com/videos/id-1103/",
+   "url": "https://cdn.pixabay.com/video/2015/10/19/1103-143052501_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 54,
+   "thumb": "https://cdn.pixabay.com/video/2015/10/19/1103-143052501_medium.jpg",
+   "author": "Vimeo-Free-Videos",
+   "author_url": "https://pixabay.com/users/Vimeo-Free-Videos-1283884/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2015/10/19/1103-143052501_medium.jpg"
+   ],
+   "score": 0.708,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "3588",
+   "preview_video": "https://cdn.pixabay.com/video/2016/06/27/3588-172488256_tiny.mp4",
+   "title": "boat, cruise ship, ship, waves, travel, ocean, sailing, nautical, vessel, voyage, transport, journey",
+   "page": "https://pixabay.com/videos/id-3588/",
+   "url": "https://cdn.pixabay.com/video/2016/06/27/3588-172488256_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 29,
+   "thumb": "https://cdn.pixabay.com/video/2016/06/27/3588-172488256_medium.jpg",
+   "author": "Life-Of-Vids",
+   "author_url": "https://pixabay.com/users/Life-Of-Vids-1282862/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/06/27/3588-172488256_medium.jpg"
+   ],
+   "score": 0.708,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "21528",
+   "preview_video": "https://cdn.pixabay.com/video/2019/02/19/21528-318978038_tiny.mp4",
+   "title": "ocean, sailing, blue, waves, horizon, water, sea",
+   "page": "https://pixabay.com/videos/id-21528/",
+   "url": "https://cdn.pixabay.com/video/2019/02/19/21528-318978038_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 30,
+   "thumb": "https://cdn.pixabay.com/video/2019/02/19/21528-318978038_medium.jpg",
+   "author": "LAWJR",
+   "author_url": "https://pixabay.com/users/LAWJR-4448871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/02/19/21528-318978038_medium.jpg"
+   ],
+   "score": 0.708,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}
