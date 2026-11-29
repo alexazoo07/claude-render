@@ -1,0 +1,11 @@
+{
+  "source": "/mnt/user-data/uploads/64f3cecc-ElevenLabs_2026-11-29T00_36_35_Picaiola_-_Warm_Clear_pvc_s50_sim75_v4.mp3",
+  "duration": 329.560813,
+  "stream": {
+    "codec_name": "mp3",
+    "sample_rate": "44100",
+    "channels": 1
+  },
+  "integrated_lufs": -18.01,
+  "true_peak": -0.6
+}

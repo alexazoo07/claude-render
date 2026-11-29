@@ -1,0 +1,8738 @@
+{
+ "meta": {
+  "title": "El tamaño real de México",
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "duration": 481.674,
+  "narration": "work/mexico/narration.wav",
+  "burnSubtitles": false,
+  "subtitles": "work/mexico/subtitles.srt",
+  "language": "es",
+  "mix": "work/mexico/mix.flac"
+ },
+ "patches": [
+  {
+   "id": "mexico_f101",
+   "bbox": [
+    -108.399,
+    15.081,
+    -89.801,
+    23.719
+   ],
+   "px": 4096
+  },
+  {
+   "id": "mexico_s044",
+   "bbox": [
+    -127.407,
+    19.009,
+    -70.593,
+    42.991
+   ],
+   "px": 4096
+  },
+  {
+   "id": "mexico_s046",
+   "bbox": [
+    -137.218,
+    17.254,
+    -74.782,
+    43.746
+   ],
+   "px": 4096
+  },
+  {
+   "id": "mexico_s052",
+   "bbox": [
+    -110.99,
+    1.009,
+    -61.01,
+    24.991
+   ],
+   "px": 4096
+  },
+  {
+   "id": "mexico_s061",
+   "bbox": [
+    93.815,
+    20.988,
+    172.185,
+    52.012
+   ],
+   "px": 4096
+  },
+  {
+   "id": "mexico_s080",
+   "bbox": [
+    -138.072,
+    8.336,
+    -65.928,
+    40.664
+   ],
+   "px": 4096
+  },
+  {
+   "id": "mexico_s086",
+   "bbox": [
+    -116.029,
+    6.698,
+    -77.171,
+    25.102
+   ],
+   "px": 4096
+  },
+  {
+   "id": "mexico_s087",
+   "bbox": [
+    -123.386,
+    9.998,
+    -83.814,
+    28.402
+   ],
+   "px": 4096
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 4.27,
+   "type": "map",
+   "concept": "mapa engañoso",
+   "text": "Mira este mapa. Ahora, mira México.",
+   "layers": [
+    {
+     "kind": "mercator",
+     "t": 0.0,
+     "dur": 0.3,
+     "out": 17.2,
+     "morph": [
+      {
+       "t": 0,
+       "k": 1
+      },
+      {
+       "t": 16.2,
+       "k": 1
+      },
+      {
+       "t": 17.0,
+       "k": 0
+      }
+     ],
+     "highlights": [
+      {
+       "iso3": "MEX",
+       "t": 2.73,
+       "color": "#ffd21f",
+       "label": "México",
+       "out": 17.2
+      },
+      {
+       "iso3": "GRL",
+       "t": 7.67,
+       "color": "#ff3b30",
+       "label": "Groenlandia",
+       "out": 17.2
+      },
+      {
+       "iso3": "RUS",
+       "t": 12.67,
+       "color": "#ff3b30",
+       "label": "Rusia",
+       "out": 17.2
+      }
+     ],
+     "marks": [
+      {
+       "text": "Alaska",
+       "lon": -152,
+       "lat": 64,
+       "t": 9.87,
+       "out": 17.2
+      }
+     ],
+     "centerLon": -10
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "swish_soft",
+     "gain": 0.35
+    },
+    {
+     "t": 2.73,
+     "name": "pop",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": -100,
+     "lat": 30,
+     "alt": 21000,
+     "pitch": 0,
+     "bearing": 0
+    },
+    "t0": 0,
+    "t1": 4.27
+   }
+  },
+  {
+   "id": "s002",
+   "start": 4.27,
+   "end": 14.11,
+   "type": "map",
+   "concept": "comparaciones falsas",
+   "text": "Parece un país mediano... Groenlandia, Alaska, Rusia.",
+   "layers": [
+    {
+     "kind": "card",
+     "t": 4.6,
+     "title": "¿Un país mediano?",
+     "icon": "help-circle",
+     "pos": "bl",
+     "dur": 0.5,
+     "out": 6.9
+    }
+   ],
+   "sfx": [
+    {
+     "t": 7.67,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 9.87,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 12.67,
+     "name": "pop",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   }
+  },
+  {
+   "id": "s003",
+   "start": 14.11,
+   "end": 17.12,
+   "type": "map",
+   "concept": "mentira",
+   "text": "Pues todo eso es mentira.",
+   "layers": [
+    {
+     "kind": "stamp",
+     "t": 15.55,
+     "text": "Mentira",
+     "dur": 0.6,
+     "out": 17.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 15.55,
+     "name": "impact_soft",
+     "gain": 0.6
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   }
+  },
+  {
+   "id": "s004",
+   "start": 17.12,
+   "end": 20.96,
+   "type": "map",
+   "concept": "puesto 13",
+   "text": "México es el país número 13 más grande del mundo",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 17.12,
+     "iso3": "MEX",
+     "dur": 1.0,
+     "glow": 1.2,
+     "out": 28.3
+    },
+    {
+     "kind": "label",
+     "t": 17.4,
+     "lon": -102.5,
+     "lat": 23.5,
+     "text": "México",
+     "size": 46,
+     "out": 24.4
+    },
+    {
+     "kind": "stat",
+     "t": 18.62,
+     "value": 13,
+     "prefix": "Nº ",
+     "label": "país más grande del mundo",
+     "pos": "tr",
+     "dur": 0.9,
+     "out": 24.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 16.4,
+     "name": "whoosh_long",
+     "gain": 0.5
+    },
+    {
+     "t": 18.62,
+     "name": "tick_count",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "earthApproach",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4510,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 16.4,
+    "t1": 18.8
+   }
+  },
+  {
+   "id": "s005",
+   "start": 20.96,
+   "end": 24.56,
+   "type": "map",
+   "concept": "mucho más grande",
+   "text": "y es mucho, mucho más grande de lo que crees.",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 21.12,
+     "iso3": "MEX",
+     "color": "#3dff8c",
+     "opacity": 0.35,
+     "out": 28.3
+    }
+   ],
+   "sfx": [
+    {
+     "t": 21.1,
+     "name": "shimmer",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "perspectiveShift",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4080,
+     "pitch": 40,
+     "bearing": -8
+    },
+    "t0": 20.96,
+    "t1": 23.4
+   }
+  },
+  {
+   "id": "s006",
+   "start": 24.56,
+   "end": 28.29,
+   "type": "map",
+   "concept": "mover México",
+   "text": "Hoy te lo voy a demostrar moviendo México por todo el planeta.",
+   "layers": [
+    {
+     "kind": "moveShape",
+     "t": 25.68,
+     "iso3": "MEX",
+     "flag": true,
+     "keys": [
+      {
+       "t": 26.0,
+       "at": [
+        -102.289,
+        23.92
+       ]
+      },
+      {
+       "t": 30.6,
+       "at": [
+        -30,
+        38
+       ]
+      },
+      {
+       "t": 33.0,
+       "at": [
+        -5,
+        45
+       ]
+      }
+     ],
+     "out": 33.2
+    }
+   ],
+   "sfx": [
+    {
+     "t": 25.68,
+     "name": "whoosh_long",
+     "gain": 0.45
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "globalReveal",
+    "to": {
+     "lon": -75,
+     "lat": 28,
+     "alt": 14000,
+     "pitch": 10,
+     "bearing": 0
+    },
+    "t0": 25.4,
+    "t1": 28.29
+   }
+  },
+  {
+   "id": "i101",
+   "start": 28.29,
+   "end": 31.6,
+   "type": "map",
+   "concept": "título",
+   "text": "(interludio)",
+   "layers": [
+    {
+     "kind": "chapter",
+     "t": 29.0,
+     "title": "El tamaño real de México",
+     "kicker": "Geografía",
+     "dur": 0.8,
+     "out": 31.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 29.0,
+     "name": "impact_deep",
+     "gain": 0.5
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": -40,
+     "lat": 35,
+     "alt": 16000,
+     "pitch": 5,
+     "bearing": 0
+    },
+    "t0": 28.29,
+    "t1": 31.6
+   }
+  },
+  {
+   "id": "f101",
+   "start": 31.6,
+   "end": 35.4,
+   "type": "map",
+   "concept": "Ciudad de México",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "camera": {
+    "move": "focusZoom",
+    "to": {
+     "lon": -99.1,
+     "lat": 19.4,
+     "alt": 900,
+     "pitch": 40,
+     "bearing": 0
+    },
+    "t0": 31.6,
+    "t1": 35.4
+   },
+   "mediaQueries": [
+    "Mexico City aerial drone",
+    "Mexico City skyline",
+    "Mexico City Reforma avenue aerial",
+    "Mexico City traffic aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": "Ciudad de México",
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   },
+   "patch": "mexico_f101"
+  },
+  {
+   "id": "f102",
+   "start": 35.4,
+   "end": 39.29,
+   "type": "map",
+   "concept": "paisaje de México",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Copper Canyon Chihuahua Mexico",
+    "Mexico mountains aerial",
+    "Sierra Madre Mexico landscape",
+    "Mexico desert cactus landscape"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s010",
+   "start": 39.29,
+   "end": 43.8,
+   "type": "map",
+   "concept": "por qué engaña",
+   "text": "Pero primero, ¿por qué el mapa nos engaña?",
+   "layers": [
+    {
+     "kind": "mercator",
+     "t": 39.29,
+     "dur": 0.4,
+     "out": 82.4,
+     "morph": [
+      {
+       "t": 39.3,
+       "k": 1
+      },
+      {
+       "t": 56.0,
+       "k": 1
+      },
+      {
+       "t": 57.6,
+       "k": 0
+      },
+      {
+       "t": 59.3,
+       "k": 0
+      },
+      {
+       "t": 61.0,
+       "k": 1
+      }
+     ],
+     "highlights": [
+      {
+       "iso3": "CAN",
+       "t": 67.94,
+       "color": "#ff3b30",
+       "label": "Canadá",
+       "out": 76.0
+      },
+      {
+       "iso3": "RUS",
+       "t": 68.82,
+       "color": "#ff3b30",
+       "label": "Rusia",
+       "out": 76.0
+      },
+      {
+       "iso3": "GRL",
+       "t": 69.56,
+       "color": "#ff3b30",
+       "label": "Groenlandia",
+       "out": 76.0
+      },
+      {
+       "iso3": "MEX",
+       "t": 71.78,
+       "color": "#ffd21f",
+       "label": "México",
+       "out": 82.4
+      }
+     ],
+     "tissot": {
+      "t": 62.26,
+      "out": 66.0
+     },
+     "ship": {
+      "t": 52.42,
+      "from": [
+       -9.2,
+       38.7
+      ],
+      "to": [
+       -66,
+       18.4
+      ],
+      "dur": 2.6
+     },
+     "centerLon": -20
+    },
+    {
+     "kind": "chapter",
+     "t": 41.14,
+     "title": "¿Por qué el mapa engaña?",
+     "dur": 0.6,
+     "out": 43.6
+    }
+   ],
+   "sfx": [
+    {
+     "t": 39.4,
+     "name": "whoosh",
+     "gain": 0.35
+    },
+    {
+     "t": 41.0,
+     "name": "riser",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "blur",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": -20,
+     "lat": 30,
+     "alt": 22000,
+     "pitch": 0,
+     "bearing": 0
+    },
+    "t0": 39.29,
+    "t1": 43.8
+   }
+  },
+  {
+   "id": "f103",
+   "start": 43.8,
+   "end": 48.91,
+   "type": "map",
+   "concept": "Gerardus Mercator",
+   "text": "La culpa la tiene este señor. Gerardus Mercator.",
+   "layers": [
+    {
+     "kind": "card",
+     "t": 45.68,
+     "title": "Gerardus Mercator",
+     "lines": [
+      "Cartógrafo flamenco",
+      "1512 – 1594"
+     ],
+     "icon": "compass",
+     "pos": "bl",
+     "lineTimes": [
+      46.3,
+      46.9
+     ],
+     "dur": 0.5
+    }
+   ],
+   "sfx": [],
+   "sources": [
+    "narración",
+    "Encyclopaedia Britannica: Gerardus Mercator (1512-1594)"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Gerardus Mercator portrait",
+    "Mercator Hondius portrait engraving",
+    "Mercator 1569 world map"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s011",
+   "start": 48.91,
+   "end": 55.73,
+   "type": "map",
+   "concept": "1569 navegación",
+   "text": "En 1569 dibujó un mapa pensado para que los barcos pudieran navegar en línea recta.",
+   "layers": [
+    {
+     "kind": "stat",
+     "t": 49.05,
+     "value": 1569,
+     "year": true,
+     "label": "mapa de Mercator",
+     "pos": "tr",
+     "dur": 0.9,
+     "out": 55.5
+    },
+    {
+     "kind": "card",
+     "t": 52.42,
+     "title": "Rumbo constante",
+     "lines": [
+      "Una línea recta en el mapa = rumbo fijo con la brújula"
+     ],
+     "icon": "ship",
+     "pos": "bl",
+     "dur": 0.5,
+     "out": 55.6
+    }
+   ],
+   "sfx": [
+    {
+     "t": 49.05,
+     "name": "tick_count",
+     "gain": 0.25
+    },
+    {
+     "t": 52.42,
+     "name": "draw_line",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s012",
+   "start": 55.73,
+   "end": 62.26,
+   "type": "map",
+   "concept": "esfera a rectángulo",
+   "text": "El problema es que la Tierra es una esfera y para aplanarla en un rectángulo hay que estirarla.",
+   "layers": [
+    {
+     "kind": "card",
+     "t": 57.69,
+     "title": "Esfera → rectángulo",
+     "lines": [
+      "Para aplanarla hay que estirarla"
+     ],
+     "lineTimes": [
+      60.61
+     ],
+     "icon": "globe",
+     "pos": "tl",
+     "dur": 0.5,
+     "out": 62.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 57.5,
+     "name": "swish_soft",
+     "gain": 0.4
+    },
+    {
+     "t": 59.4,
+     "name": "riser",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   }
+  },
+  {
+   "id": "s013",
+   "start": 62.26,
+   "end": 66.14,
+   "type": "map",
+   "concept": "estiramiento",
+   "text": "Cuanto más te alejas del ecuador, más se estira todo.",
+   "layers": [
+    {
+     "kind": "card",
+     "t": 62.6,
+     "title": "Círculos de Tissot",
+     "lines": [
+      "Todos miden lo mismo en la Tierra"
+     ],
+     "icon": "circle",
+     "pos": "bl",
+     "dur": 0.5,
+     "out": 66.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 62.3,
+     "name": "shimmer",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración",
+    "Indicatriz de Tissot (propiedad matemática de la proyección)"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   }
+  },
+  {
+   "id": "s014",
+   "start": 66.14,
+   "end": 76.2,
+   "type": "map",
+   "concept": "norte gigante",
+   "text": "Por eso los países del Norte... se ven gigantes y México... sale encogido.",
+   "layers": [
+    {
+     "kind": "stamp",
+     "t": 70.56,
+     "text": "Gigantes",
+     "color": "#ff3b30",
+     "size": 110,
+     "pos": "top",
+     "dur": 0.5,
+     "out": 73.0
+    },
+    {
+     "kind": "stamp",
+     "t": 74.58,
+     "text": "Encogido",
+     "color": "#ffd21f",
+     "size": 110,
+     "pos": "bottom",
+     "rotate": 6,
+     "dur": 0.5,
+     "out": 76.1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 67.94,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 68.82,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 69.56,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 71.78,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 74.58,
+     "name": "impact_soft",
+     "gain": 0.45
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   }
+  },
+  {
+   "id": "s015",
+   "start": 76.2,
+   "end": 79.8,
+   "type": "map",
+   "concept": "400 años",
+   "text": "Más de 400 años después seguimos usando ese mapa",
+   "layers": [
+    {
+     "kind": "stat",
+     "t": 76.5,
+     "value": 400,
+     "prefix": "+",
+     "suffix": " años",
+     "label": "usando el mismo mapa",
+     "pos": "tr",
+     "dur": 1.0,
+     "out": 79.7
+    }
+   ],
+   "sfx": [
+    {
+     "t": 76.5,
+     "name": "tick_count",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   }
+  },
+  {
+   "id": "f104",
+   "start": 79.8,
+   "end": 82.65,
+   "type": "map",
+   "concept": "escuelas",
+   "text": "en las escuelas, en internet y en los teléfonos.",
+   "layers": [
+    {
+     "kind": "card",
+     "t": 79.82,
+     "title": "Mercator hoy",
+     "lines": [
+      "Escuelas",
+      "Internet",
+      "Teléfonos"
+     ],
+     "lineTimes": [
+      79.9,
+      80.72,
+      81.7
+     ],
+     "icon": "smartphone",
+     "pos": "bl",
+     "dur": 0.4
+    }
+   ],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "classroom world map",
+    "school children world map",
+    "world map on classroom wall",
+    "teacher pointing world map"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "f105",
+   "start": 82.65,
+   "end": 86.2,
+   "type": "map",
+   "concept": "mapas en el móvil",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "smartphone map navigation",
+    "person using map app on phone",
+    "phone gps map city"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "f106",
+   "start": 86.2,
+   "end": 89.6,
+   "type": "map",
+   "concept": "globo terráqueo",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "spinning globe close up",
+    "vintage world globe rotating",
+    "world globe turning"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s016",
+   "start": 89.6,
+   "end": 94.65,
+   "type": "map",
+   "concept": "a tamaño real",
+   "text": "(interludio)",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 90.6,
+     "iso3": "MEX",
+     "dur": 1.0,
+     "glow": 1.2,
+     "out": 102.0
+    },
+    {
+     "kind": "chapter",
+     "t": 91.0,
+     "title": "México a tamaño real",
+     "kicker": "Sin distorsión",
+     "dur": 0.6,
+     "out": 94.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 89.6,
+     "name": "whoosh_long",
+     "gain": 0.45
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "blur",
+    "dur": 0.45
+   },
+   "camera": {
+    "move": "earthApproach",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4510,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 89.6,
+    "t1": 92.6
+   }
+  },
+  {
+   "id": "s020",
+   "start": 94.65,
+   "end": 97.73,
+   "type": "map",
+   "concept": "vamos a hacer algo",
+   "text": "Así que, vamos a hacer algo.",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 94.8,
+     "iso3": "MEX",
+     "color": "#3dff8c",
+     "opacity": 0.3,
+     "out": 100.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 95.97,
+     "name": "tick",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "orbit",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4080,
+     "pitch": 40,
+     "bearing": -8
+    },
+    "t0": 94.65,
+    "t1": 97.73,
+    "orbitDeg": 24
+   }
+  },
+  {
+   "id": "s021",
+   "start": 97.73,
+   "end": 103.28,
+   "type": "map",
+   "concept": "quitar distorsión",
+   "text": "Vamos a quitarle a México la distorsión y a moverlo por el mundo a su tamaño real.",
+   "layers": [
+    {
+     "kind": "moveShape",
+     "t": 99.9,
+     "iso3": "MEX",
+     "flag": true,
+     "out": 196.5,
+     "keys": [
+      {
+       "t": 100.03,
+       "at": [
+        -102.289,
+        23.92
+       ]
+      },
+      {
+       "t": 100.9,
+       "at": [
+        -99.289,
+        25.92
+       ]
+      },
+      {
+       "t": 104.3,
+       "at": [
+        -99.289,
+        25.92
+       ]
+      },
+      {
+       "t": 107.4,
+       "at": [
+        -41,
+        72.5
+       ]
+      },
+      {
+       "t": 122.0,
+       "at": [
+        -41,
+        72.5
+       ]
+      },
+      {
+       "t": 125.0,
+       "at": [
+        -152,
+        63.5
+       ]
+      },
+      {
+       "t": 136.8,
+       "at": [
+        -152,
+        63.5
+       ]
+      },
+      {
+       "t": 141.0,
+       "at": [
+        -60,
+        58
+       ]
+      },
+      {
+       "t": 146.3,
+       "at": [
+        6.5,
+        46.0
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "stamp",
+     "t": 101.47,
+     "text": "Tamaño real",
+     "color": "#3dff8c",
+     "size": 100,
+     "pos": "top",
+     "dur": 0.5,
+     "out": 103.2
+    }
+   ],
+   "sfx": [
+    {
+     "t": 100.03,
+     "name": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "t": 101.47,
+     "name": "impact_soft",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -98,
+     "lat": 26,
+     "alt": 5200,
+     "pitch": 30,
+     "bearing": 0
+    },
+    "t0": 99.0,
+    "t1": 102.0
+   }
+  },
+  {
+   "id": "s022",
+   "start": 103.28,
+   "end": 109.49,
+   "type": "map",
+   "concept": "Groenlandia",
+   "text": "Empecemos por Groenlandia. En el mapa parece tres veces más grande que México.",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 104.12,
+     "iso3": "GRL",
+     "color": "#ff3b30",
+     "dur": 0.9,
+     "out": 121.6
+    },
+    {
+     "kind": "label",
+     "t": 104.3,
+     "lon": -42,
+     "lat": 78.5,
+     "text": "Groenlandia",
+     "size": 40,
+     "out": 121.6
+    },
+    {
+     "kind": "card",
+     "t": 106.6,
+     "title": "En el mapa Mercator",
+     "lines": [
+      "Groenlandia parece ×3 México"
+     ],
+     "lineTimes": [
+      107.0
+     ],
+     "icon": "map",
+     "pos": "tr",
+     "dur": 0.4,
+     "out": 109.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 103.3,
+     "name": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "t": 104.12,
+     "name": "pop",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -60,
+     "lat": 52,
+     "alt": 9500,
+     "pitch": 18,
+     "bearing": 10
+    },
+    "t0": 103.3,
+    "t1": 106.9
+   }
+  },
+  {
+   "id": "s023",
+   "start": 109.49,
+   "end": 119.54,
+   "type": "map",
+   "concept": "superficies reales",
+   "text": "En la realidad, Groenlandia mide unos 2.160.000 km². México, 1.964.000.",
+   "layers": [
+    {
+     "kind": "card",
+     "t": 110.47,
+     "title": "Superficie real",
+     "lines": [
+      "Groenlandia ≈ 2.160.000 km²",
+      "México ≈ 1.964.000 km²"
+     ],
+     "lineTimes": [
+      111.47,
+      116.39
+     ],
+     "icon": "ruler",
+     "pos": "tr",
+     "dur": 0.4,
+     "out": 121.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 111.47,
+     "name": "tick",
+     "gain": 0.3
+    },
+    {
+     "t": 116.39,
+     "name": "tick",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración",
+    "CIA World Factbook"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "orbit",
+    "to": {
+     "lon": -42,
+     "lat": 70,
+     "alt": 5200,
+     "pitch": 30,
+     "bearing": 0
+    },
+    "t0": 109.49,
+    "t1": 119.54,
+    "orbitDeg": 26
+   }
+  },
+  {
+   "id": "s024",
+   "start": 119.54,
+   "end": 121.66,
+   "type": "map",
+   "concept": "casi iguales",
+   "text": "Son casi iguales.",
+   "layers": [
+    {
+     "kind": "stamp",
+     "t": 119.7,
+     "text": "Casi iguales",
+     "color": "#ffd21f",
+     "size": 110,
+     "pos": "bottom",
+     "rotate": -4,
+     "dur": 0.5,
+     "out": 121.6
+    }
+   ],
+   "sfx": [
+    {
+     "t": 119.7,
+     "name": "impact_soft",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   }
+  },
+  {
+   "id": "s025",
+   "start": 121.66,
+   "end": 126.81,
+   "type": "map",
+   "concept": "Alaska",
+   "text": "Y Alaska, que en el mapa parece enorme, es más pequeña que México.",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 121.8,
+     "iso3": "USA",
+     "admin1": "Alaska",
+     "color": "#ff3b30",
+     "dur": 0.9,
+     "out": 136.5
+    },
+    {
+     "kind": "label",
+     "t": 122.0,
+     "lon": -153,
+     "lat": 69.5,
+     "text": "Alaska",
+     "size": 40,
+     "out": 136.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 121.7,
+     "name": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "t": 121.8,
+     "name": "pop",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -150,
+     "lat": 61,
+     "alt": 4800,
+     "pitch": 32,
+     "bearing": 0
+    },
+    "t0": 121.7,
+    "t1": 124.9
+   }
+  },
+  {
+   "id": "s026",
+   "start": 126.81,
+   "end": 131.38,
+   "type": "map",
+   "concept": "le sobra territorio",
+   "text": "Si pones México encima de Alaska, le sobra territorio por todos lados.",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 128.79,
+     "iso3": "USA",
+     "admin1": "Alaska",
+     "color": "#ff3b30",
+     "opacity": 0.35,
+     "out": 136.5
+    },
+    {
+     "kind": "icon",
+     "t": 129.13,
+     "name": "maximize",
+     "lon": -140,
+     "lat": 56,
+     "color": "#3dff8c",
+     "label": "Sobra territorio",
+     "out": 136.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 129.1,
+     "name": "pop",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "orbit",
+    "to": {
+     "lon": -150,
+     "lat": 61,
+     "alt": 4800,
+     "pitch": 32,
+     "bearing": 0
+    },
+    "t0": 126.81,
+    "t1": 131.38,
+    "orbitDeg": 24
+   }
+  },
+  {
+   "id": "f107",
+   "start": 131.38,
+   "end": 134.7,
+   "type": "map",
+   "concept": "Alaska",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Alaska mountains aerial",
+    "Alaska glacier aerial",
+    "Denali Alaska landscape"
+   ],
+   "footageSlot": true,
+   "mediaCaption": "Alaska",
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "f108",
+   "start": 134.7,
+   "end": 137.9,
+   "type": "map",
+   "concept": "Groenlandia",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Greenland ice aerial",
+    "Greenland icebergs",
+    "Greenland glacier drone"
+   ],
+   "footageSlot": true,
+   "mediaCaption": "Groenlandia",
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s027",
+   "start": 137.9,
+   "end": 141.38,
+   "type": "map",
+   "concept": "viaje a Europa",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [
+    {
+     "t": 137.9,
+     "name": "whoosh_long",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -30,
+     "lat": 52,
+     "alt": 9800,
+     "pitch": 12,
+     "bearing": 0
+    },
+    "t0": 137.9,
+    "t1": 141.38
+   }
+  },
+  {
+   "id": "s030",
+   "start": 141.38,
+   "end": 147.82,
+   "type": "map",
+   "concept": "Europa",
+   "text": "Ahora vamos a Europa. Coloquemos México encima del viejo continente.",
+   "layers": [
+    {
+     "kind": "label",
+     "t": 143.0,
+     "lon": 20,
+     "lat": 58,
+     "text": "Europa",
+     "size": 46,
+     "out": 147.7
+    }
+   ],
+   "sfx": [
+    {
+     "t": 141.4,
+     "name": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "t": 146.2,
+     "name": "pop",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": 8,
+     "lat": 47,
+     "alt": 4400,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 141.4,
+    "t1": 145.6
+   }
+  },
+  {
+   "id": "s031",
+   "start": 147.82,
+   "end": 159.51,
+   "type": "map",
+   "concept": "tapa 5 países",
+   "text": "México tapa España, Francia, Alemania, Italia y el Reino Unido, los 5 países juntos.",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 150.54,
+     "iso3": "ESP",
+     "color": "#ff3b30",
+     "dur": 0.6,
+     "out": 176.0
+    },
+    {
+     "kind": "border",
+     "t": 151.71,
+     "iso3": "FRA",
+     "color": "#ff3b30",
+     "dur": 0.6,
+     "out": 176.0
+    },
+    {
+     "kind": "border",
+     "t": 152.88,
+     "iso3": "DEU",
+     "color": "#ff3b30",
+     "dur": 0.6,
+     "out": 176.0
+    },
+    {
+     "kind": "border",
+     "t": 154.15,
+     "iso3": "ITA",
+     "color": "#ff3b30",
+     "dur": 0.6,
+     "out": 176.0
+    },
+    {
+     "kind": "border",
+     "t": 155.76,
+     "iso3": "GBR",
+     "color": "#ff3b30",
+     "dur": 0.6,
+     "out": 176.0
+    },
+    {
+     "kind": "label",
+     "t": 150.59,
+     "lon": -3.7,
+     "lat": 40.2,
+     "text": "España",
+     "size": 30,
+     "out": 159.4
+    },
+    {
+     "kind": "label",
+     "t": 151.76000000000002,
+     "lon": 2.4,
+     "lat": 46.6,
+     "text": "Francia",
+     "size": 30,
+     "out": 159.4
+    },
+    {
+     "kind": "label",
+     "t": 152.93,
+     "lon": 10.3,
+     "lat": 51.1,
+     "text": "Alemania",
+     "size": 30,
+     "out": 159.4
+    },
+    {
+     "kind": "label",
+     "t": 154.20000000000002,
+     "lon": 12.6,
+     "lat": 42.8,
+     "text": "Italia",
+     "size": 30,
+     "out": 159.4
+    },
+    {
+     "kind": "label",
+     "t": 155.81,
+     "lon": -2.0,
+     "lat": 53.6,
+     "text": "Reino Unido",
+     "size": 30,
+     "out": 159.4
+    },
+    {
+     "kind": "stat",
+     "t": 157.0,
+     "value": 5,
+     "label": "países juntos",
+     "pos": "tr",
+     "dur": 0.6,
+     "out": 159.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 150.54,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 151.71,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 152.88,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 154.15,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 155.76,
+     "name": "pop",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "orbit",
+    "to": {
+     "lon": 8,
+     "lat": 47,
+     "alt": 4400,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 147.82,
+    "t1": 159.51,
+    "orbitDeg": 22
+   }
+  },
+  {
+   "id": "f109",
+   "start": 159.51,
+   "end": 164.76,
+   "type": "map",
+   "concept": "Europa: ciudades",
+   "text": "Si sumas la superficie de España, Francia, Alemania, Italia y Reino Unido",
+   "layers": [
+    {
+     "kind": "card",
+     "t": 159.6,
+     "title": "Suma de superficies",
+     "lines": [
+      "España",
+      "Francia",
+      "Alemania",
+      "Italia",
+      "Reino Unido"
+     ],
+     "lineTimes": [
+      160.79,
+      161.98,
+      162.5,
+      163.2,
+      163.88
+     ],
+     "icon": "plus",
+     "pos": "left",
+     "dur": 0.4
+    }
+   ],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Europe aerial city",
+    "Paris aerial drone",
+    "Madrid aerial drone",
+    "Berlin aerial",
+    "Rome aerial drone"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s032",
+   "start": 164.76,
+   "end": 171.72,
+   "type": "map",
+   "concept": "casi lo mismo",
+   "text": "te da casi exactamente lo mismo que México, 1.960.000 km².",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 165.1,
+     "iso3": "ESP",
+     "color": "#ff3b30",
+     "opacity": 0.35,
+     "out": 176.0
+    },
+    {
+     "kind": "fill",
+     "t": 165.1,
+     "iso3": "FRA",
+     "color": "#ff3b30",
+     "opacity": 0.35,
+     "out": 176.0
+    },
+    {
+     "kind": "fill",
+     "t": 165.1,
+     "iso3": "DEU",
+     "color": "#ff3b30",
+     "opacity": 0.35,
+     "out": 176.0
+    },
+    {
+     "kind": "fill",
+     "t": 165.1,
+     "iso3": "ITA",
+     "color": "#ff3b30",
+     "opacity": 0.35,
+     "out": 176.0
+    },
+    {
+     "kind": "fill",
+     "t": 165.1,
+     "iso3": "GBR",
+     "color": "#ff3b30",
+     "opacity": 0.35,
+     "out": 176.0
+    },
+    {
+     "kind": "stat",
+     "t": 167.72,
+     "value": 1.96,
+     "suffix": " M km²",
+     "decimals": 2,
+     "label": "casi lo mismo que México",
+     "pos": "tr",
+     "dur": 1.0,
+     "out": 171.6
+    }
+   ],
+   "sfx": [
+    {
+     "t": 167.72,
+     "name": "tick_count",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración",
+    "superficies oficiales (Francia metropolitana)"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": 12,
+     "lat": 50,
+     "alt": 6800,
+     "pitch": 22,
+     "bearing": 0
+    },
+    "t0": 164.76,
+    "t1": 171.72
+   }
+  },
+  {
+   "id": "s033",
+   "start": 171.72,
+   "end": 176.43,
+   "type": "map",
+   "concept": "5 potencias",
+   "text": "5 de las mayores potencias de Europa caben dentro de México.",
+   "layers": [
+    {
+     "kind": "icon",
+     "t": 173.0,
+     "name": "crown",
+     "lon": 3,
+     "lat": 51.5,
+     "color": "#ffd21f",
+     "label": "5 potencias",
+     "out": 176.3
+    }
+   ],
+   "sfx": [
+    {
+     "t": 173.92,
+     "name": "shimmer",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "orbit",
+    "to": {
+     "lon": 8,
+     "lat": 47,
+     "alt": 4400,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 171.72,
+    "t1": 176.43,
+    "orbitDeg": 20
+   }
+  },
+  {
+   "id": "s034",
+   "start": 176.43,
+   "end": 181.01,
+   "type": "map",
+   "concept": "países sueltos",
+   "text": "Y si lo comparamos con países sueltos, la diferencia es brutal.",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 177.0,
+     "iso3": "MEX",
+     "glow": 1.2,
+     "dur": 0.8,
+     "out": 189.3
+    }
+   ],
+   "sfx": [
+    {
+     "t": 176.5,
+     "name": "whoosh_long",
+     "gain": 0.4
+    },
+    {
+     "t": 179.43,
+     "name": "impact_soft",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4510,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 176.5,
+    "t1": 179.3
+   }
+  },
+  {
+   "id": "s035",
+   "start": 181.01,
+   "end": 189.4,
+   "type": "map",
+   "concept": "cuántos caben",
+   "text": "En México caben casi 4 España, 8 Reinos Unidos, más de 6 Italia y más de 5 Alemania.",
+   "layers": [
+    {
+     "kind": "moveShape",
+     "t": 182.0,
+     "iso3": "ESP",
+     "flag": true,
+     "opacity": 0.7,
+     "keys": [
+      {
+       "t": 182.33,
+       "at": [
+        -109.0,
+        35.6
+       ]
+      },
+      {
+       "t": 183.1,
+       "at": [
+        -109.0,
+        29.6
+       ]
+      }
+     ],
+     "out": 189.3
+    },
+    {
+     "kind": "moveShape",
+     "t": 182.0,
+     "iso3": "ESP",
+     "flag": true,
+     "opacity": 0.7,
+     "keys": [
+      {
+       "t": 182.51000000000002,
+       "at": [
+        -102.0,
+        31.0
+       ]
+      },
+      {
+       "t": 183.28,
+       "at": [
+        -102.0,
+        25.0
+       ]
+      }
+     ],
+     "out": 189.3
+    },
+    {
+     "kind": "moveShape",
+     "t": 182.0,
+     "iso3": "ESP",
+     "flag": true,
+     "opacity": 0.7,
+     "keys": [
+      {
+       "t": 182.69000000000003,
+       "at": [
+        -97.6,
+        25.6
+       ]
+      },
+      {
+       "t": 183.46,
+       "at": [
+        -97.6,
+        19.6
+       ]
+      }
+     ],
+     "out": 189.3
+    },
+    {
+     "kind": "moveShape",
+     "t": 182.0,
+     "iso3": "ESP",
+     "flag": true,
+     "opacity": 0.7,
+     "keys": [
+      {
+       "t": 182.87,
+       "at": [
+        -90.4,
+        24.6
+       ]
+      },
+      {
+       "t": 183.64,
+       "at": [
+        -90.4,
+        18.6
+       ]
+      }
+     ],
+     "out": 189.3
+    },
+    {
+     "kind": "card",
+     "t": 182.33,
+     "title": "Dentro de México caben",
+     "lines": [
+      "≈ 4 Españas",
+      "8 Reinos Unidos",
+      "+6 Italias",
+      "+5 Alemanias"
+     ],
+     "lineTimes": [
+      182.4,
+      183.6,
+      185.6,
+      187.35
+     ],
+     "icon": "layers",
+     "pos": "tr",
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 182.33,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 183.59,
+     "name": "tick",
+     "gain": 0.3
+    },
+    {
+     "t": 185.57,
+     "name": "tick",
+     "gain": 0.3
+    },
+    {
+     "t": 187.33,
+     "name": "tick",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración",
+    "superficies oficiales"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4510,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 181.01,
+    "t1": 189.4
+   }
+  },
+  {
+   "id": "s036",
+   "start": 189.4,
+   "end": 195.47,
+   "type": "map",
+   "concept": "mitad de la UE",
+   "text": "De hecho, México es casi la mitad de toda la Unión Europea, con sus 27 países juntos.",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "AUT",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "BEL",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "BGR",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "HRV",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "CYP",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "CZE",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "DNK",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "EST",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "FIN",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "FRA",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "DEU",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "GRC",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "HUN",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "IRL",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "ITA",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "LVA",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "LTU",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "LUX",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "MLT",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "NLD",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "POL",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "PRT",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "ROU",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "SVK",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "SVN",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "ESP",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "fill",
+     "t": 192.14,
+     "iso3": "SWE",
+     "color": "#2f6bff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.7,
+     "out": 195.4
+    },
+    {
+     "kind": "card",
+     "t": 192.14,
+     "title": "Unión Europea",
+     "lines": [
+      "27 países · ≈ 4,2 M km²",
+      "México ≈ 1,96 M km² (casi la mitad)"
+     ],
+     "lineTimes": [
+      193.44,
+      194.5
+     ],
+     "icon": "flag",
+     "pos": "tr",
+     "dur": 0.4,
+     "out": 195.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 189.4,
+     "name": "whoosh",
+     "gain": 0.35
+    },
+    {
+     "t": 192.14,
+     "name": "map_reveal",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración",
+    "Eurostat: superficie UE-27"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": 12,
+     "lat": 50,
+     "alt": 6800,
+     "pitch": 22,
+     "bearing": 0
+    },
+    "t0": 189.4,
+    "t1": 192.0
+   }
+  },
+  {
+   "id": "f110",
+   "start": 195.47,
+   "end": 198.9,
+   "type": "map",
+   "concept": "Europa",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Paris Eiffel tower aerial",
+    "Europe old town aerial drone",
+    "Rome aerial city"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "f111",
+   "start": 198.9,
+   "end": 202.3,
+   "type": "map",
+   "concept": "Europa 2",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Madrid Gran Via aerial",
+    "Berlin aerial city",
+    "London Thames aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s037",
+   "start": 202.3,
+   "end": 207.04,
+   "type": "map",
+   "concept": "vuelta a América",
+   "text": "(interludio)",
+   "layers": [
+    {
+     "kind": "moveShape",
+     "t": 202.0,
+     "iso3": "MEX",
+     "flag": true,
+     "out": 251.0,
+     "keys": [
+      {
+       "t": 202.4,
+       "at": [
+        6.5,
+        46.0
+       ]
+      },
+      {
+       "t": 206.0,
+       "at": [
+        -102.289,
+        23.92
+       ]
+      },
+      {
+       "t": 215.99,
+       "at": [
+        -102.289,
+        23.92
+       ]
+      },
+      {
+       "t": 218.2,
+       "at": [
+        -97.5,
+        37.8
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 202.3,
+     "name": "whoosh_long",
+     "gain": 0.45
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -98,
+     "lat": 37,
+     "alt": 6200,
+     "pitch": 25,
+     "bearing": 0
+    },
+    "t0": 202.3,
+    "t1": 206.2
+   }
+  },
+  {
+   "id": "s040",
+   "start": 207.04,
+   "end": 214.49,
+   "type": "map",
+   "concept": "Estados Unidos",
+   "text": "Pero vamos al vecino del norte. Estados Unidos es unas 5 veces más grande que México, eso es verdad.",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 209.56,
+     "iso3": "USA",
+     "color": "#2fe6ff",
+     "dur": 1.0,
+     "out": 243.0
+    },
+    {
+     "kind": "label",
+     "t": 209.8,
+     "lon": -99,
+     "lat": 44,
+     "text": "Estados Unidos",
+     "size": 40,
+     "out": 215.0
+    },
+    {
+     "kind": "stat",
+     "t": 210.88,
+     "value": 5,
+     "prefix": "×",
+     "label": "más grande que México",
+     "pos": "tr",
+     "dur": 0.6,
+     "out": 214.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 209.56,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 210.88,
+     "name": "tick",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "orbit",
+    "to": {
+     "lon": -98,
+     "lat": 37,
+     "alt": 6200,
+     "pitch": 25,
+     "bearing": 0
+    },
+    "t0": 207.04,
+    "t1": 214.49,
+    "orbitDeg": 18
+   }
+  },
+  {
+   "id": "s041",
+   "start": 214.49,
+   "end": 221.4,
+   "type": "map",
+   "concept": "costa a costa",
+   "text": "Pero mira lo que pasa si ponemos México encima. México va casi de costa a costa.",
+   "layers": [
+    {
+     "kind": "icon",
+     "t": 219.41,
+     "name": "waves",
+     "lon": -125.5,
+     "lat": 40,
+     "color": "#2fe6ff",
+     "label": "Pacífico",
+     "out": 221.3
+    },
+    {
+     "kind": "icon",
+     "t": 220.06,
+     "name": "waves",
+     "lon": -71.5,
+     "lat": 36,
+     "color": "#2fe6ff",
+     "label": "Atlántico",
+     "out": 221.3
+    }
+   ],
+   "sfx": [
+    {
+     "t": 216.0,
+     "name": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "t": 219.41,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 220.06,
+     "name": "pop",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": -98,
+     "lat": 37,
+     "alt": 6200,
+     "pitch": 25,
+     "bearing": 0
+    },
+    "t0": 214.49,
+    "t1": 221.4
+   }
+  },
+  {
+   "id": "s042",
+   "start": 221.4,
+   "end": 227.04,
+   "type": "map",
+   "concept": "Tijuana-Cancún",
+   "text": "De Tijuana a Cancún hay más de 3.200 kilómetros en línea recta.",
+   "layers": [
+    {
+     "kind": "marker",
+     "t": 221.52,
+     "lon": -117.04,
+     "lat": 32.53,
+     "label": "Tijuana",
+     "out": 227.0
+    },
+    {
+     "kind": "marker",
+     "t": 222.2,
+     "lon": -86.85,
+     "lat": 21.16,
+     "label": "Cancún",
+     "out": 227.0
+    },
+    {
+     "kind": "distance",
+     "t": 222.3,
+     "a": [
+      -117.04,
+      32.53
+     ],
+     "b": [
+      -86.85,
+      21.16
+     ],
+     "text": "3.236 KM",
+     "dur": 1.2,
+     "out": 227.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 221.5,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 222.2,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 222.3,
+     "name": "draw_line",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración",
+    "distancia ortodrómica calculada"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4510,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 221.4,
+    "t1": 223.0
+   }
+  },
+  {
+   "id": "s043",
+   "start": 227.04,
+   "end": 232.45,
+   "type": "map",
+   "concept": "California-Florida",
+   "text": "Si lo colocas sobre Estados Unidos, va desde California hasta muy cerca de Florida.",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 229.2,
+     "iso3": "USA",
+     "admin1": "California",
+     "color": "#ffd21f",
+     "opacity": 0.5,
+     "dur": 0.5,
+     "out": 232.4
+    },
+    {
+     "kind": "label",
+     "t": 229.3,
+     "lon": -119.5,
+     "lat": 37.5,
+     "text": "California",
+     "size": 30,
+     "out": 232.4
+    },
+    {
+     "kind": "fill",
+     "t": 231.18,
+     "iso3": "USA",
+     "admin1": "Florida",
+     "color": "#ffd21f",
+     "opacity": 0.5,
+     "dur": 0.5,
+     "out": 232.4
+    },
+    {
+     "kind": "label",
+     "t": 231.3,
+     "lon": -81.6,
+     "lat": 28.5,
+     "text": "Florida",
+     "size": 30,
+     "out": 232.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 227.1,
+     "name": "whoosh",
+     "gain": 0.35
+    },
+    {
+     "t": 229.2,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 231.18,
+     "name": "pop",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -98,
+     "lat": 37,
+     "alt": 6200,
+     "pitch": 25,
+     "bearing": 0
+    },
+    "t0": 227.04,
+    "t1": 228.8
+   }
+  },
+  {
+   "id": "s044",
+   "start": 232.45,
+   "end": 236.3,
+   "type": "map",
+   "concept": "Texas",
+   "text": "Texas. El estado más grande de Estados Unidos, sin contar a Alaska,",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 232.45,
+     "iso3": "USA",
+     "admin1": "Texas",
+     "color": "#ff3b30",
+     "opacity": 0.55,
+     "dur": 0.5,
+     "out": 236.2
+    },
+    {
+     "kind": "label",
+     "t": 232.6,
+     "lon": -99.3,
+     "lat": 31.3,
+     "text": "Texas",
+     "size": 44,
+     "out": 236.2
+    }
+   ],
+   "sfx": [
+    {
+     "t": 232.45,
+     "name": "impact_soft",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -99,
+     "lat": 31,
+     "alt": 2600,
+     "pitch": 32,
+     "bearing": 0
+    },
+    "t0": 232.45,
+    "t1": 234.6
+   },
+   "patch": "mexico_s044"
+  },
+  {
+   "id": "f112",
+   "start": 236.3,
+   "end": 239.6,
+   "type": "map",
+   "concept": "Texas",
+   "text": "que allí presumen de que todo es enorme,",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Texas ranch aerial",
+    "Texas highway aerial",
+    "Texas landscape cattle",
+    "Dallas Texas aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": "Texas",
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s045",
+   "start": 239.6,
+   "end": 243.04,
+   "type": "map",
+   "concept": "Texas ×3",
+   "text": "cabe casi tres veces dentro de México.",
+   "layers": [
+    {
+     "kind": "moveShape",
+     "t": 239.7,
+     "iso3": "USA",
+     "admin1": "Texas",
+     "color": "#ff3b30",
+     "opacity": 0.6,
+     "keys": [
+      {
+       "t": 239.77,
+       "at": [
+        -99.3,
+        31.3
+       ]
+      },
+      {
+       "t": 240.9,
+       "at": [
+        -107.5,
+        28.2
+       ]
+      }
+     ],
+     "out": 243.0
+    },
+    {
+     "kind": "moveShape",
+     "t": 239.7,
+     "iso3": "USA",
+     "admin1": "Texas",
+     "color": "#ff3b30",
+     "opacity": 0.6,
+     "keys": [
+      {
+       "t": 240.02,
+       "at": [
+        -99.3,
+        31.3
+       ]
+      },
+      {
+       "t": 241.15,
+       "at": [
+        -100.8,
+        23.6
+       ]
+      }
+     ],
+     "out": 243.0
+    },
+    {
+     "kind": "moveShape",
+     "t": 239.7,
+     "iso3": "USA",
+     "admin1": "Texas",
+     "color": "#ff3b30",
+     "opacity": 0.6,
+     "keys": [
+      {
+       "t": 240.27,
+       "at": [
+        -99.3,
+        31.3
+       ]
+      },
+      {
+       "t": 241.4,
+       "at": [
+        -94.5,
+        18.3
+       ]
+      }
+     ],
+     "out": 243.0
+    },
+    {
+     "kind": "stat",
+     "t": 240.27,
+     "value": 3,
+     "prefix": "≈ ×",
+     "label": "Texas cabe en México",
+     "pos": "tr",
+     "dur": 0.6,
+     "out": 242.9
+    }
+   ],
+   "sfx": [
+    {
+     "t": 239.77,
+     "name": "whoosh_short",
+     "gain": 0.35
+    },
+    {
+     "t": 240.27,
+     "name": "pop",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "dissolve",
+    "dur": 0.3
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4510,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 239.6,
+    "t1": 240.6
+   }
+  },
+  {
+   "id": "s046",
+   "start": 243.04,
+   "end": 248.52,
+   "type": "map",
+   "concept": "frontera 3152",
+   "text": "Y la frontera entre los dos países mide 3.152 kilómetros.",
+   "layers": [
+    {
+     "kind": "coast",
+     "t": 243.26,
+     "coords": [
+      [
+       -117.125,
+       32.512
+      ],
+      [
+       -117.044,
+       32.537
+      ],
+      [
+       -116.75,
+       32.56
+      ],
+      [
+       -116.456,
+       32.582
+      ],
+      [
+       -116.162,
+       32.604
+      ],
+      [
+       -115.868,
+       32.626
+      ],
+      [
+       -115.574,
+       32.649
+      ],
+      [
+       -115.279,
+       32.671
+      ],
+      [
+       -114.985,
+       32.693
+      ],
+      [
+       -114.724,
+       32.713
+      ],
+      [
+       -114.751,
+       32.652
+      ],
+      [
+       -114.803,
+       32.594
+      ],
+      [
+       -114.822,
+       32.5
+      ],
+      [
+       -114.371,
+       32.361
+      ],
+      [
+       -112.734,
+       31.855
+      ],
+      [
+       -111.455,
+       31.458
+      ],
+      [
+       -111.249,
+       31.392
+      ],
+      [
+       -111.067,
+       31.334
+      ],
+      [
+       -110.863,
+       31.327
+      ],
+      [
+       -110.692,
+       31.327
+      ],
+      [
+       -110.522,
+       31.327
+      ],
+      [
+       -110.351,
+       31.327
+      ],
+      [
+       -110.18,
+       31.327
+      ],
+      [
+       -110.009,
+       31.327
+      ],
+      [
+       -109.838,
+       31.327
+      ],
+      [
+       -109.667,
+       31.327
+      ],
+      [
+       -109.496,
+       31.327
+      ],
+      [
+       -109.326,
+       31.327
+      ],
+      [
+       -109.155,
+       31.327
+      ],
+      [
+       -109.026,
+       31.327
+      ],
+      [
+       -108.898,
+       31.327
+      ],
+      [
+       -108.727,
+       31.327
+      ],
+      [
+       -108.557,
+       31.327
+      ],
+      [
+       -108.386,
+       31.327
+      ],
+      [
+       -108.215,
+       31.327
+      ],
+      [
+       -108.215,
+       31.356
+      ],
+      [
+       -108.215,
+       31.384
+      ],
+      [
+       -108.215,
+       31.412
+      ],
+      [
+       -108.215,
+       31.44
+      ],
+      [
+       -108.215,
+       31.468
+      ],
+      [
+       -108.215,
+       31.496
+      ],
+      [
+       -108.215,
+       31.524
+      ],
+      [
+       -108.215,
+       31.553
+      ],
+      [
+       -108.215,
+       31.581
+      ],
+      [
+       -108.215,
+       31.609
+      ],
+      [
+       -108.215,
+       31.637
+      ],
+      [
+       -108.215,
+       31.665
+      ],
+      [
+       -108.215,
+       31.693
+      ],
+      [
+       -108.215,
+       31.721
+      ],
+      [
+       -108.215,
+       31.75
+      ],
+      [
+       -108.215,
+       31.778
+      ],
+      [
+       -108.112,
+       31.778
+      ],
+      [
+       -108.008,
+       31.777
+      ],
+      [
+       -107.905,
+       31.777
+      ],
+      [
+       -107.801,
+       31.777
+      ],
+      [
+       -107.698,
+       31.777
+      ],
+      [
+       -107.594,
+       31.776
+      ],
+      [
+       -107.491,
+       31.776
+      ],
+      [
+       -107.387,
+       31.776
+      ],
+      [
+       -107.284,
+       31.776
+      ],
+      [
+       -107.18,
+       31.775
+      ],
+      [
+       -107.077,
+       31.775
+      ],
+      [
+       -106.973,
+       31.775
+      ],
+      [
+       -106.869,
+       31.775
+      ],
+      [
+       -106.766,
+       31.774
+      ],
+      [
+       -106.662,
+       31.774
+      ],
+      [
+       -106.559,
+       31.774
+      ],
+      [
+       -106.493,
+       31.759
+      ],
+      [
+       -106.358,
+       31.718
+      ],
+      [
+       -106.275,
+       31.563
+      ],
+      [
+       -106.217,
+       31.489
+      ],
+      [
+       -106.164,
+       31.448
+      ],
+      [
+       -106.046,
+       31.405
+      ],
+      [
+       -105.949,
+       31.361
+      ],
+      [
+       -105.909,
+       31.317
+      ],
+      [
+       -105.862,
+       31.288
+      ],
+      [
+       -105.692,
+       31.138
+      ],
+      [
+       -105.623,
+       31.09
+      ],
+      [
+       -105.566,
+       31.017
+      ],
+      [
+       -105.416,
+       30.902
+      ],
+      [
+       -105.277,
+       30.819
+      ],
+      [
+       -105.249,
+       30.799
+      ],
+      [
+       -105.229,
+       30.81
+      ],
+      [
+       -105.195,
+       30.788
+      ],
+      [
+       -105.163,
+       30.775
+      ],
+      [
+       -105.14,
+       30.75
+      ],
+      [
+       -105.049,
+       30.699
+      ],
+      [
+       -104.993,
+       30.651
+      ],
+      [
+       -104.973,
+       30.618
+      ],
+      [
+       -104.898,
+       30.569
+      ],
+      [
+       -104.88,
+       30.511
+      ],
+      [
+       -104.865,
+       30.48
+      ],
+      [
+       -104.852,
+       30.439
+      ],
+      [
+       -104.845,
+       30.401
+      ],
+      [
+       -104.816,
+       30.372
+      ],
+      [
+       -104.789,
+       30.336
+      ],
+      [
+       -104.742,
+       30.26
+      ],
+      [
+       -104.682,
+       30.193
+      ],
+      [
+       -104.699,
+       30.075
+      ],
+      [
+       -104.68,
+       29.968
+      ],
+      [
+       -104.663,
+       29.923
+      ],
+      [
+       -104.624,
+       29.841
+      ],
+      [
+       -104.57,
+       29.788
+      ],
+      [
+       -104.535,
+       29.688
+      ],
+      [
+       -104.469,
+       29.625
+      ],
+      [
+       -104.444,
+       29.589
+      ],
+      [
+       -104.338,
+       29.524
+      ],
+      [
+       -104.251,
+       29.509
+      ],
+      [
+       -104.195,
+       29.449
+      ],
+      [
+       -104.057,
+       29.339
+      ],
+      [
+       -103.794,
+       29.278
+      ],
+      [
+       -103.778,
+       29.235
+      ],
+      [
+       -103.702,
+       29.188
+      ],
+      [
+       -103.55,
+       29.155
+      ],
+      [
+       -103.53,
+       29.127
+      ],
+      [
+       -103.415,
+       29.052
+      ],
+      [
+       -103.352,
+       29.039
+      ],
+      [
+       -103.31,
+       29.031
+      ],
+      [
+       -103.242,
+       29.004
+      ],
+      [
+       -103.109,
+       29.023
+      ],
+      [
+       -103.086,
+       29.076
+      ],
+      [
+       -103.024,
+       29.116
+      ],
+      [
+       -102.948,
+       29.182
+      ],
+      [
+       -102.859,
+       29.229
+      ],
+      [
+       -102.899,
+       29.276
+      ],
+      [
+       -102.877,
+       29.351
+      ],
+      [
+       -102.847,
+       29.362
+      ],
+      [
+       -102.845,
+       29.391
+      ],
+      [
+       -102.841,
+       29.438
+      ],
+      [
+       -102.795,
+       29.544
+      ],
+      [
+       -102.776,
+       29.576
+      ],
+      [
+       -102.761,
+       29.603
+      ],
+      [
+       -102.731,
+       29.651
+      ],
+      [
+       -102.694,
+       29.729
+      ],
+      [
+       -102.639,
+       29.744
+      ],
+      [
+       -102.563,
+       29.769
+      ],
+      [
+       -102.543,
+       29.76
+      ],
+      [
+       -102.515,
+       29.785
+      ],
+      [
+       -102.377,
+       29.821
+      ],
+      [
+       -102.351,
+       29.867
+      ],
+      [
+       -102.302,
+       29.889
+      ],
+      [
+       -102.253,
+       29.855
+      ],
+      [
+       -102.146,
+       29.816
+      ],
+      [
+       -101.972,
+       29.818
+      ],
+      [
+       -101.92,
+       29.798
+      ],
+      [
+       -101.887,
+       29.812
+      ],
+      [
+       -101.813,
+       29.812
+      ],
+      [
+       -101.632,
+       29.776
+      ],
+      [
+       -101.55,
+       29.816
+      ],
+      [
+       -101.529,
+       29.801
+      ],
+      [
+       -101.522,
+       29.766
+      ],
+      [
+       -101.462,
+       29.789
+      ],
+      [
+       -101.424,
+       29.771
+      ],
+      [
+       -101.407,
+       29.753
+      ],
+      [
+       -101.364,
+       29.677
+      ],
+      [
+       -101.31,
+       29.655
+      ],
+      [
+       -101.312,
+       29.598
+      ],
+      [
+       -101.234,
+       29.623
+      ],
+      [
+       -101.223,
+       29.541
+      ],
+      [
+       -101.183,
+       29.522
+      ],
+      [
+       -101.038,
+       29.46
+      ],
+      [
+       -101.016,
+       29.39
+      ],
+      [
+       -100.915,
+       29.337
+      ],
+      [
+       -100.816,
+       29.271
+      ],
+      [
+       -100.77,
+       29.187
+      ],
+      [
+       -100.702,
+       29.124
+      ],
+      [
+       -100.661,
+       29.103
+      ],
+      [
+       -100.638,
+       28.963
+      ],
+      [
+       -100.624,
+       28.925
+      ],
+      [
+       -100.59,
+       28.883
+      ],
+      [
+       -100.563,
+       28.862
+      ],
+      [
+       -100.545,
+       28.839
+      ],
+      [
+       -100.525,
+       28.815
+      ],
+      [
+       -100.445,
+       28.644
+      ],
+      [
+       -100.401,
+       28.602
+      ],
+      [
+       -100.384,
+       28.537
+      ],
+      [
+       -100.357,
+       28.489
+      ],
+      [
+       -100.336,
+       28.459
+      ],
+      [
+       -100.279,
+       28.331
+      ],
+      [
+       -100.258,
+       28.261
+      ],
+      [
+       -100.203,
+       28.234
+      ],
+      [
+       -100.173,
+       28.199
+      ],
+      [
+       -100.048,
+       28.103
+      ],
+      [
+       -100.01,
+       28.069
+      ],
+      [
+       -100.007,
+       28.034
+      ],
+      [
+       -99.962,
+       27.987
+      ],
+      [
+       -99.93,
+       27.946
+      ],
+      [
+       -99.879,
+       27.902
+      ],
+      [
+       -99.88,
+       27.859
+      ],
+      [
+       -99.865,
+       27.814
+      ],
+      [
+       -99.833,
+       27.782
+      ],
+      [
+       -99.795,
+       27.762
+      ],
+      [
+       -99.747,
+       27.726
+      ],
+      [
+       -99.731,
+       27.692
+      ],
+      [
+       -99.7,
+       27.659
+      ],
+      [
+       -99.645,
+       27.633
+      ],
+      [
+       -99.59,
+       27.642
+      ],
+      [
+       -99.535,
+       27.605
+      ],
+      [
+       -99.51,
+       27.511
+      ],
+      [
+       -99.48,
+       27.491
+      ],
+      [
+       -99.473,
+       27.427
+      ],
+      [
+       -99.493,
+       27.359
+      ],
+      [
+       -99.521,
+       27.311
+      ],
+      [
+       -99.483,
+       27.287
+      ],
+      [
+       -99.452,
+       27.261
+      ],
+      [
+       -99.436,
+       27.188
+      ],
+      [
+       -99.446,
+       27.115
+      ],
+      [
+       -99.462,
+       27.057
+      ],
+      [
+       -99.416,
+       27.015
+      ],
+      [
+       -99.39,
+       26.994
+      ],
+      [
+       -99.337,
+       26.925
+      ],
+      [
+       -99.263,
+       26.844
+      ],
+      [
+       -99.181,
+       26.63
+      ],
+      [
+       -99.141,
+       26.531
+      ],
+      [
+       -99.089,
+       26.471
+      ],
+      [
+       -99.106,
+       26.423
+      ],
+      [
+       -99.028,
+       26.406
+      ],
+      [
+       -99.004,
+       26.394
+      ],
+      [
+       -98.945,
+       26.378
+      ],
+      [
+       -98.861,
+       26.366
+      ],
+      [
+       -98.825,
+       26.366
+      ],
+      [
+       -98.796,
+       26.368
+      ],
+      [
+       -98.74,
+       26.303
+      ],
+      [
+       -98.691,
+       26.29
+      ],
+      [
+       -98.685,
+       26.268
+      ],
+      [
+       -98.582,
+       26.262
+      ],
+      [
+       -98.472,
+       26.208
+      ],
+      [
+       -98.369,
+       26.194
+      ],
+      [
+       -98.339,
+       26.16
+      ],
+      [
+       -98.223,
+       26.075
+      ],
+      [
+       -98.083,
+       26.071
+      ],
+      [
+       -98.013,
+       26.064
+      ],
+      [
+       -97.802,
+       26.064
+      ],
+      [
+       -97.68,
+       26.035
+      ],
+      [
+       -97.613,
+       25.996
+      ],
+      [
+       -97.52,
+       25.913
+      ],
+      [
+       -97.448,
+       25.892
+      ],
+      [
+       -97.404,
+       25.851
+      ],
+      [
+       -97.39,
+       25.866
+      ],
+      [
+       -97.366,
+       25.844
+      ],
+      [
+       -97.355,
+       25.913
+      ],
+      [
+       -97.288,
+       25.929
+      ],
+      [
+       -97.205,
+       25.961
+      ]
+     ],
+     "color": "#ff3b30",
+     "width": 6,
+     "dur": 1.6,
+     "out": 248.4
+    },
+    {
+     "kind": "stat",
+     "t": 245.1,
+     "value": 3152,
+     "suffix": " km",
+     "label": "de frontera",
+     "pos": "tr",
+     "dur": 1.0,
+     "out": 248.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 243.26,
+     "name": "draw_line",
+     "gain": 0.4
+    },
+    {
+     "t": 245.1,
+     "name": "tick_count",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -106,
+     "lat": 30.5,
+     "alt": 2700,
+     "pitch": 45,
+     "bearing": 0
+    },
+    "t0": 243.04,
+    "t1": 245.0
+   },
+   "patch": "mexico_s046"
+  },
+  {
+   "id": "f113",
+   "start": 248.52,
+   "end": 251.24,
+   "type": "map",
+   "concept": "frontera",
+   "text": "Es una de las fronteras más cruzadas del planeta.",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "US Mexico border fence",
+    "border wall Tijuana",
+    "Tijuana San Diego border crossing",
+    "border fence desert"
+   ],
+   "footageSlot": true,
+   "mediaCaption": "Frontera México – EE. UU.",
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s047",
+   "start": 251.24,
+   "end": 254.16,
+   "type": "map",
+   "concept": "a Latinoamérica",
+   "text": "Ahora bajemos a Latinoamérica.",
+   "layers": [
+    {
+     "kind": "label",
+     "t": 253.2,
+     "lon": -60,
+     "lat": -15,
+     "text": "Latinoamérica",
+     "size": 48,
+     "out": 262.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 251.3,
+     "name": "whoosh_long",
+     "gain": 0.45
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -62,
+     "lat": -12,
+     "alt": 8200,
+     "pitch": 20,
+     "bearing": 0
+    },
+    "t0": 251.3,
+    "t1": 254.16
+   }
+  },
+  {
+   "id": "f114",
+   "start": 254.16,
+   "end": 257.8,
+   "type": "map",
+   "concept": "Latinoamérica",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Rio de Janeiro aerial",
+    "Brazil aerial landscape",
+    "Buenos Aires aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "f115",
+   "start": 257.8,
+   "end": 261.4,
+   "type": "map",
+   "concept": "Andes",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Andes mountains aerial",
+    "Patagonia landscape",
+    "Amazon rainforest aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s050",
+   "start": 261.4,
+   "end": 265.91,
+   "type": "map",
+   "concept": "Latinoamérica",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [
+    {
+     "t": 261.4,
+     "name": "swish_soft",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "dissolve",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "orbit",
+    "to": {
+     "lon": -62,
+     "lat": -12,
+     "alt": 8200,
+     "pitch": 20,
+     "bearing": 0
+    },
+    "t0": 261.4,
+    "t1": 265.91,
+    "orbitDeg": 16
+   }
+  },
+  {
+   "id": "s051",
+   "start": 265.91,
+   "end": 272.38,
+   "type": "map",
+   "concept": "tercero",
+   "text": "México es el tercer país más grande de la región, solo por detrás de Brasil y Argentina.",
+   "layers": [
+    {
+     "kind": "flag",
+     "t": 266.81,
+     "iso3": "MEX",
+     "out": 272.3
+    },
+    {
+     "kind": "label",
+     "t": 266.9,
+     "lon": -102.5,
+     "lat": 31,
+     "text": "3.º México",
+     "size": 36,
+     "out": 272.3
+    },
+    {
+     "kind": "flag",
+     "t": 270.19,
+     "iso3": "BRA",
+     "out": 272.3
+    },
+    {
+     "kind": "label",
+     "t": 270.3,
+     "lon": -52,
+     "lat": -11,
+     "text": "1.º Brasil",
+     "size": 36,
+     "out": 272.3
+    },
+    {
+     "kind": "flag",
+     "t": 270.85,
+     "iso3": "ARG",
+     "out": 272.3
+    },
+    {
+     "kind": "label",
+     "t": 270.95,
+     "lon": -65,
+     "lat": -36,
+     "text": "2.º Argentina",
+     "size": 32,
+     "out": 272.3
+    }
+   ],
+   "sfx": [
+    {
+     "t": 266.81,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 270.19,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 270.85,
+     "name": "pop",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": -75,
+     "lat": -2,
+     "alt": 10500,
+     "pitch": 15,
+     "bearing": 0
+    },
+    "t0": 265.91,
+    "t1": 272.38
+   }
+  },
+  {
+   "id": "s052",
+   "start": 272.38,
+   "end": 278.94,
+   "type": "map",
+   "concept": "Centroamérica",
+   "text": "Toda Centroamérica junta, de Guatemala a Panamá, cabe casi cuatro veces dentro de México.",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 272.62,
+     "iso3": "GTM",
+     "color": "#ffd21f",
+     "opacity": 0.5,
+     "dur": 0.6,
+     "out": 278.9
+    },
+    {
+     "kind": "fill",
+     "t": 272.62,
+     "iso3": "BLZ",
+     "color": "#ffd21f",
+     "opacity": 0.5,
+     "dur": 0.6,
+     "out": 278.9
+    },
+    {
+     "kind": "fill",
+     "t": 272.62,
+     "iso3": "SLV",
+     "color": "#ffd21f",
+     "opacity": 0.5,
+     "dur": 0.6,
+     "out": 278.9
+    },
+    {
+     "kind": "fill",
+     "t": 272.62,
+     "iso3": "HND",
+     "color": "#ffd21f",
+     "opacity": 0.5,
+     "dur": 0.6,
+     "out": 278.9
+    },
+    {
+     "kind": "fill",
+     "t": 272.62,
+     "iso3": "NIC",
+     "color": "#ffd21f",
+     "opacity": 0.5,
+     "dur": 0.6,
+     "out": 278.9
+    },
+    {
+     "kind": "fill",
+     "t": 272.62,
+     "iso3": "CRI",
+     "color": "#ffd21f",
+     "opacity": 0.5,
+     "dur": 0.6,
+     "out": 278.9
+    },
+    {
+     "kind": "fill",
+     "t": 272.62,
+     "iso3": "PAN",
+     "color": "#ffd21f",
+     "opacity": 0.5,
+     "dur": 0.6,
+     "out": 278.9
+    },
+    {
+     "kind": "label",
+     "t": 274.1,
+     "lon": -90.4,
+     "lat": 15.6,
+     "text": "Guatemala",
+     "size": 26,
+     "out": 278.9
+    },
+    {
+     "kind": "label",
+     "t": 274.84,
+     "lon": -80.2,
+     "lat": 8.6,
+     "text": "Panamá",
+     "size": 26,
+     "out": 278.9
+    },
+    {
+     "kind": "stat",
+     "t": 276.06,
+     "value": 4,
+     "prefix": "≈ ×",
+     "label": "Centroamérica en México",
+     "pos": "tr",
+     "dur": 0.6,
+     "out": 278.8
+    }
+   ],
+   "sfx": [
+    {
+     "t": 272.4,
+     "name": "whoosh",
+     "gain": 0.35
+    },
+    {
+     "t": 276.06,
+     "name": "pop",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración",
+    "superficies oficiales (≈ 522.000 km²)"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -86,
+     "lat": 13,
+     "alt": 2600,
+     "pitch": 32,
+     "bearing": 0
+    },
+    "t0": 272.4,
+    "t1": 274.3
+   },
+   "patch": "mexico_s052"
+  },
+  {
+   "id": "s053",
+   "start": 278.94,
+   "end": 285.71,
+   "type": "map",
+   "concept": "Colombia, Venezuela, Perú, Chile",
+   "text": "(frases revisadas: ver informe factual)",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 280.54,
+     "iso3": "COL",
+     "color": "#ffd21f",
+     "dur": 0.6,
+     "out": 285.6
+    },
+    {
+     "kind": "border",
+     "t": 281.2,
+     "iso3": "VEN",
+     "color": "#ffd21f",
+     "dur": 0.6,
+     "out": 285.6
+    },
+    {
+     "kind": "border",
+     "t": 283.32,
+     "iso3": "PER",
+     "color": "#2fe6ff",
+     "dur": 0.6,
+     "out": 285.6
+    },
+    {
+     "kind": "border",
+     "t": 283.94,
+     "iso3": "CHL",
+     "color": "#2fe6ff",
+     "dur": 0.6,
+     "out": 285.6
+    },
+    {
+     "kind": "label",
+     "t": 280.6,
+     "lon": -73,
+     "lat": 4,
+     "text": "Colombia",
+     "size": 28,
+     "out": 285.6
+    },
+    {
+     "kind": "label",
+     "t": 281.3,
+     "lon": -66,
+     "lat": 7.5,
+     "text": "Venezuela",
+     "size": 28,
+     "out": 285.6
+    },
+    {
+     "kind": "label",
+     "t": 283.4,
+     "lon": -75,
+     "lat": -9.5,
+     "text": "Perú",
+     "size": 28,
+     "out": 285.6
+    },
+    {
+     "kind": "label",
+     "t": 284.0,
+     "lon": -70.5,
+     "lat": -24,
+     "text": "Chile",
+     "size": 28,
+     "out": 285.6
+    }
+   ],
+   "sfx": [
+    {
+     "t": 280.54,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 283.32,
+     "name": "pop",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración (afirmación incorrecta, ver informe_factual.md)"
+   ],
+   "confidence": {
+    "factual": 0.3,
+    "visual": 0.8
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -70,
+     "lat": 0,
+     "alt": 6800,
+     "pitch": 20,
+     "bearing": 0
+    },
+    "t0": 278.94,
+    "t1": 280.9
+   }
+  },
+  {
+   "id": "s054",
+   "start": 285.71,
+   "end": 290.8,
+   "type": "map",
+   "concept": "México sobre Sudamérica",
+   "text": "Y si ponemos México sobre Sudamérica, ocupa un pedazo enorme del continente.",
+   "layers": [
+    {
+     "kind": "moveShape",
+     "t": 286.0,
+     "iso3": "MEX",
+     "flag": true,
+     "keys": [
+      {
+       "t": 286.27,
+       "at": [
+        -102.3,
+        23.9
+       ]
+      },
+      {
+       "t": 288.6,
+       "at": [
+        -61,
+        -11
+       ]
+      }
+     ],
+     "out": 300.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 286.3,
+     "name": "whoosh",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -62,
+     "lat": -12,
+     "alt": 8200,
+     "pitch": 20,
+     "bearing": 0
+    },
+    "t0": 285.71,
+    "t1": 287.5
+   }
+  },
+  {
+   "id": "f116",
+   "start": 290.8,
+   "end": 294.4,
+   "type": "map",
+   "concept": "Sudamérica",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Amazon river aerial",
+    "Andes mountains road aerial",
+    "Machu Picchu aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "f117",
+   "start": 294.4,
+   "end": 297.6,
+   "type": "map",
+   "concept": "océano",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Pacific ocean aerial waves",
+    "ocean aerial view drone",
+    "airplane window clouds ocean"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s055",
+   "start": 297.6,
+   "end": 302.14,
+   "type": "map",
+   "concept": "a Asia",
+   "text": "Vamos a Asia.",
+   "layers": [
+    {
+     "kind": "label",
+     "t": 300.85,
+     "lon": 105,
+     "lat": 45,
+     "text": "Asia",
+     "size": 48,
+     "out": 302.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 297.6,
+     "name": "whoosh_long",
+     "gain": 0.45
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": 134,
+     "lat": 35,
+     "alt": 4600,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 297.6,
+    "t1": 301.0
+   }
+  },
+  {
+   "id": "s060",
+   "start": 302.14,
+   "end": 305.0,
+   "type": "map",
+   "concept": "Japón",
+   "text": "Japón, la tercera economía del mundo durante décadas,",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 302.14,
+     "iso3": "JPN",
+     "color": "#ff3b30",
+     "dur": 0.7,
+     "out": 311.5
+    },
+    {
+     "kind": "moveShape",
+     "t": 302.2,
+     "iso3": "MEX",
+     "flag": true,
+     "out": 342.5,
+     "keys": [
+      {
+       "t": 302.5,
+       "at": [
+        136.5,
+        37.5
+       ]
+      },
+      {
+       "t": 311.9,
+       "at": [
+        136.5,
+        37.5
+       ]
+      },
+      {
+       "t": 314.0,
+       "at": [
+        46.5,
+        33.5
+       ]
+      },
+      {
+       "t": 338.0,
+       "at": [
+        46.5,
+        33.5
+       ]
+      },
+      {
+       "t": 340.4,
+       "at": [
+        11.0,
+        48.0
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "label",
+     "t": 302.3,
+     "lon": 140,
+     "lat": 44.5,
+     "text": "Japón",
+     "size": 34,
+     "out": 311.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 302.14,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 302.5,
+     "name": "whoosh_short",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": 134,
+     "lat": 35,
+     "alt": 4600,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 302.14,
+    "t1": 305.0
+   }
+  },
+  {
+   "id": "f118",
+   "start": 305.0,
+   "end": 307.3,
+   "type": "map",
+   "concept": "Tokio",
+   "text": "cabe más de cinco veces...",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Tokyo aerial night",
+    "Tokyo city aerial drone",
+    "Shibuya crossing aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": "Tokio, Japón",
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s061",
+   "start": 307.3,
+   "end": 311.64,
+   "type": "map",
+   "concept": "Japón ×5, Corea ×20",
+   "text": "en México. Corea del Sur, casi veinte veces.",
+   "layers": [
+    {
+     "kind": "stat",
+     "t": 307.3,
+     "value": 5,
+     "prefix": "+ ×",
+     "label": "Japón en México",
+     "pos": "tr",
+     "dur": 0.5,
+     "out": 308.4
+    },
+    {
+     "kind": "border",
+     "t": 308.46,
+     "iso3": "KOR",
+     "color": "#ffd21f",
+     "dur": 0.6,
+     "out": 311.5
+    },
+    {
+     "kind": "label",
+     "t": 308.6,
+     "lon": 127.8,
+     "lat": 36.2,
+     "text": "Corea del Sur",
+     "size": 26,
+     "out": 311.5
+    },
+    {
+     "kind": "stat",
+     "t": 309.66,
+     "value": 20,
+     "prefix": "≈ ×",
+     "label": "Corea del Sur en México",
+     "pos": "bl",
+     "dur": 0.6,
+     "out": 311.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 307.3,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 309.66,
+     "name": "pop",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración",
+    "superficies oficiales"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "dissolve",
+    "dur": 0.3
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": 133,
+     "lat": 36.5,
+     "alt": 3400,
+     "pitch": 30,
+     "bearing": 0
+    },
+    "t0": 307.3,
+    "t1": 309.0
+   },
+   "patch": "mexico_s061"
+  },
+  {
+   "id": "s062",
+   "start": 311.64,
+   "end": 317.21,
+   "type": "map",
+   "concept": "Oriente Medio",
+   "text": "Y todo Oriente Medio, desde Turquía hasta Irán, sigue siendo comparable a México en tamaño.",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 313.2,
+     "iso3": "TUR",
+     "color": "#ffd21f",
+     "dur": 0.6,
+     "out": 317.1
+    },
+    {
+     "kind": "label",
+     "t": 313.3,
+     "lon": 35,
+     "lat": 40.5,
+     "text": "Turquía",
+     "size": 30,
+     "out": 317.1
+    },
+    {
+     "kind": "border",
+     "t": 314.08,
+     "iso3": "IRN",
+     "color": "#ffd21f",
+     "dur": 0.6,
+     "out": 317.1
+    },
+    {
+     "kind": "label",
+     "t": 314.2,
+     "lon": 54,
+     "lat": 32.5,
+     "text": "Irán",
+     "size": 30,
+     "out": 317.1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 311.7,
+     "name": "whoosh",
+     "gain": 0.4
+    },
+    {
+     "t": 313.2,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 314.08,
+     "name": "pop",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": 46,
+     "lat": 33,
+     "alt": 4600,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 311.7,
+    "t1": 314.3
+   }
+  },
+  {
+   "id": "f119",
+   "start": 317.21,
+   "end": 320.7,
+   "type": "map",
+   "concept": "Oriente Medio",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Istanbul aerial drone",
+    "Bosphorus aerial",
+    "Middle East desert aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "f120",
+   "start": 320.7,
+   "end": 323.8,
+   "type": "map",
+   "concept": "carretera larga",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "long highway aerial desert",
+    "road trip highway drone",
+    "endless road aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s063",
+   "start": 323.8,
+   "end": 326.89,
+   "type": "map",
+   "concept": "distancias",
+   "text": "(interludio)",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 324.6,
+     "iso3": "MEX",
+     "glow": 1.2,
+     "dur": 0.8,
+     "out": 331.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 323.8,
+     "name": "whoosh_long",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "whip",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "earthApproach",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4510,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 323.8,
+    "t1": 326.89
+   }
+  },
+  {
+   "id": "s070",
+   "start": 326.89,
+   "end": 331.6,
+   "type": "map",
+   "concept": "distancias",
+   "text": "Pero el tamaño no es solo superficie, también son distancias.",
+   "layers": [
+    {
+     "kind": "icon",
+     "t": 329.95,
+     "name": "ruler",
+     "lon": -101,
+     "lat": 24.5,
+     "color": "#ffd21f",
+     "label": "Distancias",
+     "out": 331.5
+    }
+   ],
+   "sfx": [
+    {
+     "t": 329.95,
+     "name": "pop",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "orbit",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4080,
+     "pitch": 40,
+     "bearing": -8
+    },
+    "t0": 326.89,
+    "t1": 331.6,
+    "orbitDeg": 18
+   }
+  },
+  {
+   "id": "s071",
+   "start": 331.6,
+   "end": 334.1,
+   "type": "map",
+   "concept": "Tijuana-Cancún",
+   "text": "De Tijuana a Cancún hay más distancia",
+   "layers": [
+    {
+     "kind": "marker",
+     "t": 331.74,
+     "lon": -117.04,
+     "lat": 32.53,
+     "label": "Tijuana",
+     "out": 334.0
+    },
+    {
+     "kind": "marker",
+     "t": 332.33,
+     "lon": -86.85,
+     "lat": 21.16,
+     "label": "Cancún",
+     "out": 334.0
+    },
+    {
+     "kind": "distance",
+     "t": 332.4,
+     "a": [
+      -117.04,
+      32.53
+     ],
+     "b": [
+      -86.85,
+      21.16
+     ],
+     "text": "3.236 KM",
+     "dur": 0.9,
+     "out": 334.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 332.4,
+     "name": "draw_line",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4510,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 331.6,
+    "t1": 332.6
+   }
+  },
+  {
+   "id": "s072",
+   "start": 334.1,
+   "end": 338.36,
+   "type": "map",
+   "concept": "Lisboa-Varsovia, Londres-Estambul",
+   "text": "que de Lisboa a Varsovia, más que de Londres a Estambul.",
+   "layers": [
+    {
+     "kind": "marker",
+     "t": 334.25,
+     "lon": -9.14,
+     "lat": 38.72,
+     "label": "Lisboa",
+     "style": "dot",
+     "out": 338.3
+    },
+    {
+     "kind": "marker",
+     "t": 334.95,
+     "lon": 21.01,
+     "lat": 52.23,
+     "label": "Varsovia",
+     "style": "dot",
+     "out": 338.3
+    },
+    {
+     "kind": "distance",
+     "t": 334.95,
+     "a": [
+      -9.14,
+      38.72
+     ],
+     "b": [
+      21.01,
+      52.23
+     ],
+     "text": "2.760 KM",
+     "dur": 0.8,
+     "out": 338.3
+    },
+    {
+     "kind": "marker",
+     "t": 336.24,
+     "lon": -0.13,
+     "lat": 51.51,
+     "label": "Londres",
+     "style": "dot",
+     "out": 338.3
+    },
+    {
+     "kind": "marker",
+     "t": 336.89,
+     "lon": 28.98,
+     "lat": 41.01,
+     "label": "Estambul",
+     "style": "dot",
+     "out": 338.3
+    },
+    {
+     "kind": "distance",
+     "t": 336.89,
+     "a": [
+      -0.13,
+      51.51
+     ],
+     "b": [
+      28.98,
+      41.01
+     ],
+     "text": "2.500 KM",
+     "color": "#2fe6ff",
+     "dur": 0.8,
+     "out": 338.3
+    }
+   ],
+   "sfx": [
+    {
+     "t": 333.5,
+     "name": "whoosh",
+     "gain": 0.35
+    },
+    {
+     "t": 334.95,
+     "name": "draw_line",
+     "gain": 0.3
+    },
+    {
+     "t": 336.89,
+     "name": "draw_line",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "blur",
+    "dur": 0.35
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": 10,
+     "lat": 46,
+     "alt": 4300,
+     "pitch": 25,
+     "bearing": 0
+    },
+    "t0": 333.5,
+    "t1": 334.6
+   }
+  },
+  {
+   "id": "s073",
+   "start": 338.36,
+   "end": 342.86,
+   "type": "map",
+   "concept": "atraviesas Europa",
+   "text": "Atraviesas casi toda Europa y sigues sin salir de México.",
+   "layers": [
+    {
+     "kind": "distance",
+     "t": 340.6,
+     "a": [
+      -1.5,
+      44.5
+     ],
+     "b": [
+      30.5,
+      47.0
+     ],
+     "text": "TIJUANA → CANCÚN",
+     "color": "#3dff8c",
+     "dur": 1.0,
+     "out": 342.8
+    }
+   ],
+   "sfx": [
+    {
+     "t": 338.4,
+     "name": "whoosh",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": 12,
+     "lat": 50,
+     "alt": 6800,
+     "pitch": 22,
+     "bearing": 0
+    },
+    "t0": 338.36,
+    "t1": 342.86
+   }
+  },
+  {
+   "id": "s074",
+   "start": 342.86,
+   "end": 345.28,
+   "type": "map",
+   "concept": "4 husos horarios",
+   "text": "Por eso México tiene cuatro husos horarios.",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Aguascalientes",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Baja California",
+     "color": "#ff6b3d",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Baja California Sur",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Campeche",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Chiapas",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Chihuahua",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Coahuila",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Colima",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Distrito Federal",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Durango",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Guanajuato",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Guerrero",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Hidalgo",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Jalisco",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Michoacán",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Morelos",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "México",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Nayarit",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Nuevo León",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Oaxaca",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Puebla",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Querétaro",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Quintana Roo",
+     "color": "#2fe6ff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "San Luis Potosí",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Sinaloa",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Sonora",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Tabasco",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Tamaulipas",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Tlaxcala",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Veracruz",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Yucatán",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "fill",
+     "t": 343.94,
+     "iso3": "MEX",
+     "admin1": "Zacatecas",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.6,
+     "out": 350.4
+    },
+    {
+     "kind": "label",
+     "t": 344.1,
+     "lon": -115.4,
+     "lat": 30.6,
+     "text": "Noroeste",
+     "size": 24,
+     "out": 350.4
+    },
+    {
+     "kind": "label",
+     "t": 344.2,
+     "lon": -109.2,
+     "lat": 26.4,
+     "text": "Pacífico",
+     "size": 26,
+     "out": 350.4
+    },
+    {
+     "kind": "label",
+     "t": 344.3,
+     "lon": -100.5,
+     "lat": 21.5,
+     "text": "Centro",
+     "size": 32,
+     "out": 350.4
+    },
+    {
+     "kind": "label",
+     "t": 344.4,
+     "lon": -88.0,
+     "lat": 19.5,
+     "text": "Sureste",
+     "size": 24,
+     "out": 350.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 342.9,
+     "name": "whoosh",
+     "gain": 0.35
+    },
+    {
+     "t": 343.94,
+     "name": "map_reveal",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración",
+    "Ley del Sistema de Horario de los Estados Unidos Mexicanos (2022), simplificado"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4510,
+     "pitch": 28,
+     "bearing": 0
+    },
+    "t0": 342.86,
+    "t1": 344.4
+   }
+  },
+  {
+   "id": "s075",
+   "start": 345.28,
+   "end": 350.55,
+   "type": "map",
+   "concept": "noche y atardecer",
+   "text": "cuando en Cancún ya es de noche, en Tijuana todavía está atardeciendo",
+   "layers": [
+    {
+     "kind": "icon",
+     "t": 347.39,
+     "name": "moon",
+     "lon": -86.85,
+     "lat": 22.76,
+     "color": "#2f3b8f",
+     "label": "Cancún: noche",
+     "out": 350.4
+    },
+    {
+     "kind": "icon",
+     "t": 349.39,
+     "name": "sunset",
+     "lon": -116.54,
+     "lat": 30.53,
+     "color": "#ff8a3d",
+     "label": "Tijuana: atardecer",
+     "out": 350.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 347.39,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 349.39,
+     "name": "pop",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "orbit",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.5,
+     "alt": 4080,
+     "pitch": 40,
+     "bearing": -8
+    },
+    "t0": 345.28,
+    "t1": 350.55,
+    "orbitDeg": 16
+   }
+  },
+  {
+   "id": "s076",
+   "start": 350.55,
+   "end": 358.49,
+   "type": "map",
+   "concept": "11.122 km de costa",
+   "text": "y tiene 11.122 km de costa entre el Océano Pacífico, el Golfo de México y el Mar Caribe.",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 350.81,
+     "iso3": "MEX",
+     "color": "#2fe6ff",
+     "width": 5,
+     "glow": 1.4,
+     "dur": 1.4,
+     "out": 358.4
+    },
+    {
+     "kind": "stat",
+     "t": 350.81,
+     "value": 11122,
+     "suffix": " km",
+     "label": "de costa",
+     "pos": "tr",
+     "dur": 1.2,
+     "out": 358.4
+    },
+    {
+     "kind": "label",
+     "t": 354.31,
+     "lon": -111,
+     "lat": 17,
+     "text": "Océano Pacífico",
+     "size": 30,
+     "color": "#bfe8ff",
+     "out": 358.4
+    },
+    {
+     "kind": "label",
+     "t": 355.63,
+     "lon": -92,
+     "lat": 25,
+     "text": "Golfo de México",
+     "size": 30,
+     "color": "#bfe8ff",
+     "out": 358.4
+    },
+    {
+     "kind": "label",
+     "t": 356.91,
+     "lon": -82.5,
+     "lat": 16.5,
+     "text": "Mar Caribe",
+     "size": 30,
+     "color": "#bfe8ff",
+     "out": 358.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 350.81,
+     "name": "draw_line",
+     "gain": 0.4
+    },
+    {
+     "t": 350.81,
+     "name": "tick_count",
+     "gain": 0.25
+    }
+   ],
+   "sources": [
+    "narración",
+    "INEGI: 11.122 km de litoral"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -102.0,
+     "lat": 23.0,
+     "alt": 4973,
+     "pitch": 30,
+     "bearing": 0
+    },
+    "t0": 350.55,
+    "t1": 352.0
+   }
+  },
+  {
+   "id": "s077",
+   "start": 358.49,
+   "end": 364.78,
+   "type": "map",
+   "concept": "costa en línea recta",
+   "text": "Si pusieras esa costa en línea recta, cruzaría el Atlántico de México a España y todavía sobraría.",
+   "layers": [
+    {
+     "kind": "route",
+     "t": 360.61,
+     "coords": [
+      [
+       -96.13,
+       19.2
+      ],
+      [
+       -6.3,
+       36.5
+      ],
+      [
+       17.278,
+       28.359
+      ]
+     ],
+     "color": "#2fe6ff",
+     "dur": 2.8,
+     "label": "11.122 km de costa",
+     "out": 364.7
+    },
+    {
+     "kind": "marker",
+     "t": 361.87,
+     "lon": -96.13,
+     "lat": 19.2,
+     "label": "México",
+     "style": "dot",
+     "out": 364.7
+    },
+    {
+     "kind": "marker",
+     "t": 362.45,
+     "lon": -6.3,
+     "lat": 36.5,
+     "label": "España",
+     "style": "dot",
+     "out": 364.7
+    }
+   ],
+   "sfx": [
+    {
+     "t": 358.5,
+     "name": "whoosh_long",
+     "gain": 0.4
+    },
+    {
+     "t": 360.61,
+     "name": "draw_line",
+     "gain": 0.4
+    },
+    {
+     "t": 363.23,
+     "name": "impact_soft",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración",
+    "distancia ortodrómica Veracruz–Cádiz 8.739 km"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -50,
+     "lat": 32,
+     "alt": 11500,
+     "pitch": 15,
+     "bearing": 0
+    },
+    "t0": 358.5,
+    "t1": 360.5
+   }
+  },
+  {
+   "id": "f121",
+   "start": 364.78,
+   "end": 368.4,
+   "type": "map",
+   "concept": "costa mexicana",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Cancun beach aerial",
+    "Tulum beach aerial",
+    "Mexico Caribbean coast drone"
+   ],
+   "footageSlot": true,
+   "mediaCaption": "Caribe mexicano",
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "f122",
+   "start": 368.4,
+   "end": 371.9,
+   "type": "map",
+   "concept": "Pacífico mexicano",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Baja California coast aerial",
+    "Cabo San Lucas aerial",
+    "Mexico Pacific coast cliffs"
+   ],
+   "footageSlot": true,
+   "mediaCaption": "Pacífico mexicano",
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s080",
+   "start": 371.9,
+   "end": 378.7,
+   "type": "map",
+   "concept": "los estados",
+   "text": "Ahora viene lo más loco.",
+   "layers": [
+    {
+     "kind": "chapter",
+     "t": 376.4,
+     "title": "Lo más loco",
+     "kicker": "Los estados",
+     "dur": 0.6,
+     "out": 378.6
+    }
+   ],
+   "sfx": [
+    {
+     "t": 371.9,
+     "name": "whoosh_long",
+     "gain": 0.4
+    },
+    {
+     "t": 376.4,
+     "name": "riser",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "blur",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "earthApproach",
+    "to": {
+     "lon": -102,
+     "lat": 24.5,
+     "alt": 3400,
+     "pitch": 38,
+     "bearing": 0
+    },
+    "t0": 371.9,
+    "t1": 375.4
+   },
+   "patch": "mexico_s080"
+  },
+  {
+   "id": "s081",
+   "start": 378.7,
+   "end": 383.97,
+   "type": "map",
+   "concept": "estados = países",
+   "text": "Los estados de México, por sí solos, son del tamaño de países enteros.",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Aguascalientes",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Baja California",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Baja California Sur",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Campeche",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Chiapas",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Chihuahua",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Coahuila",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Colima",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Distrito Federal",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Durango",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Guanajuato",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Guerrero",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Hidalgo",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Jalisco",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Michoacán",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Morelos",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "México",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Nayarit",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Nuevo León",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Oaxaca",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Puebla",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Querétaro",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Quintana Roo",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "San Luis Potosí",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Sinaloa",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Sonora",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Tabasco",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Tamaulipas",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Tlaxcala",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Veracruz",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Yucatán",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    },
+    {
+     "kind": "border",
+     "t": 378.82,
+     "iso3": "MEX",
+     "admin1": "Zacatecas",
+     "color": "#ffffff",
+     "width": 1.6,
+     "glow": 0.4,
+     "dur": 1.2,
+     "out": 413.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 378.8,
+     "name": "draw_line",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": -104,
+     "lat": 25.5,
+     "alt": 2300,
+     "pitch": 40,
+     "bearing": 0
+    },
+    "t0": 378.7,
+    "t1": 383.97
+   },
+   "patch": "mexico_s080"
+  },
+  {
+   "id": "s082",
+   "start": 383.97,
+   "end": 390.49,
+   "type": "map",
+   "concept": "Chihuahua vs Reino Unido",
+   "text": "Chihuahua — Reino Unido",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 383.97,
+     "iso3": "MEX",
+     "admin1": "Chihuahua",
+     "color": "#ffd21f",
+     "opacity": 0.55,
+     "dur": 0.5,
+     "out": 390.44
+    },
+    {
+     "kind": "label",
+     "t": 384.07000000000005,
+     "lon": -106.1,
+     "lat": 30.8,
+     "text": "Chihuahua",
+     "size": 34,
+     "out": 390.44
+    },
+    {
+     "kind": "stat",
+     "t": 386.71,
+     "value": 247000,
+     "prefix": "+",
+     "suffix": " km²",
+     "label": "Chihuahua",
+     "pos": "tr",
+     "dur": 1.0,
+     "out": 390.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 383.97,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 390.6,
+     "name": "whoosh_short",
+     "gain": 0.35
+    },
+    {
+     "t": 386.71,
+     "name": "tick_count",
+     "gain": 0.25
+    }
+   ],
+   "sources": [
+    "narración",
+    "INEGI; superficies oficiales"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -106.1,
+     "lat": 27.400000000000002,
+     "alt": 1900,
+     "pitch": 42,
+     "bearing": 0
+    },
+    "t0": 383.97,
+    "t1": 384.97
+   },
+   "patch": "mexico_s046"
+  },
+  {
+   "id": "s082b",
+   "start": 390.49,
+   "end": 393.74,
+   "type": "map",
+   "concept": "Chihuahua > RU",
+   "text": "Es más grande que todo el Reino Unido.",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 390.5,
+     "iso3": "MEX",
+     "admin1": "Chihuahua",
+     "color": "#ffd21f",
+     "opacity": 0.55,
+     "dur": 0.01,
+     "out": 393.7
+    },
+    {
+     "kind": "moveShape",
+     "t": 390.5,
+     "iso3": "GBR",
+     "flag": true,
+     "opacity": 0.65,
+     "keys": [
+      {
+       "t": 390.6,
+       "at": [
+        -101.1,
+        33.6
+       ]
+      },
+      {
+       "t": 391.9,
+       "at": [
+        -106.1,
+        28.6
+       ]
+      }
+     ],
+     "label": "Reino Unido",
+     "out": 393.7
+    }
+   ],
+   "sfx": [
+    {
+     "t": 390.6,
+     "name": "whoosh_short",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   }
+  },
+  {
+   "id": "s083",
+   "start": 393.74,
+   "end": 397.5,
+   "type": "map",
+   "concept": "Sonora vs Uruguay",
+   "text": "Sonora — Uruguay",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 393.74,
+     "iso3": "MEX",
+     "admin1": "Sonora",
+     "color": "#ffd21f",
+     "opacity": 0.55,
+     "dur": 0.5,
+     "out": 397.45
+    },
+    {
+     "kind": "label",
+     "t": 393.84000000000003,
+     "lon": -110.7,
+     "lat": 31.599999999999998,
+     "text": "Sonora",
+     "size": 34,
+     "out": 397.45
+    },
+    {
+     "kind": "moveShape",
+     "t": 395.91,
+     "iso3": "URY",
+     "flag": true,
+     "opacity": 0.65,
+     "keys": [
+      {
+       "t": 396.06,
+       "at": [
+        -105.7,
+        34.4
+       ]
+      },
+      {
+       "t": 397.06,
+       "at": [
+        -110.7,
+        29.4
+       ]
+      }
+     ],
+     "label": "Uruguay",
+     "out": 397.45
+    }
+   ],
+   "sfx": [
+    {
+     "t": 393.74,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 396.06,
+     "name": "whoosh_short",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración",
+    "INEGI; superficies oficiales"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -110.7,
+     "lat": 28.2,
+     "alt": 1900,
+     "pitch": 42,
+     "bearing": 0
+    },
+    "t0": 393.74,
+    "t1": 394.74
+   },
+   "patch": "mexico_s046"
+  },
+  {
+   "id": "s084",
+   "start": 397.5,
+   "end": 405.13,
+   "type": "map",
+   "concept": "Coahuila vs Nepal",
+   "text": "Coahuila — Nepal",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 397.5,
+     "iso3": "MEX",
+     "admin1": "Coahuila",
+     "color": "#ffd21f",
+     "opacity": 0.55,
+     "dur": 0.5,
+     "out": 405.08
+    },
+    {
+     "kind": "label",
+     "t": 397.6,
+     "lon": -102.0,
+     "lat": 29.5,
+     "text": "Coahuila",
+     "size": 34,
+     "out": 405.08
+    },
+    {
+     "kind": "moveShape",
+     "t": 398.87,
+     "iso3": "NPL",
+     "flag": true,
+     "opacity": 0.65,
+     "keys": [
+      {
+       "t": 399.02,
+       "at": [
+        -97.4,
+        33.0
+       ]
+      },
+      {
+       "t": 400.02,
+       "at": [
+        -102.4,
+        28.0
+       ]
+      }
+     ],
+     "label": "Nepal",
+     "out": 405.08
+    },
+    {
+     "kind": "moveShape",
+     "t": 399.55,
+     "iso3": "BGD",
+     "flag": true,
+     "opacity": 0.65,
+     "keys": [
+      {
+       "t": 399.7,
+       "at": [
+        -96.5,
+        31.5
+       ]
+      },
+      {
+       "t": 400.7,
+       "at": [
+        -101.5,
+        26.4
+       ]
+      }
+     ],
+     "label": "Bangladés",
+     "out": 405.0
+    },
+    {
+     "kind": "card",
+     "t": 401.9,
+     "title": "Bangladés",
+     "lines": [
+      "+170 millones de habitantes"
+     ],
+     "lineTimes": [
+      402.0
+     ],
+     "icon": "users",
+     "pos": "tr",
+     "dur": 0.4,
+     "out": 405.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 397.5,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 399.02,
+     "name": "whoosh_short",
+     "gain": 0.35
+    },
+    {
+     "t": 399.7,
+     "name": "whoosh_short",
+     "gain": 0.3
+    }
+   ],
+   "sources": [
+    "narración",
+    "INEGI; superficies oficiales"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -102.4,
+     "lat": 26.8,
+     "alt": 1900,
+     "pitch": 42,
+     "bearing": 0
+    },
+    "t0": 397.5,
+    "t1": 398.5
+   },
+   "patch": "mexico_s046"
+  },
+  {
+   "id": "s085",
+   "start": 405.13,
+   "end": 408.11,
+   "type": "map",
+   "concept": "Durango vs Nicaragua",
+   "text": "Durango — Nicaragua",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 405.13,
+     "iso3": "MEX",
+     "admin1": "Durango",
+     "color": "#ffd21f",
+     "opacity": 0.55,
+     "dur": 0.5,
+     "out": 408.06
+    },
+    {
+     "kind": "label",
+     "t": 405.23,
+     "lon": -104.8,
+     "lat": 26.8,
+     "text": "Durango",
+     "size": 34,
+     "out": 408.06
+    },
+    {
+     "kind": "moveShape",
+     "t": 406.34000000000003,
+     "iso3": "NIC",
+     "flag": true,
+     "opacity": 0.65,
+     "keys": [
+      {
+       "t": 406.49,
+       "at": [
+        -99.8,
+        29.6
+       ]
+      },
+      {
+       "t": 407.49,
+       "at": [
+        -104.8,
+        24.6
+       ]
+      }
+     ],
+     "label": "Nicaragua",
+     "out": 408.06
+    }
+   ],
+   "sfx": [
+    {
+     "t": 405.13,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 406.49,
+     "name": "whoosh_short",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración",
+    "INEGI; superficies oficiales"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -104.8,
+     "lat": 23.400000000000002,
+     "alt": 1900,
+     "pitch": 42,
+     "bearing": 0
+    },
+    "t0": 405.13,
+    "t1": 406.13
+   },
+   "patch": "mexico_s080"
+  },
+  {
+   "id": "s086",
+   "start": 408.11,
+   "end": 411.19,
+   "type": "map",
+   "concept": "Oaxaca vs Portugal",
+   "text": "Oaxaca — Portugal",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 408.11,
+     "iso3": "MEX",
+     "admin1": "Oaxaca",
+     "color": "#ffd21f",
+     "opacity": 0.55,
+     "dur": 0.5,
+     "out": 411.14
+    },
+    {
+     "kind": "label",
+     "t": 408.21000000000004,
+     "lon": -96.6,
+     "lat": 19.3,
+     "text": "Oaxaca",
+     "size": 34,
+     "out": 411.14
+    },
+    {
+     "kind": "moveShape",
+     "t": 409.56,
+     "iso3": "PRT",
+     "flag": true,
+     "opacity": 0.65,
+     "keys": [
+      {
+       "t": 409.71,
+       "at": [
+        -91.6,
+        22.1
+       ]
+      },
+      {
+       "t": 410.71,
+       "at": [
+        -96.6,
+        17.1
+       ]
+      }
+     ],
+     "label": "Portugal",
+     "out": 411.14
+    }
+   ],
+   "sfx": [
+    {
+     "t": 408.11,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 409.71,
+     "name": "whoosh_short",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración",
+    "INEGI; superficies oficiales"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -96.6,
+     "lat": 15.900000000000002,
+     "alt": 1900,
+     "pitch": 42,
+     "bearing": 0
+    },
+    "t0": 408.11,
+    "t1": 409.11
+   },
+   "patch": "mexico_s086"
+  },
+  {
+   "id": "s087",
+   "start": 411.19,
+   "end": 413.44,
+   "type": "map",
+   "concept": "Jalisco vs Panamá",
+   "text": "Jalisco — Panamá",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 411.25,
+     "iso3": "MEX",
+     "admin1": "Jalisco",
+     "color": "#ffd21f",
+     "opacity": 0.55,
+     "dur": 0.5,
+     "out": 413.39
+    },
+    {
+     "kind": "label",
+     "t": 411.35,
+     "lon": -103.6,
+     "lat": 22.599999999999998,
+     "text": "Jalisco",
+     "size": 34,
+     "out": 413.39
+    },
+    {
+     "kind": "moveShape",
+     "t": 412.79,
+     "iso3": "PAN",
+     "flag": true,
+     "opacity": 0.65,
+     "keys": [
+      {
+       "t": 412.94,
+       "at": [
+        -98.6,
+        25.4
+       ]
+      },
+      {
+       "t": 413.94,
+       "at": [
+        -103.6,
+        20.4
+       ]
+      }
+     ],
+     "label": "Panamá",
+     "out": 413.39
+    }
+   ],
+   "sfx": [
+    {
+     "t": 411.25,
+     "name": "pop",
+     "gain": 0.35
+    },
+    {
+     "t": 412.94,
+     "name": "whoosh_short",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración",
+    "INEGI; superficies oficiales"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -103.6,
+     "lat": 19.2,
+     "alt": 1900,
+     "pitch": 42,
+     "bearing": 0
+    },
+    "t0": 411.19,
+    "t1": 412.19
+   },
+   "patch": "mexico_s087"
+  },
+  {
+   "id": "s088",
+   "start": 413.44,
+   "end": 418.13,
+   "type": "map",
+   "concept": "el mar",
+   "text": "Y todavía hay un México que casi nadie ve, el mar.",
+   "layers": [
+    {
+     "kind": "region",
+     "t": 417.42,
+     "eez": "MEX",
+     "color": "#2fe6ff",
+     "opacity": 0.35,
+     "dur": 1.0,
+     "out": 448.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 413.5,
+     "name": "whoosh",
+     "gain": 0.35
+    },
+    {
+     "t": 417.42,
+     "name": "map_reveal",
+     "gain": 0.45
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -102.0,
+     "lat": 21.5,
+     "alt": 5651,
+     "pitch": 25,
+     "bearing": 0
+    },
+    "t0": 413.5,
+    "t1": 416.0
+   }
+  },
+  {
+   "id": "f123",
+   "start": 418.13,
+   "end": 421.6,
+   "type": "map",
+   "concept": "océano",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "ocean waves aerial drone",
+    "deep blue sea aerial",
+    "Pacific ocean waves"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "f124",
+   "start": 421.6,
+   "end": 425.0,
+   "type": "map",
+   "concept": "ballenas Baja California",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "humpback whale breaching",
+    "whale Baja California",
+    "Sea of Cortez aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s089",
+   "start": 425.0,
+   "end": 428.7,
+   "type": "map",
+   "concept": "ZEE",
+   "text": "(interludio)",
+   "layers": [
+    {
+     "kind": "border",
+     "t": 425.2,
+     "iso3": "MEX",
+     "dur": 0.6,
+     "out": 448.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 425.0,
+     "name": "swish_soft",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "dissolve",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "orbit",
+    "to": {
+     "lon": -102.0,
+     "lat": 21.5,
+     "alt": 5651,
+     "pitch": 30,
+     "bearing": 0
+    },
+    "t0": 425.0,
+    "t1": 428.7,
+    "orbitDeg": 12
+   }
+  },
+  {
+   "id": "s090",
+   "start": 428.7,
+   "end": 434.03,
+   "type": "map",
+   "concept": "3 M km² de mar",
+   "text": "México tiene más de 3 millones de kilómetros cuadrados de mar bajo su control.",
+   "layers": [
+    {
+     "kind": "stat",
+     "t": 429.75,
+     "value": 3,
+     "prefix": "+",
+     "suffix": " M km²",
+     "label": "de mar bajo su control",
+     "pos": "tr",
+     "dur": 1.0,
+     "out": 433.9
+    },
+    {
+     "kind": "card",
+     "t": 430.5,
+     "title": "Zona económica exclusiva",
+     "lines": [
+      "200 millas náuticas (dibujo aprox.)"
+     ],
+     "lineTimes": [
+      431.0
+     ],
+     "icon": "anchor",
+     "pos": "bl",
+     "dur": 0.4,
+     "out": 433.9
+    }
+   ],
+   "sfx": [
+    {
+     "t": 429.75,
+     "name": "tick_count",
+     "gain": 0.25
+    }
+   ],
+   "sources": [
+    "narración",
+    "Marine Regions (VLIZ): ZEE de México ≈ 3,15 M km²"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "slowDrift",
+    "to": {
+     "lon": -102.0,
+     "lat": 21.5,
+     "alt": 5651,
+     "pitch": 30,
+     "bearing": 0
+    },
+    "t0": 428.7,
+    "t1": 434.03
+   }
+  },
+  {
+   "id": "s091",
+   "start": 434.03,
+   "end": 441.19,
+   "type": "map",
+   "concept": "total 5 M",
+   "text": "Si lo sumas a su territorio, la superficie total de México supera los 5 millones de km².",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 434.85,
+     "iso3": "MEX",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "dur": 0.6,
+     "out": 448.0
+    },
+    {
+     "kind": "stat",
+     "t": 438.09,
+     "value": 5,
+     "prefix": "+",
+     "suffix": " M km²",
+     "label": "superficie total",
+     "pos": "tr",
+     "dur": 1.0,
+     "out": 441.1
+    }
+   ],
+   "sfx": [
+    {
+     "t": 434.85,
+     "name": "pop",
+     "gain": 0.3
+    },
+    {
+     "t": 438.09,
+     "name": "impact_soft",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   }
+  },
+  {
+   "id": "s092",
+   "start": 441.19,
+   "end": 448.14,
+   "type": "map",
+   "concept": "más que la UE y la India",
+   "text": "Eso es más que toda la Unión Europea, más que la India, un país gigante que en los mapas parece mediano.",
+   "layers": [
+    {
+     "kind": "card",
+     "t": 442.59,
+     "title": "Más que…",
+     "lines": [
+      "Unión Europea · 4,2 M km²",
+      "India · 3,3 M km²"
+     ],
+     "lineTimes": [
+      442.6,
+      444.3
+     ],
+     "icon": "scale",
+     "pos": "bl",
+     "dur": 0.4,
+     "out": 448.0
+    },
+    {
+     "kind": "moveShape",
+     "t": 444.1,
+     "iso3": "IND",
+     "flag": true,
+     "opacity": 0.6,
+     "keys": [
+      {
+       "t": 444.29,
+       "at": [
+        -95,
+        34
+       ]
+      },
+      {
+       "t": 445.6,
+       "at": [
+        -104,
+        20
+       ]
+      }
+     ],
+     "label": "India",
+     "out": 448.0
+    }
+   ],
+   "sfx": [
+    {
+     "t": 444.29,
+     "name": "whoosh",
+     "gain": 0.35
+    }
+   ],
+   "sources": [
+    "narración",
+    "superficies oficiales"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -101.5,
+     "lat": 20.0,
+     "alt": 8137,
+     "pitch": 25,
+     "bearing": 0
+    },
+    "t0": 441.2,
+    "t1": 442.6
+   }
+  },
+  {
+   "id": "f125",
+   "start": 448.14,
+   "end": 451.6,
+   "type": "map",
+   "concept": "México",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Mexico City night aerial",
+    "Mexico City aerial sunset",
+    "Zocalo Mexico City aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": "Ciudad de México",
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "f126",
+   "start": 451.6,
+   "end": 455.0,
+   "type": "map",
+   "concept": "México paisaje",
+   "text": "(interludio)",
+   "layers": [],
+   "sfx": [],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "zoomThrough",
+    "dur": 0.45
+   },
+   "mediaQueries": [
+    "Mexico landscape aerial",
+    "Oaxaca mountains aerial",
+    "Chichen Itza aerial"
+   ],
+   "footageSlot": true,
+   "mediaCaption": null,
+   "transitionOut": {
+    "type": "dissolve",
+    "dur": 0.35
+   }
+  },
+  {
+   "id": "s093",
+   "start": 455.0,
+   "end": 457.72,
+   "type": "map",
+   "concept": "México en el globo",
+   "text": "(interludio)",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 455.1,
+     "iso3": "MEX",
+     "color": "#3dff8c",
+     "opacity": 0.5,
+     "dur": 0.6,
+     "out": 459.3
+    }
+   ],
+   "sfx": [
+    {
+     "t": 455.0,
+     "name": "whoosh_long",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "blur",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "globalReveal",
+    "to": {
+     "lon": -90,
+     "lat": 20,
+     "alt": 15000,
+     "pitch": 5,
+     "bearing": 0
+    },
+    "t0": 455.0,
+    "t1": 457.72
+   }
+  },
+  {
+   "id": "s100",
+   "start": 457.72,
+   "end": 465.58,
+   "type": "map",
+   "concept": "es el mapa",
+   "text": "Así que la próxima vez que veas un mapa y México te parezca pequeño, recuerda, no es México, es el mapa.",
+   "layers": [
+    {
+     "kind": "mercator",
+     "t": 459.36,
+     "dur": 0.4,
+     "out": 465.5,
+     "morph": [
+      {
+       "t": 459.3,
+       "k": 1
+      },
+      {
+       "t": 462.2,
+       "k": 1
+      },
+      {
+       "t": 463.6,
+       "k": 0
+      }
+     ],
+     "highlights": [
+      {
+       "iso3": "MEX",
+       "t": 460.0,
+       "color": "#ffd21f",
+       "label": "México",
+       "out": 465.5
+      }
+     ],
+     "centerLon": -20
+    },
+    {
+     "kind": "stamp",
+     "t": 463.04,
+     "text": "No es México",
+     "color": "#ffffff",
+     "size": 90,
+     "pos": "top",
+     "rotate": -3,
+     "dur": 0.4,
+     "out": 465.4
+    },
+    {
+     "kind": "stamp",
+     "t": 464.22,
+     "text": "Es el mapa",
+     "color": "#ffd21f",
+     "size": 120,
+     "pos": "bottom",
+     "rotate": 4,
+     "dur": 0.5,
+     "out": 465.4
+    }
+   ],
+   "sfx": [
+    {
+     "t": 459.36,
+     "name": "swish_soft",
+     "gain": 0.35
+    },
+    {
+     "t": 464.22,
+     "name": "impact_deep",
+     "gain": 0.5
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   }
+  },
+  {
+   "id": "s101",
+   "start": 465.58,
+   "end": 473.91,
+   "type": "map",
+   "concept": "tu turno",
+   "text": "Y ahora te toca a ti. ¿Qué estado de México crees que es el más subestimado? Te leo en los comentarios.",
+   "layers": [
+    {
+     "kind": "fill",
+     "t": 467.75,
+     "iso3": "MEX",
+     "admin1": "Aguascalientes",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.81,
+     "iso3": "MEX",
+     "admin1": "Baja California",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.87,
+     "iso3": "MEX",
+     "admin1": "Baja California Sur",
+     "color": "#2fe6ff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.93,
+     "iso3": "MEX",
+     "admin1": "Campeche",
+     "color": "#ff6b3d",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.99,
+     "iso3": "MEX",
+     "admin1": "Chiapas",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.05,
+     "iso3": "MEX",
+     "admin1": "Chihuahua",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.11,
+     "iso3": "MEX",
+     "admin1": "Coahuila",
+     "color": "#2fe6ff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.17,
+     "iso3": "MEX",
+     "admin1": "Colima",
+     "color": "#ff6b3d",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.75,
+     "iso3": "MEX",
+     "admin1": "Distrito Federal",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.81,
+     "iso3": "MEX",
+     "admin1": "Durango",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.87,
+     "iso3": "MEX",
+     "admin1": "Guanajuato",
+     "color": "#2fe6ff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.93,
+     "iso3": "MEX",
+     "admin1": "Guerrero",
+     "color": "#ff6b3d",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.99,
+     "iso3": "MEX",
+     "admin1": "Hidalgo",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.05,
+     "iso3": "MEX",
+     "admin1": "Jalisco",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.11,
+     "iso3": "MEX",
+     "admin1": "Michoacán",
+     "color": "#2fe6ff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.17,
+     "iso3": "MEX",
+     "admin1": "Morelos",
+     "color": "#ff6b3d",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.75,
+     "iso3": "MEX",
+     "admin1": "México",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.81,
+     "iso3": "MEX",
+     "admin1": "Nayarit",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.87,
+     "iso3": "MEX",
+     "admin1": "Nuevo León",
+     "color": "#2fe6ff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.93,
+     "iso3": "MEX",
+     "admin1": "Oaxaca",
+     "color": "#ff6b3d",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.99,
+     "iso3": "MEX",
+     "admin1": "Puebla",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.05,
+     "iso3": "MEX",
+     "admin1": "Querétaro",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.11,
+     "iso3": "MEX",
+     "admin1": "Quintana Roo",
+     "color": "#2fe6ff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.17,
+     "iso3": "MEX",
+     "admin1": "San Luis Potosí",
+     "color": "#ff6b3d",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.75,
+     "iso3": "MEX",
+     "admin1": "Sinaloa",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.81,
+     "iso3": "MEX",
+     "admin1": "Sonora",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.87,
+     "iso3": "MEX",
+     "admin1": "Tabasco",
+     "color": "#2fe6ff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.93,
+     "iso3": "MEX",
+     "admin1": "Tamaulipas",
+     "color": "#ff6b3d",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 467.99,
+     "iso3": "MEX",
+     "admin1": "Tlaxcala",
+     "color": "#ffd21f",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.05,
+     "iso3": "MEX",
+     "admin1": "Veracruz",
+     "color": "#3dff8c",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.11,
+     "iso3": "MEX",
+     "admin1": "Yucatán",
+     "color": "#2fe6ff",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "fill",
+     "t": 468.17,
+     "iso3": "MEX",
+     "admin1": "Zacatecas",
+     "color": "#ff6b3d",
+     "opacity": 0.45,
+     "mode": "fade",
+     "dur": 0.5,
+     "out": 473.8
+    },
+    {
+     "kind": "card",
+     "t": 468.6,
+     "title": "¿Qué estado es el más subestimado?",
+     "lines": [
+      "Te leo en los comentarios"
+     ],
+     "lineTimes": [
+      471.65
+     ],
+     "icon": "message-circle",
+     "pos": "tr",
+     "dur": 0.4,
+     "out": 473.8
+    }
+   ],
+   "sfx": [
+    {
+     "t": 465.6,
+     "name": "whoosh",
+     "gain": 0.35
+    },
+    {
+     "t": 467.75,
+     "name": "map_reveal",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "blur",
+    "dur": 0.4
+   },
+   "camera": {
+    "move": "flyTo",
+    "to": {
+     "lon": -104,
+     "lat": 25.5,
+     "alt": 2300,
+     "pitch": 40,
+     "bearing": 0
+    },
+    "t0": 465.6,
+    "t1": 467.6
+   },
+   "patch": "mexico_s080"
+  },
+  {
+   "id": "s102",
+   "start": 473.91,
+   "end": 481.674,
+   "type": "map",
+   "concept": "suscríbete",
+   "text": "Y si quieres descubrir qué tiene cada país, suscríbete a ¿Qué tiene? Porque esto apenas empieza.",
+   "layers": [
+    {
+     "kind": "flag",
+     "t": 474.95,
+     "iso3": "MEX",
+     "out": 481.6
+    },
+    {
+     "kind": "flag",
+     "t": 474.95,
+     "iso3": "USA",
+     "out": 481.6
+    },
+    {
+     "kind": "flag",
+     "t": 474.95,
+     "iso3": "BRA",
+     "out": 481.6
+    },
+    {
+     "kind": "flag",
+     "t": 474.95,
+     "iso3": "ARG",
+     "out": 481.6
+    },
+    {
+     "kind": "flag",
+     "t": 474.95,
+     "iso3": "CAN",
+     "out": 481.6
+    },
+    {
+     "kind": "card",
+     "t": 476.51,
+     "title": "¿Qué tiene?",
+     "lines": [
+      "Suscríbete"
+     ],
+     "lineTimes": [
+      476.8
+     ],
+     "icon": "bell",
+     "pos": "right",
+     "accent": "#ff3b30",
+     "dur": 0.4,
+     "out": 481.6
+    }
+   ],
+   "sfx": [
+    {
+     "t": 473.95,
+     "name": "whoosh_long",
+     "gain": 0.4
+    },
+    {
+     "t": 476.51,
+     "name": "pop",
+     "gain": 0.4
+    }
+   ],
+   "sources": [
+    "narración"
+   ],
+   "confidence": {
+    "factual": 0.9,
+    "visual": 0.85
+   },
+   "transitionIn": {
+    "type": "continuous"
+   },
+   "camera": {
+    "move": "globalReveal",
+    "to": {
+     "lon": -60,
+     "lat": 20,
+     "alt": 21000,
+     "pitch": 0,
+     "bearing": 0
+    },
+    "t0": 473.91,
+    "t1": 481.67
+   }
+  }
+ ]
+}
