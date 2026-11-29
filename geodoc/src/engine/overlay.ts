@@ -195,8 +195,7 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
           ctx.save();
           ctx.translate(px(4), lift + px(6));
           pathPolys(polys);
-          ctx.fillStyle = 'rgba(0,0,0,0.45)';
-          ctx.filter = `blur(${Math.min(px(6), 14)}px)`;
+          ctx.fillStyle = 'rgba(0,0,0,0.35)';
           ctx.fill('evenodd');
           ctx.restore();
           for (let k = 0; k < 6; k++) {
@@ -451,13 +450,15 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
         const col = l.color ?? PALETTE.route;
         const lift = px(6 + 14 * moving);
         // sombra proyectada (más separada mientras viaja: sensación de "levantar" el país)
-        ctx.save();
-        ctx.translate(px(5), lift);
-        pathPolys(polys);
-        ctx.fillStyle = `rgba(0,0,0,${0.35 * alpha})`;
-        ctx.filter = `blur(${Math.min(px(8), 16)}px)`; // desenfoque acotado: radios grandes bloquean el render
-        ctx.fill('evenodd');
-        ctx.restore();
+        // sombra proyectada barata (dos capas desplazadas, sin filtro de desenfoque: muy costoso en lienzos grandes)
+        for (const [k, a] of [[1, 0.18], [0.6, 0.2]] as const) {
+          ctx.save();
+          ctx.translate(px(5) * k, lift * k);
+          pathPolys(polys);
+          ctx.fillStyle = `rgba(0,0,0,${a * alpha})`;
+          ctx.fill('evenodd');
+          ctx.restore();
+        }
         pathPolys(polys);
         ctx.save();
         ctx.globalAlpha = alpha * (l.opacity ?? 0.62) * pe;

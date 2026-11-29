@@ -52,14 +52,18 @@ const getOv = (id: string, bbox: [number, number, number, number]) => {
   let e = ovCache.get(id);
   if (!e) {
     const aspect = (bbox[2] - bbox[0]) / (bbox[3] - bbox[1]);
-    const M = 4096;
+    const M = 2560; // resolución del lienzo de capas: más es más lento sin mejora visible
     const cw = aspect >= 1 ? M : Math.round(M * aspect), ch = aspect >= 1 ? Math.round(M / aspect) : M;
     const canvas = document.createElement('canvas');
     canvas.width = Math.max(64, cw);
     canvas.height = Math.max(64, ch);
     const tex = new THREE.CanvasTexture(canvas);
     tex.colorSpace = THREE.NoColorSpace;
-    tex.anisotropy = 8;
+    // sin mipmaps: regenerarlos en cada fotograma (GL por software) era el mayor coste del render
+    tex.generateMipmaps = false;
+    tex.minFilter = THREE.LinearFilter;
+    tex.magFilter = THREE.LinearFilter;
+    tex.anisotropy = 1;
     e = {canvas, tex, key: '', bbox};
     ovCache.set(id, e);
     if (ovCache.size > 3) {
@@ -217,8 +221,24 @@ const normalizeScenes = (scenes: Scene[]): Scene[] => {
   return out;
 };
 
+// caché a nivel de módulo: Remotion puede entregar un objeto de props nuevo en cada fotograma, y recalcular la
+// pista de cámara (decenas de miles de muestras) y normalizar 100 escenas costaba ~10 s por fotograma.
+const prepCache = new Map<string, {sb: Storyboard; camAt: ReturnType<typeof buildTrack>}>();
+const prepare = (sb0: Storyboard, fps: number) => {
+  const key = fps + '|' + JSON.stringify(sb0);
+  let e = prepCache.get(key);
+  if (!e) {
+    const sb = {...sb0, scenes: normalizeScenes(sb0.scenes)};
+    e = {sb, camAt: buildTrack(sb.scenes, fps)};
+    prepCache.clear();
+    prepCache.set(key, e);
+  }
+  return e;
+};
+
 export const Documentary: React.FC<{storyboard: Storyboard}> = ({storyboard: sb0}) => {
-  const sb = useMemo(() => ({...sb0, scenes: normalizeScenes(sb0.scenes)}), [sb0]);
+  const {fps: fps0} = useVideoConfig();
+  const {sb, camAt} = prepare(sb0, fps0);
   const frame = useCurrentFrame();
   const {fps, width: w, height: h} = useVideoConfig();
   const t = frame / fps;
@@ -260,7 +280,6 @@ export const Documentary: React.FC<{storyboard: Storyboard}> = ({storyboard: sb0
     });
   }, [db]);
 
-  const camAt = useMemo(() => buildTrack(scenes, fps), [scenes, fps]);
   const cam = camAt(t);
 
   const idx = scenes.findIndex((s) => t >= s.start && t < s.end);
