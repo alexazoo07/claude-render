@@ -1,0 +1,34 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.84,
+  "text": " Y ahora cero provincias hermano",
+  "words": [
+   {
+    "w": " Y",
+    "s": 0.0,
+    "e": 0.18
+   },
+   {
+    "w": " ahora",
+    "s": 0.18,
+    "e": 0.5
+   },
+   {
+    "w": " cero",
+    "s": 0.5,
+    "e": 0.88
+   },
+   {
+    "w": " provincias",
+    "s": 0.88,
+    "e": 1.4
+   },
+   {
+    "w": " hermano",
+    "s": 1.4,
+    "e": 1.84
+   }
+  ]
+ }
+]

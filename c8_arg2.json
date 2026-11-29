@@ -1,0 +1,34 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.82,
+  "text": " ¡Vamos Argentina, campeones del mundo!",
+  "words": [
+   {
+    "w": " ¡Vamos",
+    "s": 0.0,
+    "e": 0.5
+   },
+   {
+    "w": " Argentina,",
+    "s": 0.5,
+    "e": 1.18
+   },
+   {
+    "w": " campeones",
+    "s": 1.76,
+    "e": 2.2
+   },
+   {
+    "w": " del",
+    "s": 2.2,
+    "e": 2.52
+   },
+   {
+    "w": " mundo!",
+    "s": 2.52,
+    "e": 2.82
+   }
+  ]
+ }
+]

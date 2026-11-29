@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.56,
+  "text": " Rusia, muchas gracias.",
+  "words": [
+   {
+    "w": " Rusia,",
+    "s": 0.0,
+    "e": 0.64
+   },
+   {
+    "w": " muchas",
+    "s": 1.96,
+    "e": 2.2
+   },
+   {
+    "w": " gracias.",
+    "s": 2.2,
+    "e": 2.56
+   }
+  ]
+ }
+]

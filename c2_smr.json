@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.96,
+  "text": " tengo mil setecientos años de historia",
+  "words": [
+   {
+    "w": " tengo",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": " mil",
+    "s": 0.48,
+    "e": 0.88
+   },
+   {
+    "w": " setecientos",
+    "s": 0.88,
+    "e": 1.88
+   },
+   {
+    "w": " años",
+    "s": 1.88,
+    "e": 2.24
+   },
+   {
+    "w": " de",
+    "s": 2.24,
+    "e": 2.66
+   },
+   {
+    "w": " historia",
+    "s": 2.66,
+    "e": 2.96
+   }
+  ]
+ }
+]
