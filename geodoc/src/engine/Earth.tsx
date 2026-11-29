@@ -142,10 +142,11 @@ const CameraRig: React.FC<{cam: Cam}> = ({cam}) => {
 // contiene las texturas/uniformes de ESTE instante (render determinista, sin bucles propios).
 const SyncRender: React.FC<{tick: string}> = ({tick}) => {
   const get = useThree((s) => s.get);
+  // solo cuando cambian las texturas cargadas (el render normal de cada fotograma ya lo hace @remotion/three)
   useLayoutEffect(() => {
     const s = get();
     s.gl.render(s.scene, s.camera);
-  });
+  }, [tick]);
   return <group userData={{tick}} />;
 };
 
@@ -217,7 +218,7 @@ export const EarthView: React.FC<{
       }),
     [],
   );
-  const sphere = useMemo(() => new THREE.SphereGeometry(1, 720, 360), []);
+  const sphere = useMemo(() => new THREE.SphereGeometry(1, 384, 192), []);
   const atmoGeo = useMemo(() => new THREE.SphereGeometry(1.035, 256, 128), []);
 
   // uniformes: se recalculan en cada fotograma a partir del tiempo (determinista)
@@ -256,7 +257,7 @@ export const EarthView: React.FC<{
       <Stars opacity={Math.min(1, Math.max(0, (C.alt - 4000) / 6000))} />
       <mesh geometry={sphere} material={mat} />
       {globe > 0.01 ? <mesh geometry={atmoGeo} material={atmo} /> : null}
-      <SyncRender tick={`${C.lon},${C.lat},${C.alt},${!!pA},${!!pB}`} />
+      <SyncRender tick={`${base?.uuid}|${pA?.uuid}|${pB?.uuid}`} />
     </ThreeCanvas>
   );
 };

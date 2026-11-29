@@ -13,6 +13,9 @@ const eio = (u: number) => (u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3
 const mercDeg = (phi: number) => Math.log(Math.tan(Math.PI / 4 + (clamp(phi, -85, 85) * D2R) / 2)) / D2R;
 const invMerc = (y: number) => (2 * Math.atan(Math.exp(y * D2R)) - Math.PI / 2) / D2R;
 
+// fondo reproyectado en caché (se reutiliza mientras no cambie la proyección)
+const baseCache: {key: string; cv: HTMLCanvasElement | null} = {key: '', cv: null};
+
 export const morphK = (l: L, t: number) => {
   const m = l.morph ?? [{t: l.t, k: 1}];
   if (t <= m[0].t) return m[0].k;
@@ -43,6 +46,21 @@ export const MercatorMap: React.FC<{l: L; t: number; alpha: number; db: GeoDB; i
     const cv = ref.current;
     if (!cv) return;
     const ctx = cv.getContext('2d')!;
+    // fondo (textura reproyectada + retícula + fronteras) en caché por valor de k: solo se recalcula si cambia la proyección
+    const bkey = `${w}x${h}|${c}|${k.toFixed(4)}|${!!img}`;
+    if (baseCache.key === bkey && baseCache.cv) {
+      ctx.drawImage(baseCache.cv, 0, 0);
+    } else {
+      const bc = baseCache.cv && baseCache.cv.width === w ? baseCache.cv : document.createElement('canvas');
+      bc.width = w; bc.height = h;
+      const b = bc.getContext('2d')!;
+      drawBase(b);
+      baseCache.cv = bc; baseCache.key = bkey;
+      ctx.drawImage(bc, 0, 0);
+    }
+    drawDynamic(ctx);
+  });
+  function drawBase(ctx: CanvasRenderingContext2D) {
     ctx.fillStyle = PALETTE.oceanDeep;
     ctx.fillRect(0, 0, w, h);
     if (img) {
@@ -75,7 +93,9 @@ export const MercatorMap: React.FC<{l: L; t: number; alpha: number; db: GeoDB; i
       ctx.lineTo(X(lon), h);
       ctx.stroke();
     }
-    const pathPolys = (polys: LonLat[][][]) => {
+    drawBase2(ctx);
+  }
+  function pathPolys(ctx: CanvasRenderingContext2D, polys: LonLat[][][]) {
       ctx.beginPath();
       for (const poly of polys)
         for (const ring of poly) {
@@ -87,14 +107,17 @@ export const MercatorMap: React.FC<{l: L; t: number; alpha: number; db: GeoDB; i
             px = x;
           });
         }
-    };
+  }
+  function drawBase2(ctx: CanvasRenderingContext2D) {
     // fronteras suaves de todos los países
     ctx.strokeStyle = 'rgba(230,240,255,0.22)';
     ctx.lineWidth = 1;
     for (const key of Object.keys(db.countries)) {
-      pathPolys(polygonsOf(db.countries[key].g));
+      pathPolys(ctx, polygonsOf(db.countries[key].g));
       ctx.stroke();
     }
+  }
+  function drawDynamic(ctx: CanvasRenderingContext2D) {
     // círculos de Tissot: círculos IGUALES en la Tierra; en Mercator crecen con la latitud
     if (l.tissot && t >= l.tissot.t && t <= (l.tissot.out ?? 1e9)) {
       const a = clamp((t - l.tissot.t) / 0.6) * clamp(((l.tissot.out ?? 1e9) - t) / 0.4);
@@ -109,7 +132,7 @@ export const MercatorMap: React.FC<{l: L; t: number; alpha: number; db: GeoDB; i
             const lo2 = lo1 + Math.atan2(Math.sin(br) * Math.sin(d) * Math.cos(la1), Math.cos(d) - Math.sin(la1) * Math.sin(la2));
             ring.push([lo2 / D2R, la2 / D2R]);
           }
-          pathPolys([[ring]]);
+          pathPolys(ctx, [[ring]]);
           ctx.fillStyle = 'rgba(255,59,48,0.55)';
           ctx.fill();
           ctx.strokeStyle = '#fff';
@@ -126,7 +149,7 @@ export const MercatorMap: React.FC<{l: L; t: number; alpha: number; db: GeoDB; i
       ctx.save();
       ctx.globalAlpha = a * 0.6;
       ctx.fillStyle = hl.color ?? PALETTE.highlight;
-      pathPolys(polygonsOf(cc.g));
+      pathPolys(ctx, polygonsOf(cc.g));
       ctx.fill('evenodd');
       ctx.globalAlpha = a;
       ctx.strokeStyle = '#fff';
@@ -166,7 +189,7 @@ export const MercatorMap: React.FC<{l: L; t: number; alpha: number; db: GeoDB; i
       ctx.lineWidth = 3;
       ctx.stroke();
     }
-  });
+  }
   const marks = (l.marks ?? []).filter((m) => t >= m.t && t <= (m.out ?? 1e9));
   const labels = (l.highlights ?? []).filter((hl) => hl.label && t >= hl.t && t <= (hl.out ?? 1e9) && db.countries[hl.iso3]);
   return (
