@@ -49,23 +49,23 @@ const B: Beat[] = [
 	{d: 7.6, ev: [0, 2.6], cam: {k: ['DMA', 'VCT', 'LCA', 'BRB']}, faces: {VCT: 'happy', DMA: 'panic'}, big: ['VCT'], ui: [{t: 'rule', n: 2, at: 0.1}, {t: 'rule', n: 3, at: 1.4}, {t: 'elim', place: 198, at: 3.1, dur: 4.2}], cap: [['Ganas: le quitas provincias. Si cae tu capital... ¡fuera!', '¡fuera!', 0.2, 2.9], ['El primero en caer: Dominica.', 'Dominica', 3.1, 4.3]], say: [['c1_vct', 'VCT', 5.8]], sfx: [[0.1, 'pop_3', 0.3], [1.4, 'pop_4', 0.3]]},
 	{d: 6.5, ev: [2.6, 5.6], cam: 'world', ui: [{t: 'thousand'}], cap: [['Lo simulé 1.000 veces: España gana 2 de cada 3.', 'España', 0.4, 6]], say: [['r_esp', 'ESP', 4.2]], sfx: [[0.2, 'sfx2/WhooshSmall_01', 0.4]]},
 	{d: 8.4, ev: [5.6, 12], cam: {k: ['CHE', 'LIE', 'DEU', 'LUX', 'AUT', 'BEL']}, faces: {CHE: 'smug', DEU: 'cool'}, cap: [['Esta es la partida 1. ¿Quién crees que gana? Coméntalo.', 'Coméntalo', 0.2, 3.4], ['Suiza se come a Liechtenstein... y Alemania, a Luxemburgo.', 'Alemania', 3.7, 4.6]], say: [['c1_che', 'CHE', 1.4], ['c1_deu', 'DEU', 5.0]]},
-	{d: 6.72, ev: [12, 30], cam: {k: ['BDI', 'TZA', 'GAB', 'STP', 'GNB', 'GIN', 'KEN']}, cap: [['En África: Burundi, Santo Tomé, Guinea-Bisáu...', undefined, 0.2, 5.6]]},
-	{d: 6.72, ev: [30, 42], cam: {k: ['MDA', 'UKR', 'MNE', 'SRB', 'MKD', 'EST', 'LVA']}, faces: {SRB: 'smug', EST: 'happy'}, cap: [['Día 2: Serbia, Kosovo y Estonia ya muerden.', 'Día 2', 0.2, 5.6]]},
-	{d: 6.4, ev: [42, 46], cam: {k: ['BRB', 'VCT', 'LCA', 'GRD']}, faces: {BRB: 'cool', VCT: 'shock'}, ui: [{t: 'elim', place: 184, at: 1.0, dur: 4.6}], cap: [['Y San Vicente, el que eliminó al primero... cae ante Barbados.', 'Barbados', 0.6, 5.6]]},
+	{d: 6.72, ev: [12, 30], cam: {k: ['BDI', 'TZA', 'GAB', 'STP', 'GNB', 'GIN', 'KEN']}, cap: [['En África: Burundi, Santo Tomé, Guinea-Bisáu...', undefined, 0.2, 5.6]], say: [['d6a', 'TZA', 0.9], ['d6b', 'GAB', 3.6]]},
+	{d: 6.72, ev: [30, 42], cam: {k: ['MDA', 'UKR', 'MNE', 'SRB', 'MKD', 'EST', 'LVA']}, faces: {SRB: 'smug', EST: 'happy'}, cap: [['Día 2: Serbia, Kosovo y Estonia ya muerden.', 'Día 2', 0.2, 5.6]], say: [['d7a', 'KOS', 0.9], ['d7b', 'UKR', 3.6]]},
+	{d: 6.4, ev: [42, 46], cam: {k: ['BRB', 'VCT', 'LCA', 'GRD']}, faces: {BRB: 'cool', VCT: 'shock'}, ui: [{t: 'elim', place: 184, at: 1.0, dur: 4.6}], cap: [['Y San Vicente, el que eliminó al primero... cae ante Barbados.', 'Barbados', 0.6, 5.6]], say: [['d8a', 'BRB', 3.4]]},
 	// ---------------------------------------------------------------- CH2 LOS PEQUEÑOS CAEN
 	{d: 3.4, ev: [46, 50], cam: 'world', ui: [{t: 'ch', n: 1, title: 'LOS PEQUEÑOS CAEN'}], sfx: [[0, 'sfx3/fwhoosh', 0.5]]},
 	{d: 7.28, ev: [50, 66], cam: {k: ['EST', 'LVA', 'LTU', 'FIN', 'BLR']}, faces: {EST: 'happy'}, big: ['EST'], cap: [['Estonia se come el Báltico: Letonia... y ahora Lituania.', 'Báltico', 0.3, 5.8]], say: [['x_est', 'EST', 3.4]]},
-	{d: 6.72, ev: [66, 96], cam: {k: ['NZL', 'TON', 'FJI', 'WSM', 'PYF', 'AUS']}, faces: {NZL: 'smug'}, cap: [['Nueva Zelanda empieza a comerse el Pacífico: cae Tonga.', 'Pacífico', 0.2, 5.6]]},
+	{d: 6.72, ev: [66, 96], cam: {k: ['NZL', 'TON', 'FJI', 'WSM', 'PYF', 'AUS']}, faces: {NZL: 'smug'}, cap: [['Nueva Zelanda empieza a comerse el Pacífico: cae Tonga.', 'Pacífico', 0.2, 5.6]], say: [['d11a', 'NZL', 0.9], ['d11b', 'FJI', 3.4]]},
 	{d: 6.72, ev: [96, 117], cam: {k: ['CHE', 'SMR', 'ITA', 'AUT']}, faces: {CHE: 'happy', ITA: 'worried'}, cap: [['San Marino, la república más antigua del mundo, cae ante Suiza.', 'Suiza', 0.4, 5.4]], say: [['c2_smr', 'SMR', 3.6]]},
 	{d: 6.72, ev: [117, 147], cam: {k: ['NIR', 'ENG', 'IRL', 'SCT', 'WLS']}, faces: {ENG: 'smug'}, cap: [['Inglaterra recupera Irlanda del Norte.', 'Inglaterra', 0.3, 5.4]], say: [['c2_eng', 'ENG', 1.8]]},
-	{d: 6.72, ev: [147, 240], cam: {k: ['CUB', 'DOM', 'HTI', 'JAM', 'PRI']}, faces: {DOM: 'cool'}, cap: [['República Dominicana: 4-0 a Cuba... y se queda con Haití.', 'República Dominicana', 0.3, 5.5]]},
-	{d: 6.72, ev: [240, 278], cam: {k: ['JPN', 'TWN', 'KOR', 'PRK', 'IND', 'BGD']}, cap: [['India le mete 6 a Bangladesh... y Japón ya tiene Taiwán.', 'India', 0.3, 5.5]]},
+	{d: 6.72, ev: [147, 240], cam: {k: ['CUB', 'DOM', 'HTI', 'JAM', 'PRI']}, faces: {DOM: 'cool'}, cap: [['República Dominicana: 4-0 a Cuba... y se queda con Haití.', 'República Dominicana', 0.3, 5.5]], say: [['d14a', 'DOM', 0.9], ['d14b', 'CUB', 3.4]]},
+	{d: 6.72, ev: [240, 278], cam: {k: ['JPN', 'TWN', 'KOR', 'PRK', 'IND', 'BGD']}, cap: [['India le mete 6 a Bangladesh... y Japón ya tiene Taiwán.', 'India', 0.3, 5.5]], say: [['d15a', 'IND', 0.9], ['d15b', 'JPN', 3.6]]},
 	{d: 11.6, ev: [278, 282], cam: {k: ['URY', 'ARG', 'BRA'], pad: 1.25}, faces: {URY: 'angry', ARG: 'cool'}, big: ['ARG'], ui: [{t: 'vs', a: 'URY', b: 'ARG', ga: 0, gb: 6, at: 0.2, dur: 5.8, score: 3.6}, {t: 'elim', place: 142, at: 6.2, dur: 4.6}], cap: [['Día 17: el primer gran clásico.', 'gran clásico', 0.2, 3.2]], say: [['c2_ury', 'URY', 1.0], ['c2_arg', 'ARG', 7.6]], sfx: [[3.6, 'crowd_roar', 0.35]]},
 	{d: 6.72, ev: [282, 300], cam: {k: ['PAN', 'COL', 'CRI', 'VEN']}, faces: {COL: 'happy', PAN: 'sad'}, cap: [['Colombia se queda Panamá.', 'Panamá', 0.3, 5.4]], say: [['c2_col', 'COL', 1.6]]},
-	{d: 6.72, ev: [300, 353], cam: {k: ['KOS', 'ROU', 'SRB', 'BGR', 'HUN']}, faces: {KOS: 'cool', ROU: 'shock'}, cap: [['Kosovo 7, Rumanía 0. Sí, has leído bien.', 'Kosovo 7', 0.3, 5.4]]},
+	{d: 6.72, ev: [300, 353], cam: {k: ['KOS', 'ROU', 'SRB', 'BGR', 'HUN']}, faces: {KOS: 'cool', ROU: 'shock'}, cap: [['Kosovo 7, Rumanía 0. Sí, has leído bien.', 'Kosovo 7', 0.3, 5.4]], say: [['d18a', 'KOS', 0.9], ['d18b', 'ROU', 3.4]]},
 	{d: 7.28, ev: [353, 424], cam: {k: ['ESP', 'AND', 'FRA', 'WLS', 'PRT']}, faces: {ESP: 'smug', FRA: 'smug'}, cap: [['Francia se come a Gales. España, a Andorra.', 'España', 0.3, 5.8]], say: [['c2_esp', 'ESP', 3.6]]},
 	{d: 7.28, ev: [424, 437], cam: {k: ['KOR', 'PRK', 'JPN', 'CHN']}, faces: {KOR: 'happy', PRK: 'shock'}, big: ['KOR'], cap: [['Corea del Sur 4, Corea del Norte 1.', 'Corea del Sur 4', 0.3, 5.8]], say: [['x_kor', 'KOR', 3.0]]},
-	{d: 6.72, ev: [437, 530], cam: 'world', cap: [['Día 39: los pequeños ya casi no existen.', 'Día 39', 0.3, 5.4]]},
+	{d: 6.72, ev: [437, 530], cam: 'world', cap: [['Día 39: los pequeños ya casi no existen.', 'Día 39', 0.3, 5.4]], say: [['d21a', 'BRA', 0.9], ['d21b', 'SEN', 3.6]]},
 	{d: 7.28, ev: [530, 545], cam: {k: ['JAM', 'DOM', 'CUB', 'HTI', 'PRI']}, faces: {JAM: 'happy', DOM: 'sad'}, big: ['JAM'], cap: [['Jamaica: 4-1 a República Dominicana.', 'Jamaica', 0.3, 5.8]], say: [['x_jam', 'JAM', 3.0]]},
 	{d: 6, ev: [545, 548], cam: 'world', ui: [{t: 'grid'}], dim: 0.2, sfx: [[0, 'sfx2/WhooshMedium_01', 0.4]]},
 	// ---------------------------------------------------------------- CH3 CAE UN CAMPEÓN
@@ -73,36 +73,36 @@ const B: Beat[] = [
 	{d: 11.6, ev: [556, 572], cam: {k: ['DEU', 'POL', 'NLD', 'CZE', 'AUT']}, faces: {DEU: 'shock', DNK: 'cool'}, big: ['DNK', 'DEU'], ui: [{t: 'vs', a: 'DEU', b: 'DNK', ga: 0, gb: 1, at: 0.2, dur: 5.6, score: 3.4}, {t: 'elim', place: 113, at: 6.0, dur: 4.8}], cap: [['Día 41: cae Alemania. Cuatro Mundiales.', 'cae Alemania', 6.0, 4.8]], say: [['c3_dnk', 'DNK', 6.4], ['c3_deu', 'DEU', 9.0]], sfx: [[3.4, 'crowd_ohh', 0.4]]},
 	// ---------------------------------------------------------------- CH4 NACEN LOS IMPERIOS
 	{d: 3.4, ev: [572, 600], cam: 'world', ui: [{t: 'ch', n: 3, title: 'NACEN LOS IMPERIOS'}], music: 'Run_Amok', sfx: [[0, 'sfx3/fwhoosh', 0.5]]},
-	{d: 6.5, ev: [600, 700], cam: {k: ['GAB', 'AGO', 'ZWE', 'BWA', 'COD'], own: true}, faces: {AGO: 'smug', BWA: 'happy'}, cap: [['Angola se come a Gabón. Botsuana, a Zimbabue.', 'Angola', 0.3, 5.8]]},
+	{d: 6.5, ev: [600, 700], cam: {k: ['GAB', 'AGO', 'ZWE', 'BWA', 'COD'], own: true}, faces: {AGO: 'smug', BWA: 'happy'}, cap: [['Angola se come a Gabón. Botsuana, a Zimbabue.', 'Angola', 0.3, 5.8]], say: [['d27a', 'AGO', 0.9], ['d27b', 'BWA', 3.6]]},
 	{d: 6.5, ev: [700, 760], cam: {k: ['SEN', 'GIN', 'CPV', 'SLE', 'GMB', 'MLI']}, faces: {SEN: 'smug'}, cap: [['Senegal se come África occidental.', 'Senegal', 0.3, 5.4]], say: [['x_sen', 'SEN', 3.0]], big: ['SEN']},
-	{d: 6.5, ev: [760, 1037], cam: {k: ['BLR', 'EST', 'FIN', 'LTU'], own: true}, faces: {BLR: 'smug', EST: 'shock'}, big: ['BLR'], cap: [['Bielorrusia se come a Estonia... la que se había comido el Báltico.', 'Bielorrusia', 0.3, 5.8]]},
+	{d: 6.5, ev: [760, 1037], cam: {k: ['BLR', 'EST', 'FIN', 'LTU'], own: true}, faces: {BLR: 'smug', EST: 'shock'}, big: ['BLR'], cap: [['Bielorrusia se come a Estonia... la que se había comido el Báltico.', 'Bielorrusia', 0.3, 5.8]], say: [['d29a', 'BLR', 0.9], ['d29b', 'EST', 3.8]]},
 	{d: 6.5, ev: [1037, 1054], cam: {k: ['NOR', 'NLD', 'SWE', 'DNK'], own: true}, faces: {NOR: 'happy', NLD: 'shock'}, cap: [['Noruega 6, Países Bajos 2.', 'Noruega 6', 0.4, 6]], say: [['c4_nor', 'NOR', 4.2]]},
 	{d: 7.84, ev: [1054, 1178], cam: {k: ['MEX', 'HND', 'GTM', 'SLV', 'NIC'], own: true}, faces: {MEX: 'happy'}, cap: [['México despierta: cae Honduras.', 'México', 0.3, 6.4]], say: [['c4_mex', 'MEX', 2.6]]},
 	{d: 7.84, ev: [1178, 1233], cam: {k: ['ARG', 'CHL', 'BOL', 'PRY'], own: true}, faces: {ARG: 'cool', CHL: 'angry'}, cap: [['Argentina: primero Uruguay... y ahora Chile.', 'Chile', 0.3, 6.4]], say: [['c4_chl', 'CHL', 2.2], ['c4_arg', 'ARG', 4.8]]},
-	{d: 6.72, ev: [1233, 1271], cam: {k: ['FRA', 'ENG', 'SCT', 'NZL'], own: true}, faces: {FRA: 'smug', ENG: 'smug'}, cap: [['Francia 9, Nueva Zelanda 1. Y Escocia cae ante Inglaterra.', 'Francia 9', 0.3, 5.5]]},
-	{d: 6.72, ev: [1271, 1424], cam: {k: ['CHE', 'BEL', 'FRA', 'DEU'], own: true}, faces: {BEL: 'cool', CHE: 'sad'}, cap: [['Bélgica elimina a Suiza.', 'Bélgica', 0.3, 5.4]]},
+	{d: 6.72, ev: [1233, 1271], cam: {k: ['FRA', 'ENG', 'SCT', 'NZL'], own: true}, faces: {FRA: 'smug', ENG: 'smug'}, cap: [['Francia 9, Nueva Zelanda 1. Y Escocia cae ante Inglaterra.', 'Francia 9', 0.3, 5.5]], say: [['d33a', 'FRA', 0.9], ['d33b', 'SCT', 3.6]]},
+	{d: 6.72, ev: [1271, 1424], cam: {k: ['CHE', 'BEL', 'FRA', 'DEU'], own: true}, faces: {BEL: 'cool', CHE: 'sad'}, cap: [['Bélgica elimina a Suiza.', 'Bélgica', 0.3, 5.4]], say: [['d34a', 'BEL', 0.9], ['d34b', 'CHE', 3.8]]},
 	{d: 7.84, ev: [1424, 1424.6], cam: 'world', cap: [['Día 108: así está el mapa.', 'Día 108', 0.3, 6.4]]},
 	{d: 7.28, ev: [1424, 1448], cam: {k: ['HUN', 'POL', 'SVK', 'CZE', 'AUT'], own: true}, faces: {HUN: 'happy', POL: 'sad'}, big: ['HUN'], cap: [['Hungría se come a Eslovaquia... y a Polonia.', 'Hungría', 0.3, 5.8]], say: [['x_hun', 'HUN', 3.0]]},
 	{d: 11.6, ev: [1448, 1607], cam: {k: ['ESP', 'PRT', 'MAR'], own: true}, faces: {PRT: 'angry', ESP: 'smug'}, big: ['ESP', 'PRT'], ui: [{t: 'vs', a: 'PRT', b: 'ESP', ga: 0, gb: 1, at: 0.2, dur: 5.8, score: 3.6}, {t: 'elim', place: 70, at: 6.2, dur: 4.6}], cap: [['Día 123: el derbi ibérico.', 'derbi ibérico', 0.2, 3.2]], say: [['c4_prt', 'PRT', 6.6], ['c4_esp', 'ESP', 8.8]], sfx: [[3.6, 'crowd_roar', 0.35]]},
-	{d: 6.72, ev: [1607, 1892], cam: {k: ['ESP', 'DZA', 'MAR'], own: true}, faces: {ESP: 'happy'}, cap: [['España cruza a África: cae Argelia.', 'Argelia', 0.3, 5.4]]},
-	{d: 6.72, ev: [1892, 2086], cam: {k: ['ITA', 'HRV', 'SRB', 'LBY'], own: true}, faces: {ITA: 'smug'}, cap: [['Croacia se había comido a Serbia... e Italia se come a Croacia.', 'Italia', 0.3, 5.5]]},
+	{d: 6.72, ev: [1607, 1892], cam: {k: ['ESP', 'DZA', 'MAR'], own: true}, faces: {ESP: 'happy'}, cap: [['España cruza a África: cae Argelia.', 'Argelia', 0.3, 5.4]], say: [['d38a', 'DZA', 0.9], ['d38b', 'ESP', 3.8]]},
+	{d: 6.72, ev: [1892, 2086], cam: {k: ['ITA', 'HRV', 'SRB', 'LBY'], own: true}, faces: {ITA: 'smug'}, cap: [['Croacia se había comido a Serbia... e Italia se come a Croacia.', 'Italia', 0.3, 5.5]], say: [['d39a', 'ITA', 0.9], ['d39b', 'HRV', 3.4]]},
 	{d: 7.84, ev: [2086, 2152], cam: {k: ['COL', 'VEN', 'ECU', 'PER'], own: true}, faces: {COL: 'happy', VEN: 'sad'}, cap: [['Colombia se come a Venezuela.', 'Venezuela', 0.3, 6.4]], say: [['c4_col', 'COL', 3.4]]},
-	{d: 6.72, ev: [2152, 2180], cam: {k: ['ARG', 'PRY', 'BOL', 'PER'], own: true}, faces: {ARG: 'smug'}, cap: [['Y Argentina, a Paraguay. Quedan 55.', 'Quedan 55', 0.3, 5.4]]},
+	{d: 6.72, ev: [2152, 2180], cam: {k: ['ARG', 'PRY', 'BOL', 'PER'], own: true}, faces: {ARG: 'smug'}, cap: [['Y Argentina, a Paraguay. Quedan 55.', 'Quedan 55', 0.3, 5.4]], say: [['d41a', 'PRY', 0.9], ['d41b', 'ARG', 3.4]]},
 	{d: 6, ev: [2180, 2184], cam: 'world', ui: [{t: 'top'}], dim: 0.15, sfx: [[0, 'sfx2/WhooshMedium_01', 0.4]]},
 	// ---------------------------------------------------------------- CH5 CAEN LOS GIGANTES
 	{d: 3.4, ev: [2184, 2200], cam: 'world', ui: [{t: 'ch', n: 4, title: 'CAEN LOS GIGANTES'}], music: 'm_tense', sfx: [[0, 'sfx3/fwhoosh', 0.5]]},
 	{d: 10.08, ev: [2200, 2326], cam: {k: ['IND', 'OMN', 'PAK', 'LKA'], own: true}, faces: {IND: 'shock', OMN: 'cool'}, big: ['OMN'], cap: [['India: 1.400 millones de habitantes... eliminada por Omán.', 'Omán', 0.3, 6.4]], say: [['c5_ind', 'IND', 4.2], ['x_omn', 'OMN', 6.6]]},
 	{d: 7.84, ev: [2326, 2476], cam: {k: ['CHN', 'KOR', 'JPN'], own: true}, faces: {KOR: 'cool', CHN: 'sad'}, cap: [['Corea del Sur conquista China.', 'China', 0.3, 6.4]], say: [['c5_kor', 'KOR', 3.6]]},
-	{d: 6.5, ev: [2476, 2565], cam: {k: ['AGO', 'NAM', 'ZAF', 'BWA'], own: true}, faces: {AGO: 'cool'}, cap: [['Angola llega hasta Namibia.', 'Namibia', 0.3, 5.8]]},
+	{d: 6.5, ev: [2476, 2565], cam: {k: ['AGO', 'NAM', 'ZAF', 'BWA'], own: true}, faces: {AGO: 'cool'}, cap: [['Angola llega hasta Namibia.', 'Namibia', 0.3, 5.8]], say: [['d46a', 'AGO', 0.9], ['d46b', 'NAM', 3.4]]},
 	{d: 6.72, ev: [2565, 2700], cam: {k: ['IRN', 'IRQ', 'SAU', 'QAT', 'KWT'], own: true}, faces: {IRN: 'smug'}, cap: [['Irán ya domina el golfo Pérsico.', 'Irán', 0.3, 5.4]], say: [['x_irn', 'IRN', 2.8]], big: ['IRN']},
-	{d: 6.5, ev: [2700, 2800], cam: {k: ['HUN', 'UKR', 'POL', 'ROU'], own: true}, faces: {HUN: 'smug', UKR: 'sad'}, big: ['HUN'], cap: [['Hungría se come a Ucrania.', 'Ucrania', 0.3, 5.8]]},
+	{d: 6.5, ev: [2700, 2800], cam: {k: ['HUN', 'UKR', 'POL', 'ROU'], own: true}, faces: {HUN: 'smug', UKR: 'sad'}, big: ['HUN'], cap: [['Hungría se come a Ucrania.', 'Ucrania', 0.3, 5.8]], say: [['d48a', 'HUN', 0.9], ['d48b', 'UKR', 3.6]]},
 	{d: 7.2, ev: [2800, 2876], cam: {k: ['MEX', 'CAN', 'USA'], own: true}, faces: {MEX: 'happy'}, big: ['MEX'], cap: [['México cruza Estados Unidos... y llega a Canadá.', 'Canadá', 0.3, 6.4]], say: [['c5_mex', 'MEX', 4.4]]},
 	{d: 7.84, ev: [2876, 2876.6], cam: 'world', cap: [['Día 267: así está el mapa. Quedan 43.', 'Quedan 43', 0.3, 6.4]]},
 	{d: 11.6, ev: [2876, 3131], cam: {k: ['USA', 'MEX'], own: true}, faces: {USA: 'panic', MEX: 'cool'}, big: ['USA', 'MEX'], ui: [{t: 'vs', a: 'USA', b: 'MEX', ga: 1, gb: 3, at: 0.2, dur: 5.6, score: 3.4}, {t: 'elim', place: 40, at: 6.0, dur: 4.8}], cap: [['Día 305: México contra Estados Unidos.', 'México', 0.2, 3.2]], say: [['c5_usa', 'USA', 6.2], ['c5_mex2', 'MEX', 8.6]], sfx: [[3.4, 'crowd_roar', 0.35]]},
 	{d: 6, ev: [3131, 3134], cam: 'world', ui: [{t: 'grid'}], dim: 0.2, sfx: [[0, 'sfx2/WhooshMedium_01', 0.4]]},
 	{d: 5, ev: [3134, 3150], cam: 'world', ui: [{t: 'sub'}], cap: [['Si tu país sigue vivo... suscríbete.', 'suscríbete', 0.3, 4.6]], sfx: [[3.2, 'click', 0.5]]},
 	{d: 12, ev: [3131, 3576], cam: {k: ['BRA', 'ARG'], own: true}, faces: {BRA: 'angry', ARG: 'cool'}, big: ['BRA', 'ARG'], ui: [{t: 'vs', a: 'BRA', b: 'ARG', ga: 0, gb: 1, at: 0.4, dur: 6.4, score: 4.4}, {t: 'elim', place: 35, at: 7.0, dur: 4.8}], cap: [['Día 379: el superclásico.', 'superclásico', 0.4, 3.6]], say: [['c5_bra', 'BRA', 1.8], ['c5_arg', 'ARG', 8.6]], sfx: [[4.4, 'crowd_roar', 0.4]]},
-	{d: 6.5, ev: [3576, 3670], cam: {k: ['IRN', 'OMN', 'SAU', 'IND'], own: true}, faces: {IRN: 'smug', OMN: 'shock'}, big: ['IRN'], cap: [['Irán se come a Omán... el que había eliminado a la India.', 'Irán', 0.3, 5.8]]},
+	{d: 6.5, ev: [3576, 3670], cam: {k: ['IRN', 'OMN', 'SAU', 'IND'], own: true}, faces: {IRN: 'smug', OMN: 'shock'}, big: ['IRN'], cap: [['Irán se come a Omán... el que había eliminado a la India.', 'Irán', 0.3, 5.8]], say: [['d55a', 'IRN', 0.9], ['d55b', 'OMN', 4.4]]},
 	{d: 6.72, ev: [3670, 3878], cam: {k: ['ARG'], own: true}, faces: {ARG: 'smug'}, big: ['ARG'], cap: [['Argentina ya es toda Sudamérica.', 'toda Sudamérica', 0.3, 5.4]], say: [['x_arg3', 'ARG', 2.8]]},
 	{d: 6.72, ev: [3878, 3972], cam: {k: ['CIV', 'NGA', 'SEN', 'CMR'], own: true}, faces: {CIV: 'happy'}, cap: [['Costa de Marfil elimina a Camerún y a Nigeria.', 'Costa de Marfil', 0.3, 5.4]], say: [['x_civ', 'CIV', 2.8]], big: ['CIV']},
 	{d: 7, ev: [3972, 3972.6], cam: 'world', cap: [['Día 456: así está el mapa. Quedan 29.', 'Quedan 29', 0.3, 6.4]]},
@@ -115,16 +115,16 @@ const B: Beat[] = [
 	{d: 3.4, ev: [4218, 4240], cam: 'world', ui: [{t: 'ch', n: 5, title: 'LA GUERRA DE LOS IMPERIOS'}], music: 'Run_Amok', sfx: [[0, 'sfx3/fwhoosh', 0.5]]},
 	{d: 6, ev: [4240, 4244], cam: 'world', ui: [{t: 'grid'}], dim: 0.2, sfx: [[0, 'sfx2/WhooshMedium_01', 0.4]]},
 	{d: 9, ev: [4244, 4596], cam: {k: ['FRA', 'ENG'], own: true}, faces: {FRA: 'sad', ENG: 'happy'}, big: ['ENG', 'FRA'], ui: [{t: 'vs', a: 'FRA', b: 'ENG', ga: 1, gb: 6, at: 0.2, dur: 4.6, score: 2.8}], cap: [['Francia 1, Inglaterra 6.', 'Inglaterra 6', 4.8, 4]], say: [['c6_fra', 'FRA', 5.0], ['c6_eng', 'ENG', 7.6]], sfx: [[2.8, 'crowd_ohh', 0.4]]},
-	{d: 6.5, ev: [4596, 4850], cam: {k: ['GRC', 'UZB', 'TUR', 'KAZ'], own: true}, faces: {GRC: 'happy'}, big: ['GRC'], cap: [['Grecia llega hasta Uzbekistán.', 'Uzbekistán', 0.3, 5.8]]},
+	{d: 6.5, ev: [4596, 4850], cam: {k: ['GRC', 'UZB', 'TUR', 'KAZ'], own: true}, faces: {GRC: 'happy'}, big: ['GRC'], cap: [['Grecia llega hasta Uzbekistán.', 'Uzbekistán', 0.3, 5.8]], say: [['d67a', 'GRC', 0.9], ['d67b', 'SEN', 3.6]]},
 	{d: 7.2, ev: [4850, 4885], cam: {k: ['COL', 'AUS'], own: true}, faces: {COL: 'cool'}, big: ['COL'], cap: [['Colombia cruza el Pacífico: cae Australia.', 'Australia', 0.3, 6.4]], say: [['c6_col', 'COL', 3.6]]},
-	{d: 6.72, ev: [4885, 4972], cam: {k: ['ENG'], own: true}, faces: {ENG: 'smug'}, big: ['ENG'], cap: [['Inglaterra se queda Escandinavia.', 'Escandinavia', 0.3, 5.4]]},
+	{d: 6.72, ev: [4885, 4972], cam: {k: ['ENG'], own: true}, faces: {ENG: 'smug'}, big: ['ENG'], cap: [['Inglaterra se queda Escandinavia.', 'Escandinavia', 0.3, 5.4]], say: [['d69a', 'ENG', 0.9], ['d69b', 'NOR', 3.8]]},
 	{d: 7.84, ev: [4972, 4972.6], cam: 'world', cap: [['Día 587: ya solo quedan 15.', 'quedan 15', 0.3, 6.4]]},
 	{d: 7.28, ev: [4972, 5090], cam: {k: ['COD', 'AGO', 'ZMB', 'TZA'], own: true}, faces: {COD: 'happy'}, big: ['COD'], cap: [['RD del Congo se come a Angola.', 'RD del Congo', 0.3, 5.8]], say: [['x_cod', 'COD', 2.8]]},
 	{d: 7.28, ev: [5090, 5133], cam: {k: ['BEL', 'IRN'], own: true}, faces: {BEL: 'smug', IRN: 'shock'}, big: ['BEL'], cap: [['Bélgica cruza a Asia y elimina a Irán.', 'Irán', 0.3, 5.8]], say: [['x_bel', 'BEL', 2.8]]},
 	{d: 8.96, ev: [5133, 5242], cam: {k: ['ESP'], own: true}, faces: {ESP: 'happy'}, big: ['ESP'], cap: [['España conquista África: el Congo... y Marruecos.', 'África', 0.3, 7]], say: [['c6_esp', 'ESP', 5.4]]},
 	{d: 7.84, ev: [5242, 5480], cam: {k: ['SEN'], own: true}, faces: {SEN: 'cool'}, big: ['SEN'], cap: [['Quedan 9... y Senegal sigue vivo.', 'Senegal', 0.3, 6.4]], say: [['x_sen2', 'SEN', 2.8]]},
-	{d: 6.5, ev: [5480, 5600], cam: {k: ['ENG', 'GRC'], own: true}, faces: {ENG: 'smug', GRC: 'shock'}, big: ['ENG'], cap: [['Grecia 0, Inglaterra 6.', 'Inglaterra 6', 0.3, 5.8]]},
-	{d: 7, ev: [5600, 5743], cam: 'world', cap: [['Caen Japón, Bélgica y Senegal. Quedan 4.', 'Quedan 4', 0.3, 6.4]]},
+	{d: 6.5, ev: [5480, 5600], cam: {k: ['ENG', 'GRC'], own: true}, faces: {ENG: 'smug', GRC: 'shock'}, big: ['ENG'], cap: [['Grecia 0, Inglaterra 6.', 'Inglaterra 6', 0.3, 5.8]], say: [['d75a', 'ENG', 0.9], ['d75b', 'GRC', 3.4]]},
+	{d: 7, ev: [5600, 5743], cam: 'world', cap: [['Caen Japón, Bélgica y Senegal. Quedan 4.', 'Quedan 4', 0.3, 6.4]], say: [['d76a', 'COL', 0.9], ['d76b', 'SEN', 3.8]]},
 	{d: 7, ev: [5743, 5747], cam: 'world', ui: [{t: 'four'}], dim: 0.15, cap: [['España, Inglaterra, Colombia y Argentina.', undefined, 1.6, 6]], sfx: [[0, 'drumroll', 0.3]]},
 	// ---------------------------------------------------------------- CH7 SEMIFINALES
 	{d: 3.4, ev: [5747, 5760], cam: {k: ['ESP', 'COL'], own: true}, ui: [{t: 'ch', n: 6, title: 'SEMIFINALES'}], music: 'm_tense', sfx: [[0, 'sfx3/fwhoosh', 0.5]]},
@@ -134,9 +134,9 @@ const B: Beat[] = [
 	// ---------------------------------------------------------------- CH8 LA FINAL
 	{d: 3.4, ev: [5926, 5926.5], cam: 'world', ui: [{t: 'ch', n: 7, title: 'LA FINAL'}], sfx: [[0, 'sfx3/fwhoosh', 0.5], [0.6, 'drumroll', 0.3]]},
 	{d: 10, ev: [5926, 5935], cam: {k: ['ARG'], own: true}, faces: {ARG: 'angry', ESP: 'smug'}, big: ['ARG'], ui: [{t: 'duel'}], cap: [['Argentina solo ganó 1 de cada 10 simulaciones.', '1 de cada 10', 4.6, 4.2]], say: [['c8_esp', 'ESP', 0.5], ['c8_arg', 'ARG', 3.4]]},
-	{d: 20, ev: [5935, 6060], ease: 'lin', cam: 'world', faces: {ARG: 'angry', ESP: 'worried'}, big: ['ARG', 'ESP'], ui: [{t: 'duel'}], music: 'm_triumph', cap: [['Pero Argentina empieza a remontar...', 'remontar', 0.4, 5], ['Y cruza el Atlántico.', 'el Atlántico', 7.5, 5], ['Día 939: España ya solo tiene el 62 %.', '62 %', 13, 4.8]], say: [['c8_esp2', 'ESP', 10.5]]},
-	{d: 12, ev: [6060, 6135], cam: {k: ['ESP', 'ARG'], own: true}, faces: {ARG: 'happy', ESP: 'panic'}, big: ['ARG', 'ESP'], ui: [{t: 'duel'}], cap: [['Día 968: empate técnico. Día 990: Argentina ya tiene el 65 %.', '65 %', 0.4, 9]]},
-	{d: 10, ev: [6135, 6144], cam: {k: ['ESP'], own: true, zMax: 6}, faces: {ARG: 'happy', ESP: 'panic'}, big: ['ESP', 'ARG'], ui: [{t: 'vs', a: 'ESP', b: 'ARG', ga: 0, gb: 3, at: 0.3, dur: 5.6, score: 3.4}, {t: 'elim', place: 2, at: 6.0, dur: 4}], cap: [['Día 997. Madrid.', 'Madrid', 0.3, 3]], sfx: [[3.4, 'crowd_roar', 0.5]]},
+	{d: 20, ev: [5935, 6060], ease: 'lin', cam: 'world', faces: {ARG: 'angry', ESP: 'worried'}, big: ['ARG', 'ESP'], ui: [{t: 'duel'}], music: 'm_triumph', cap: [['Pero Argentina empieza a remontar...', 'remontar', 0.4, 5], ['Y cruza el Atlántico.', 'el Atlántico', 7.5, 5], ['Día 939: España ya solo tiene el 62 %.', '62 %', 13, 4.8]], say: [['d84a', 'ARG', 2.6], ['d84b', 'ESP', 15.5], ['c8_esp2', 'ESP', 10.5]]},
+	{d: 12, ev: [6060, 6135], cam: {k: ['ESP', 'ARG'], own: true}, faces: {ARG: 'happy', ESP: 'panic'}, big: ['ARG', 'ESP'], ui: [{t: 'duel'}], cap: [['Día 968: empate técnico. Día 990: Argentina ya tiene el 65 %.', '65 %', 0.4, 9]], say: [['d85a', 'ESP', 1.8], ['d85b', 'ARG', 5.4], ['d85c', 'ESP', 9.0]]},
+	{d: 10, ev: [6135, 6144], cam: {k: ['ESP'], own: true, zMax: 6}, faces: {ARG: 'happy', ESP: 'panic'}, big: ['ESP', 'ARG'], ui: [{t: 'vs', a: 'ESP', b: 'ARG', ga: 0, gb: 3, at: 0.3, dur: 5.6, score: 3.4}, {t: 'elim', place: 2, at: 6.0, dur: 4}], cap: [['Día 997. Madrid.', 'Madrid', 0.3, 3]], sfx: [[3.4, 'crowd_roar', 0.5]], say: [['d86a', 'ARG', 6.6], ['d86b', 'ESP', 8.4]]},
 	{d: 11, ev: 6144, cam: 'world', mode: 'end', faces: {ARG: 'love'}, big: ['ARG'], ui: [{t: 'winner'}], say: [['c8_arg2', 'ARG', 1.0], ['c8_esp3', 'ESP', 5.4]], sfx: [[0, 'crowd_roar', 0.5], [0.2, 'sfx2/k_jingles_NES07', 0.3]]},
 	// ---------------------------------------------------------------- END
 	{d: 14, ev: 6144, cam: 'world', mode: 'end', ui: [{t: 'share'}], dim: 0.2, music: 'Investigations', cap: [['El líder cambió... y España llegó al 86 %.', '86 %', 6.5, 5.3]], sfx: [[0, 'sfx2/WhooshMedium_01', 0.4]]},
@@ -261,7 +261,7 @@ const camTarget = (b: (typeof BEATS)[number]): WCam => {
 	if (!c.own || !ids.length) for (const t of idx) { const q = TBOX[t]; bx = [Math.min(bx[0], q[0]), Math.min(bx[1], q[1]), Math.max(bx[2], q[2]), Math.max(bx[3], q[3])]; }
 	// very wide empires (wrapping the map): fall back to the world view
 	if (bx[2] - bx[0] > 2600) return WORLD_CAM;
-	return fit(bx, c.pad ?? 1.22, c.zMax ?? 4.5);
+	return fit(bx, c.pad ?? 1.06, c.zMax ?? 6.5);
 };
 const TARGETS = BEATS.map(camTarget);
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -274,8 +274,20 @@ const camAt = (f: number): WCam => {
 	const tr = Math.min(F(1.3), Math.round(b.len * 0.55));
 	const k = easeInOut(u / tr);
 	// log-space zoom, plus a slow constant push-in so the map never stands still
-	const z = Math.exp(lerp(Math.log(prev.z * 1.04), Math.log(tgt.z), k)) * (1 + 0.04 * (u / b.len));
-	return {x: lerp(prev.x, tgt.x, k), y: lerp(prev.y, tgt.y, k), z};
+	let z = Math.exp(lerp(Math.log(prev.z * 1.04), Math.log(tgt.z), k)) * (1 + 0.1 * easeInOut(u / b.len));
+	let x = lerp(prev.x, tgt.x, k), y = lerp(prev.y, tgt.y, k);
+	// close-up: when an elimination card appears, dive towards the fallen capital
+	const el = (b.ui ?? []).find((q) => q.t === 'elim') as {t: 'elim'; place: number; at: number; dur?: number} | undefined;
+	if (el && typeof b.ev !== 'number') {
+		const capXY = G.cap[TEAMS[S.el.find((e) => e[3] === el.place)![1]].k]?.xy;
+		const st = F(el.at) - 20, du = F(el.dur ?? 4.5);
+		const kin = easeInOut((u - st) / 40) * (1 - easeInOut((u - st - du + 10) / 40));
+		if (capXY && kin > 0) {
+			const zc = Math.min(7, Math.max(z * 2.2, 3.2));
+			x = lerp(x, capXY[0], kin); y = lerp(y, capXY[1], kin); z = Math.exp(lerp(Math.log(z), Math.log(zc), kin));
+		}
+	}
+	return {x, y, z};
 };
 
 // ---------------------------------------------------------------- small extra overlays
