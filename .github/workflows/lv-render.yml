@@ -1,0 +1,36 @@
+name: lv-render
+on:
+  workflow_dispatch:
+    inputs:
+      tag: {description: 'output branch suffix', required: true, default: 'latam1'}
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [0,1,2,3,4,5,6,7,8,9,10,11]
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "lv\nwhw/tools"}
+      - uses: actions/cache/restore@v4
+        with: {path: whwdata, key: 'whw-data-${{ hashFiles(''whw/tools/recolor.py'', ''whw/tools/geo.py'') }}', fail-on-cache-miss: true}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy opencv-python-headless pillow shapely soundfile
+      - run: python3 lv/build_pkl.py whwdata/countries.geojson whwdata && python3 lv/render.py whwdata part_${{ matrix.job }}.mp4 ${{ matrix.job }} 12
+      - uses: actions/upload-artifact@v4
+        with: {name: 'lvpart_${{ matrix.job }}', path: 'part_${{ matrix.job }}.mp4', retention-days: 2}
+  merge:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: parts, pattern: 'lvpart_*', merge-multiple: true}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          for i in $(seq 0 11); do echo "file 'parts/part_$i.mp4'" >> list.txt; done
+          ffmpeg -loglevel error -f concat -safe 0 -i list.txt -c copy video.mp4
+          mkdir -p /tmp/o && md5sum video.mp4 > /tmp/o/video.md5 && split -b 90M -d video.mp4 /tmp/o/video.mp4.part
+          cd /tmp/o && git init -q && git checkout -q -b out-lv-${{ inputs.tag }} && git add . && git -c user.name=bot -c user.email=bot@x commit -q -m out
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out-lv-${{ inputs.tag }}

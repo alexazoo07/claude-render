@@ -1,0 +1,829 @@
+{
+ "total": 59.802,
+ "cues": [
+  {
+   "key": "title",
+   "text": "¿Qué exporta Latinoamérica al mundo?",
+   "start": 0.0,
+   "dur": 2.072,
+   "words": [
+    [
+     0.0,
+     "¿Qué"
+    ],
+    [
+     0.241,
+     "exporta"
+    ],
+    [
+     0.697,
+     "Latinoamérica"
+    ],
+    [
+     1.474,
+     "al"
+    ],
+    [
+     1.662,
+     "mundo?"
+    ]
+   ]
+  },
+  {
+   "key": "spoiler",
+   "text": "Y la respuesta te va a sorprender, porque seguramente lo estás usando ahora mismo.",
+   "start": 2.622,
+   "dur": 4.497,
+   "words": [
+    [
+     2.622,
+     "Y"
+    ],
+    [
+     2.746,
+     "la"
+    ],
+    [
+     2.92,
+     "respuesta"
+    ],
+    [
+     3.44,
+     "te"
+    ],
+    [
+     3.614,
+     "va"
+    ],
+    [
+     3.787,
+     "a"
+    ],
+    [
+     3.911,
+     "sorprender,"
+    ],
+    [
+     4.481,
+     "porque"
+    ],
+    [
+     4.853,
+     "seguramente"
+    ],
+    [
+     5.473,
+     "lo"
+    ],
+    [
+     5.646,
+     "estás"
+    ],
+    [
+     5.969,
+     "usando"
+    ],
+    [
+     6.34,
+     "ahora"
+    ],
+    [
+     6.663,
+     "mismo."
+    ]
+   ]
+  },
+  {
+   "key": "cerca",
+   "text": "Solo tienes que mirar a tu alrededor.",
+   "start": 7.42,
+   "dur": 2.06,
+   "words": [
+    [
+     7.42,
+     "Solo"
+    ],
+    [
+     7.691,
+     "tienes"
+    ],
+    [
+     8.061,
+     "que"
+    ],
+    [
+     8.283,
+     "mirar"
+    ],
+    [
+     8.604,
+     "a"
+    ],
+    [
+     8.727,
+     "tu"
+    ],
+    [
+     8.9,
+     "alrededor."
+    ]
+   ]
+  },
+  {
+   "key": "tres",
+   "text": "El café de tu desayuno, el aguacate de tu tostada, o el cobre de los cables de tu móvil.",
+   "start": 9.779,
+   "dur": 4.783,
+   "words": [
+    [
+     9.779,
+     "El"
+    ],
+    [
+     9.95,
+     "café"
+    ],
+    [
+     10.217,
+     "de"
+    ],
+    [
+     10.387,
+     "tu"
+    ],
+    [
+     10.557,
+     "desayuno,"
+    ],
+    [
+     11.018,
+     "el"
+    ],
+    [
+     11.188,
+     "aguacate"
+    ],
+    [
+     11.65,
+     "de"
+    ],
+    [
+     11.82,
+     "tu"
+    ],
+    [
+     11.99,
+     "tostada,"
+    ],
+    [
+     12.403,
+     "o"
+    ],
+    [
+     12.524,
+     "el"
+    ],
+    [
+     12.694,
+     "cobre"
+    ],
+    [
+     13.01,
+     "de"
+    ],
+    [
+     13.18,
+     "los"
+    ],
+    [
+     13.399,
+     "cables"
+    ],
+    [
+     13.763,
+     "de"
+    ],
+    [
+     13.933,
+     "tu"
+    ],
+    [
+     14.103,
+     "móvil."
+    ]
+   ]
+  },
+  {
+   "key": "despensa",
+   "text": "Latinoamérica es una de las grandes despensas y minas del planeta.",
+   "start": 14.912,
+   "dur": 3.76,
+   "words": [
+    [
+     14.912,
+     "Latinoamérica"
+    ],
+    [
+     15.652,
+     "es"
+    ],
+    [
+     15.83,
+     "una"
+    ],
+    [
+     16.06,
+     "de"
+    ],
+    [
+     16.238,
+     "las"
+    ],
+    [
+     16.468,
+     "grandes"
+    ],
+    [
+     16.901,
+     "despensas"
+    ],
+    [
+     17.437,
+     "y"
+    ],
+    [
+     17.564,
+     "minas"
+    ],
+    [
+     17.896,
+     "del"
+    ],
+    [
+     18.125,
+     "planeta."
+    ]
+   ]
+  },
+  {
+   "key": "recorrer",
+   "text": "Así que hoy vamos a recorrerla, país por país.",
+   "start": 18.972,
+   "dur": 2.636,
+   "words": [
+    [
+     18.972,
+     "Así"
+    ],
+    [
+     19.204,
+     "que"
+    ],
+    [
+     19.437,
+     "hoy"
+    ],
+    [
+     19.669,
+     "vamos"
+    ],
+    [
+     20.005,
+     "a"
+    ],
+    [
+     20.134,
+     "recorrerla,"
+    ],
+    [
+     20.728,
+     "país"
+    ],
+    [
+     21.012,
+     "por"
+    ],
+    [
+     21.245,
+     "país."
+    ]
+   ]
+  },
+  {
+   "key": "mexico",
+   "text": "Empezamos por México.",
+   "start": 22.158,
+   "dur": 1.394,
+   "words": [
+    [
+     22.158,
+     "Empezamos"
+    ],
+    [
+     22.789,
+     "por"
+    ],
+    [
+     23.059,
+     "México."
+    ]
+   ]
+  },
+  {
+   "key": "aguacate",
+   "text": "México es el mayor exportador de aguacate del mundo.",
+   "start": 23.902,
+   "dur": 2.934,
+   "words": [
+    [
+     23.902,
+     "México"
+    ],
+    [
+     24.28,
+     "es"
+    ],
+    [
+     24.456,
+     "el"
+    ],
+    [
+     24.632,
+     "mayor"
+    ],
+    [
+     24.96,
+     "exportador"
+    ],
+    [
+     25.539,
+     "de"
+    ],
+    [
+     25.715,
+     "aguacate"
+    ],
+    [
+     26.194,
+     "del"
+    ],
+    [
+     26.421,
+     "mundo."
+    ]
+   ]
+  },
+  {
+   "key": "diez",
+   "text": "Cuatro de cada diez aguacates que se exportan en el planeta salen de allí.",
+   "start": 27.086,
+   "dur": 3.929,
+   "words": [
+    [
+     27.086,
+     "Cuatro"
+    ],
+    [
+     27.439,
+     "de"
+    ],
+    [
+     27.604,
+     "cada"
+    ],
+    [
+     27.862,
+     "diez"
+    ],
+    [
+     28.121,
+     "aguacates"
+    ],
+    [
+     28.615,
+     "que"
+    ],
+    [
+     28.827,
+     "se"
+    ],
+    [
+     28.991,
+     "exportan"
+    ],
+    [
+     29.438,
+     "en"
+    ],
+    [
+     29.603,
+     "el"
+    ],
+    [
+     29.768,
+     "planeta"
+    ],
+    [
+     30.168,
+     "salen"
+    ],
+    [
+     30.473,
+     "de"
+    ],
+    [
+     30.638,
+     "allí."
+    ]
+   ]
+  },
+  {
+   "key": "cerveza",
+   "text": "También es el mayor exportador de cerveza del mundo, con marcas como Corona o Modelo.",
+   "start": 31.415,
+   "dur": 4.679,
+   "words": [
+    [
+     31.415,
+     "También"
+    ],
+    [
+     31.836,
+     "es"
+    ],
+    [
+     32.01,
+     "el"
+    ],
+    [
+     32.184,
+     "mayor"
+    ],
+    [
+     32.506,
+     "exportador"
+    ],
+    [
+     33.076,
+     "de"
+    ],
+    [
+     33.25,
+     "cerveza"
+    ],
+    [
+     33.672,
+     "del"
+    ],
+    [
+     33.895,
+     "mundo,"
+    ],
+    [
+     34.217,
+     "con"
+    ],
+    [
+     34.441,
+     "marcas"
+    ],
+    [
+     34.813,
+     "como"
+    ],
+    [
+     35.085,
+     "Corona"
+    ],
+    [
+     35.457,
+     "o"
+    ],
+    [
+     35.581,
+     "Modelo."
+    ]
+   ]
+  },
+  {
+   "key": "fabricas",
+   "text": "Pero su gran fuerte no está en el campo, sino en las fábricas.",
+   "start": 36.544,
+   "dur": 3.155,
+   "words": [
+    [
+     36.544,
+     "Pero"
+    ],
+    [
+     36.793,
+     "su"
+    ],
+    [
+     36.952,
+     "gran"
+    ],
+    [
+     37.201,
+     "fuerte"
+    ],
+    [
+     37.541,
+     "no"
+    ],
+    [
+     37.7,
+     "está"
+    ],
+    [
+     37.95,
+     "en"
+    ],
+    [
+     38.108,
+     "el"
+    ],
+    [
+     38.267,
+     "campo,"
+    ],
+    [
+     38.562,
+     "sino"
+    ],
+    [
+     38.811,
+     "en"
+    ],
+    [
+     38.97,
+     "las"
+    ],
+    [
+     39.174,
+     "fábricas."
+    ]
+   ]
+  },
+  {
+   "key": "productos",
+   "text": "México vende coches, camiones, ordenadores y televisores.",
+   "start": 39.999,
+   "dur": 3.425,
+   "words": [
+    [
+     39.999,
+     "México"
+    ],
+    [
+     40.425,
+     "vende"
+    ],
+    [
+     40.794,
+     "coches,"
+    ],
+    [
+     41.22,
+     "camiones,"
+    ],
+    [
+     41.76,
+     "ordenadores"
+    ],
+    [
+     42.47,
+     "y"
+    ],
+    [
+     42.612,
+     "televisores."
+    ]
+   ]
+  },
+  {
+   "key": "cliente",
+   "text": "Y casi todo va a un solo cliente: Estados Unidos.",
+   "start": 43.725,
+   "dur": 2.83,
+   "words": [
+    [
+     43.725,
+     "Y"
+    ],
+    [
+     43.854,
+     "casi"
+    ],
+    [
+     44.139,
+     "todo"
+    ],
+    [
+     44.424,
+     "va"
+    ],
+    [
+     44.605,
+     "a"
+    ],
+    [
+     44.735,
+     "un"
+    ],
+    [
+     44.916,
+     "solo"
+    ],
+    [
+     45.201,
+     "cliente:"
+    ],
+    [
+     45.641,
+     "Estados"
+    ],
+    [
+     46.081,
+     "Unidos."
+    ]
+   ]
+  },
+  {
+   "key": "ocho",
+   "text": "Más de ocho de cada diez dólares que México exporta acaban allí.",
+   "start": 46.854,
+   "dur": 3.619,
+   "words": [
+    [
+     46.854,
+     "Más"
+    ],
+    [
+     47.08,
+     "de"
+    ],
+    [
+     47.256,
+     "ocho"
+    ],
+    [
+     47.531,
+     "de"
+    ],
+    [
+     47.707,
+     "cada"
+    ],
+    [
+     47.983,
+     "diez"
+    ],
+    [
+     48.259,
+     "dólares"
+    ],
+    [
+     48.685,
+     "que"
+    ],
+    [
+     48.911,
+     "México"
+    ],
+    [
+     49.287,
+     "exporta"
+    ],
+    [
+     49.713,
+     "acaban"
+    ],
+    [
+     50.089,
+     "allí."
+    ]
+   ]
+  },
+  {
+   "key": "proveedor",
+   "text": "De hecho, hoy México es el mayor proveedor de Estados Unidos, por delante de China y de Canadá.",
+   "start": 50.824,
+   "dur": 5.147,
+   "words": [
+    [
+     50.824,
+     "De"
+    ],
+    [
+     50.995,
+     "hecho,"
+    ],
+    [
+     51.313,
+     "hoy"
+    ],
+    [
+     51.533,
+     "México"
+    ],
+    [
+     51.9,
+     "es"
+    ],
+    [
+     52.072,
+     "el"
+    ],
+    [
+     52.243,
+     "mayor"
+    ],
+    [
+     52.561,
+     "proveedor"
+    ],
+    [
+     53.075,
+     "de"
+    ],
+    [
+     53.246,
+     "Estados"
+    ],
+    [
+     53.662,
+     "Unidos,"
+    ],
+    [
+     54.029,
+     "por"
+    ],
+    [
+     54.25,
+     "delante"
+    ],
+    [
+     54.666,
+     "de"
+    ],
+    [
+     54.837,
+     "China"
+    ],
+    [
+     55.155,
+     "y"
+    ],
+    [
+     55.277,
+     "de"
+    ],
+    [
+     55.449,
+     "Canadá."
+    ]
+   ]
+  },
+  {
+   "key": "brasil",
+   "text": "Y ahora, bajamos al gigante del sur: Brasil.",
+   "start": 56.47,
+   "dur": 2.532,
+   "words": [
+    [
+     56.47,
+     "Y"
+    ],
+    [
+     56.604,
+     "ahora,"
+    ],
+    [
+     56.951,
+     "bajamos"
+    ],
+    [
+     57.405,
+     "al"
+    ],
+    [
+     57.591,
+     "gigante"
+    ],
+    [
+     58.045,
+     "del"
+    ],
+    [
+     58.285,
+     "sur:"
+    ],
+    [
+     58.526,
+     "Brasil."
+    ]
+   ]
+  }
+ ]
+}
