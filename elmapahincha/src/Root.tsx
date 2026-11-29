@@ -19,6 +19,7 @@ import {T2a, T2b, T2c, T2d} from './v2/Thumbs2';
 import {LogoA, BannerB} from './Brand';
 import {Thumb1, Thumb2, Thumb3, Thumb4, Thumb5} from './Thumbs';
 import './fonts';
+import {Video198, TOTAL as V198_TOTAL} from './w198/Video198';
 import {ArtTest} from './v9/ArtTest';
 import {T9a, T9b, T9c, T9d, T9e} from './v9/Thumbs9';
 import {Video9, V9_TOTAL} from './v9/Video9';
@@ -106,6 +107,14 @@ import {T25f, T25g, T25h, T25i, T25j} from './v25/ThumbsCA';
 import {T24a, T24b, T24c, T24d, T24e} from './v24/ThumbsX';
 import {T28a, T28b, T28c, T28d, T28e} from './v24/ThumbsX';
 import {T28f, T28g, T28h, T28i, T28j} from './v28/ThumbsEA';
+import {TRef1, TRef2} from './vw/ThumbsRef';
+import {TSbux1, TSbux2} from './vw/ThumbsSbux';
+import {TC18a, TC18b, TC18c, TC18d, TC18e, TC18f, TC18g, TC18h, TC18i, TC18j, TC18k} from './vw/ThumbsCol18';
+import {TLb1, TLb2, TLb3, TLb4, TLb5, TLb6, TLf1, TLf2, TLf3, TLf4} from './vw/ThumbsLatB';
+import {TEma1, TEma2, TEma3, TEma4, TEma5, TEma6} from './vw/ThumbsEMA';
+import {TLat1, TLat2, TLat3, TLat4, TLat5} from './vw/ThumbsLat';
+import {TSbA, TSbB, TSbC, TSbD, TSbE, TSbF, TSbG, TSbH} from './vw/ThumbsSbux2';
+import {TApA, TApB, TApC, TApD, TApE, TArA, TArB, TArC, TArD} from './vw/ThumbsApodo';
 import {T29a, T29b, T29c, T29d, T29e, T30a, T30b, T30c, T30d, T30e, T31a, T31b, T31c, T31d, T31e, T32a, T32b, T32c, T32d, T32e, T33a, T33b, T33c, T33d, T33e, T34a, T34b, T34c, T34d, T34e, T35a, T35b, T35c, T35d, T35e, T37a, T37b, T37c, T37d, T37e, T38a, T38b, T38c, T38d, T38e} from './vw/ThumbsB';
 import {T27a, T27b, T27c, T27d, T27e, T27f, T27g, T27h, T27i, T27j} from './v24/ThumbsX';
 import {T24f, T24g, T24h, T24i, T24j, T24k, T24r, T24s} from './v24/ThumbsY';
@@ -229,6 +238,18 @@ t	<Composition id="V23" component={Video23} durationInFrames={V23_TOTAL} fps={60
 		{[TF1, TF2, TF3, TF4, TF5].map((C, i) => <Still key={'tf' + i} id={`TF-${i + 1}`} component={C} width={1920} height={1080} />)}
 		{[TA1, TA2, TA3, TA4, TA5, TA6].map((C, i) => <Still key={'ta' + i} id={`TA-${i + 1}`} component={C} width={1920} height={1080} />)}
 		{[T29f, T29g, T29h, T29i, T29j].map((C, i) => <Still key={'t29n' + i} id={`T29N-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TC18f, TC18g, TC18h, TC18i, TC18j, TC18k].map((C, i) => <Still key={'tc18s' + i} id={`TC18S-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TC18a, TC18b, TC18c, TC18d, TC18e].map((C, i) => <Still key={'tc18' + i} id={`TC18-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TLf1, TLf2, TLf3, TLf4].map((C, i) => <Still key={'tlf' + i} id={`TLF-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TLb1, TLb2, TLb3, TLb4, TLb5, TLb6].map((C, i) => <Still key={'tlb' + i} id={`TLB-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TEma1, TEma2, TEma3, TEma4, TEma5, TEma6].map((C, i) => <Still key={'tema' + i} id={`TEMA-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TLat1, TLat2, TLat3, TLat4, TLat5].map((C, i) => <Still key={'tlat' + i} id={`TLAT-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TSbE, TSbF, TSbG, TSbH].map((C, i) => <Still key={'tsd' + i} id={`TSD-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TSbA, TSbB, TSbC, TSbD].map((C, i) => <Still key={'tsc' + i} id={`TSC-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TSbux1, TSbux2].map((C, i) => <Still key={'tsb' + i} id={`TSB-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TRef1, TRef2].map((C, i) => <Still key={'tref' + i} id={`TREF-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TArA, TArB, TArC, TArD].map((C, i) => <Still key={'tar' + i} id={`TAR-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[TApA, TApB, TApC, TApD, TApE].map((C, i) => <Still key={'tap' + i} id={`TAP-${i + 1}`} component={C} width={1920} height={1080} />)}
 		{[T29a, T29b, T29c, T29d, T29e].map((C, i) => <Still key={'tb29' + i} id={`TB29-${i + 1}`} component={C} width={1920} height={1080} />)}
 		{[T30a, T30b, T30c, T30d, T30e].map((C, i) => <Still key={'tb30' + i} id={`TB30-${i + 1}`} component={C} width={1920} height={1080} />)}
 		{[T42a, T42b, T42c, T42d, T42e].map((C, i) => <Still key={'tb42' + i} id={`TB42-${i + 1}`} component={C} width={1920} height={1080} />)}
@@ -268,6 +289,7 @@ t	<Composition id="V23" component={Video23} durationInFrames={V23_TOTAL} fps={60
 		{[T11a, T11b, T11c, T11d, T11e].map((C, i) => <Still key={'t11' + i} id={`T11-${i + 1}`} component={C} width={1280} height={720} />)}
 		{[T10a, T10b, T10c, T10d, T10e].map((C, i) => <Still key={'t10' + i} id={`T10-${i + 1}`} component={C} width={1280} height={720} />)}
 		{[T9a, T9b, T9c, T9d, T9e].map((C, i) => <Still key={'t9' + i} id={`T9-${i + 1}`} component={C} width={1280} height={720} />)}
+		<Composition id="V198" component={Video198} durationInFrames={V198_TOTAL} fps={60} width={1920} height={1080} />
 		<Still id="ArtTest" component={ArtTest} width={1920} height={1080} />
 	</>
 );

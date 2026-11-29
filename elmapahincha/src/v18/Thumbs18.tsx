@@ -9,7 +9,7 @@ import iso from '../iso3flag.json';
 
 // Video 18 thumbnails: world of flags with faces, darkened, big country characters.
 const FLAG = iso as Record<string, string>;
-const Txt: React.FC<{children: React.ReactNode; size: number; color?: string; style?: React.CSSProperties}> = ({children, size, color = '#FFF6E0', style}) => (
+export const Txt: React.FC<{children: React.ReactNode; size: number; color?: string; style?: React.CSSProperties}> = ({children, size, color = '#FFF6E0', style}) => (
 	<div style={{fontFamily: LILITA, fontSize: size, lineHeight: 1, color, WebkitTextStroke: `${size * 0.075}px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 ${size * 0.06}px 0 ${INK}`, whiteSpace: 'nowrap', ...style}}>{children}</div>
 );
 const HB = (() => { const b = WORLD.ARG.b; return {x0: b[0][0], y0: b[0][1], x1: b[1][0], y1: b[1][1]}; })();
@@ -37,10 +37,10 @@ const BigArg: React.FC<{h: number; x: number; y: number; mood: FaceMood; look?: 
 		</div>
 	);
 };
-const Spark: React.FC<{x: number; y: number; s: number}> = ({x, y, s}) => (
+export const Spark: React.FC<{x: number; y: number; s: number}> = ({x, y, s}) => (
 	<svg width={s} height={s} viewBox="-20 -20 40 40" style={{position: 'absolute', left: x - s / 2, top: y - s / 2}}><path d="M0 -18 Q3 -3 18 0 Q3 3 0 18 Q-3 3 -18 0 Q-3 -3 0 -18Z" fill="#FFE066" stroke={INK} strokeWidth={2.5} /></svg>
 );
-const CountryFace: React.FC<{k: string; flag: string; x: number; y: number; w: number; mood: FaceMood; rot?: number}> = ({k, flag, x, y, w, mood, rot = 0}) => {
+export const CountryFace: React.FC<{k: string; flag: string; x: number; y: number; w: number; mood: FaceMood; rot?: number}> = ({k, flag, x, y, w, mood, rot = 0}) => {
 	const b = WORLD[k].b; const bw = b[1][0] - b[0][0], bh = b[1][1] - b[0][1];
 	const S = w / bw, h = bh * S;
 	return (
@@ -62,7 +62,7 @@ const CountryFace: React.FC<{k: string; flag: string; x: number; y: number; w: n
 };
 const ALLK = Object.keys(FLAG).filter((k) => k !== 'FLK');
 const MOODS: FaceMood[] = ['scared', 'worried', 'shock', 'neutral', 'panic', 'sad'];
-const WorldFlags: React.FC<{cam: {x: number; y: number; z: number}}> = ({cam}) => {
+export const WorldFlags: React.FC<{cam: {x: number; y: number; z: number}}> = ({cam}) => {
 	const fills: Record<string, Fill> = {};
 	const faces: Record<string, FaceSpec> = {};
 	ALLK.forEach((k, i) => { if (!WORLD[k] || k === 'URY') return; fills[k] = {flag: FLAG[k]}; faces[k] = {mood: MOODS[(i * 7) % MOODS.length], size: 0.85, max: 110, look: [0.3 * Math.sin(i), 0.2 * Math.cos(i)]}; });
@@ -73,7 +73,7 @@ const WorldFlags: React.FC<{cam: {x: number; y: number; z: number}}> = ({cam}) =
 		</>
 	);
 };
-const Base: React.FC<{children: React.ReactNode}> = ({children}) => (
+export const Base: React.FC<{children: React.ReactNode}> = ({children}) => (
 	<AbsoluteFill style={{background: '#163E6E', overflow: 'hidden'}}>
 		<Fonts />
 		<FlagPreload flags={Object.values(FLAG)} />
@@ -81,10 +81,10 @@ const Base: React.FC<{children: React.ReactNode}> = ({children}) => (
 	</AbsoluteFill>
 );
 const RED2 = '#F0141F';
-const Top: React.FC<{children: React.ReactNode; size?: number}> = ({children, size = 150}) => <div style={{position: 'absolute', left: 0, right: 0, top: 26, display: 'flex', justifyContent: 'center'}}><Txt size={size} color="#FFFFFF">{children}</Txt></div>;
-const Bottom: React.FC<{children: React.ReactNode; size?: number; color?: string}> = ({children, size = 170, color = RED2}) => <div style={{position: 'absolute', left: 0, right: 0, bottom: 34, display: 'flex', justifyContent: 'center'}}><Txt size={size} color={color}>{children}</Txt></div>;
-const VSb: React.FC = () => <div style={{position: 'absolute', left: 960 - 115, top: 470, width: 230, height: 230, borderRadius: '50%', background: '#FFD23F', border: `10px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: 'rotate(-8deg)'}}><Txt size={115} color="#E8394A">VS</Txt></div>;
-const CAM = {x: 1900, y: 720, z: 0.85};
+export const Top: React.FC<{children: React.ReactNode; size?: number}> = ({children, size = 150}) => <div style={{position: 'absolute', left: 0, right: 0, top: 26, display: 'flex', justifyContent: 'center'}}><Txt size={size} color="#FFFFFF">{children}</Txt></div>;
+export const Bottom: React.FC<{children: React.ReactNode; size?: number; color?: string}> = ({children, size = 170, color = RED2}) => <div style={{position: 'absolute', left: 0, right: 0, bottom: 34, display: 'flex', justifyContent: 'center'}}><Txt size={size} color={color}>{children}</Txt></div>;
+export const VSb: React.FC = () => <div style={{position: 'absolute', left: 960 - 115, top: 470, width: 230, height: 230, borderRadius: '50%', background: '#FFD23F', border: `10px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: 'rotate(-8deg)'}}><Txt size={115} color="#E8394A">VS</Txt></div>;
+export const CAM = {x: 1900, y: 720, z: 0.85};
 
 const BlackBook: React.FC<{x: number; y: number; w: number; rot?: number}> = ({x, y, w, rot = 0}) => (
 	<div style={{position: 'absolute', left: x, top: y, width: w, height: w * 1.3, transform: `rotate(${rot}deg)`, borderRadius: '14px 34px 34px 14px', background: '#17181D', border: `10px solid ${INK}`, boxShadow: '0 18px 0 rgba(0,0,0,0.45)', padding: '30px 30px 30px 54px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: 18}}>
