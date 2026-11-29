@@ -1,0 +1,65 @@
+{
+"model": "sonic-3",
+"lines": [
+{
+"id": "c1_che",
+"voice": "dff81230-ff75-49a4-af44-f6b2f43500d8",
+"text": "¡Liechtenstein ya es de Suiza!",
+"language": "es",
+"emotion": [
+"content"
+],
+"speed": 1.05
+},
+{
+"id": "c2_smr",
+"voice": "ee16f140-f6dc-490e-a1ed-c1d537ea0086",
+"text": "¡Tengo mil setecientos años!",
+"language": "es",
+"emotion": [
+"sad"
+],
+"speed": 1.05
+},
+{
+"id": "c3_dnk",
+"voice": "a466f9e2-28eb-4bb7-925c-8e8984950700",
+"text": "¿Cuatro estrellas? Pues no te sirvieron.",
+"language": "es",
+"emotion": [
+"sarcastic"
+],
+"speed": 1.05
+},
+{
+"id": "c5_col",
+"voice": "7c1ecd2d-1c83-4d5d-a25c-b3820a274a2e",
+"text": "¡Norteamérica es mía, parce!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.05
+},
+{
+"id": "c1_deu",
+"voice": "4ad22058-7cb6-402c-a115-196cbfc25dce",
+"text": "¡Luxemburgo, fuera! Siguiente.",
+"language": "es",
+"emotion": [
+"calm"
+],
+"speed": 1.05
+},
+{
+"id": "c7_col",
+"voice": "7c1ecd2d-1c83-4d5d-a25c-b3820a274a2e",
+"text": "¡No, no, no! ¡Estaba tan cerca!",
+"language": "es",
+"emotion": [
+"sad"
+],
+"speed": 1.05
+}
+]
+}
