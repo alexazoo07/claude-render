@@ -1,0 +1,155 @@
+{
+"model": "sonic-3",
+"lines": [
+{
+"id": "x_est",
+"voice": "eede54e1-c038-4b4d-b655-809eeaa45c4c",
+"text": "¡El Báltico es mío!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "x_kor",
+"voice": "89f4372f-1f73-4b85-8e1e-5d24ed8bc826",
+"text": "Corea... unida por el fútbol.",
+"language": "es",
+"emotion": [
+"proud"
+],
+"speed": 1.08
+},
+{
+"id": "x_jam",
+"voice": "18f8d87b-0da9-4efa-b504-4580e303f7db",
+"text": "¡Jamaica manda en el Caribe, man!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "x_hun",
+"voice": "d1cbea67-e4d3-47cd-be2a-2bd4e646b002",
+"text": "¡Hungría vuelve a ser grande!",
+"language": "es",
+"emotion": [
+"proud"
+],
+"speed": 1.08
+},
+{
+"id": "x_sen",
+"voice": "80e11491-2d8a-4361-ac61-c4f3e0a4f7e7",
+"text": "¡África occidental es mía!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "x_irn",
+"voice": "40f9b5d1-bc79-43a6-b5cc-1c692b3b40d2",
+"text": "¡El golfo entero es mío!",
+"language": "es",
+"emotion": [
+"proud"
+],
+"speed": 1.08
+},
+{
+"id": "x_grc",
+"voice": "79693aee-1207-4771-a01e-20c393c89e6f",
+"text": "¡Siete! ¡Siete goles!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "x_bel",
+"voice": "ce74c4da-4aee-435d-bc6d-81d1a9367e12",
+"text": "¿Bélgica en Asia? Pues sí.",
+"language": "es",
+"emotion": [
+"sarcastic"
+],
+"speed": 1.08
+},
+{
+"id": "x_swe",
+"voice": "8c889eba-5b31-4179-8fb2-37bbee22db64",
+"text": "Rusia... tack så mycket.",
+"language": "es",
+"emotion": [
+"calm"
+],
+"speed": 1.08
+},
+{
+"id": "x_civ",
+"voice": "fbc431c6-7d79-4ef5-b1bb-aab9f579c690",
+"text": "¡Camerún y Nigeria, al bolsillo!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "x_omn",
+"voice": "b0aa4612-81d2-4df3-9730-3fc064754b1f",
+"text": "¿La India? ¡Ahora es mía!",
+"language": "es",
+"emotion": [
+"excited"
+],
+"speed": 1.08
+},
+{
+"id": "x_cod",
+"voice": "8f1e9d27-96ff-405e-9213-7432a784ac0b",
+"text": "¡El Congo no para de crecer!",
+"language": "es",
+"emotion": [
+"proud"
+],
+"speed": 1.08
+},
+{
+"id": "x_sen2",
+"voice": "80e11491-2d8a-4361-ac61-c4f3e0a4f7e7",
+"text": "¿Top cinco del mundo? ¡Ahí estoy!",
+"language": "es",
+"emotion": [
+"proud"
+],
+"speed": 1.08
+},
+{
+"id": "x_arg3",
+"voice": "06cce9d4-865f-4ebc-ae1d-c72b0ab7f646",
+"text": "Sudamérica entera... y quiero más.",
+"language": "es",
+"emotion": [
+"confident"
+],
+"speed": 1.08
+},
+{
+"id": "x_esp4",
+"voice": "d813d699-27f0-4231-83b4-6bd1bce106ba",
+"text": "Vamos con todo.",
+"language": "es",
+"emotion": [
+"confident"
+],
+"speed": 1.08
+}
+]
+}
