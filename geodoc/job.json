@@ -1,1 +1,1 @@
-{"project": "mexico", "mode": "discover", "args": "--only f131,f132,f133", "id": "d5"}
+{"project": "mexico", "mode": "script", "args": "patches.py mexico --until 135", "id": "p1"}
