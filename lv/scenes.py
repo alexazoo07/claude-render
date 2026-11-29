@@ -65,7 +65,7 @@ def load_rgba(p):
 def init(D):
     global w, PR
     w = World(D)
-    for iso in LATAM + ['USA', 'CAN']:
+    for iso in LATAM + ['USA', 'CAN', 'CHN']:
         S[iso] = w.shape(iso, frac=0.01)
     def norm(st): return cv2.resize(st, None, fx=256 / max(st.shape[:2]), fy=256 / max(st.shape[:2]), interpolation=cv2.INTER_AREA)
     for f in glob.glob(os.path.join(HERE2, 'ic', STYLE, '*.png')):
@@ -261,7 +261,12 @@ def cams():
     T = cs
     return [(0, 0, (-68, -14, 168, 880)),
             (T('spoiler'), T('spoiler') + 4, (-68, -14, 158, 980)),
-            (T('tres') - 0.5, T('tres') + 0.5, (-72, -12, 150, 960)),
+            (wt('tres', 'café') - 0.55, wt('tres', 'café') + 0.05, (-50, -11, 62, 960)),
+            (wt('tres', 'café') + 0.45, wt('tres', 'café') + 1.05, (-76, 12, 128, 960)),
+            (wt('tres', 'aguacate') - 0.45, wt('tres', 'aguacate') + 0.05, (-102, 22.5, 40, 960)),
+            (wt('tres', 'aguacate') + 0.45, wt('tres', 'aguacate') + 1.0, (-99, 30, 58, 960)),
+            (wt('tres', 'cobre') - 0.45, wt('tres', 'cobre') + 0.05, (-71, -29, 48, 960)),
+            (wt('tres', 'cobre') + 0.45, wt('tres', 'cobre') + 1.4, (-162, 0, 225, 960)),
             (T('despensa'), T('despensa') + 3.5, (-70, -15, 142, 960)),
             (T('recorrer') - 0.4, T('recorrer') + 0.6, (-70, -12, 158, 1150)),
             (T('mexico') - 0.5, T('mexico') + 0.6, (-101, 23, 40, 1190)),
@@ -299,14 +304,18 @@ def frame1(t):
     a = win(t, T('cerca'), T('tres') - 0.2, 0.25, 0.3)
     if a > 0: pill(img, 'MIRA A TU ALREDEDOR', 1300, 960, a, 40)
     # ---------- three everyday things
-    end3 = T('despensa') + 0.6
-    for key, word, ll, lab in [('coffee', 'café', LL['BRA'], 'CAFÉ'), ('avocado', 'aguacate', LL['MEX'], 'AGUACATE'),
-                               ('copper', 'cobre', LL['CHL'], 'COBRE')]:
-        icon_at(img, cam, key, ll, t, wt('tres', word) - 0.05, end3, 250, lab)
-    if t > wt('tres', 'cables') and t < end3 + 0.4:
-        xy, _ = cam.project(np.array(LL['CHL'], float))
-        a = 1 - P(t, end3, end3 + 0.35)
-        place(img, IC['phone'], xy[0] + 165, xy[1] - 30, pop(t, wt('tres', 'móvil') - 0.05) * 130 / 256, a, rot=-10)
+    end3 = T('despensa') - 0.2
+    prods = [('coffee', 'café', LL['BRA'], 'CAFÉ DE BRASIL', 'USA', (-98, 39), 'EE. UU.', (60, 200, 255)),
+             ('avocado', 'aguacate', LL['MEX'], 'AGUACATE DE MÉXICO', 'USA', (-98, 38), 'EE. UU.', (90, 220, 120)),
+             ('copper', 'cobre', LL['CHL'], 'COBRE DE CHILE', 'CHN', (103, 34), 'CHINA', (70, 150, 240))]
+    for i, (key, word, ll, lab, diso, dll, dlab, col) in enumerate(prods):
+        t0 = wt('tres', word) - 0.05
+        t1 = (wt('tres', prods[i + 1][1]) - 0.45) if i < 2 else end3
+        if t < t0 - 0.1 or t > t1 + 0.45: continue
+        fa = P(t, t0 + 0.5, t0 + 0.9) * (1 - P(t, t1, t1 + 0.4))
+        if fa > 0: draw_shape(w, img, cam, S[diso], fill=col, falpha=0.45 * fa, line=WHITE, lalpha=fa, th=2, glow=0.8, gcol=col)
+        flow(img, cam, ll, dll, t, t0 + 0.55, t1, col, dlab, key, 0.25 if diso == 'USA' else -0.18, width=8, dur=0.8)
+        icon_at(img, cam, key, ll, t, t0, t1, 210, lab)
     # ---------- pantry and mines
     t_d, t_m = wt('despensa', 'despensas'), wt('despensa', 'minas')
     endd = T('recorrer') + 0.2
@@ -439,14 +448,6 @@ def frame1(t):
         place(img, LG['flag_br'], 1240, 115, pop(t, t_br - 0.2) * 0.55, a)
         big(img, 'BRASIL', 1240, 215, a, 92, (90, 220, 120))
     # ---------- export arrows, ripples, bursts
-    t3 = {k: wt('tres', k) for k in ('café', 'aguacate', 'cobre')}
-    flow(img, cam, LL['BRA'], (-22, 22), t, t3['café'] + 0.35, end3, (60, 200, 255), 'EUROPA', 'coffee', 0.22)
-    flow(img, cam, LL['MEX'], (-82, 30), t, t3['aguacate'] + 0.35, end3, (90, 220, 120), 'EE. UU.', 'avocado', 0.3, lab_side=1)
-    flow(img, cam, LL['CHL'], (-128, -8), t, t3['cobre'] + 0.35, end3, (70, 140, 240), 'CHINA', 'copper', 0.25, lab_side=1)
-    td = wt('despensa', 'planeta') - 0.6
-    flow(img, cam, (-62, -15), (-100, 28), t, td, endd - 0.3, GOLD, 'EE. UU.', 'package', -0.3, lab_side=1)
-    flow(img, cam, (-50, -10), (-22, 20), t, td + 0.15, endd - 0.3, GOLD, 'EUROPA', 'ship', 0.25)
-    flow(img, cam, (-72, -30), (-125, -12), t, td + 0.3, endd - 0.3, GOLD, 'ASIA', 'ship', -0.25, lab_side=1)
     flow(img, cam, LL['MICH'], (-99, 31.5), t, wt('diez', 'salen') - 0.2, end_ag, (90, 220, 120), 'EE. UU.', 'avocado', 0.3, lab_side=1)
     flow(img, cam, (-101, 25.5), (-99, 32), t, wt('cerveza', 'mayor'), end_b, GOLD, 'EE. UU.', 'beer', -0.3, lab_side=1)
     flow(img, cam, (-99, 23), (-86, 27), t, wt('cerveza', 'mayor') + 0.3, end_b, GOLD, 'EUROPA', 'beer', -0.25, lab_side=1)
@@ -470,7 +471,7 @@ SFX = []
 def sfx_events():
     T = cs; ev = [(0.15, 'pop'), (0.45, 'pop'), (0.75, 'pop')]
     ev += [(wt('spoiler', 'sorprender'), 'pop'), (T('cerca'), 'pop')]
-    ev += [(T('tres') - 0.5, 'whoosh')] + [(wt('tres', x) - 0.05, 'pop') for x in ('café', 'aguacate', 'cobre')]
+    ev += [(wt('tres', x) - 0.55, 'whoosh') for x in ('café', 'aguacate', 'cobre')] + [(wt('tres', x) - 0.05, 'pop') for x in ('café', 'aguacate', 'cobre')] + [(wt('tres', x) + 0.55, 'swish') for x in ('café', 'aguacate', 'cobre')]
     ev += [(wt('despensa', 'despensas') - 0.3 + i * 0.12, 'tick') for i in range(6)] + [(wt('despensa', 'minas') - 0.1 + i * 0.12, 'tick') for i in range(4)]
     ev += [(T('recorrer') - 0.4, 'whoosh'), (T('mexico') - 0.5, 'whoosh'), (T('mexico') + 0.25, 'hit'), (wt('aguacate', 'aguacate') - 0.1, 'pop'),
            (wt('aguacate', 'mayor'), 'pop'), (wt('diez', 'cuatro') - 0.1, 'swish')] + [(wt('diez', 'cuatro') + 0.1 + i * 0.09, 'tick') for i in range(10)]

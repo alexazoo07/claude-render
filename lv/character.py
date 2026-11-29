@@ -18,7 +18,7 @@ POSES = {   # (L_up, L_lo, R_up, R_lo) degrees from hanging down, + = outward / 
     'shrug': (40, 112, 44, 112),
     'walk':  (18, 30, 20, 10),
 }
-AUTO = ['talk', 'open', 'talk2', 'count', 'up', 'talk', 'shrug', 'open']
+AUTO = ['talk', 'open', 'talk2', 'talk', 'count', 'open', 'talk2', 'shrug']
 OUT = (45, 32, 28)
 SKIN = (226, 170, 125); SKIN_D = (196, 138, 98)
 HAIR = (88, 80, 78); BEARD = (96, 88, 86)
@@ -51,21 +51,48 @@ class Presenter:
         self.onsets = np.array(pk, np.float32) / fps_env
         sw, last = [], -9
         for o in self.onsets:
-            if o - last >= 1.3: sw.append(o); last = o
+            if o - last >= 2.6: sw.append(o); last = o
         self.switch = np.array(sw, np.float32)
         self._ev = None
+        # smoothed control signals (100 Hz): mouth with fast attack / slower release, emphasis low-passed
+        n = len(e); mouth = np.zeros(n, np.float32); m = 0.0
+        for i in range(n):
+            k = 0.55 if e[i] > m else 0.25
+            m += (e[i] - m) * k; mouth[i] = m
+        self.mouth = mouth
+        raw = np.zeros(n, np.float32)
+        for o in self.onsets:
+            i0 = int(o * fps_env); L = np.arange(0, min(80, n - i0))
+            raw[i0:i0 + len(L)] += np.exp(-L / 100 * 4.0) * (1 - np.exp(-L / 100 * 25))
+        def lowpass(x, k):
+            y = np.zeros_like(x); v = 0.0
+            for i in range(len(x)):
+                v += (x[i] - v) * k; y[i] = v
+            return y
+        self.ems = np.clip(lowpass(lowpass(raw, 0.12), 0.12), 0, 1)
+        self.lvls = lowpass(lowpass(e, 0.08), 0.08)
+        self.zs = lowpass(self.zcr, 0.2)
 
-    def level(self, t):
-        i = int(t * self.fe)
-        return float(self.env[i]) if 0 <= i < len(self.env) else 0.0
+    def _s(self, arr, t, default=0.0):
+        x = t * self.fe; i = int(math.floor(x)); f = x - i
+        if i < 0 or i + 1 >= len(arr): return default
+        return float(arr[i] * (1 - f) + arr[i + 1] * f)
 
-    def bright(self, t):
-        i = int(t * self.fe)
-        return float(self.zcr[i]) if 0 <= i < len(self.zcr) else 0.5
+    def level(self, t): return self._s(self.mouth, t)
 
-    def emph(self, t):
-        o = self.onsets[(self.onsets <= t) & (self.onsets > t - 0.8)]
-        return float(np.clip(np.exp(-(t - o) * 6).sum(), 0, 1.2)) if len(o) else 0.0
+    def body(self, t): return self._s(self.lvls, t)
+
+    def bright(self, t): return self._s(self.zs, t, 0.5)
+
+    def emph(self, t): return self._s(self.ems, t)
+
+    def mw(self, t, name):
+        w = 0.0; prev = 'happy'; pt = -9
+        cur = 'happy'
+        for (mt, mm) in sorted(self.moods):
+            if mt <= t: prev, cur, pt = cur, mm, mt
+        s = sm((t - pt) / 0.5)
+        return (1 - s) * (prev == name) + s * (cur == name)
 
     def mood(self, t):
         m = 'happy'
@@ -90,7 +117,8 @@ class Presenter:
         prev = POSES['idle']; cur = prev; prev_t = -9; name = 'idle'
         for (pt, nm) in self.events():
             if pt <= t: prev, prev_t, cur, name = cur, pt, POSES[nm], nm
-        s = sm((t - prev_t) / 0.35)
+        s = (t - prev_t) / 0.8
+        s = min(max(s, 0.0), 1.0); s = s * s * s * (s * (6 * s - 15) + 10)
         return tuple(lerp(a, b, s) for a, b in zip(prev, cur)), name
 
     def state(self, t):
@@ -111,22 +139,30 @@ class Presenter:
         im = Image.new('RGBA', (W0 * S, H0 * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         ox, oy = W0 / 2, H0 - 26
         P = lambda p: ((ox + p[0]) * S, (oy + p[1]) * S)
-        lvl = self.level(t); em = self.emph(t); mood = self.mood(t)
+        lvl = self.level(t); em = self.emph(t); mood = self.mood(t); bl = self.body(t)
         (lu, ll, ru, rl), nm = self.pose_at(t)
-        if walk is not None: lu, ll, ru, rl = POSES['walk']; nm = 'walk'
-        if nm in ('talk', 'talk2', 'count', 'open', 'up', 'shrug'):
-            w = math.sin(t * 4.7) * 10 * min(1, lvl * 3 + 0.2) + em * 12
-            if nm == 'talk2': lu += w; ll += w * 0.8
-            else: ru += w; rl += w * 0.7
-            if nm in ('open', 'up', 'shrug'): lu += w * 0.7; ll += w * 0.5
-        if nm == 'wave': rl += 24 * math.sin(t * 9)
+        wk = 0.0
         if walk is not None:
-            ph = walk * 2 * math.pi; lu += 14 * math.sin(ph); ru -= 14 * math.sin(ph)
-        bob = 3 * math.sin(t * 2.0) + lvl * 5 + em * 6
-        lean = 2.5 * math.sin(t * 0.8) + (5 if walk is not None else 0) + em * 2.5
+            wk = min(1.0, walk * 2, (2.4 - walk) * 2)
+            wl = POSES['walk']; lu, ll, ru, rl = [lerp(a, b, sm(wk)) for a, b in zip((lu, ll, ru, rl), wl)]
+        # smooth secondary motion: slow sways + speech energy + accents (all low-passed)
+        talkamt = min(1.0, bl * 2.2)
+        sway = math.sin(t * 2.1) * 0.6 + math.sin(t * 1.3 + 0.7) * 0.4
+        sway2 = math.sin(t * 1.7 + 2.0) * 0.6 + math.sin(t * 0.9 + 1.1) * 0.4
+        if nm != 'wave':
+            ru += (7 * sway + 10 * em) * talkamt; rl += (9 * sway2 + 8 * em) * talkamt
+            lu += (4 * sway2 + 5 * em) * talkamt * 0.6; ll += 5 * sway * talkamt * 0.6
+        else:
+            rl += 20 * math.sin(t * 7)
+        ru += 2.0 * math.sin(t * 1.1); lu += 2.0 * math.sin(t * 0.95 + 1)          # idle breathing of arms
+        if walk is not None:
+            ph = walk * 2 * math.pi; lu += 12 * math.sin(ph) * wk; ru -= 12 * math.sin(ph) * wk
+        bob = 2.5 * math.sin(t * 1.6) + bl * 4 + em * 4
+        lean = 2.0 * math.sin(t * 0.7) + 4 * wk + em * 1.8
         hip = np.array([0.0, -232 + bob * 0.3])
         neck = hip + np.array([math.sin(lean * D2R) * 175, -175 + bob * 0.35])
-        tilt = 4 * math.sin(t * 0.63 + 1) + (5 if mood == 'curious' else 0)
+        hp, cw, sp, sw_ = self.mw(t, 'happy'), self.mw(t, 'curious'), self.mw(t, 'surprised'), self.mw(t, 'serious')
+        tilt = 3.5 * math.sin(t * 0.55 + 1) + 1.5 * math.sin(t * 0.31) + 4 * cw
         head = neck + np.array([math.sin(lean * D2R) * 20 + tilt * 0.9, -82 + em * 5 - abs(tilt) * 0.2])
 
         def line(a, b, w, col, ow=5):
@@ -143,7 +179,7 @@ class Presenter:
         def ell(c, rx, ry, col, ow=5):
             c = P(c); d.ellipse([c[0] - rx * S, c[1] - ry * S, c[0] + rx * S, c[1] + ry * S], fill=col, outline=OUT if ow else None, width=int(ow * S))
 
-        sw = 24 * math.sin(walk * 2 * math.pi) if walk is not None else 0
+        sw = 24 * math.sin(walk * 2 * math.pi) * wk if walk is not None else 0
         feet = []
         for side, s2 in ((-1, sw), (1, -sw)):
             h0 = hip + [side * 22, 0]
@@ -208,43 +244,44 @@ class Presenter:
         ell(head + [-36, 22], 11, 7, (236, 150, 130), 0); ell(head + [36, 22], 11, 7, (236, 150, 130), 0)
         poly([head + [-60, -20], head + [-48, -34], head + [-44, 10], head + [-56, 18]], HAIR, 0)
         poly([head + [60, -20], head + [48, -34], head + [44, 10], head + [56, 18]], HAIR, 0)
-        glance = (t % 6.0) < 2.2
-        look = (2 if glance else 7) if dx == 0 else -6
-        lookv = -1 if em > 0.4 else 0
-        blink = (t % 3.7) < 0.11 or ((t + 1.3) % 7.9) < 0.09
-        surprise = mood == 'surprised'
-        eye_s = 1 + 0.22 * min(1, em) + (0.25 if surprise else 0)
-        lid = 0.35 if mood == 'serious' else 0.0
+        gl = 0.5 + 0.5 * math.sin(t * 0.9)
+        look = lerp(2, 7, sm(gl * 1.6 - 0.3)) if dx == 0 else -6
+        lookv = -1.5 * em
+        bph = min(t % 3.7, (t + 1.3) % 7.9)
+        blink = bph < 0.13
+        half = 0.07 <= bph < 0.13
+        eye_s = 1 + 0.15 * em + 0.2 * sp
+        lid = 0.35 * sw_
         for ex in (-24, 24):
             cc = head + [ex + look, -8 + lookv]
-            if blink:
+            if blink and not half:
                 d.line([P(cc + [-8, 1]), P(cc + [8, 1])], fill=OUT, width=int(4 * S))
             else:
                 ell(cc, 9 * eye_s, 10 * eye_s, (255, 255, 255), 0)
                 ell(cc + [look * 0.35, 1], 5.5 * eye_s, 7 * eye_s, (30, 24, 22), 0)
                 ell(cc + [look * 0.35 - 2, -2], 2, 2, (255, 255, 255), 0)
-                if lid > 0:
+                if lid > 0.02:
                     a_, b_ = P(cc + [-11, -12]), P(cc + [11, -12 + 22 * lid])
                     d.rectangle([a_[0], a_[1], b_[0], b_[1]], fill=SKIN)
             g = P(head + [ex + look * 0.6, -8]); r = 19 * S
             d.ellipse([g[0] - r, g[1] - r, g[0] + r, g[1] + r], outline=(30, 24, 22), width=int(5 * S))
         d.line([P(head + [-6 + look * 0.6, -10]), P(head + [6 + look * 0.6, -10])], fill=(30, 24, 22), width=int(4 * S))
-        braise = 7 * min(1, em) + (9 if surprise else 0) + (3 if mood == 'happy' else 0)
+        braise = 7 * em + 8 * sp + 3 * hp
         for side, ex in ((-1, -24), (1, 24)):
-            extra = 6 if (mood == 'curious' and side == 1) else 0
-            frown = 5 if mood == 'serious' else 0
+            extra = 6 * cw * (side == 1)
+            frown = 5 * sw_
             by = -38 - braise - extra
             p_in, p_out = head + [ex - side * 13 + look, by + 3 + frown * 0.8], head + [ex + side * 13 + look, by - 1 - frown * 0.2]
             d.line([P(p_in), P(p_out)], fill=HAIR, width=int(7 * S))
         ell(head + [look * 0.8, 12], 10, 9, SKIN_D, 3)
-        mo = min(1.0, lvl * 2.4) * (1 + 0.25 * min(1, em))
+        mo = min(1.0, lvl * 2.2) * (1 + 0.15 * em)
         br = self.bright(t)
         wide = 0.75 + 0.6 * br
         mc = head + [look * 0.7, 37]
         if mo > 0.06:
             mw, mh = (11 + 9 * wide) * (1 - 0.25 * (1 - br) * mo), 3 + 15 * mo
             top = mc[1] - mh * 0.35
-            hap = 3 if mood == 'happy' else 0
+            hap = 3 * hp
             pts = [np.array((mc[0] - mw * math.cos(math.pi * k / 24), top + mh * 1.25 * math.sin(math.pi * k / 24))) for k in range(25)]
             pts += [np.array((mc[0] + mw * 0.9, top - 2 - hap)), np.array((mc[0] - mw * 0.9, top - 2 - hap))]
             poly(pts, (100, 26, 34), 3)
@@ -253,7 +290,7 @@ class Presenter:
             if mo > 0.4:
                 ell(np.array((mc[0], top + mh * 0.95)), mw * 0.5, 3 + 3 * mo, (222, 96, 100), 0)
         else:
-            curve = 7 if mood == 'happy' else (2 if mood == 'curious' else -1)
+            curve = 7 * hp + 2 * cw - 1 * sw_
             d.line([P(mc + [-15, -4]), P(mc + [0, -4 + curve]), P(mc + [15, -4])], fill=(100, 26, 34), width=int(5 * S), joint='curve')
         mx = head + [look * 0.7, 24]
         ml = -3 * mo
