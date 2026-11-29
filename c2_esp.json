@@ -1,0 +1,29 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.36,
+  "text": " Andorra, te vienes conmigo.",
+  "words": [
+   {
+    "w": " Andorra,",
+    "s": 0.0,
+    "e": 0.6
+   },
+   {
+    "w": " te",
+    "s": 0.92,
+    "e": 0.96
+   },
+   {
+    "w": " vienes",
+    "s": 0.96,
+    "e": 1.14
+   },
+   {
+    "w": " conmigo.",
+    "s": 1.14,
+    "e": 1.36
+   }
+  ]
+ }
+]
