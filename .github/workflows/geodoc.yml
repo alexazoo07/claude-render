@@ -1,0 +1,87 @@
+# Motor geo-cinematic-documentary. Se activa al subir a una rama gcd-<proyecto> un geodoc/job.json:
+#   {"project": "mexico", "mode": "discover" | "fetch" | "render", "args": "...", "machines": 16, "fps": 60, "id": "único"}
+# (se usa push y no workflow_dispatch para no tocar la rama principal del repositorio)
+name: geodoc
+on:
+  push:
+    branches: ["gcd-*"]
+    paths: ["geodoc/job.json"]
+permissions: {contents: write}
+jobs:
+  cfg:
+    runs-on: ubuntu-latest
+    outputs:
+      project: ${{ steps.j.outputs.project }}
+      mode: ${{ steps.j.outputs.mode }}
+      args: ${{ steps.j.outputs.args }}
+      machines: ${{ steps.j.outputs.machines }}
+      fps: ${{ steps.j.outputs.fps }}
+      list: ${{ steps.j.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: geodoc/job.json}
+      - id: j
+        run: |
+          python3 - <<'P' >> $GITHUB_OUTPUT
+          import json; j = json.load(open("geodoc/job.json"))
+          n = int(j.get("machines", 16))
+          print(f"project={j['project']}"); print(f"mode={j['mode']}"); print(f"args={j.get('args','')}")
+          print(f"machines={n}"); print(f"fps={j.get('fps',60)}"); print(f"list={json.dumps(list(range(n)))}")
+          P
+  assets:
+    if: inputs.mode != 'render'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "gcd-${{ needs.cfg.outputs.project }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && pip install -q numpy pillow
+      - name: discover / fetch
+        working-directory: geodoc
+        env: {PEXELS_API_KEY: "${{ secrets.PEXELS_API_KEY }}", PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}"}
+        run: |
+          if [ "${{ needs.cfg.outputs.mode }}" = discover ]; then python3 -I tools/assets/discover.py public/work/${{ needs.cfg.outputs.project }} --per 6 ${{ needs.cfg.outputs.args }};
+          else python3 -I tools/assets/fetch.py public/work/${{ needs.cfg.outputs.project }} ${{ needs.cfg.outputs.args }}; fi
+      - name: commit
+        run: |
+          git config user.name geodoc-bot && git config user.email geodoc-bot@users.noreply.github.com
+          find geodoc/public/work/${{ needs.cfg.outputs.project }}/assets -name tmp -type d -prune -exec rm -rf {} + || true
+          git add -f geodoc/public/work/${{ needs.cfg.outputs.project }} geodoc/public/assets/clips 2>/dev/null || true
+          git commit -qm "geodoc ${{ needs.cfg.outputs.mode }} ${{ needs.cfg.outputs.project }}" || echo "sin cambios"
+          git pull -q --rebase origin gcd-${{ needs.cfg.outputs.project }} || true
+          git push -q origin HEAD:gcd-${{ needs.cfg.outputs.project }}
+  render:
+    needs: cfg
+    if: needs.cfg.outputs.mode == 'render'
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {i: "${{ fromJson(needs.cfg.outputs.list) }}"}}
+    defaults: {run: {working-directory: geodoc}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "gcd-${{ needs.cfg.outputs.project }}"}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && npm ci --no-audit --no-fund && npx remotion browser ensure
+      - run: npx remotion bundle src/index.ts --out-dir build --public-dir public
+      - run: python3 -I tools/08_render.py public/work/${{ needs.cfg.outputs.project }} --fps ${{ needs.cfg.outputs.fps }} --shard ${{ matrix.i }}/${{ needs.cfg.outputs.machines }} --chunks-only --concurrency 4
+      - uses: actions/upload-artifact@v4
+        with: {name: "chunks-${{ matrix.i }}", path: "geodoc/out/${{ needs.cfg.outputs.project }}/chunks_*/*.mp4", retention-days: 2, if-no-files-found: ignore}
+  merge:
+    needs: [cfg, render]
+    runs-on: ubuntu-latest
+    defaults: {run: {working-directory: geodoc}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "gcd-${{ needs.cfg.outputs.project }}"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with: {path: "geodoc/out/dl", pattern: "chunks-*", merge-multiple: true}
+      - run: |
+          D=out/${{ needs.cfg.outputs.project }}/chunks_${{ needs.cfg.outputs.fps }}_1; mkdir -p $D && mv out/dl/*.mp4 $D/
+          python3 -I tools/08_render.py public/work/${{ needs.cfg.outputs.project }} --fps ${{ needs.cfg.outputs.fps }}
+          F=$(ls out/${{ needs.cfg.outputs.project }}/*.mp4 | grep -v video_noaudio | head -1)
+          mkdir -p /tmp/o && md5sum "$F" | cut -d' ' -f1 > /tmp/o/md5 && split -b 90M -d -a 3 "$F" /tmp/o/part_
+          cd /tmp/o && git init -q && git checkout -q -b gcd-out-${{ needs.cfg.outputs.project }} && git add . && \
+            git -c user.name=geodoc-bot -c user.email=geodoc-bot@users.noreply.github.com commit -qm "render" && \
+            git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" gcd-out-${{ needs.cfg.outputs.project }}
