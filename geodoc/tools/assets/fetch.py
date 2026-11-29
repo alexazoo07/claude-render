@@ -48,8 +48,12 @@ def main(a):
         ref = ref.replace(":nocap", "")
         if "@" in ref: ref, st = ref.rsplit("@", 1); start = float(st)
         prov, cid = ref.split(":", 1)
-        cj = json.loads((work / f"assets/candidates/{sid}/candidates.json").read_text())
-        c = next((x for x in cj["candidates"] if x["provider"] == prov and x["id"] == cid), None)
+        c = None
+        # primero en los candidatos de la escena; si no, en los de cualquier otra escena del proyecto
+        for cf in [work / f"assets/candidates/{sid}/candidates.json"] + sorted((work / "assets/candidates").glob("*/candidates.json")):
+            if not cf.exists(): continue
+            c = next((x for x in json.loads(cf.read_text())["candidates"] if x["provider"] == prov and x["id"] == cid), None)
+            if c: break
         if not c: print(f"{sid}: candidato {ref} no encontrado"); continue
         s = scenes[sid]; need = s["end"] - s["start"] + 1.0
         raw = ROOT / "public/assets/raw" / f"{prov}_{re.sub(r'[^A-Za-z0-9]+', '_', cid)[:60]}{Path(c['url'].split('?')[0]).suffix or '.mp4'}"
