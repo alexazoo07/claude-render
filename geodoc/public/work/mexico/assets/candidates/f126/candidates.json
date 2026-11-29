@@ -1,0 +1,289 @@
+{
+ "scene": "f126",
+ "queries": [
+  "Mexico landscape aerial",
+  "Oaxaca mountains aerial",
+  "Chichen Itza aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18390",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+   "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+   "page": "https://pixabay.com/videos/id-18390/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "192649",
+   "preview_video": "https://cdn.pixabay.com/video/2023/12/09/192649-892970391_tiny.mp4",
+   "title": "nature, trees, forest, snow, aerial view, winter, hill, landscape, winter landscape, white",
+   "page": "https://pixabay.com/videos/id-192649/",
+   "url": "https://cdn.pixabay.com/video/2023/12/09/192649-892970391_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 28,
+   "thumb": "https://cdn.pixabay.com/video/2023/12/09/192649-892970391_medium.jpg",
+   "author": "agentluca",
+   "author_url": "https://pixabay.com/users/agentluca-39968068/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/12/09/192649-892970391_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "34608",
+   "preview_video": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_tiny.mp4",
+   "title": "mountain, sky, fog, hills, aerial, forest, gloomy, woods, scenic, landscape, nature, clouds, natural, trees, earth day",
+   "page": "https://pixabay.com/videos/id-34608/",
+   "url": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 21,
+   "thumb": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.jpg",
+   "author": "bellergy",
+   "author_url": "https://pixabay.com/users/bellergy-1846871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "7266",
+   "preview_video": "https://cdn.pixabay.com/video/2017/01/12/7266-199224637_tiny.mp4",
+   "title": "tulum, mexico, temples, beach, shore, aerial view, reef, sea, palm trees, vacation, water, travel, nature, summer, landscape, seaside, relax, coastline, sand, sunny, beach sand, turquoise, caribbean, tropic, relaxation, island, peaceful, hawaii, paradise, seashore, seascape, tropical, scenic, blue",
+   "page": "https://pixabay.com/videos/id-7266/",
+   "url": "https://cdn.pixabay.com/video/2017/01/12/7266-199224637_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2017/01/12/7266-199224637_medium.jpg",
+   "author": "Coverr-Free-Footage",
+   "author_url": "https://pixabay.com/users/Coverr-Free-Footage-1281706/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2017/01/12/7266-199224637_medium.jpg"
+   ],
+   "score": 0.703,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "26352",
+   "preview_video": "https://cdn.pixabay.com/video/2019/08/29/26352-357839096_tiny.mp4",
+   "title": "drone, park, summer, forest, flying, landscape, city, games, basketball court, flight, mexico, aerial",
+   "page": "https://pixabay.com/videos/id-26352/",
+   "url": "https://cdn.pixabay.com/video/2019/08/29/26352-357839096_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "thumb": "https://cdn.pixabay.com/video/2019/08/29/26352-357839096_medium.jpg",
+   "author": "MarandaP",
+   "author_url": "https://pixabay.com/users/MarandaP-7632346/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/08/29/26352-357839096_medium.jpg"
+   ],
+   "score": 0.703,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "191354",
+   "preview_video": "https://cdn.pixabay.com/video/2023/11/29/191354-890134722_tiny.mp4",
+   "title": "volcano, mountain, jungle, aerial, drone, forest, palm trees, island, exotic, bali, nature, indonesia",
+   "page": "https://pixabay.com/videos/id-191354/",
+   "url": "https://cdn.pixabay.com/video/2023/11/29/191354-890134722_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 7,
+   "thumb": "https://cdn.pixabay.com/video/2023/11/29/191354-890134722_medium.jpg",
+   "author": "fifthplanett",
+   "author_url": "https://pixabay.com/users/fifthplanett-25246325/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/11/29/191354-890134722_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "168811",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_tiny.mp4",
+   "title": "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view",
+   "page": "https://pixabay.com/videos/id-168811/",
+   "url": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg",
+   "author": "adamduda",
+   "author_url": "https://pixabay.com/users/adamduda-37783762/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "14205",
+   "preview_video": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_tiny.mp4",
+   "title": "river, mountains, bridge, nature, water, ireland, iceland, europe, london, norway, clouds, environment, drone, aerial, aerial video, green, blue",
+   "page": "https://pixabay.com/videos/id-14205/",
+   "url": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg",
+   "author": "OjasweinGuptaOJG",
+   "author_url": "https://pixabay.com/users/OjasweinGuptaOJG-7920237/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "7328",
+   "preview_video": "https://cdn.pixabay.com/video/2017/01/13/7328-199383367_tiny.mp4",
+   "title": "snowy trees, above, winter, landscape, forest, aerial, snow, revealing, nature, sunset, cold, natural, trees, environment, frost, sky, weather, white, scene, scenic, wilderness, outdoors, snowfall, aerial view",
+   "page": "https://pixabay.com/videos/id-7328/",
+   "url": "https://cdn.pixabay.com/video/2017/01/13/7328-199383367_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 28,
+   "thumb": "https://cdn.pixabay.com/video/2017/01/13/7328-199383367_medium.jpg",
+   "author": "invisiblepower",
+   "author_url": "https://pixabay.com/users/invisiblepower-3810957/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2017/01/13/7328-199383367_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:U.S. Army - Atom Bomb Effects.webm",
+   "title": "U.S. Army - Atom Bomb Effects.webm Color footage of atomic bomb tests with active duty military personnel at Camp Desert Rock, Nevada Test Site, Nevada. Shows soldiers in foxholes as nuclear detonation occurs nearby; light and shockwav",
+   "page": "https://commons.wikimedia.org/wiki/File:U.S._Army_-_Atom_Bomb_Effects.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/U.S._Army_-_Atom_Bomb_Effects.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 640,
+   "h": 480,
+   "dur": 513.713,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/U.S._Army_-_Atom_Bomb_Effects.webm/500px-U.S._Army_-_Atom_Bomb_Effects.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "U.S. Army",
+   "author_url": "https://commons.wikimedia.org/wiki/File:U.S._Army_-_Atom_Bomb_Effects.webm",
+   "license": "Public domain",
+   "license_url": "",
+   "type": "video",
+   "attribution_required": false,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/U.S._Army_-_Atom_Bomb_Effects.webm/500px-U.S._Army_-_Atom_Bomb_Effects.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.429,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

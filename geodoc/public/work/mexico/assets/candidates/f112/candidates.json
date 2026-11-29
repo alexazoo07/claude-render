@@ -1,0 +1,290 @@
+{
+ "scene": "f112",
+ "queries": [
+  "Texas ranch aerial",
+  "Texas highway aerial",
+  "Texas landscape cattle",
+  "Dallas Texas aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "57993",
+   "preview_video": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_tiny.mp4",
+   "title": "road, highway, drive, car, beautiful wallpaper, alps, aerial, asphalt, aerial view, autumn, background, colorful, dolomites, fall, foliage, forest, hill, italy, journey, landscape",
+   "page": "https://pixabay.com/videos/id-57993/",
+   "url": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_medium.jpg",
+   "author": "mariancroitoru",
+   "author_url": "https://pixabay.com/users/mariancroitoru-18064700/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "60779",
+   "preview_video": "https://cdn.pixabay.com/video/2020/12/31/60779-496654933_tiny.mp4",
+   "title": "road, snow, pickup, aerial, landscape, winter, mountains, highway, path, forest, aerial photography",
+   "page": "https://pixabay.com/videos/id-60779/",
+   "url": "https://cdn.pixabay.com/video/2020/12/31/60779-496654933_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2020/12/31/60779-496654933_medium.jpg",
+   "author": "xat-ch",
+   "author_url": "https://pixabay.com/users/xat-ch-12531001/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/12/31/60779-496654933_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18390",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+   "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+   "page": "https://pixabay.com/videos/id-18390/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "70860",
+   "preview_video": "https://cdn.pixabay.com/video/2021/04/12/70860-536317062_tiny.mp4",
+   "title": "horses, herd, animal, aerial, mammal, pasture, mountain, wild horse, dust, freedom, ranch, stallion, aerial view, montana, mustang, wildlife, meadow, wild, field, farm, steppe, countryside",
+   "page": "https://pixabay.com/videos/id-70860/",
+   "url": "https://cdn.pixabay.com/video/2021/04/12/70860-536317062_medium.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2021/04/12/70860-536317062_medium.jpg",
+   "author": "mds524680",
+   "author_url": "https://pixabay.com/users/mds524680-21129732/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/04/12/70860-536317062_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "70856",
+   "preview_video": "https://cdn.pixabay.com/video/2021/04/12/70856-536317045_tiny.mp4",
+   "title": "highway, road, car, transportation, vehicle, asphalt, aerial, view, drive, driving, fast, flight, flying, freeway, journey, transport, truck, worker, aerial view",
+   "page": "https://pixabay.com/videos/id-70856/",
+   "url": "https://cdn.pixabay.com/video/2021/04/12/70856-536317045_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2021/04/12/70856-536317045_medium.jpg",
+   "author": "mds524680",
+   "author_url": "https://pixabay.com/users/mds524680-21129732/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/04/12/70856-536317045_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "243119",
+   "preview_video": "https://cdn.pixabay.com/video/2024/11/24/243119_tiny.mp4",
+   "title": "city, urban, night, buildings, road, sky, screensaver, dallas, texas",
+   "page": "https://pixabay.com/videos/id-243119/",
+   "url": "https://cdn.pixabay.com/video/2024/11/24/243119_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 62,
+   "thumb": "https://cdn.pixabay.com/video/2024/11/24/243119_medium.jpg",
+   "author": "silasclough",
+   "author_url": "https://pixabay.com/users/silasclough-32476291/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/11/24/243119_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "72443",
+   "preview_video": "https://cdn.pixabay.com/video/2021/04/28/72443-543260639_tiny.mp4",
+   "title": "cow, herd, cattle, mountains, river, nature, mammal, landscape",
+   "page": "https://pixabay.com/videos/id-72443/",
+   "url": "https://cdn.pixabay.com/video/2021/04/28/72443-543260639_medium.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 59,
+   "thumb": "https://cdn.pixabay.com/video/2021/04/28/72443-543260639_medium.jpg",
+   "author": "NilovSergey",
+   "author_url": "https://pixabay.com/users/NilovSergey-20651044/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/04/28/72443-543260639_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "27284",
+   "preview_video": "https://cdn.pixabay.com/video/2019/09/27/27284-363279731_tiny.mp4",
+   "title": "cows, alps, landscape, switzerland, mountains, bovine, pasture, animals, graze, horns, cattle",
+   "page": "https://pixabay.com/videos/id-27284/",
+   "url": "https://cdn.pixabay.com/video/2019/09/27/27284-363279731_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 45,
+   "thumb": "https://cdn.pixabay.com/video/2019/09/27/27284-363279731_medium.jpg",
+   "author": "RoyBuri",
+   "author_url": "https://pixabay.com/users/RoyBuri-3128024/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/09/27/27284-363279731_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "45720",
+   "preview_video": "https://cdn.pixabay.com/video/2020/07/27/45720-446485498_tiny.mp4",
+   "title": "castle, morning, villersexel, france, magnificent, monumental, landscape, vienna, clouds, knight, building, village, cattle, pierre",
+   "page": "https://pixabay.com/videos/id-45720/",
+   "url": "https://cdn.pixabay.com/video/2020/07/27/45720-446485498_medium.mp4",
+   "w": 2732,
+   "h": 1440,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2020/07/27/45720-446485498_medium.jpg",
+   "author": "luc_toutsimplement",
+   "author_url": "https://pixabay.com/users/luc_toutsimplement-7803492/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/07/27/45720-446485498_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "27257",
+   "preview_video": "https://cdn.pixabay.com/video/2019/09/26/27257-362769997_tiny.mp4",
+   "title": "sunrise, aerial, drone, landscape, sky, clouds, sunset, fields, farm, mountains, hills, country, ranch, pond, trees",
+   "page": "https://pixabay.com/videos/id-27257/",
+   "url": "https://cdn.pixabay.com/video/2019/09/26/27257-362769997_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2019/09/26/27257-362769997_medium.jpg",
+   "author": "NewLayer",
+   "author_url": "https://pixabay.com/users/NewLayer-13732729/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/09/26/27257-362769997_medium.jpg"
+   ],
+   "score": 0.703,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

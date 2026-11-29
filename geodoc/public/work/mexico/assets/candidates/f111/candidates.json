@@ -1,0 +1,289 @@
+{
+ "scene": "f111",
+ "queries": [
+  "Madrid Gran Via aerial",
+  "Berlin aerial city",
+  "London Thames aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "168811",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_tiny.mp4",
+   "title": "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view",
+   "page": "https://pixabay.com/videos/id-168811/",
+   "url": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg",
+   "author": "adamduda",
+   "author_url": "https://pixabay.com/users/adamduda-37783762/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "91744",
+   "preview_video": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_tiny.mp4",
+   "title": "skyscrapers, buildings, city, urban, aerial, architecture, live wallpaper, contemporary architecture, modern architecture",
+   "page": "https://pixabay.com/videos/id-91744/",
+   "url": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_medium.jpg",
+   "author": "KM007_",
+   "author_url": "https://pixabay.com/users/KM007_-23606303/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "47334",
+   "preview_video": "https://cdn.pixabay.com/video/2020/08/16/47334-451297071_tiny.mp4",
+   "title": "berlin, capital, bundestag, government district, overview, city, germany, railway, government, power center, railway station, potsdam place, infrastructure, europe, state, aerial view, places of interest, destination",
+   "page": "https://pixabay.com/videos/id-47334/",
+   "url": "https://cdn.pixabay.com/video/2020/08/16/47334-451297071_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "thumb": "https://cdn.pixabay.com/video/2020/08/16/47334-451297071_medium.jpg",
+   "author": "mariohagen",
+   "author_url": "https://pixabay.com/users/mariohagen-17468991/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/08/16/47334-451297071_medium.jpg"
+   ],
+   "score": 0.685,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "202368",
+   "preview_video": "https://cdn.pixabay.com/video/2024/02/28/202368-918049003_tiny.mp4",
+   "title": "london eye, london, england, landmark, tourism, attraction, architecture, sky, river, thames, uk, sightseeing, famous, cityscape, urban, night",
+   "page": "https://pixabay.com/videos/id-202368/",
+   "url": "https://cdn.pixabay.com/video/2024/02/28/202368-918049003_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/28/202368-918049003_medium.jpg",
+   "author": "Whitechappel79",
+   "author_url": "https://pixabay.com/users/Whitechappel79-18016358/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/02/28/202368-918049003_medium.jpg"
+   ],
+   "score": 0.685,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Aerial footage of London, United Kingdom featuring London Tower, Downtown London, London Bridge, River Thames.webm",
+   "title": "Aerial footage of London, United Kingdom featuring London Tower, Downtown London, London Bridge, River Thames.webm Aerial footage of London, United Kingdom featuring London Tower, Downtown London, London Bridge, River Thames.",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_footage_of_London,_United_Kingdom_featuring_London_Tower,_Downtown_London,_London_Bridge,_River_Thames.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Aerial_footage_of_London%2C_United_Kingdom_featuring_London_Tower%2C_Downtown_London%2C_London_Bridge%2C_River_Thames.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 3840,
+   "h": 2160,
+   "dur": 516.433,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Aerial_footage_of_London%2C_United_Kingdom_featuring_London_Tower%2C_Downtown_London%2C_London_Bridge%2C_River_Thames.webm/960px-Aerial_footage_of_London%2C_United_Kingdom_featuring_London_Tower%2C_Downtown_London%2C_London_Bridge%2C_River_Thames.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "the Dronalist",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Aerial_footage_of_London,_United_Kingdom_featuring_London_Tower,_Downtown_London,_London_Bridge,_River_Thames.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Aerial_footage_of_London%2C_United_Kingdom_featuring_London_Tower%2C_Downtown_London%2C_London_Bridge%2C_River_Thames.webm/960px-Aerial_footage_of_London%2C_United_Kingdom_featuring_London_Tower%2C_Downtown_London%2C_London_Bridge%2C_River_Thames.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.664,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.659,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18390",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+   "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+   "page": "https://pixabay.com/videos/id-18390/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg"
+   ],
+   "score": 0.659,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.659,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "14205",
+   "preview_video": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_tiny.mp4",
+   "title": "river, mountains, bridge, nature, water, ireland, iceland, europe, london, norway, clouds, environment, drone, aerial, aerial video, green, blue",
+   "page": "https://pixabay.com/videos/id-14205/",
+   "url": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg",
+   "author": "OjasweinGuptaOJG",
+   "author_url": "https://pixabay.com/users/OjasweinGuptaOJG-7920237/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg"
+   ],
+   "score": 0.644,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "3149",
+   "preview_video": "https://cdn.pixabay.com/video/2016/05/12/3149-166335997_tiny.mp4",
+   "title": "montreal, cityscape, aerial view, city, streets, metropole, canada, metropolitan",
+   "page": "https://pixabay.com/videos/id-3149/",
+   "url": "https://cdn.pixabay.com/video/2016/05/12/3149-166335997_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 63,
+   "thumb": "https://cdn.pixabay.com/video/2016/05/12/3149-166335997_medium.jpg",
+   "author": "Life-Of-Vids",
+   "author_url": "https://pixabay.com/users/Life-Of-Vids-1282862/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/05/12/3149-166335997_medium.jpg"
+   ],
+   "score": 0.644,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "343478",
+   "preview_video": "https://cdn.pixabay.com/video/2026/03/31/343478_tiny.mp4",
+   "title": "aerial view, urban, cityscape, dusk, sunset, skyline, drone, city, evening, lights, architecture, urban landscape, modern city, travel, tourism, panorama, sky, buildings, metropolitan, downtown, scenic, horizon, nightfall, golden hour, urban life",
+   "page": "https://pixabay.com/videos/id-343478/",
+   "url": "https://cdn.pixabay.com/video/2026/03/31/343478_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 38,
+   "thumb": "https://cdn.pixabay.com/video/2026/03/31/343478_medium.jpg",
+   "author": "monirulislam_bd",
+   "author_url": "https://pixabay.com/users/monirulislam_bd-38152173/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/03/31/343478_medium.jpg"
+   ],
+   "score": 0.644,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "21439",
+   "preview_video": "https://cdn.pixabay.com/video/2019/02/15/21439-317457622_tiny.mp4",
+   "title": "london, london eye, tourist, tourism, england, landmark, attraction, river, thames",
+   "page": "https://pixabay.com/videos/id-21439/",
+   "url": "https://cdn.pixabay.com/video/2019/02/15/21439-317457622_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 23,
+   "thumb": "https://cdn.pixabay.com/video/2019/02/15/21439-317457622_medium.jpg",
+   "author": "lizmavor",
+   "author_url": "https://pixabay.com/users/lizmavor-11592643/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/02/15/21439-317457622_medium.jpg"
+   ],
+   "score": 0.644,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

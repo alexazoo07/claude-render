@@ -1,0 +1,289 @@
+{
+ "scene": "f116",
+ "queries": [
+  "Amazon river aerial",
+  "Andes mountains road aerial",
+  "Machu Picchu aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216402",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/12/216402_tiny.mp4",
+   "title": "river, forest, amazon, drone, aerial view, clouds, sky, landscape",
+   "page": "https://pixabay.com/videos/id-216402/",
+   "url": "https://cdn.pixabay.com/video/2024/06/12/216402_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 42,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/12/216402_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/12/216402_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216060",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216060_tiny.mp4",
+   "title": "drone, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, clouds, sky",
+   "page": "https://pixabay.com/videos/id-216060/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216060_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 26,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216060_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216060_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216057",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216057_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216057/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216057_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216057_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216057_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "215919",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/09/215919_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-215919/",
+   "url": "https://cdn.pixabay.com/video/2024/06/09/215919_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 41,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/09/215919_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/09/215919_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "215374",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/05/215374_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-215374/",
+   "url": "https://cdn.pixabay.com/video/2024/06/05/215374_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 37,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/05/215374_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/05/215374_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "168811",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_tiny.mp4",
+   "title": "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view",
+   "page": "https://pixabay.com/videos/id-168811/",
+   "url": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg",
+   "author": "adamduda",
+   "author_url": "https://pixabay.com/users/adamduda-37783762/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "364184",
+   "preview_video": "https://cdn.pixabay.com/video/2026/07/15/364184_tiny.mp4",
+   "title": "dirt road, mountain path, steep slope, terraced hills, farming, highlands, remote, rural, adventure, landscape, ha giang, vietnam, drone, aerial, 4k",
+   "page": "https://pixabay.com/videos/id-364184/",
+   "url": "https://cdn.pixabay.com/video/2026/07/15/364184_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2026/07/15/364184_medium.jpg",
+   "author": "Hoangbuifilms",
+   "author_url": "https://pixabay.com/users/Hoangbuifilms-50711758/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/07/15/364184_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "367684",
+   "preview_video": "https://cdn.pixabay.com/video/2026/07/31/367684_tiny.mp4",
+   "title": "ha giang, vietnam, drone, flycam, 4k, cinematic, mountain valley, mountain pass, winding road, karst, clouds, moody, dramatic, landscape, travel, adventure, tourism, epic landscape, highlands, dong van, ma pi leng, aerial view, wilderness",
+   "page": "https://pixabay.com/videos/id-367684/",
+   "url": "https://cdn.pixabay.com/video/2026/07/31/367684_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2026/07/31/367684_medium.jpg",
+   "author": "Hoangbuifilms",
+   "author_url": "https://pixabay.com/users/Hoangbuifilms-50711758/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/07/31/367684_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "57993",
+   "preview_video": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_tiny.mp4",
+   "title": "road, highway, drive, car, beautiful wallpaper, alps, aerial, asphalt, aerial view, autumn, background, colorful, dolomites, fall, foliage, forest, hill, italy, journey, landscape",
+   "page": "https://pixabay.com/videos/id-57993/",
+   "url": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_medium.jpg",
+   "author": "mariancroitoru",
+   "author_url": "https://pixabay.com/users/mariancroitoru-18064700/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "14205",
+   "preview_video": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_tiny.mp4",
+   "title": "river, mountains, bridge, nature, water, ireland, iceland, europe, london, norway, clouds, environment, drone, aerial, aerial video, green, blue",
+   "page": "https://pixabay.com/videos/id-14205/",
+   "url": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg",
+   "author": "OjasweinGuptaOJG",
+   "author_url": "https://pixabay.com/users/OjasweinGuptaOJG-7920237/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg"
+   ],
+   "score": 0.685,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

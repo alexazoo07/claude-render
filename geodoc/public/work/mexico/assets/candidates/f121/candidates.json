@@ -1,0 +1,289 @@
+{
+ "scene": "f121",
+ "queries": [
+  "Cancun beach aerial",
+  "Tulum beach aerial",
+  "Mexico Caribbean coast drone"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "181373",
+   "preview_video": "https://cdn.pixabay.com/video/2023/09/20/181373-866506937_tiny.mp4",
+   "title": "beach, caribbean, sea, ocean, nature, drone, tulum, cancun, mexico",
+   "page": "https://pixabay.com/videos/id-181373/",
+   "url": "https://cdn.pixabay.com/video/2023/09/20/181373-866506937_medium.mp4",
+   "w": 2730,
+   "h": 1439,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/20/181373-866506937_medium.jpg",
+   "author": "jpgfotografia",
+   "author_url": "https://pixabay.com/users/jpgfotografia-39549429/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/09/20/181373-866506937_medium.jpg"
+   ],
+   "score": 0.867,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "147319",
+   "preview_video": "https://cdn.pixabay.com/video/2023/01/20/147319-791344561_tiny.mp4",
+   "title": "sea, ocean, beach, cancun, mexico, travel, drone, summer, caribbean, Quintana Roo, Cancún, Mexico",
+   "page": "https://pixabay.com/videos/id-147319/",
+   "url": "https://cdn.pixabay.com/video/2023/01/20/147319-791344561_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2023/01/20/147319-791344561_medium.jpg",
+   "author": "antonlukin",
+   "author_url": "https://pixabay.com/users/antonlukin-29278027/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/01/20/147319-791344561_medium.jpg"
+   ],
+   "score": 0.825,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "147315",
+   "preview_video": "https://cdn.pixabay.com/video/2023/01/20/147315-791344550_tiny.mp4",
+   "title": "sea, ocean, beach, trave, drone, summer, caribbean, cancun, mexico, Quintana Roo, Cancún, Mexico",
+   "page": "https://pixabay.com/videos/id-147315/",
+   "url": "https://cdn.pixabay.com/video/2023/01/20/147315-791344550_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2023/01/20/147315-791344550_medium.jpg",
+   "author": "antonlukin",
+   "author_url": "https://pixabay.com/users/antonlukin-29278027/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/01/20/147315-791344550_medium.jpg"
+   ],
+   "score": 0.825,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "147317",
+   "preview_video": "https://cdn.pixabay.com/video/2023/01/20/147317-791344559_tiny.mp4",
+   "title": "sea, ocean, beach, travel, drone, summer, caribbean, cancun, mexico, Quintana Roo, Cancún, Mexico",
+   "page": "https://pixabay.com/videos/id-147317/",
+   "url": "https://cdn.pixabay.com/video/2023/01/20/147317-791344559_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2023/01/20/147317-791344559_medium.jpg",
+   "author": "antonlukin",
+   "author_url": "https://pixabay.com/users/antonlukin-29278027/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/01/20/147317-791344559_medium.jpg"
+   ],
+   "score": 0.825,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "7266",
+   "preview_video": "https://cdn.pixabay.com/video/2017/01/12/7266-199224637_tiny.mp4",
+   "title": "tulum, mexico, temples, beach, shore, aerial view, reef, sea, palm trees, vacation, water, travel, nature, summer, landscape, seaside, relax, coastline, sand, sunny, beach sand, turquoise, caribbean, tropic, relaxation, island, peaceful, hawaii, paradise, seashore, seascape, tropical, scenic, blue",
+   "page": "https://pixabay.com/videos/id-7266/",
+   "url": "https://cdn.pixabay.com/video/2017/01/12/7266-199224637_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2017/01/12/7266-199224637_medium.jpg",
+   "author": "Coverr-Free-Footage",
+   "author_url": "https://pixabay.com/users/Coverr-Free-Footage-1281706/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2017/01/12/7266-199224637_medium.jpg"
+   ],
+   "score": 0.81,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "186115",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_tiny.mp4",
+   "title": "beach, sea, ocean, sand, drone, aerial, coast, water, vietnam, travel, outdoors, nature",
+   "page": "https://pixabay.com/videos/id-186115/",
+   "url": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 32,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.jpg",
+   "author": "Anewlifetraveling",
+   "author_url": "https://pixabay.com/users/Anewlifetraveling-39296320/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "160767",
+   "preview_video": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_tiny.mp4",
+   "title": "ocean, beach, waves, breaking waves, drone, urban, european architecture, europe, coastal nature, nature, portugal, aerial",
+   "page": "https://pixabay.com/videos/id-160767/",
+   "url": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg",
+   "author": "CREY_zz",
+   "author_url": "https://pixabay.com/users/CREY_zz-35842619/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "111263",
+   "preview_video": "https://cdn.pixabay.com/video/2022/03/19/111263-690770660_tiny.mp4",
+   "title": "beach, ocean, waves, water, sand, aerial, drone, landscape, nature, live wallpaper",
+   "page": "https://pixabay.com/videos/id-111263/",
+   "url": "https://cdn.pixabay.com/video/2022/03/19/111263-690770660_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2022/03/19/111263-690770660_medium.jpg",
+   "author": "j7126",
+   "author_url": "https://pixabay.com/users/j7126-1498387/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/03/19/111263-690770660_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "184069",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_tiny.mp4",
+   "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+   "page": "https://pixabay.com/videos/id-184069/",
+   "url": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 26,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg",
+   "author": "Radds",
+   "author_url": "https://pixabay.com/users/Radds-28253408/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "281135",
+   "preview_video": "https://cdn.pixabay.com/video/2025/05/23/281135_tiny.mp4",
+   "title": "beach in mexico, beach, cancun",
+   "page": "https://pixabay.com/videos/id-281135/",
+   "url": "https://cdn.pixabay.com/video/2025/05/23/281135_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2025/05/23/281135_medium.jpg",
+   "author": "Fresa_Productions_Manuel",
+   "author_url": "https://pixabay.com/users/Fresa_Productions_Manuel-50252469/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/05/23/281135_medium.jpg"
+   ],
+   "score": 0.685,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "23334",
+   "preview_video": "https://cdn.pixabay.com/video/2019/05/05/23334-334689196_tiny.mp4",
+   "title": "drone, nature, landscape, air, photo, water, sea, ocean, live wallpaper, aerial, beach",
+   "page": "https://pixabay.com/videos/id-23334/",
+   "url": "https://cdn.pixabay.com/video/2019/05/05/23334-334689196_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2019/05/05/23334-334689196_medium.jpg",
+   "author": "ninosouza",
+   "author_url": "https://pixabay.com/users/ninosouza-8385382/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/05/05/23334-334689196_medium.jpg"
+   ],
+   "score": 0.685,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "24216",
+   "preview_video": "https://cdn.pixabay.com/video/2019/06/05/24216-340670744_tiny.mp4",
+   "title": "sea, ocean, wave, beach, blue, nature, pacific, sand, water, seashore, guatemala, shore, aerial, live wallpaper",
+   "page": "https://pixabay.com/videos/id-24216/",
+   "url": "https://cdn.pixabay.com/video/2019/06/05/24216-340670744_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 31,
+   "thumb": "https://cdn.pixabay.com/video/2019/06/05/24216-340670744_medium.jpg",
+   "author": "javlemus",
+   "author_url": "https://pixabay.com/users/javlemus-12694742/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/06/05/24216-340670744_medium.jpg"
+   ],
+   "score": 0.644,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "scene": "f110",
+ "queries": [
+  "Paris Eiffel tower aerial",
+  "Europe old town aerial drone",
+  "Rome aerial city"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "292680",
+   "preview_video": "https://cdn.pixabay.com/video/2025/07/21/292680_tiny.mp4",
+   "title": "aerial view, journey, drone, vacations, visit, seascape, panoramic, beach, sand, mediterranean sea, europe, famous place, residential district, sea, pier, old town, architecture, tourism, village, travel, calabria, south, summer, sun, historic",
+   "page": "https://pixabay.com/videos/id-292680/",
+   "url": "https://cdn.pixabay.com/video/2025/07/21/292680_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2025/07/21/292680_medium.jpg",
+   "author": "Oleh_1977",
+   "author_url": "https://pixabay.com/users/Oleh_1977-42360493/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/07/21/292680_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "272520",
+   "preview_video": "https://cdn.pixabay.com/video/2025/04/17/272520_tiny.mp4",
+   "title": "coli, architecture, ancient, rome, old, italy, city, travel, stone, history, historical, amphitheatre, tourist attraction, stadium, ruins, roman, drone, arena, arch, aerial, tourism, italian, historic, famous",
+   "page": "https://pixabay.com/videos/id-272520/",
+   "url": "https://cdn.pixabay.com/video/2025/04/17/272520_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 30,
+   "thumb": "https://cdn.pixabay.com/video/2025/04/17/272520_medium.jpg",
+   "author": "TungArt7",
+   "author_url": "https://pixabay.com/users/TungArt7-38741244/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/04/17/272520_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Eiffel Tower, Paris 2022.webm",
+   "title": "Eiffel Tower, Paris 2022.webm Aerial footage of Eiffel Tower in Paris France. Featuring: famous french landmark. Historic romantic cityscape. Europe Drone, Cinematic Sunset. Night Eiffel Tower Sparkle.\n🎵 Music 🎵\n00:00 La Vie en ro",
+   "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_Paris_2022.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Eiffel_Tower%2C_Paris_2022.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 3840,
+   "h": 2160,
+   "dur": 950.081,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Eiffel_Tower%2C_Paris_2022.webm/960px-Eiffel_Tower%2C_Paris_2022.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "the Dronalist",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_Paris_2022.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Eiffel_Tower%2C_Paris_2022.webm/960px-Eiffel_Tower%2C_Paris_2022.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.761,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "203402",
+   "preview_video": "https://cdn.pixabay.com/video/2024/03/08/203402-921381906_tiny.mp4",
+   "title": "eiffel tower, eiffel, paris, france, architecture, sunset, travel, europe, construction, french, landscape, tourism",
+   "page": "https://pixabay.com/videos/id-203402/",
+   "url": "https://cdn.pixabay.com/video/2024/03/08/203402-921381906_medium.mp4",
+   "w": 2708,
+   "h": 1440,
+   "dur": 5,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/08/203402-921381906_medium.jpg",
+   "author": "TungArt7",
+   "author_url": "https://pixabay.com/users/TungArt7-38741244/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/03/08/203402-921381906_medium.jpg"
+   ],
+   "score": 0.75,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "215421",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/05/215421_tiny.mp4",
+   "title": "eiffel tower, river, boats, paris, france, city, architecture, travel, water",
+   "page": "https://pixabay.com/videos/id-215421/",
+   "url": "https://cdn.pixabay.com/video/2024/06/05/215421_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/05/215421_medium.jpg",
+   "author": "Yago_Trillo",
+   "author_url": "https://pixabay.com/users/Yago_Trillo-44239374/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/05/215421_medium.jpg"
+   ],
+   "score": 0.75,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "282814",
+   "preview_video": "https://cdn.pixabay.com/video/2025/05/31/282814_tiny.mp4",
+   "title": "france, paris, capital city, city, sightseeing, tourism, to travel, architecture, eiffel tower, construction, its",
+   "page": "https://pixabay.com/videos/id-282814/",
+   "url": "https://cdn.pixabay.com/video/2025/05/31/282814_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2025/05/31/282814_medium.jpg",
+   "author": "zephylwer0",
+   "author_url": "https://pixabay.com/users/zephylwer0-621585/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/05/31/282814_medium.jpg"
+   ],
+   "score": 0.75,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "8133",
+   "preview_video": "https://cdn.pixabay.com/video/2017/03/03/8133-207209046_tiny.mp4",
+   "title": "eiffel tower, paris, france, landmark, sightseeing, tower, europe, capital city, attraction",
+   "page": "https://pixabay.com/videos/id-8133/",
+   "url": "https://cdn.pixabay.com/video/2017/03/03/8133-207209046_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 23,
+   "thumb": "https://cdn.pixabay.com/video/2017/03/03/8133-207209046_medium.jpg",
+   "author": "glorydays2012pro",
+   "author_url": "https://pixabay.com/users/glorydays2012pro-3791746/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2017/03/03/8133-207209046_medium.jpg"
+   ],
+   "score": 0.727,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "343478",
+   "preview_video": "https://cdn.pixabay.com/video/2026/03/31/343478_tiny.mp4",
+   "title": "aerial view, urban, cityscape, dusk, sunset, skyline, drone, city, evening, lights, architecture, urban landscape, modern city, travel, tourism, panorama, sky, buildings, metropolitan, downtown, scenic, horizon, nightfall, golden hour, urban life",
+   "page": "https://pixabay.com/videos/id-343478/",
+   "url": "https://cdn.pixabay.com/video/2026/03/31/343478_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 38,
+   "thumb": "https://cdn.pixabay.com/video/2026/03/31/343478_medium.jpg",
+   "author": "monirulislam_bd",
+   "author_url": "https://pixabay.com/users/monirulislam_bd-38152173/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/03/31/343478_medium.jpg"
+   ],
+   "score": 0.727,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "160767",
+   "preview_video": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_tiny.mp4",
+   "title": "ocean, beach, waves, breaking waves, drone, urban, european architecture, europe, coastal nature, nature, portugal, aerial",
+   "page": "https://pixabay.com/videos/id-160767/",
+   "url": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg",
+   "author": "CREY_zz",
+   "author_url": "https://pixabay.com/users/CREY_zz-35842619/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg"
+   ],
+   "score": 0.717,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:33 minutes Paris, France, drone.webm",
+   "title": "33 minutes Paris, France, drone.webm Aerial footage of Paris France, shot August 2019. Featuring: Eiffel Tower, Arc de Triomphe, Sacre Coeur,  River Seine, the Pantheon, and the Louvre Museum.\n🎵 Music 🎵\nCocktails - Underbelly &amp; Ty Ma",
+   "page": "https://commons.wikimedia.org/wiki/File:33_minutes_Paris,_France,_drone.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/33_minutes_Paris%2C_France%2C_drone.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 2560,
+   "h": 1440,
+   "dur": 2039.301,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/33_minutes_Paris%2C_France%2C_drone.webm/960px-33_minutes_Paris%2C_France%2C_drone.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "the Dronalist",
+   "author_url": "https://commons.wikimedia.org/wiki/File:33_minutes_Paris,_France,_drone.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/33_minutes_Paris%2C_France%2C_drone.webm/960px-33_minutes_Paris%2C_France%2C_drone.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.684,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.684,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

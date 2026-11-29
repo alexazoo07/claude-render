@@ -1,0 +1,291 @@
+{
+ "scene": "f109",
+ "queries": [
+  "Europe aerial city",
+  "Paris aerial drone",
+  "Madrid aerial drone",
+  "Berlin aerial",
+  "Rome aerial drone"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "35259",
+   "preview_video": "https://cdn.pixabay.com/video/2020/04/07/35259-407130709_tiny.mp4",
+   "title": "milan, milano, italy, lombardy, urban, city, europe, european, drone, aerial, drone footage, drone video, drone clip, aerial footage, aerial video, roads, cars, traffic, summer, co",
+   "page": "https://pixabay.com/videos/id-35259/",
+   "url": "https://cdn.pixabay.com/video/2020/04/07/35259-407130709_medium.mp4",
+   "w": 2732,
+   "h": 1440,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2020/04/07/35259-407130709_medium.jpg",
+   "author": "VReel",
+   "author_url": "https://pixabay.com/users/VReel-15935697/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/04/07/35259-407130709_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "160767",
+   "preview_video": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_tiny.mp4",
+   "title": "ocean, beach, waves, breaking waves, drone, urban, european architecture, europe, coastal nature, nature, portugal, aerial",
+   "page": "https://pixabay.com/videos/id-160767/",
+   "url": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg",
+   "author": "CREY_zz",
+   "author_url": "https://pixabay.com/users/CREY_zz-35842619/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "76470",
+   "preview_video": "https://cdn.pixabay.com/video/2021/06/04/76470-559159387_tiny.mp4",
+   "title": "bridge, car, express highway, aerial, aerial view, architecture, city, cityscape, europe, forest, italy, landmark, landscape, nature",
+   "page": "https://pixabay.com/videos/id-76470/",
+   "url": "https://cdn.pixabay.com/video/2021/06/04/76470-559159387_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2021/06/04/76470-559159387_medium.jpg",
+   "author": "mariancroitoru",
+   "author_url": "https://pixabay.com/users/mariancroitoru-18064700/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/06/04/76470-559159387_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "76473",
+   "preview_video": "https://cdn.pixabay.com/video/2021/06/04/76473-559159405_tiny.mp4",
+   "title": "bridge, car, express highway, aerial, aerial view, architecture, city, cityscape, europe, forest, italy, landmark, landscape, nature",
+   "page": "https://pixabay.com/videos/id-76473/",
+   "url": "https://cdn.pixabay.com/video/2021/06/04/76473-559159405_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2021/06/04/76473-559159405_medium.jpg",
+   "author": "mariancroitoru",
+   "author_url": "https://pixabay.com/users/mariancroitoru-18064700/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/06/04/76473-559159405_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "76471",
+   "preview_video": "https://cdn.pixabay.com/video/2021/06/04/76471-559159398_tiny.mp4",
+   "title": "bridge, car, express highway, aerial, aerial view, architecture, city, cityscape, europe, forest, italy, landmark, landscape, nature",
+   "page": "https://pixabay.com/videos/id-76471/",
+   "url": "https://cdn.pixabay.com/video/2021/06/04/76471-559159398_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2021/06/04/76471-559159398_medium.jpg",
+   "author": "mariancroitoru",
+   "author_url": "https://pixabay.com/users/mariancroitoru-18064700/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/06/04/76471-559159398_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Eiffel Tower, Paris 2022.webm",
+   "title": "Eiffel Tower, Paris 2022.webm Aerial footage of Eiffel Tower in Paris France. Featuring: famous french landmark. Historic romantic cityscape. Europe Drone, Cinematic Sunset. Night Eiffel Tower Sparkle.\n🎵 Music 🎵\n00:00 La Vie en ro",
+   "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_Paris_2022.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Eiffel_Tower%2C_Paris_2022.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 3840,
+   "h": 2160,
+   "dur": 950.081,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Eiffel_Tower%2C_Paris_2022.webm/960px-Eiffel_Tower%2C_Paris_2022.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "the Dronalist",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower,_Paris_2022.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Eiffel_Tower%2C_Paris_2022.webm/960px-Eiffel_Tower%2C_Paris_2022.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.738,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "203403",
+   "preview_video": "https://cdn.pixabay.com/video/2024/03/08/203403-921381908_tiny.mp4",
+   "title": "arc de triomphe, paris, france, architecture, cityscape, skyline, travel, europe, aerial, panoramic, tourism",
+   "page": "https://pixabay.com/videos/id-203403/",
+   "url": "https://cdn.pixabay.com/video/2024/03/08/203403-921381908_medium.mp4",
+   "w": 2708,
+   "h": 1440,
+   "dur": 6,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/08/203403-921381908_medium.jpg",
+   "author": "TungArt7",
+   "author_url": "https://pixabay.com/users/TungArt7-38741244/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/03/08/203403-921381908_medium.jpg"
+   ],
+   "score": 0.736,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "47334",
+   "preview_video": "https://cdn.pixabay.com/video/2020/08/16/47334-451297071_tiny.mp4",
+   "title": "berlin, capital, bundestag, government district, overview, city, germany, railway, government, power center, railway station, potsdam place, infrastructure, europe, state, aerial view, places of interest, destination",
+   "page": "https://pixabay.com/videos/id-47334/",
+   "url": "https://cdn.pixabay.com/video/2020/08/16/47334-451297071_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "thumb": "https://cdn.pixabay.com/video/2020/08/16/47334-451297071_medium.jpg",
+   "author": "mariohagen",
+   "author_url": "https://pixabay.com/users/mariohagen-17468991/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/08/16/47334-451297071_medium.jpg"
+   ],
+   "score": 0.727,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "182082",
+   "preview_video": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_tiny.mp4",
+   "title": "fishing boat, sea, offshore, blue, panoramic, aerial, drone, nature",
+   "page": "https://pixabay.com/videos/id-182082/",
+   "url": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg",
+   "author": "HieuNghiaMini",
+   "author_url": "https://pixabay.com/users/HieuNghiaMini-25859970/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "184069",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_tiny.mp4",
+   "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+   "page": "https://pixabay.com/videos/id-184069/",
+   "url": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 26,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg",
+   "author": "Radds",
+   "author_url": "https://pixabay.com/users/Radds-28253408/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

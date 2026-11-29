@@ -1,0 +1,289 @@
+{
+ "scene": "f119",
+ "queries": [
+  "Istanbul aerial drone",
+  "Bosphorus aerial",
+  "Middle East desert aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "110937",
+   "preview_video": "https://cdn.pixabay.com/video/2022/03/16/110937-689949681_tiny.mp4",
+   "title": "tower, building, development, emirate, arab, arabian, dubai, luxury, middle, united, arabic, scene, business, east, modern, urban, sky, water, aerial, architecture, city, view, downtown",
+   "page": "https://pixabay.com/videos/id-110937/",
+   "url": "https://cdn.pixabay.com/video/2022/03/16/110937-689949681_medium.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2022/03/16/110937-689949681_medium.jpg",
+   "author": "criss1234",
+   "author_url": "https://pixabay.com/users/criss1234-26134857/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/03/16/110937-689949681_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "182082",
+   "preview_video": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_tiny.mp4",
+   "title": "fishing boat, sea, offshore, blue, panoramic, aerial, drone, nature",
+   "page": "https://pixabay.com/videos/id-182082/",
+   "url": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg",
+   "author": "HieuNghiaMini",
+   "author_url": "https://pixabay.com/users/HieuNghiaMini-25859970/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "184069",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_tiny.mp4",
+   "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+   "page": "https://pixabay.com/videos/id-184069/",
+   "url": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 26,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg",
+   "author": "Radds",
+   "author_url": "https://pixabay.com/users/Radds-28253408/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "186115",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_tiny.mp4",
+   "title": "beach, sea, ocean, sand, drone, aerial, coast, water, vietnam, travel, outdoors, nature",
+   "page": "https://pixabay.com/videos/id-186115/",
+   "url": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 32,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.jpg",
+   "author": "Anewlifetraveling",
+   "author_url": "https://pixabay.com/users/Anewlifetraveling-39296320/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "163793",
+   "preview_video": "https://cdn.pixabay.com/video/2023/05/19/163793-828705253_tiny.mp4",
+   "title": "acre, israel, city, jetty, sea, the middle east, historical, arabic",
+   "page": "https://pixabay.com/videos/id-163793/",
+   "url": "https://cdn.pixabay.com/video/2023/05/19/163793-828705253_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 24,
+   "thumb": "https://cdn.pixabay.com/video/2023/05/19/163793-828705253_medium.jpg",
+   "author": "bronsteinir",
+   "author_url": "https://pixabay.com/users/bronsteinir-15550353/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/05/19/163793-828705253_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30087",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/11/30087-379047811_tiny.mp4",
+   "title": "arabia, middle, east, desert, map, geography, old, travel, city, jordan, saudi, muslim, egypt, africa, arabic, gulf, mosque, arabian, islam, minaret, islamic",
+   "page": "https://pixabay.com/videos/id-30087/",
+   "url": "https://cdn.pixabay.com/video/2019/12/11/30087-379047811_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/11/30087-379047811_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/11/30087-379047811_medium.jpg"
+   ],
+   "score": 0.703,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18390",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+   "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+   "page": "https://pixabay.com/videos/id-18390/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "168811",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_tiny.mp4",
+   "title": "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view",
+   "page": "https://pixabay.com/videos/id-168811/",
+   "url": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg",
+   "author": "adamduda",
+   "author_url": "https://pixabay.com/users/adamduda-37783762/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "14205",
+   "preview_video": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_tiny.mp4",
+   "title": "river, mountains, bridge, nature, water, ireland, iceland, europe, london, norway, clouds, environment, drone, aerial, aerial video, green, blue",
+   "page": "https://pixabay.com/videos/id-14205/",
+   "url": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg",
+   "author": "OjasweinGuptaOJG",
+   "author_url": "https://pixabay.com/users/OjasweinGuptaOJG-7920237/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "132435",
+   "preview_video": "https://cdn.pixabay.com/video/2022/09/24/132435-753631491_tiny.mp4",
+   "title": "cami, jerusalem, palestine, israel, axle, masjid al-aqsa, religion, architectural, middle east, wailing wall, prayer",
+   "page": "https://pixabay.com/videos/id-132435/",
+   "url": "https://cdn.pixabay.com/video/2022/09/24/132435-753631491_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "thumb": "https://cdn.pixabay.com/video/2022/09/24/132435-753631491_medium.jpg",
+   "author": "ucuzucuyorum",
+   "author_url": "https://pixabay.com/users/ucuzucuyorum-29249914/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/09/24/132435-753631491_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "scene": "f102",
+ "queries": [
+  "Copper Canyon Chihuahua Mexico",
+  "Mexico mountains aerial",
+  "Sierra Madre Mexico landscape",
+  "Mexico desert cactus landscape"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "43953",
+   "preview_video": "https://cdn.pixabay.com/video/2020/07/06/43953-436087054_tiny.mp4",
+   "title": "rock, formation, new mexico, desert, canyon, geology, landscape, nature, erosion, stone, scenic, sandstone, rocks, outdoors, travel, clouds, weather, adventure",
+   "page": "https://pixabay.com/videos/id-43953/",
+   "url": "https://cdn.pixabay.com/video/2020/07/06/43953-436087054_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2020/07/06/43953-436087054_medium.jpg",
+   "author": "mdherren",
+   "author_url": "https://pixabay.com/users/mdherren-5832917/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/07/06/43953-436087054_medium.jpg"
+   ],
+   "score": 0.738,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "140757",
+   "preview_video": "https://cdn.pixabay.com/video/2022/11/28/140757-776026585_tiny.mp4",
+   "title": "cactus, desert, west, western, landscape, sunset, western landscape, saguaro, arizona, new mexico, sonora, texas",
+   "page": "https://pixabay.com/videos/id-140757/",
+   "url": "https://cdn.pixabay.com/video/2022/11/28/140757-776026585_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 5,
+   "thumb": "https://cdn.pixabay.com/video/2022/11/28/140757-776026585_medium.jpg",
+   "author": "JoshuaWoroniecki",
+   "author_url": "https://pixabay.com/users/JoshuaWoroniecki-12734309/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/11/28/140757-776026585_medium.jpg"
+   ],
+   "score": 0.738,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "71494",
+   "preview_video": "https://cdn.pixabay.com/video/2021/04/18/71494-538476239_tiny.mp4",
+   "title": "mountains, desert, sand, wilderness, new mexico, sky, southwest, usa, landscape",
+   "page": "https://pixabay.com/videos/id-71494/",
+   "url": "https://cdn.pixabay.com/video/2021/04/18/71494-538476239_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 53,
+   "thumb": "https://cdn.pixabay.com/video/2021/04/18/71494-538476239_medium.jpg",
+   "author": "geraldmullins",
+   "author_url": "https://pixabay.com/users/geraldmullins-15688070/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/04/18/71494-538476239_medium.jpg"
+   ],
+   "score": 0.738,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.708,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "40339",
+   "preview_video": "https://cdn.pixabay.com/video/2020/05/27/40339-425442428_tiny.mp4",
+   "title": "sierra, landscape, mountains, nature, hills",
+   "page": "https://pixabay.com/videos/id-40339/",
+   "url": "https://cdn.pixabay.com/video/2020/05/27/40339-425442428_medium.mp4",
+   "w": 2048,
+   "h": 1080,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2020/05/27/40339-425442428_medium.jpg",
+   "author": "Integrofilms",
+   "author_url": "https://pixabay.com/users/Integrofilms-7789281/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/05/27/40339-425442428_medium.jpg"
+   ],
+   "score": 0.708,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "272830",
+   "preview_video": "https://cdn.pixabay.com/video/2025/04/19/272830_tiny.mp4",
+   "title": "beach, sea, water, summer, dunes, baja, california, cactus, travel, outdoors, coast, mexico, nature, landscape",
+   "page": "https://pixabay.com/videos/id-272830/",
+   "url": "https://cdn.pixabay.com/video/2025/04/19/272830_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2025/04/19/272830_medium.jpg",
+   "author": "1videohawk",
+   "author_url": "https://pixabay.com/users/1videohawk-13451400/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/04/19/272830_medium.jpg"
+   ],
+   "score": 0.708,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "307130",
+   "preview_video": "https://cdn.pixabay.com/video/2025/09/29/307130_tiny.mp4",
+   "title": "geology, nature, landscape, canyon, cliff, volcano, travel, iceland, river, sky, clouds, glacier, green, volcanism, volcanic, icelandic nature",
+   "page": "https://pixabay.com/videos/id-307130/",
+   "url": "https://cdn.pixabay.com/video/2025/09/29/307130_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2025/09/29/307130_medium.jpg",
+   "author": "Gylfi",
+   "author_url": "https://pixabay.com/users/Gylfi-28844009/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/09/29/307130_medium.jpg"
+   ],
+   "score": 0.678,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "34608",
+   "preview_video": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_tiny.mp4",
+   "title": "mountain, sky, fog, hills, aerial, forest, gloomy, woods, scenic, landscape, nature, clouds, natural, trees, earth day",
+   "page": "https://pixabay.com/videos/id-34608/",
+   "url": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 21,
+   "thumb": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.jpg",
+   "author": "bellergy",
+   "author_url": "https://pixabay.com/users/bellergy-1846871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.jpg"
+   ],
+   "score": 0.678,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.678,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18390",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+   "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+   "page": "https://pixabay.com/videos/id-18390/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg"
+   ],
+   "score": 0.678,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "40338",
+   "preview_video": "https://cdn.pixabay.com/video/2020/05/27/40338-425442426_tiny.mp4",
+   "title": "sierra, mountain, landscape, air, hiking, nature",
+   "page": "https://pixabay.com/videos/id-40338/",
+   "url": "https://cdn.pixabay.com/video/2020/05/27/40338-425442426_medium.mp4",
+   "w": 2732,
+   "h": 1440,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2020/05/27/40338-425442426_medium.jpg",
+   "author": "Integrofilms",
+   "author_url": "https://pixabay.com/users/Integrofilms-7789281/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/05/27/40338-425442426_medium.jpg"
+   ],
+   "score": 0.678,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "25734",
+   "preview_video": "https://cdn.pixabay.com/video/2019/08/03/25734-352026528_tiny.mp4",
+   "title": "moutains, clouds, landscape, darling, valley, nature, horizon, sunset, sierra, guadarrama, timelapse, time-lapse, sierra de madrid, clint eastwood, old west",
+   "page": "https://pixabay.com/videos/id-25734/",
+   "url": "https://cdn.pixabay.com/video/2019/08/03/25734-352026528_medium.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 6,
+   "thumb": "https://cdn.pixabay.com/video/2019/08/03/25734-352026528_medium.jpg",
+   "author": "vjgalaxy",
+   "author_url": "https://pixabay.com/users/vjgalaxy-8110364/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/08/03/25734-352026528_medium.jpg"
+   ],
+   "score": 0.678,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

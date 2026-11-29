@@ -1,0 +1,289 @@
+{
+ "scene": "f124",
+ "queries": [
+  "humpback whale breaching",
+  "whale Baja California",
+  "Sea of Cortez aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "272830",
+   "preview_video": "https://cdn.pixabay.com/video/2025/04/19/272830_tiny.mp4",
+   "title": "beach, sea, water, summer, dunes, baja, california, cactus, travel, outdoors, coast, mexico, nature, landscape",
+   "page": "https://pixabay.com/videos/id-272830/",
+   "url": "https://cdn.pixabay.com/video/2025/04/19/272830_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2025/04/19/272830_medium.jpg",
+   "author": "1videohawk",
+   "author_url": "https://pixabay.com/users/1videohawk-13451400/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/04/19/272830_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "387962",
+   "preview_video": "https://cdn.pixabay.com/video/2026/11/09/387962_tiny.mp4",
+   "title": "humpback whale, whale, breach, splash, ocean, wildlife, water, horizon",
+   "page": "https://pixabay.com/videos/id-387962/",
+   "url": "https://cdn.pixabay.com/video/2026/11/09/387962_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 7,
+   "thumb": "https://cdn.pixabay.com/video/2026/11/09/387962_medium.jpg",
+   "author": "MrTatheer",
+   "author_url": "https://pixabay.com/users/MrTatheer-49993231/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/11/09/387962_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "244188",
+   "preview_video": "https://cdn.pixabay.com/video/2024/12/01/244188_tiny.mp4",
+   "title": "whale, animal, ocean, wildlife, sea, safari, nature",
+   "page": "https://pixabay.com/videos/id-244188/",
+   "url": "https://cdn.pixabay.com/video/2024/12/01/244188_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2024/12/01/244188_medium.jpg",
+   "author": "LisaOlivia",
+   "author_url": "https://pixabay.com/users/LisaOlivia-33659803/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/12/01/244188_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "272828",
+   "preview_video": "https://cdn.pixabay.com/video/2025/04/19/272828_tiny.mp4",
+   "title": "road, ocean, pacific coast, nature, beach, coast, california, baja california, landscape, outdoors, water, mexico",
+   "page": "https://pixabay.com/videos/id-272828/",
+   "url": "https://cdn.pixabay.com/video/2025/04/19/272828_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 16,
+   "thumb": "https://cdn.pixabay.com/video/2025/04/19/272828_medium.jpg",
+   "author": "1videohawk",
+   "author_url": "https://pixabay.com/users/1videohawk-13451400/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/04/19/272828_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "218670",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/29/218670_tiny.mp4",
+   "title": "surfer, waves, riding, santa cruz, california, surfing, sea, ocean, sport, nature, fun, vacation, competition, water, hawaii, United States, California, Santa Cruz",
+   "page": "https://pixabay.com/videos/id-218670/",
+   "url": "https://cdn.pixabay.com/video/2024/06/29/218670_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 7,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/29/218670_medium.jpg",
+   "author": "GreenCardShow",
+   "author_url": "https://pixabay.com/users/GreenCardShow-3867243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/29/218670_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "1890",
+   "preview_video": "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_tiny.mp4",
+   "title": "cliff, island, aerial view, nature, landscape, ocean, sea, waves",
+   "page": "https://pixabay.com/videos/id-1890/",
+   "url": "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_medium.mp4",
+   "w": 1920,
+   "h": 1012,
+   "dur": 34,
+   "thumb": "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_medium.jpg",
+   "author": "bellergy",
+   "author_url": "https://pixabay.com/users/bellergy-1846871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "184069",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_tiny.mp4",
+   "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+   "page": "https://pixabay.com/videos/id-184069/",
+   "url": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 26,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg",
+   "author": "Radds",
+   "author_url": "https://pixabay.com/users/Radds-28253408/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "186115",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_tiny.mp4",
+   "title": "beach, sea, ocean, sand, drone, aerial, coast, water, vietnam, travel, outdoors, nature",
+   "page": "https://pixabay.com/videos/id-186115/",
+   "url": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 32,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.jpg",
+   "author": "Anewlifetraveling",
+   "author_url": "https://pixabay.com/users/Anewlifetraveling-39296320/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "182082",
+   "preview_video": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_tiny.mp4",
+   "title": "fishing boat, sea, offshore, blue, panoramic, aerial, drone, nature",
+   "page": "https://pixabay.com/videos/id-182082/",
+   "url": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg",
+   "author": "HieuNghiaMini",
+   "author_url": "https://pixabay.com/users/HieuNghiaMini-25859970/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Aerial view of a humpback whale near Gordon's Bay, Sydney, Australia at 24 August 2020.webm",
+   "title": "Aerial view of a humpback whale near Gordon's Bay, Sydney, Australia at 24 August 2020.webm Aerial view of a humpback whale near Gordon's Bay, Sydney, Australia at 24 August 2020.",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_humpback_whale_near_Gordon%27s_Bay,_Sydney,_Australia_at_24_August_2020.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Aerial_view_of_a_humpback_whale_near_Gordon%27s_Bay%2C_Sydney%2C_Australia_at_24_August_2020.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 3840,
+   "h": 2160,
+   "dur": 179.579,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Aerial_view_of_a_humpback_whale_near_Gordon%27s_Bay%2C_Sydney%2C_Australia_at_24_August_2020.webm/960px-Aerial_view_of_a_humpback_whale_near_Gordon%27s_Bay%2C_Sydney%2C_Australia_at_24_August_2020.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "Adam Fish",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_humpback_whale_near_Gordon%27s_Bay,_Sydney,_Australia_at_24_August_2020.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Aerial_view_of_a_humpback_whale_near_Gordon%27s_Bay%2C_Sydney%2C_Australia_at_24_August_2020.webm/960px-Aerial_view_of_a_humpback_whale_near_Gordon%27s_Bay%2C_Sydney%2C_Australia_at_24_August_2020.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.664,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "201779",
+   "preview_video": "https://cdn.pixabay.com/video/2024/02/24/201779-916357991_tiny.mp4",
+   "title": "mountains, snow, cloudy, drone, 4k, california, landscape",
+   "page": "https://pixabay.com/videos/id-201779/",
+   "url": "https://cdn.pixabay.com/video/2024/02/24/201779-916357991_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/24/201779-916357991_medium.jpg",
+   "author": "MountainDweller",
+   "author_url": "https://pixabay.com/users/MountainDweller-16471232/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/02/24/201779-916357991_medium.jpg"
+   ],
+   "score": 0.659,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "386877",
+   "preview_video": "https://cdn.pixabay.com/video/2026/11/04/386877_tiny.mp4",
+   "title": "beluga, whale, underwater, nature, aquatic, animal, mammal, wildlife, marine, creature, fauna, sea, ocean, cute",
+   "page": "https://pixabay.com/videos/id-386877/",
+   "url": "https://cdn.pixabay.com/video/2026/11/04/386877_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 5,
+   "thumb": "https://cdn.pixabay.com/video/2026/11/04/386877_medium.jpg",
+   "author": "flutie8211",
+   "author_url": "https://pixabay.com/users/flutie8211-17475707/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/11/04/386877_medium.jpg"
+   ],
+   "score": 0.644,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

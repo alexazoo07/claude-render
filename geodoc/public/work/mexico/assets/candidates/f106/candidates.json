@@ -1,0 +1,290 @@
+{
+ "scene": "f106",
+ "queries": [
+  "spinning globe close up",
+  "vintage world globe rotating",
+  "world globe turning"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY",
+  "wikimedia: HTTPError HTTP Error 429: Too Many Requests"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "62023",
+   "preview_video": "https://cdn.pixabay.com/video/2021/01/14/62023-501260369_tiny.mp4",
+   "title": "golden earth, world, globe, earth, gold, continents, reflection, clouds, global, globalization, shiny, golden, revolving, turning, spinning, day night, polish, polished, metal, brass, geography, international",
+   "page": "https://pixabay.com/videos/id-62023/",
+   "url": "https://cdn.pixabay.com/video/2021/01/14/62023-501260369_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 24,
+   "thumb": "https://cdn.pixabay.com/video/2021/01/14/62023-501260369_medium.jpg",
+   "author": "ChristianBodhi",
+   "author_url": "https://pixabay.com/users/ChristianBodhi-9869182/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/01/14/62023-501260369_medium.jpg"
+   ],
+   "score": 0.75,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "38388",
+   "preview_video": "https://cdn.pixabay.com/video/2020/05/07/38388-418005845_tiny.mp4",
+   "title": "record, record player, vinyl, turntable, retro, spinning, disco, playing, equipment, black",
+   "page": "https://pixabay.com/videos/id-38388/",
+   "url": "https://cdn.pixabay.com/video/2020/05/07/38388-418005845_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 19,
+   "thumb": "https://cdn.pixabay.com/video/2020/05/07/38388-418005845_medium.jpg",
+   "author": "Matthias_Groeneveld",
+   "author_url": "https://pixabay.com/users/Matthias_Groeneveld-4535957/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/05/07/38388-418005845_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30470",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_tiny.mp4",
+   "title": "bee, honey bee, insect, pollen, close up, live wallpaper",
+   "page": "https://pixabay.com/videos/id-30470/",
+   "url": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_medium.mp4",
+   "w": 2732,
+   "h": 1440,
+   "dur": 6,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_medium.jpg",
+   "author": "mike-media",
+   "author_url": "https://pixabay.com/users/mike-media-14078043/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/22/30470-387715996_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "240531",
+   "preview_video": "https://cdn.pixabay.com/video/2024/11/09/240531_tiny.mp4",
+   "title": "bacon, pan, hot, belly bacon, meal, food, close up",
+   "page": "https://pixabay.com/videos/id-240531/",
+   "url": "https://cdn.pixabay.com/video/2024/11/09/240531_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 7,
+   "thumb": "https://cdn.pixabay.com/video/2024/11/09/240531_medium.jpg",
+   "author": "Kaffeesüchtig",
+   "author_url": "https://pixabay.com/users/Kaffeesüchtig-19168820/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/11/09/240531_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "65390",
+   "preview_video": "https://cdn.pixabay.com/video/2021/02/16/65390-514139029_tiny.mp4",
+   "title": "record, record player, vinyl, turntable, retro, spinning, disco, playing, equipment, play, old, live wallpaper",
+   "page": "https://pixabay.com/videos/id-65390/",
+   "url": "https://cdn.pixabay.com/video/2021/02/16/65390-514139029_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2021/02/16/65390-514139029_medium.jpg",
+   "author": "Matthias_Groeneveld",
+   "author_url": "https://pixabay.com/users/Matthias_Groeneveld-4535957/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/02/16/65390-514139029_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "43341",
+   "preview_video": "https://cdn.pixabay.com/video/2020/06/28/43341-436408207_tiny.mp4",
+   "title": "earth, globe, world, space, planet, galaxy, universe",
+   "page": "https://pixabay.com/videos/id-43341/",
+   "url": "https://cdn.pixabay.com/video/2020/06/28/43341-436408207_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 36,
+   "thumb": "https://cdn.pixabay.com/video/2020/06/28/43341-436408207_medium.jpg",
+   "author": "musclemac",
+   "author_url": "https://pixabay.com/users/musclemac-3537683/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/06/28/43341-436408207_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30091",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_tiny.mp4",
+   "title": "china, map, shiva, globe, earth, country, continent, asia, travel, geography, world, borders, chinese, global, planet, india, japan, australia, international, korea",
+   "page": "https://pixabay.com/videos/id-30091/",
+   "url": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "29722",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_tiny.mp4",
+   "title": "africa, map, world, warm, light, maps, continent, earth, globe, europe, cartography, international, geography, asia, planet, land, blue, sea, ocean, global, sphere, country",
+   "page": "https://pixabay.com/videos/id-29722/",
+   "url": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 27,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30089",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_tiny.mp4",
+   "title": "australia, map, geography, earth, world, globe, asia, africa, global, europe, planet, international, compass, continent, cartography, south, antarctica, ocean, sea, country, continents",
+   "page": "https://pixabay.com/videos/id-30089/",
+   "url": "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "732",
+   "preview_video": "https://cdn.pixabay.com/video/2015/09/08/732-138678113_tiny.mp4",
+   "title": "earth, universe, space, planet, world, globe, science, astronomy, cosmos, planet earth, blue, atmosphere, light, orbit, earth from space, horizon, view, 136558352",
+   "page": "https://pixabay.com/videos/id-732/",
+   "url": "https://cdn.pixabay.com/video/2015/09/08/732-138678113_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2015/09/08/732-138678113_medium.jpg",
+   "author": "Vimeo-Free-Videos",
+   "author_url": "https://pixabay.com/users/Vimeo-Free-Videos-1283884/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2015/09/08/732-138678113_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "16031",
+   "preview_video": "https://cdn.pixabay.com/video/2018/05/07/16031-269534739_tiny.mp4",
+   "title": "globe, world, turn, earth",
+   "page": "https://pixabay.com/videos/id-16031/",
+   "url": "https://cdn.pixabay.com/video/2018/05/07/16031-269534739_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 59,
+   "thumb": "https://cdn.pixabay.com/video/2018/05/07/16031-269534739_medium.jpg",
+   "author": "markohlson",
+   "author_url": "https://pixabay.com/users/markohlson-6422979/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/05/07/16031-269534739_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "9536",
+   "preview_video": "https://cdn.pixabay.com/video/2017/06/04/9536-220799452_tiny.mp4",
+   "title": "earth, science, space, world, planet, global, globe, map, geography, sphere, travel, blue, continent, land, international, ocean, worldwide, solar, universe, globalization, ball, cosmos",
+   "page": "https://pixabay.com/videos/id-9536/",
+   "url": "https://cdn.pixabay.com/video/2017/06/04/9536-220799452_medium.mp4",
+   "w": 1366,
+   "h": 683,
+   "dur": 21,
+   "thumb": "https://cdn.pixabay.com/video/2017/06/04/9536-220799452_medium.jpg",
+   "author": "AlexAntropov86",
+   "author_url": "https://pixabay.com/users/AlexAntropov86-2691829/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2017/06/04/9536-220799452_medium.jpg"
+   ],
+   "score": 0.617,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

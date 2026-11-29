@@ -1,0 +1,289 @@
+{
+ "scene": "f108",
+ "queries": [
+  "Greenland ice aerial",
+  "Greenland icebergs",
+  "Greenland glacier drone"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "385163",
+   "preview_video": "https://cdn.pixabay.com/video/2026/10/26/385163_tiny.mp4",
+   "title": "greenland, giant iceberg, arctic, icebergs, massive ice, glacial landscape, frozen ocean, polar region, cold climate, ice floating, arctic wilderness, extreme nature, remote place, north pole, dramatic landscape, blue ice, natural wonder, massive glacier, ice sheet, global warming, arctic ocean, travel documentary, aerial view, drone shot, freezing",
+   "page": "https://pixabay.com/videos/id-385163/",
+   "url": "https://cdn.pixabay.com/video/2026/10/26/385163_medium.mp4",
+   "w": 1440,
+   "h": 2560,
+   "dur": 7,
+   "thumb": "https://cdn.pixabay.com/video/2026/10/26/385163_medium.jpg",
+   "author": "Razzak_100",
+   "author_url": "https://pixabay.com/users/Razzak_100-58155138/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/10/26/385163_medium.jpg"
+   ],
+   "score": 0.855,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "236893",
+   "preview_video": "https://cdn.pixabay.com/video/2024/10/18/236893_tiny.mp4",
+   "title": "drone, landscape, green, greenland, iceberg, sea, arctic, ice, fjord, ship, polar, winter, cold, change, environment, earth",
+   "page": "https://pixabay.com/videos/id-236893/",
+   "url": "https://cdn.pixabay.com/video/2024/10/18/236893_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 23,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/18/236893_medium.jpg",
+   "author": "Cristian-Manieri",
+   "author_url": "https://pixabay.com/users/Cristian-Manieri-42717454/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/10/18/236893_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "238346",
+   "preview_video": "https://cdn.pixabay.com/video/2024/10/26/238346_tiny.mp4",
+   "title": "glacier, iceberg, ice, sea, arctic, greenland, fjord, mountains, polar, winter, birds, nature, landscape",
+   "page": "https://pixabay.com/videos/id-238346/",
+   "url": "https://cdn.pixabay.com/video/2024/10/26/238346_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/26/238346_medium.jpg",
+   "author": "Cristian-Manieri",
+   "author_url": "https://pixabay.com/users/Cristian-Manieri-42717454/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/10/26/238346_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "238347",
+   "preview_video": "https://cdn.pixabay.com/video/2024/10/26/238347_tiny.mp4",
+   "title": "iceberg, ice, sea, arctic, fjord, mountains, polar, winter, glacier, cold, greenland, nature, landscape",
+   "page": "https://pixabay.com/videos/id-238347/",
+   "url": "https://cdn.pixabay.com/video/2024/10/26/238347_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 9,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/26/238347_medium.jpg",
+   "author": "Cristian-Manieri",
+   "author_url": "https://pixabay.com/users/Cristian-Manieri-42717454/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/10/26/238347_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "238350",
+   "preview_video": "https://cdn.pixabay.com/video/2024/10/26/238350_tiny.mp4",
+   "title": "iceberg, greenland, ice, sea, arctic, fjord, ship, mountains, to snow, polar, winter, glacier, cold, nature, landscape",
+   "page": "https://pixabay.com/videos/id-238350/",
+   "url": "https://cdn.pixabay.com/video/2024/10/26/238350_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 9,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/26/238350_medium.jpg",
+   "author": "Cristian-Manieri",
+   "author_url": "https://pixabay.com/users/Cristian-Manieri-42717454/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/10/26/238350_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "238349",
+   "preview_video": "https://cdn.pixabay.com/video/2024/10/26/238349_tiny.mp4",
+   "title": "iceberg, ice, sea, arctic, greenland, fjord, ship, mountains, polar, winter, glacier, boat, cold, shipment, nature, landscape",
+   "page": "https://pixabay.com/videos/id-238349/",
+   "url": "https://cdn.pixabay.com/video/2024/10/26/238349_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 9,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/26/238349_medium.jpg",
+   "author": "Cristian-Manieri",
+   "author_url": "https://pixabay.com/users/Cristian-Manieri-42717454/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/10/26/238349_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "207978",
+   "preview_video": "https://cdn.pixabay.com/video/2024/04/14/207978_tiny.mp4",
+   "title": "iceberg, ocean, sea, sky, water, mountain, clouds, island, coast, mountains, summer, travel, view, beauty, beach, fjord, norway, greenland, nature, landscape",
+   "page": "https://pixabay.com/videos/id-207978/",
+   "url": "https://cdn.pixabay.com/video/2024/04/14/207978_medium.mp4",
+   "w": 2728,
+   "h": 1439,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2024/04/14/207978_medium.jpg",
+   "author": "TungArt7",
+   "author_url": "https://pixabay.com/users/TungArt7-38741244/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/04/14/207978_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "22512",
+   "preview_video": "https://cdn.pixabay.com/video/2019/04/01/22512-328261507_tiny.mp4",
+   "title": "mountain, mount, drone, glacier, alpine, landscape, nature, panorama, mountaineering, chamonix, high, europe",
+   "page": "https://pixabay.com/videos/id-22512/",
+   "url": "https://cdn.pixabay.com/video/2019/04/01/22512-328261507_medium.mp4",
+   "w": 1922,
+   "h": 1080,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2019/04/01/22512-328261507_medium.jpg",
+   "author": "luc_toutsimplement",
+   "author_url": "https://pixabay.com/users/luc_toutsimplement-7803492/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/04/01/22512-328261507_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "142211",
+   "preview_video": "https://cdn.pixabay.com/video/2022/12/09/142211-779684625_tiny.mp4",
+   "title": "agriculture, rural, farm, green, greenland, forest, summer, footage, garden, indonesia, drone, nature",
+   "page": "https://pixabay.com/videos/id-142211/",
+   "url": "https://cdn.pixabay.com/video/2022/12/09/142211-779684625_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2022/12/09/142211-779684625_medium.jpg",
+   "author": "Merzaye",
+   "author_url": "https://pixabay.com/users/Merzaye-31940502/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/12/09/142211-779684625_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "326281",
+   "preview_video": "https://cdn.pixabay.com/video/2026/01/06/326281_tiny.mp4",
+   "title": "travels, mountains, drone, glacier, bogdanovich glacier, almaty, kazakhstan, mountains of almaty, glacier in almaty, hike, nature",
+   "page": "https://pixabay.com/videos/id-326281/",
+   "url": "https://cdn.pixabay.com/video/2026/01/06/326281_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 37,
+   "thumb": "https://cdn.pixabay.com/video/2026/01/06/326281_medium.jpg",
+   "author": "Stepanovnn",
+   "author_url": "https://pixabay.com/users/Stepanovnn-4272308/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/01/06/326281_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "14205",
+   "preview_video": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_tiny.mp4",
+   "title": "river, mountains, bridge, nature, water, ireland, iceland, europe, london, norway, clouds, environment, drone, aerial, aerial video, green, blue",
+   "page": "https://pixabay.com/videos/id-14205/",
+   "url": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg",
+   "author": "OjasweinGuptaOJG",
+   "author_url": "https://pixabay.com/users/OjasweinGuptaOJG-7920237/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg"
+   ],
+   "score": 0.727,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

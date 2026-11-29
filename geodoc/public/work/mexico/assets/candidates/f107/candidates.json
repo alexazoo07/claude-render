@@ -1,0 +1,289 @@
+{
+ "scene": "f107",
+ "queries": [
+  "Alaska mountains aerial",
+  "Alaska glacier aerial",
+  "Denali Alaska landscape"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "34608",
+   "preview_video": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_tiny.mp4",
+   "title": "mountain, sky, fog, hills, aerial, forest, gloomy, woods, scenic, landscape, nature, clouds, natural, trees, earth day",
+   "page": "https://pixabay.com/videos/id-34608/",
+   "url": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 21,
+   "thumb": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.jpg",
+   "author": "bellergy",
+   "author_url": "https://pixabay.com/users/bellergy-1846871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18390",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+   "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+   "page": "https://pixabay.com/videos/id-18390/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "22512",
+   "preview_video": "https://cdn.pixabay.com/video/2019/04/01/22512-328261507_tiny.mp4",
+   "title": "mountain, mount, drone, glacier, alpine, landscape, nature, panorama, mountaineering, chamonix, high, europe",
+   "page": "https://pixabay.com/videos/id-22512/",
+   "url": "https://cdn.pixabay.com/video/2019/04/01/22512-328261507_medium.mp4",
+   "w": 1922,
+   "h": 1080,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2019/04/01/22512-328261507_medium.jpg",
+   "author": "luc_toutsimplement",
+   "author_url": "https://pixabay.com/users/luc_toutsimplement-7803492/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/04/01/22512-328261507_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "385077",
+   "preview_video": "https://cdn.pixabay.com/video/2026/10/25/385077_tiny.mp4",
+   "title": "glacier, landscape, ice, water, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icelandic",
+   "page": "https://pixabay.com/videos/id-385077/",
+   "url": "https://cdn.pixabay.com/video/2026/10/25/385077_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2026/10/25/385077_medium.jpg",
+   "author": "Gylfi",
+   "author_url": "https://pixabay.com/users/Gylfi-28844009/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/10/25/385077_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "213423",
+   "preview_video": "https://cdn.pixabay.com/video/2024/05/23/213423_tiny.mp4",
+   "title": "northern lights, aurora borealis, clouds, night, sky, borealis, star, lights, space, arctic, stars, alaska, north, dark, storm, sea, winter, nature, landscape",
+   "page": "https://pixabay.com/videos/id-213423/",
+   "url": "https://cdn.pixabay.com/video/2024/05/23/213423_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 9,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/23/213423_medium.jpg",
+   "author": "TungArt7",
+   "author_url": "https://pixabay.com/users/TungArt7-38741244/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/05/23/213423_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "213425",
+   "preview_video": "https://cdn.pixabay.com/video/2024/05/23/213425_tiny.mp4",
+   "title": "northern lights, aurora borealis, night, sky, lights, space, clouds, arctic, stars, winter, water, green, alaska, north, dark, storm, sea, lightning, nature, landscape",
+   "page": "https://pixabay.com/videos/id-213425/",
+   "url": "https://cdn.pixabay.com/video/2024/05/23/213425_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/23/213425_medium.jpg",
+   "author": "TungArt7",
+   "author_url": "https://pixabay.com/users/TungArt7-38741244/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/05/23/213425_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Trimble Glacier Aerial 1.webm",
+   "title": "Trimble Glacier Aerial 1.webm An aerial view from a helicopter tour of Trimble Glacier, Alaska",
+   "page": "https://commons.wikimedia.org/wiki/File:Trimble_Glacier_Aerial_1.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Trimble_Glacier_Aerial_1.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1920,
+   "h": 1080,
+   "dur": 22.657,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Trimble_Glacier_Aerial_1.webm/960px-Trimble_Glacier_Aerial_1.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "Leijurv",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Trimble_Glacier_Aerial_1.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Trimble_Glacier_Aerial_1.webm/960px-Trimble_Glacier_Aerial_1.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Trimble Glacier Aerial 2.webm",
+   "title": "Trimble Glacier Aerial 2.webm An aerial view from a helicopter tour of Trimble Glacier, Alaska",
+   "page": "https://commons.wikimedia.org/wiki/File:Trimble_Glacier_Aerial_2.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Trimble_Glacier_Aerial_2.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1920,
+   "h": 1080,
+   "dur": 61.541000000000004,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Trimble_Glacier_Aerial_2.webm/960px-Trimble_Glacier_Aerial_2.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "Leijurv",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Trimble_Glacier_Aerial_2.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Trimble_Glacier_Aerial_2.webm/960px-Trimble_Glacier_Aerial_2.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Trimble Glacier Aerial 3.webm",
+   "title": "Trimble Glacier Aerial 3.webm An aerial view from a helicopter tour of Trimble Glacier, Alaska",
+   "page": "https://commons.wikimedia.org/wiki/File:Trimble_Glacier_Aerial_3.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Trimble_Glacier_Aerial_3.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1920,
+   "h": 1080,
+   "dur": 126.541,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Trimble_Glacier_Aerial_3.webm/960px-Trimble_Glacier_Aerial_3.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "Leijurv",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Trimble_Glacier_Aerial_3.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Trimble_Glacier_Aerial_3.webm/960px-Trimble_Glacier_Aerial_3.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "191354",
+   "preview_video": "https://cdn.pixabay.com/video/2023/11/29/191354-890134722_tiny.mp4",
+   "title": "volcano, mountain, jungle, aerial, drone, forest, palm trees, island, exotic, bali, nature, indonesia",
+   "page": "https://pixabay.com/videos/id-191354/",
+   "url": "https://cdn.pixabay.com/video/2023/11/29/191354-890134722_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 7,
+   "thumb": "https://cdn.pixabay.com/video/2023/11/29/191354-890134722_medium.jpg",
+   "author": "fifthplanett",
+   "author_url": "https://pixabay.com/users/fifthplanett-25246325/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/11/29/191354-890134722_medium.jpg"
+   ],
+   "score": 0.673,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

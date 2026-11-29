@@ -1,0 +1,290 @@
+{
+ "scene": "f120",
+ "queries": [
+  "long highway aerial desert",
+  "road trip highway drone",
+  "endless road aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY",
+  "wikimedia: HTTPError HTTP Error 429: Too Many Requests"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "238748",
+   "preview_video": "https://cdn.pixabay.com/video/2024/10/28/238748_tiny.mp4",
+   "title": "building, traffic, city, street, urban, road, cars, movement, roads, crossroads, drone, quadrocopter, highway, trip",
+   "page": "https://pixabay.com/videos/id-238748/",
+   "url": "https://cdn.pixabay.com/video/2024/10/28/238748_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2024/10/28/238748_medium.jpg",
+   "author": "Valentin_Aleksandrov",
+   "author_url": "https://pixabay.com/users/Valentin_Aleksandrov-33184095/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/10/28/238748_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "11490",
+   "preview_video": "https://cdn.pixabay.com/video/2017/08/20/11490-230853032_tiny.mp4",
+   "title": "car, driving, sunset, sunlight, lens, flare, drone, aerial, above, top view, travel, croatia, island, forest, road, street, transportation, vehicle, drive, journey, cinematic, smooth, motion, lifestyle, freedom, countryside, adventure, summer, trip, vacation, landscape",
+   "page": "https://pixabay.com/videos/id-11490/",
+   "url": "https://cdn.pixabay.com/video/2017/08/20/11490-230853032_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2017/08/20/11490-230853032_medium.jpg",
+   "author": "invisiblepower",
+   "author_url": "https://pixabay.com/users/invisiblepower-3810957/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2017/08/20/11490-230853032_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "57993",
+   "preview_video": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_tiny.mp4",
+   "title": "road, highway, drive, car, beautiful wallpaper, alps, aerial, asphalt, aerial view, autumn, background, colorful, dolomites, fall, foliage, forest, hill, italy, journey, landscape",
+   "page": "https://pixabay.com/videos/id-57993/",
+   "url": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_medium.jpg",
+   "author": "mariancroitoru",
+   "author_url": "https://pixabay.com/users/mariancroitoru-18064700/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "87253",
+   "preview_video": "https://cdn.pixabay.com/video/2021/09/02/87253-601148384_tiny.mp4",
+   "title": "road, highway, desert, valley, monument, arizona, utah",
+   "page": "https://pixabay.com/videos/id-87253/",
+   "url": "https://cdn.pixabay.com/video/2021/09/02/87253-601148384_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 23,
+   "thumb": "https://cdn.pixabay.com/video/2021/09/02/87253-601148384_medium.jpg",
+   "author": "10933357",
+   "author_url": "https://pixabay.com/users/10933357-10933357/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/09/02/87253-601148384_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "70856",
+   "preview_video": "https://cdn.pixabay.com/video/2021/04/12/70856-536317045_tiny.mp4",
+   "title": "highway, road, car, transportation, vehicle, asphalt, aerial, view, drive, driving, fast, flight, flying, freeway, journey, transport, truck, worker, aerial view",
+   "page": "https://pixabay.com/videos/id-70856/",
+   "url": "https://cdn.pixabay.com/video/2021/04/12/70856-536317045_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2021/04/12/70856-536317045_medium.jpg",
+   "author": "mds524680",
+   "author_url": "https://pixabay.com/users/mds524680-21129732/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/04/12/70856-536317045_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "128195",
+   "preview_video": "https://cdn.pixabay.com/video/2022/08/17/128195-740906972_tiny.mp4",
+   "title": "highway, road, m62, car, motorway, junction, drone",
+   "page": "https://pixabay.com/videos/id-128195/",
+   "url": "https://cdn.pixabay.com/video/2022/08/17/128195-740906972_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 31,
+   "thumb": "https://cdn.pixabay.com/video/2022/08/17/128195-740906972_medium.jpg",
+   "author": "buddaboy",
+   "author_url": "https://pixabay.com/users/buddaboy-29339816/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/08/17/128195-740906972_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "364184",
+   "preview_video": "https://cdn.pixabay.com/video/2026/07/15/364184_tiny.mp4",
+   "title": "dirt road, mountain path, steep slope, terraced hills, farming, highlands, remote, rural, adventure, landscape, ha giang, vietnam, drone, aerial, 4k",
+   "page": "https://pixabay.com/videos/id-364184/",
+   "url": "https://cdn.pixabay.com/video/2026/07/15/364184_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2026/07/15/364184_medium.jpg",
+   "author": "Hoangbuifilms",
+   "author_url": "https://pixabay.com/users/Hoangbuifilms-50711758/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/07/15/364184_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "203974",
+   "preview_video": "https://cdn.pixabay.com/video/2024/03/12/203974-923133846_tiny.mp4",
+   "title": "boats, travel, journey, road trip, coast, ocean, beach, trip, vacation, sea, europe, italy, travel destinations",
+   "page": "https://pixabay.com/videos/id-203974/",
+   "url": "https://cdn.pixabay.com/video/2024/03/12/203974-923133846_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/12/203974-923133846_medium.jpg",
+   "author": "Oleh_1977",
+   "author_url": "https://pixabay.com/users/Oleh_1977-42360493/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/03/12/203974-923133846_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "168811",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_tiny.mp4",
+   "title": "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view",
+   "page": "https://pixabay.com/videos/id-168811/",
+   "url": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg",
+   "author": "adamduda",
+   "author_url": "https://pixabay.com/users/adamduda-37783762/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "149466",
+   "preview_video": "https://cdn.pixabay.com/video/2023/02/05/149466-797189011_tiny.mp4",
+   "title": "road, car, highway, trees, forest, transportation, aerial, drone, netherlands",
+   "page": "https://pixabay.com/videos/id-149466/",
+   "url": "https://cdn.pixabay.com/video/2023/02/05/149466-797189011_medium.mp4",
+   "w": 1440,
+   "h": 2560,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2023/02/05/149466-797189011_medium.jpg",
+   "author": "Matthias_Groeneveld",
+   "author_url": "https://pixabay.com/users/Matthias_Groeneveld-4535957/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/02/05/149466-797189011_medium.jpg"
+   ],
+   "score": 0.689,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "1101",
+   "preview_video": "https://cdn.pixabay.com/video/2015/10/19/1101-143052492_tiny.mp4",
+   "title": "road, driving, motorway, freeway, street, trip, journey, travel, highway, speed, road trip, freedom, asphalt, motion, traffic, 133583015",
+   "page": "https://pixabay.com/videos/id-1101/",
+   "url": "https://cdn.pixabay.com/video/2015/10/19/1101-143052492_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2015/10/19/1101-143052492_medium.jpg",
+   "author": "Vimeo-Free-Videos",
+   "author_url": "https://pixabay.com/users/Vimeo-Free-Videos-1283884/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2015/10/19/1101-143052492_medium.jpg"
+   ],
+   "score": 0.685,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

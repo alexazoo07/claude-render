@@ -1,0 +1,289 @@
+{
+ "scene": "f122",
+ "queries": [
+  "Baja California coast aerial",
+  "Cabo San Lucas aerial",
+  "Mexico Pacific coast cliffs"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "272828",
+   "preview_video": "https://cdn.pixabay.com/video/2025/04/19/272828_tiny.mp4",
+   "title": "road, ocean, pacific coast, nature, beach, coast, california, baja california, landscape, outdoors, water, mexico",
+   "page": "https://pixabay.com/videos/id-272828/",
+   "url": "https://cdn.pixabay.com/video/2025/04/19/272828_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 16,
+   "thumb": "https://cdn.pixabay.com/video/2025/04/19/272828_medium.jpg",
+   "author": "1videohawk",
+   "author_url": "https://pixabay.com/users/1videohawk-13451400/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/04/19/272828_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "272830",
+   "preview_video": "https://cdn.pixabay.com/video/2025/04/19/272830_tiny.mp4",
+   "title": "beach, sea, water, summer, dunes, baja, california, cactus, travel, outdoors, coast, mexico, nature, landscape",
+   "page": "https://pixabay.com/videos/id-272830/",
+   "url": "https://cdn.pixabay.com/video/2025/04/19/272830_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2025/04/19/272830_medium.jpg",
+   "author": "1videohawk",
+   "author_url": "https://pixabay.com/users/1videohawk-13451400/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/04/19/272830_medium.jpg"
+   ],
+   "score": 0.75,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "186115",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_tiny.mp4",
+   "title": "beach, sea, ocean, sand, drone, aerial, coast, water, vietnam, travel, outdoors, nature",
+   "page": "https://pixabay.com/videos/id-186115/",
+   "url": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 32,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.jpg",
+   "author": "Anewlifetraveling",
+   "author_url": "https://pixabay.com/users/Anewlifetraveling-39296320/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/22/186115-877653483_medium.jpg"
+   ],
+   "score": 0.717,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "338904",
+   "preview_video": "https://cdn.pixabay.com/video/2026/03/08/338904_tiny.mp4",
+   "title": "beach, nature, sea, sand, ocean, water, seascape, seashore, coast, landscape, aerial, drone, outdoors, wave, coastline",
+   "page": "https://pixabay.com/videos/id-338904/",
+   "url": "https://cdn.pixabay.com/video/2026/03/08/338904_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 23,
+   "thumb": "https://cdn.pixabay.com/video/2026/03/08/338904_medium.jpg",
+   "author": "TonyDias7",
+   "author_url": "https://pixabay.com/users/TonyDias7-26930749/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/03/08/338904_medium.jpg"
+   ],
+   "score": 0.717,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Aerial views of Los Cabo, San Lucas, Mexico at sunset including El Arco, Lands End and ocean views.webm",
+   "title": "Aerial views of Los Cabo, San Lucas, Mexico at sunset including El Arco, Lands End and ocean views.webm Aerial views of Los Cabo, San Lucas, Mexico at sunset including El Arco, Land's End and ocean views.",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Los_Cabo,_San_Lucas,_Mexico_at_sunset_including_El_Arco,_Lands_End_and_ocean_views.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Aerial_views_of_Los_Cabo%2C_San_Lucas%2C_Mexico_at_sunset_including_El_Arco%2C_Lands_End_and_ocean_views.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 3840,
+   "h": 2158,
+   "dur": 575.066,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Aerial_views_of_Los_Cabo%2C_San_Lucas%2C_Mexico_at_sunset_including_El_Arco%2C_Lands_End_and_ocean_views.webm/960px-Aerial_views_of_Los_Cabo%2C_San_Lucas%2C_Mexico_at_sunset_including_El_Arco%2C_Lands_End_and_ocean_views.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "the Dronalist",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_Los_Cabo,_San_Lucas,_Mexico_at_sunset_including_El_Arco,_Lands_End_and_ocean_views.webm",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Aerial_views_of_Los_Cabo%2C_San_Lucas%2C_Mexico_at_sunset_including_El_Arco%2C_Lands_End_and_ocean_views.webm/960px-Aerial_views_of_Los_Cabo%2C_San_Lucas%2C_Mexico_at_sunset_including_El_Arco%2C_Lands_End_and_ocean_views.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "184069",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_tiny.mp4",
+   "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+   "page": "https://pixabay.com/videos/id-184069/",
+   "url": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 26,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg",
+   "author": "Radds",
+   "author_url": "https://pixabay.com/users/Radds-28253408/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg"
+   ],
+   "score": 0.684,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "1917",
+   "preview_video": "https://cdn.pixabay.com/video/2016/01/14/1917-152081339_tiny.mp4",
+   "title": "lighthouse, sunset, sunrise, sky, sea, ocean, coast, island, aerial, clouds, sun beams, sun rays",
+   "page": "https://pixabay.com/videos/id-1917/",
+   "url": "https://cdn.pixabay.com/video/2016/01/14/1917-152081339_medium.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2016/01/14/1917-152081339_medium.jpg",
+   "author": "bellergy",
+   "author_url": "https://pixabay.com/users/bellergy-1846871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/01/14/1917-152081339_medium.jpg"
+   ],
+   "score": 0.684,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "217115",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/17/217115_tiny.mp4",
+   "title": "ocean, sea, waves, rocks, pacific, coast, colorful",
+   "page": "https://pixabay.com/videos/id-217115/",
+   "url": "https://cdn.pixabay.com/video/2024/06/17/217115_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 39,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/17/217115_medium.jpg",
+   "author": "McPix22",
+   "author_url": "https://pixabay.com/users/McPix22-26289376/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/17/217115_medium.jpg"
+   ],
+   "score": 0.684,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.651,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18390",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+   "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+   "page": "https://pixabay.com/videos/id-18390/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg"
+   ],
+   "score": 0.651,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18392",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18392-291585315_tiny.mp4",
+   "title": "golden gate bridge, fog, foggy, bridge, san francisco, clouds, live wallpaper",
+   "page": "https://pixabay.com/videos/id-18392/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18392-291585315_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18392-291585315_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18392-291585315_medium.jpg"
+   ],
+   "score": 0.651,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "168811",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_tiny.mp4",
+   "title": "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view",
+   "page": "https://pixabay.com/videos/id-168811/",
+   "url": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg",
+   "author": "adamduda",
+   "author_url": "https://pixabay.com/users/adamduda-37783762/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg"
+   ],
+   "score": 0.651,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

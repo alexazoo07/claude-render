@@ -1,0 +1,289 @@
+{
+ "scene": "f115",
+ "queries": [
+  "Andes mountains aerial",
+  "Patagonia landscape",
+  "Amazon rainforest aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "191181",
+   "preview_video": "https://cdn.pixabay.com/video/2023/11/28/191181-889337215_tiny.mp4",
+   "title": "mountains, snow, fog, mist, andes mountains, ice mountains, adventure, berge, cold, katpana desert, pakistan, clouds, sky, drone, aerial, landscape",
+   "page": "https://pixabay.com/videos/id-191181/",
+   "url": "https://cdn.pixabay.com/video/2023/11/28/191181-889337215_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2023/11/28/191181-889337215_medium.jpg",
+   "author": "Asif_khanAK",
+   "author_url": "https://pixabay.com/users/Asif_khanAK-20027778/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/11/28/191181-889337215_medium.jpg"
+   ],
+   "score": 0.807,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "350500",
+   "preview_video": "https://cdn.pixabay.com/video/2026/05/04/350500_tiny.mp4",
+   "title": "patagonia, argentina, chile, beautiful, landscape, scenery, scenic, horizon, nature, free 4k nature video, mountains, andes, range, south america, coriderlla, sunrise, clouds, sun, rise, light, color",
+   "page": "https://pixabay.com/videos/id-350500/",
+   "url": "https://cdn.pixabay.com/video/2026/05/04/350500_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2026/05/04/350500_medium.jpg",
+   "author": "JoshuaWoroniecki",
+   "author_url": "https://pixabay.com/users/JoshuaWoroniecki-12734309/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/05/04/350500_medium.jpg"
+   ],
+   "score": 0.807,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "178546",
+   "preview_video": "https://cdn.pixabay.com/video/2023/08/31/178546-860033508_tiny.mp4",
+   "title": "lake, mountains, sunset, sky, south of chile, patagonia, nature, drone, landscape",
+   "page": "https://pixabay.com/videos/id-178546/",
+   "url": "https://cdn.pixabay.com/video/2023/08/31/178546-860033508_medium.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 34,
+   "thumb": "https://cdn.pixabay.com/video/2023/08/31/178546-860033508_medium.jpg",
+   "author": "2112ST",
+   "author_url": "https://pixabay.com/users/2112ST-5313484/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/08/31/178546-860033508_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "67252",
+   "preview_video": "https://cdn.pixabay.com/video/2021/03/07/67252-521707162_tiny.mp4",
+   "title": "river, lake, forest, amazon river, mount lebanon region, amazon rainforest, nature, aerial view, lebanon, rainforest, horizontal, tourism, 4k",
+   "page": "https://pixabay.com/videos/id-67252/",
+   "url": "https://cdn.pixabay.com/video/2021/03/07/67252-521707162_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 77,
+   "thumb": "https://cdn.pixabay.com/video/2021/03/07/67252-521707162_medium.jpg",
+   "author": "daizkhoury",
+   "author_url": "https://pixabay.com/users/daizkhoury-20466403/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/03/07/67252-521707162_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "78685",
+   "preview_video": "https://cdn.pixabay.com/video/2021/06/23/78685-566794379_tiny.mp4",
+   "title": "rainforest, trees, jungle, ecosystem, tropical, wild, adventure, nature, aerial, environment, forest, mountain, tropical climate, tropical rainforest, amazon, growth, explore",
+   "page": "https://pixabay.com/videos/id-78685/",
+   "url": "https://cdn.pixabay.com/video/2021/06/23/78685-566794379_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2021/06/23/78685-566794379_medium.jpg",
+   "author": "Ahmedalbaldawi",
+   "author_url": "https://pixabay.com/users/Ahmedalbaldawi-19171778/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/06/23/78685-566794379_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216060",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216060_tiny.mp4",
+   "title": "drone, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, clouds, sky",
+   "page": "https://pixabay.com/videos/id-216060/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216060_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 26,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216060_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216060_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "386543",
+   "preview_video": "https://cdn.pixabay.com/video/2026/11/02/386543_tiny.mp4",
+   "title": "cocora valley, salento, colombia, wax palms, colombian andes, palm trees, green valley, tropical mountains, nature, landscape, scenic view, aerial view, drone shot, south america travel, unique trees, lush green hills, mountain valley, cloud forest, beautiful nature, wilderness, travel colombia, majestic palms, high altitude",
+   "page": "https://pixabay.com/videos/id-386543/",
+   "url": "https://cdn.pixabay.com/video/2026/11/02/386543_medium.mp4",
+   "w": 1440,
+   "h": 2560,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2026/11/02/386543_medium.jpg",
+   "author": "Razzak_100",
+   "author_url": "https://pixabay.com/users/Razzak_100-58155138/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/11/02/386543_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "34608",
+   "preview_video": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_tiny.mp4",
+   "title": "mountain, sky, fog, hills, aerial, forest, gloomy, woods, scenic, landscape, nature, clouds, natural, trees, earth day",
+   "page": "https://pixabay.com/videos/id-34608/",
+   "url": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 21,
+   "thumb": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.jpg",
+   "author": "bellergy",
+   "author_url": "https://pixabay.com/users/bellergy-1846871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "203407",
+   "preview_video": "https://cdn.pixabay.com/video/2024/03/08/203407-921381921_tiny.mp4",
+   "title": "mountain, volcano, forest, sky, clouds, lake, autumn, travel, snow, peak, water, tourism, park, scotland, hill, view, scenic, green, fall, patagonia, nature, landscape",
+   "page": "https://pixabay.com/videos/id-203407/",
+   "url": "https://cdn.pixabay.com/video/2024/03/08/203407-921381921_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 6,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/08/203407-921381921_medium.jpg",
+   "author": "TungArt7",
+   "author_url": "https://pixabay.com/users/TungArt7-38741244/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/03/08/203407-921381921_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "369259",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/07/369259_tiny.mp4",
+   "title": "fly fishing, patagonia, chile, fishing, river, landscape, scenic, sunset, evening, morning, golden hour, bank, fish, angle, sport, south america, remote, beautiful, nature, 4k, clouds, sky, stunning, adventure, travel",
+   "page": "https://pixabay.com/videos/id-369259/",
+   "url": "https://cdn.pixabay.com/video/2026/08/07/369259_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/07/369259_medium.jpg",
+   "author": "JoshuaWoroniecki",
+   "author_url": "https://pixabay.com/users/JoshuaWoroniecki-12734309/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/07/369259_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "148042",
+   "preview_video": "https://cdn.pixabay.com/video/2023/01/26/148042-793525159_tiny.mp4",
+   "title": "amazon, forest, rainforest, jungle, brazil, nature",
+   "page": "https://pixabay.com/videos/id-148042/",
+   "url": "https://cdn.pixabay.com/video/2023/01/26/148042-793525159_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 19,
+   "thumb": "https://cdn.pixabay.com/video/2023/01/26/148042-793525159_medium.jpg",
+   "author": "digifinio",
+   "author_url": "https://pixabay.com/users/digifinio-33146378/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/01/26/148042-793525159_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

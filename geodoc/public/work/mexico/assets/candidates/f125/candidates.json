@@ -1,0 +1,289 @@
+{
+ "scene": "f125",
+ "queries": [
+  "Mexico City night aerial",
+  "Mexico City aerial sunset",
+  "Zocalo Mexico City aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "336755",
+   "preview_video": "https://cdn.pixabay.com/video/2026/02/26/336755_tiny.mp4",
+   "title": "seoul, hangang river, yeouido, national assembly, ifc seoul, parc1, night view, time-lapse, aerial view, drone footage, cityscape, urban, south korea, financial district, landmark, skyline",
+   "page": "https://pixabay.com/videos/id-336755/",
+   "url": "https://cdn.pixabay.com/video/2026/02/26/336755_medium.mp4",
+   "w": 2730,
+   "h": 1439,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2026/02/26/336755_medium.jpg",
+   "author": "YounStudios",
+   "author_url": "https://pixabay.com/users/YounStudios-54710821/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/02/26/336755_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "343478",
+   "preview_video": "https://cdn.pixabay.com/video/2026/03/31/343478_tiny.mp4",
+   "title": "aerial view, urban, cityscape, dusk, sunset, skyline, drone, city, evening, lights, architecture, urban landscape, modern city, travel, tourism, panorama, sky, buildings, metropolitan, downtown, scenic, horizon, nightfall, golden hour, urban life",
+   "page": "https://pixabay.com/videos/id-343478/",
+   "url": "https://cdn.pixabay.com/video/2026/03/31/343478_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 38,
+   "thumb": "https://cdn.pixabay.com/video/2026/03/31/343478_medium.jpg",
+   "author": "monirulislam_bd",
+   "author_url": "https://pixabay.com/users/monirulislam_bd-38152173/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/03/31/343478_medium.jpg"
+   ],
+   "score": 0.782,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "168811",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_tiny.mp4",
+   "title": "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view",
+   "page": "https://pixabay.com/videos/id-168811/",
+   "url": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg",
+   "author": "adamduda",
+   "author_url": "https://pixabay.com/users/adamduda-37783762/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "91744",
+   "preview_video": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_tiny.mp4",
+   "title": "skyscrapers, buildings, city, urban, aerial, architecture, live wallpaper, contemporary architecture, modern architecture",
+   "page": "https://pixabay.com/videos/id-91744/",
+   "url": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_medium.jpg",
+   "author": "KM007_",
+   "author_url": "https://pixabay.com/users/KM007_-23606303/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "148311",
+   "preview_video": "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_tiny.mp4",
+   "title": "road, buildings, facade, mexico, city, urban, drone, architecture, Mexico City, Mexico",
+   "page": "https://pixabay.com/videos/id-148311/",
+   "url": "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_medium.jpg",
+   "author": "antonlukin",
+   "author_url": "https://pixabay.com/users/antonlukin-29278027/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "2860",
+   "preview_video": "https://cdn.pixabay.com/video/2016/04/20/2860-163617364_tiny.mp4",
+   "title": "city, hong kong, night, aerial view, cityscape, flight, traffic",
+   "page": "https://pixabay.com/videos/id-2860/",
+   "url": "https://cdn.pixabay.com/video/2016/04/20/2860-163617364_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 76,
+   "thumb": "https://cdn.pixabay.com/video/2016/04/20/2860-163617364_medium.jpg",
+   "author": "bellergy",
+   "author_url": "https://pixabay.com/users/bellergy-1846871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/04/20/2860-163617364_medium.jpg"
+   ],
+   "score": 0.727,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "3581",
+   "preview_video": "https://cdn.pixabay.com/video/2016/06/27/3581-172488192_tiny.mp4",
+   "title": "coastline, beach, city, usa, sunset, aerial view, vacation, summer, sea, water, sand, travel, tourism, people, shore, lifestyle, coast, ocean, recreation, holiday",
+   "page": "https://pixabay.com/videos/id-3581/",
+   "url": "https://cdn.pixabay.com/video/2016/06/27/3581-172488192_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 64,
+   "thumb": "https://cdn.pixabay.com/video/2016/06/27/3581-172488192_medium.jpg",
+   "author": "Pexels",
+   "author_url": "https://pixabay.com/users/Pexels-2286921/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/06/27/3581-172488192_medium.jpg"
+   ],
+   "score": 0.727,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18390",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+   "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+   "page": "https://pixabay.com/videos/id-18390/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg"
+   ],
+   "score": 0.673,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.673,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "3149",
+   "preview_video": "https://cdn.pixabay.com/video/2016/05/12/3149-166335997_tiny.mp4",
+   "title": "montreal, cityscape, aerial view, city, streets, metropole, canada, metropolitan",
+   "page": "https://pixabay.com/videos/id-3149/",
+   "url": "https://cdn.pixabay.com/video/2016/05/12/3149-166335997_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 63,
+   "thumb": "https://cdn.pixabay.com/video/2016/05/12/3149-166335997_medium.jpg",
+   "author": "Life-Of-Vids",
+   "author_url": "https://pixabay.com/users/Life-Of-Vids-1282862/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/05/12/3149-166335997_medium.jpg"
+   ],
+   "score": 0.671,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "31822",
+   "preview_video": "https://cdn.pixabay.com/video/2020/01/31/31822-389009323_tiny.mp4",
+   "title": "street, walking, city, people, urban, walk, busy, sidewalk, mexico, metro, subway, Mexico City, Mexico",
+   "page": "https://pixabay.com/videos/id-31822/",
+   "url": "https://cdn.pixabay.com/video/2020/01/31/31822-389009323_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 21,
+   "thumb": "https://cdn.pixabay.com/video/2020/01/31/31822-389009323_medium.jpg",
+   "author": "FeDesafiante",
+   "author_url": "https://pixabay.com/users/FeDesafiante-14298813/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/01/31/31822-389009323_medium.jpg"
+   ],
+   "score": 0.671,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "212404",
+   "preview_video": "https://cdn.pixabay.com/video/2024/05/18/212404_tiny.mp4",
+   "title": "shanghai, tall buildings, the bund, night view, city, lights, night, landscape",
+   "page": "https://pixabay.com/videos/id-212404/",
+   "url": "https://cdn.pixabay.com/video/2024/05/18/212404_medium.mp4",
+   "w": 1620,
+   "h": 1080,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/18/212404_medium.jpg",
+   "author": "素君",
+   "author_url": "https://pixabay.com/users/素君-21058920/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/05/18/212404_medium.jpg"
+   ],
+   "score": 0.633,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

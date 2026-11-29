@@ -1,0 +1,289 @@
+{
+ "scene": "f118",
+ "queries": [
+  "Tokyo aerial night",
+  "Tokyo city aerial drone",
+  "Shibuya crossing aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "243075",
+   "preview_video": "https://cdn.pixabay.com/video/2024/11/24/243075_tiny.mp4",
+   "title": "buildings, tokyo, japan, aerial view, asian, city, urban landscape, clouds, downtown, drone, landscape, modern, scene, sky, sun, sunrise, sunset, tokyo city, tokyo sky tree, tower, travel, japancontest",
+   "page": "https://pixabay.com/videos/id-243075/",
+   "url": "https://cdn.pixabay.com/video/2024/11/24/243075_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2024/11/24/243075_medium.jpg",
+   "author": "Natures_Embrace",
+   "author_url": "https://pixabay.com/users/Natures_Embrace-30639570/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/11/24/243075_medium.jpg"
+   ],
+   "score": 0.807,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "181114",
+   "preview_video": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_tiny.mp4",
+   "title": "traffic, crowd, crossing, crosswalk, japan, tokyo, shibuya, big city, skyscrapers",
+   "page": "https://pixabay.com/videos/id-181114/",
+   "url": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_medium.jpg",
+   "author": "MagicTV",
+   "author_url": "https://pixabay.com/users/MagicTV-18171246/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_medium.jpg"
+   ],
+   "score": 0.807,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "256109",
+   "preview_video": "https://cdn.pixabay.com/video/2025/02/03/256109_tiny.mp4",
+   "title": "big city, tokyo, evening, night view, tokyo sky tree, radio tower, high rise building, japan",
+   "page": "https://pixabay.com/videos/id-256109/",
+   "url": "https://cdn.pixabay.com/video/2025/02/03/256109_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 30,
+   "thumb": "https://cdn.pixabay.com/video/2025/02/03/256109_medium.jpg",
+   "author": "Kanenori",
+   "author_url": "https://pixabay.com/users/Kanenori-4749850/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/02/03/256109_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "213815",
+   "preview_video": "https://cdn.pixabay.com/video/2024/05/26/213815_tiny.mp4",
+   "title": "tokyo, capital, gulf region, night view, rainbow bridge, tourist boat, high rise building, tokyo tower, japan",
+   "page": "https://pixabay.com/videos/id-213815/",
+   "url": "https://cdn.pixabay.com/video/2024/05/26/213815_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 31,
+   "thumb": "https://cdn.pixabay.com/video/2024/05/26/213815_medium.jpg",
+   "author": "Kanenori",
+   "author_url": "https://pixabay.com/users/Kanenori-4749850/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/05/26/213815_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "160767",
+   "preview_video": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_tiny.mp4",
+   "title": "ocean, beach, waves, breaking waves, drone, urban, european architecture, europe, coastal nature, nature, portugal, aerial",
+   "page": "https://pixabay.com/videos/id-160767/",
+   "url": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg",
+   "author": "CREY_zz",
+   "author_url": "https://pixabay.com/users/CREY_zz-35842619/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "182082",
+   "preview_video": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_tiny.mp4",
+   "title": "fishing boat, sea, offshore, blue, panoramic, aerial, drone, nature",
+   "page": "https://pixabay.com/videos/id-182082/",
+   "url": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg",
+   "author": "HieuNghiaMini",
+   "author_url": "https://pixabay.com/users/HieuNghiaMini-25859970/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "184069",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_tiny.mp4",
+   "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+   "page": "https://pixabay.com/videos/id-184069/",
+   "url": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 26,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg",
+   "author": "Radds",
+   "author_url": "https://pixabay.com/users/Radds-28253408/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "168811",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_tiny.mp4",
+   "title": "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view",
+   "page": "https://pixabay.com/videos/id-168811/",
+   "url": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg",
+   "author": "adamduda",
+   "author_url": "https://pixabay.com/users/adamduda-37783762/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18390",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+   "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+   "page": "https://pixabay.com/videos/id-18390/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "14205",
+   "preview_video": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_tiny.mp4",
+   "title": "river, mountains, bridge, nature, water, ireland, iceland, europe, london, norway, clouds, environment, drone, aerial, aerial video, green, blue",
+   "page": "https://pixabay.com/videos/id-14205/",
+   "url": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg",
+   "author": "OjasweinGuptaOJG",
+   "author_url": "https://pixabay.com/users/OjasweinGuptaOJG-7920237/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/02/09/14205-255658030_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "scene": "f101",
+ "queries": [
+  "Mexico City aerial drone",
+  "Mexico City skyline",
+  "Mexico City Reforma avenue aerial",
+  "Mexico City traffic aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY",
+  "nasa: HTTPError HTTP Error 404: Not Found"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "199936",
+   "preview_video": "https://cdn.pixabay.com/video/2024/02/09/199936-911677094_tiny.mp4",
+   "title": "tlaxcala, avenue, street, city, urban, restaurant, cars, highway, asphalt, perspective, trees, pavement, architecture, drone, mexico",
+   "page": "https://pixabay.com/videos/id-199936/",
+   "url": "https://cdn.pixabay.com/video/2024/02/09/199936-911677094_medium.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/09/199936-911677094_medium.jpg",
+   "author": "mplace_911",
+   "author_url": "https://pixabay.com/users/mplace_911-10971872/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/02/09/199936-911677094_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "148311",
+   "preview_video": "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_tiny.mp4",
+   "title": "road, buildings, facade, mexico, city, urban, drone, architecture, Mexico City, Mexico",
+   "page": "https://pixabay.com/videos/id-148311/",
+   "url": "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_medium.jpg",
+   "author": "antonlukin",
+   "author_url": "https://pixabay.com/users/antonlukin-29278027/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "148317",
+   "preview_video": "https://cdn.pixabay.com/video/2023/01/28/148317-793718152_tiny.mp4",
+   "title": "road, cars, traffic, city, urban, transport, mexico, Mexico City, Mexico",
+   "page": "https://pixabay.com/videos/id-148317/",
+   "url": "https://cdn.pixabay.com/video/2023/01/28/148317-793718152_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2023/01/28/148317-793718152_medium.jpg",
+   "author": "antonlukin",
+   "author_url": "https://pixabay.com/users/antonlukin-29278027/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/01/28/148317-793718152_medium.jpg"
+   ],
+   "score": 0.742,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Cruce de Avenida Chapultepec y avenida Balderas.webm",
+   "title": "Cruce de Avenida Chapultepec y avenida Balderas.webm Aerial zenithal shot obtained with a drone of the intersection of Chapultepec and Balderas Avenues, Historic Center of Mexico City, Mexico.",
+   "page": "https://commons.wikimedia.org/wiki/File:Cruce_de_Avenida_Chapultepec_y_avenida_Balderas.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Cruce_de_Avenida_Chapultepec_y_avenida_Balderas.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1920,
+   "h": 1080,
+   "dur": 34.367,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cruce_de_Avenida_Chapultepec_y_avenida_Balderas.webm/960px-Cruce_de_Avenida_Chapultepec_y_avenida_Balderas.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "ProtoplasmaKid",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Cruce_de_Avenida_Chapultepec_y_avenida_Balderas.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cruce_de_Avenida_Chapultepec_y_avenida_Balderas.webm/960px-Cruce_de_Avenida_Chapultepec_y_avenida_Balderas.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.738,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Parque Lira y Periférico.webm",
+   "title": "Parque Lira y Periférico.webm Aerial video obtained with drone of Parque Lira and Anillo Periferico avenues, Mexico City, Mexico.",
+   "page": "https://commons.wikimedia.org/wiki/File:Parque_Lira_y_Perif%C3%A9rico.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Parque_Lira_y_Perif%C3%A9rico.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 3840,
+   "h": 2160,
+   "dur": 60.694,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Parque_Lira_y_Perif%C3%A9rico.webm/960px-Parque_Lira_y_Perif%C3%A9rico.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "ProtoplasmaKid",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Parque_Lira_y_Perif%C3%A9rico.webm",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Parque_Lira_y_Perif%C3%A9rico.webm/960px-Parque_Lira_y_Perif%C3%A9rico.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.738,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "177248",
+   "preview_video": "https://cdn.pixabay.com/video/2023/08/22/177248-857376643_tiny.mp4",
+   "title": "cathedral, architecture, guadalajara, jalisco, mexico, drone, aerial, city",
+   "page": "https://pixabay.com/videos/id-177248/",
+   "url": "https://cdn.pixabay.com/video/2023/08/22/177248-857376643_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 40,
+   "thumb": "https://cdn.pixabay.com/video/2023/08/22/177248-857376643_medium.jpg",
+   "author": "2112ST",
+   "author_url": "https://pixabay.com/users/2112ST-5313484/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/08/22/177248-857376643_medium.jpg"
+   ],
+   "score": 0.727,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "26352",
+   "preview_video": "https://cdn.pixabay.com/video/2019/08/29/26352-357839096_tiny.mp4",
+   "title": "drone, park, summer, forest, flying, landscape, city, games, basketball court, flight, mexico, aerial",
+   "page": "https://pixabay.com/videos/id-26352/",
+   "url": "https://cdn.pixabay.com/video/2019/08/29/26352-357839096_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 7,
+   "thumb": "https://cdn.pixabay.com/video/2019/08/29/26352-357839096_medium.jpg",
+   "author": "MarandaP",
+   "author_url": "https://pixabay.com/users/MarandaP-7632346/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/08/29/26352-357839096_medium.jpg"
+   ],
+   "score": 0.727,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "254467",
+   "preview_video": "https://cdn.pixabay.com/video/2025/01/24/254467_tiny.mp4",
+   "title": "roundabout, city, reforma, mexico, cdmx, drone",
+   "page": "https://pixabay.com/videos/id-254467/",
+   "url": "https://cdn.pixabay.com/video/2025/01/24/254467_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 28,
+   "thumb": "https://cdn.pixabay.com/video/2025/01/24/254467_medium.jpg",
+   "author": "Benn087",
+   "author_url": "https://pixabay.com/users/Benn087-33703604/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/01/24/254467_medium.jpg"
+   ],
+   "score": 0.727,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "160767",
+   "preview_video": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_tiny.mp4",
+   "title": "ocean, beach, waves, breaking waves, drone, urban, european architecture, europe, coastal nature, nature, portugal, aerial",
+   "page": "https://pixabay.com/videos/id-160767/",
+   "url": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg",
+   "author": "CREY_zz",
+   "author_url": "https://pixabay.com/users/CREY_zz-35842619/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "182082",
+   "preview_video": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_tiny.mp4",
+   "title": "fishing boat, sea, offshore, blue, panoramic, aerial, drone, nature",
+   "page": "https://pixabay.com/videos/id-182082/",
+   "url": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg",
+   "author": "HieuNghiaMini",
+   "author_url": "https://pixabay.com/users/HieuNghiaMini-25859970/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg"
+   ],
+   "score": 0.701,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

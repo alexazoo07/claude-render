@@ -1,0 +1,289 @@
+{
+ "scene": "f114",
+ "queries": [
+  "Rio de Janeiro aerial",
+  "Brazil aerial landscape",
+  "Buenos Aires aerial"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "217404",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/19/217404_tiny.mp4",
+   "title": "island, ocean, sea, beach, piratininga beach, sugarloaf mountain, imbuhy fort, fortress, ship, guanabara bay, niteroi city, rio de janeiro, brazil, landscape",
+   "page": "https://pixabay.com/videos/id-217404/",
+   "url": "https://cdn.pixabay.com/video/2024/06/19/217404_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 6,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/19/217404_medium.jpg",
+   "author": "17712571",
+   "author_url": "https://pixabay.com/users/17712571-17712571/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/19/217404_medium.jpg"
+   ],
+   "score": 0.807,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "206883",
+   "preview_video": "https://cdn.pixabay.com/video/2024/04/04/206883_tiny.mp4",
+   "title": "country road, scenic road, argentine countryside, drone aerial view, dawn landscape, rural argentina, sunrise over fields, tranquil morning, dawn, serene, nature, landscape, Lincoln, Argentina, Buenos Aires Province",
+   "page": "https://pixabay.com/videos/id-206883/",
+   "url": "https://cdn.pixabay.com/video/2024/04/04/206883_medium.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2024/04/04/206883_medium.jpg",
+   "author": "aerofotografialincoln",
+   "author_url": "https://pixabay.com/users/aerofotografialincoln-30880543/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/04/04/206883_medium.jpg"
+   ],
+   "score": 0.807,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "187092",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/29/187092-879649754_tiny.mp4",
+   "title": "cars, traffic, streets, buildings, city, brazil, transport, advertising, center, architecture, Brazil, State of Rio de Janeiro, Arraial do Cabo",
+   "page": "https://pixabay.com/videos/id-187092/",
+   "url": "https://cdn.pixabay.com/video/2023/10/29/187092-879649754_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/29/187092-879649754_medium.jpg",
+   "author": "LPMAKERS",
+   "author_url": "https://pixabay.com/users/LPMAKERS-23479934/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/29/187092-879649754_medium.jpg"
+   ],
+   "score": 0.76,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "77235",
+   "preview_video": "https://cdn.pixabay.com/video/2021/06/10/77235-561602370_tiny.mp4",
+   "title": "hang gliding, paragliding, adrenaline, extreme sports, flight, adventure, rio de janeiro",
+   "page": "https://pixabay.com/videos/id-77235/",
+   "url": "https://cdn.pixabay.com/video/2021/06/10/77235-561602370_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2021/06/10/77235-561602370_medium.jpg",
+   "author": "Kililla",
+   "author_url": "https://pixabay.com/users/Kililla-21486825/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/06/10/77235-561602370_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "216058",
+   "preview_video": "https://cdn.pixabay.com/video/2024/06/10/216058_tiny.mp4",
+   "title": "drone, drones, drone images, nature, forest, river, landscape, drone footage, aerial view, aerial image, amazon, aerial images, cloud, sky",
+   "page": "https://pixabay.com/videos/id-216058/",
+   "url": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 33,
+   "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg",
+   "author": "Drone_Aventura",
+   "author_url": "https://pixabay.com/users/Drone_Aventura-29856243/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/06/10/216058_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18390",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_tiny.mp4",
+   "title": "aerial, aerial shot, clouds, dawn, daylight, dusk, fog, nature, sky, morning, landscape, sunlight",
+   "page": "https://pixabay.com/videos/id-18390/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "192649",
+   "preview_video": "https://cdn.pixabay.com/video/2023/12/09/192649-892970391_tiny.mp4",
+   "title": "nature, trees, forest, snow, aerial view, winter, hill, landscape, winter landscape, white",
+   "page": "https://pixabay.com/videos/id-192649/",
+   "url": "https://cdn.pixabay.com/video/2023/12/09/192649-892970391_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 28,
+   "thumb": "https://cdn.pixabay.com/video/2023/12/09/192649-892970391_medium.jpg",
+   "author": "agentluca",
+   "author_url": "https://pixabay.com/users/agentluca-39968068/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/12/09/192649-892970391_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "371424",
+   "preview_video": "https://cdn.pixabay.com/video/2026/08/19/371424_tiny.mp4",
+   "title": "nature, landscape, lake, aerial, drone, water, mountains, forest, natural",
+   "page": "https://pixabay.com/videos/id-371424/",
+   "url": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg",
+   "author": "MAdrian78",
+   "author_url": "https://pixabay.com/users/MAdrian78-49798332/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/08/19/371424_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "1890",
+   "preview_video": "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_tiny.mp4",
+   "title": "cliff, island, aerial view, nature, landscape, ocean, sea, waves",
+   "page": "https://pixabay.com/videos/id-1890/",
+   "url": "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_medium.mp4",
+   "w": 1920,
+   "h": 1012,
+   "dur": 34,
+   "thumb": "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_medium.jpg",
+   "author": "bellergy",
+   "author_url": "https://pixabay.com/users/bellergy-1846871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "53493",
+   "preview_video": "https://cdn.pixabay.com/video/2020/10/27/53493-474649248_tiny.mp4",
+   "title": "beach, sea, rio de janeiro, copacabana, brazil",
+   "page": "https://pixabay.com/videos/id-53493/",
+   "url": "https://cdn.pixabay.com/video/2020/10/27/53493-474649248_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2020/10/27/53493-474649248_medium.jpg",
+   "author": "mgarridobr",
+   "author_url": "https://pixabay.com/users/mgarridobr-18876787/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/10/27/53493-474649248_medium.jpg"
+   ],
+   "score": 0.703,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "168811",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_tiny.mp4",
+   "title": "cars, roundabout, rondo, flowers, road, city, sidewalk, aerial view",
+   "page": "https://pixabay.com/videos/id-168811/",
+   "url": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg",
+   "author": "adamduda",
+   "author_url": "https://pixabay.com/users/adamduda-37783762/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/25/168811-839864556_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "2119",
+   "preview_video": "https://cdn.pixabay.com/video/2016/02/11/2119-155244112_tiny.mp4",
+   "title": "islands, ocean, sunrise, landscape, woods, sunlight, morning, sunrise landscape, trees, sea, forest landscape, forest, romantic, aerial",
+   "page": "https://pixabay.com/videos/id-2119/",
+   "url": "https://cdn.pixabay.com/video/2016/02/11/2119-155244112_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2016/02/11/2119-155244112_medium.jpg",
+   "author": "bellergy",
+   "author_url": "https://pixabay.com/users/bellergy-1846871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/02/11/2119-155244112_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

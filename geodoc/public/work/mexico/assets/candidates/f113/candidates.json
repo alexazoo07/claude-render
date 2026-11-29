@@ -1,0 +1,291 @@
+{
+ "scene": "f113",
+ "queries": [
+  "US Mexico border fence",
+  "border wall Tijuana",
+  "Tijuana San Diego border crossing",
+  "border fence desert"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY",
+  "wikimedia: HTTPError HTTP Error 429: Too Many Requests"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "178934",
+   "preview_video": "https://cdn.pixabay.com/video/2023/09/02/178934-860743125_tiny.mp4",
+   "title": "sunset, freeway, golden hour, highway, san diego, california",
+   "page": "https://pixabay.com/videos/id-178934/",
+   "url": "https://cdn.pixabay.com/video/2023/09/02/178934-860743125_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/02/178934-860743125_medium.jpg",
+   "author": "jswing_1",
+   "author_url": "https://pixabay.com/users/jswing_1-38319143/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/09/02/178934-860743125_medium.jpg"
+   ],
+   "score": 0.691,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "179231",
+   "preview_video": "https://cdn.pixabay.com/video/2023/09/05/179231-861421804_tiny.mp4",
+   "title": "beach, waves, sunset, blue skies, palm trees, california, san diego",
+   "page": "https://pixabay.com/videos/id-179231/",
+   "url": "https://cdn.pixabay.com/video/2023/09/05/179231-861421804_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 60,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/05/179231-861421804_medium.jpg",
+   "author": "jswing_1",
+   "author_url": "https://pixabay.com/users/jswing_1-38319143/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/09/05/179231-861421804_medium.jpg"
+   ],
+   "score": 0.691,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "243325",
+   "preview_video": "https://cdn.pixabay.com/video/2024/11/26/243325_tiny.mp4",
+   "title": "beach, coast, sunshine, relaxation, ocean, sea, tide, water, vacation, california, palm tree, holiday, san diego, pacific ocean, travel",
+   "page": "https://pixabay.com/videos/id-243325/",
+   "url": "https://cdn.pixabay.com/video/2024/11/26/243325_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 16,
+   "thumb": "https://cdn.pixabay.com/video/2024/11/26/243325_medium.jpg",
+   "author": "phlyingdoctor",
+   "author_url": "https://pixabay.com/users/phlyingdoctor-36734661/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/11/26/243325_medium.jpg"
+   ],
+   "score": 0.691,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "243324",
+   "preview_video": "https://cdn.pixabay.com/video/2024/11/26/243324_tiny.mp4",
+   "title": "beach, coast, sunshine, relaxation, ocean, sea, tide, water, vacation, california, palm tree, holiday, san diego, pacific ocean, travel",
+   "page": "https://pixabay.com/videos/id-243324/",
+   "url": "https://cdn.pixabay.com/video/2024/11/26/243324_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 14,
+   "thumb": "https://cdn.pixabay.com/video/2024/11/26/243324_medium.jpg",
+   "author": "phlyingdoctor",
+   "author_url": "https://pixabay.com/users/phlyingdoctor-36734661/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/11/26/243324_medium.jpg"
+   ],
+   "score": 0.691,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "18392",
+   "preview_video": "https://cdn.pixabay.com/video/2018/09/24/18392-291585315_tiny.mp4",
+   "title": "golden gate bridge, fog, foggy, bridge, san francisco, clouds, live wallpaper",
+   "page": "https://pixabay.com/videos/id-18392/",
+   "url": "https://cdn.pixabay.com/video/2018/09/24/18392-291585315_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2018/09/24/18392-291585315_medium.jpg",
+   "author": "Nature-Stock-Footage",
+   "author_url": "https://pixabay.com/users/Nature-Stock-Footage-10096666/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/09/24/18392-291585315_medium.jpg"
+   ],
+   "score": 0.691,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "284566",
+   "preview_video": "https://cdn.pixabay.com/video/2025/06/09/284566_tiny.mp4",
+   "title": "desert, dunes, sand, namibia, nature, africa, drone",
+   "page": "https://pixabay.com/videos/id-284566/",
+   "url": "https://cdn.pixabay.com/video/2025/06/09/284566_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2025/06/09/284566_medium.jpg",
+   "author": "antonlukin",
+   "author_url": "https://pixabay.com/users/antonlukin-29278027/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/06/09/284566_medium.jpg"
+   ],
+   "score": 0.691,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "184734",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/12/184734-873923034_tiny.mp4",
+   "title": "car, desert, driving, drone, sand, arial, tajikistan",
+   "page": "https://pixabay.com/videos/id-184734/",
+   "url": "https://cdn.pixabay.com/video/2023/10/12/184734-873923034_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/12/184734-873923034_medium.jpg",
+   "author": "santosjesus90",
+   "author_url": "https://pixabay.com/users/santosjesus90-39838168/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/12/184734-873923034_medium.jpg"
+   ],
+   "score": 0.691,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "197898",
+   "preview_video": "https://cdn.pixabay.com/video/2024/01/23/197898-905833761_tiny.mp4",
+   "title": "desert, landrover, offroad, sand, adventure, travel, tour, 4x4, cars",
+   "page": "https://pixabay.com/videos/id-197898/",
+   "url": "https://cdn.pixabay.com/video/2024/01/23/197898-905833761_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2024/01/23/197898-905833761_medium.jpg",
+   "author": "JayShawflybydrones",
+   "author_url": "https://pixabay.com/users/JayShawflybydrones-34797800/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/01/23/197898-905833761_medium.jpg"
+   ],
+   "score": 0.691,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "148311",
+   "preview_video": "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_tiny.mp4",
+   "title": "road, buildings, facade, mexico, city, urban, drone, architecture, Mexico City, Mexico",
+   "page": "https://pixabay.com/videos/id-148311/",
+   "url": "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 18,
+   "thumb": "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_medium.jpg",
+   "author": "antonlukin",
+   "author_url": "https://pixabay.com/users/antonlukin-29278027/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/01/28/148311-793718132_medium.jpg"
+   ],
+   "score": 0.654,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "148314",
+   "preview_video": "https://cdn.pixabay.com/video/2023/01/28/148314-793718142_tiny.mp4",
+   "title": "buildings, park, road, sky, city, street, mexico, Mexico City, Mexico",
+   "page": "https://pixabay.com/videos/id-148314/",
+   "url": "https://cdn.pixabay.com/video/2023/01/28/148314-793718142_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 21,
+   "thumb": "https://cdn.pixabay.com/video/2023/01/28/148314-793718142_medium.jpg",
+   "author": "antonlukin",
+   "author_url": "https://pixabay.com/users/antonlukin-29278027/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/01/28/148314-793718142_medium.jpg"
+   ],
+   "score": 0.654,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "148316",
+   "preview_video": "https://cdn.pixabay.com/video/2023/01/28/148316-793718148_tiny.mp4",
+   "title": "buildings, mexico, city, sky, drone, travel, architecture, Mexico City, Mexico",
+   "page": "https://pixabay.com/videos/id-148316/",
+   "url": "https://cdn.pixabay.com/video/2023/01/28/148316-793718148_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 20,
+   "thumb": "https://cdn.pixabay.com/video/2023/01/28/148316-793718148_medium.jpg",
+   "author": "antonlukin",
+   "author_url": "https://pixabay.com/users/antonlukin-29278027/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/01/28/148316-793718148_medium.jpg"
+   ],
+   "score": 0.654,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "199127",
+   "preview_video": "https://cdn.pixabay.com/video/2024/02/03/199127-909835479_tiny.mp4",
+   "title": "great wall, wall, ruins, tower, mountains, summit, peak, trees, sky, futuyu, bricks, ancient, old, architecture, rural, turret, beijing, asia, drone, nature, china, landscape",
+   "page": "https://pixabay.com/videos/id-199127/",
+   "url": "https://cdn.pixabay.com/video/2024/02/03/199127-909835479_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 48,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/03/199127-909835479_medium.jpg",
+   "author": "D-GM",
+   "author_url": "https://pixabay.com/users/D-GM-2408466/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/02/03/199127-909835479_medium.jpg"
+   ],
+   "score": 0.654,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

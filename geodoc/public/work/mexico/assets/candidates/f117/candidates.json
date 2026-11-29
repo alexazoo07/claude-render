@@ -1,0 +1,289 @@
+{
+ "scene": "f117",
+ "queries": [
+  "Pacific ocean aerial waves",
+  "ocean aerial view drone",
+  "airplane window clouds ocean"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "201417",
+   "preview_video": "https://cdn.pixabay.com/video/2024/02/21/201417-915375420_tiny.mp4",
+   "title": "beach, ocean, sea, waves, aerial view, drone, seascape, sea view, summer, coastline, environment, travel, pacific ocean, sunlight, splashing, nature",
+   "page": "https://pixabay.com/videos/id-201417/",
+   "url": "https://cdn.pixabay.com/video/2024/02/21/201417-915375420_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/21/201417-915375420_medium.jpg",
+   "author": "Oleh_1977",
+   "author_url": "https://pixabay.com/users/Oleh_1977-42360493/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/02/21/201417-915375420_medium.jpg"
+   ],
+   "score": 0.839,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "201416",
+   "preview_video": "https://cdn.pixabay.com/video/2024/02/21/201416-915375417_tiny.mp4",
+   "title": "ocean, sea, cliff, seascape, sea view, waves, summer, beach, coastline, environment, travel, 4k resolution, pacific ocean, sunlight, splashing, drone, aerial view, nature",
+   "page": "https://pixabay.com/videos/id-201416/",
+   "url": "https://cdn.pixabay.com/video/2024/02/21/201416-915375417_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/21/201416-915375417_medium.jpg",
+   "author": "Oleh_1977",
+   "author_url": "https://pixabay.com/users/Oleh_1977-42360493/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/02/21/201416-915375417_medium.jpg"
+   ],
+   "score": 0.839,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "169443",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/30/169443-841382814_tiny.mp4",
+   "title": "sea, ocean, sunset, sunrise, waves, seascape, sun, water, clouds, aerial view, tropical, sky, reflection, evening, drone, summer vacation, scenery, cloudscape, waterscape, sundown, paradise, summer",
+   "page": "https://pixabay.com/videos/id-169443/",
+   "url": "https://cdn.pixabay.com/video/2023/06/30/169443-841382814_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 9,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/30/169443-841382814_medium.jpg",
+   "author": "magicmore",
+   "author_url": "https://pixabay.com/users/magicmore-37989617/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/30/169443-841382814_medium.jpg"
+   ],
+   "score": 0.839,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "201415",
+   "preview_video": "https://cdn.pixabay.com/video/2024/02/21/201415-915375410_tiny.mp4",
+   "title": "sea, ocean, beach, wave, aerial view, aerial shot, drone, seascape, sea view, summer, coastline, travel, pacific ocean, sunlight, splashing, nature",
+   "page": "https://pixabay.com/videos/id-201415/",
+   "url": "https://cdn.pixabay.com/video/2024/02/21/201415-915375410_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 9,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/21/201415-915375410_medium.jpg",
+   "author": "Oleh_1977",
+   "author_url": "https://pixabay.com/users/Oleh_1977-42360493/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/02/21/201415-915375410_medium.jpg"
+   ],
+   "score": 0.802,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "201422",
+   "preview_video": "https://cdn.pixabay.com/video/2024/02/21/201422-915387339_tiny.mp4",
+   "title": "ocean, beach, cliff, aerial view, sea, waves, aerial video, summer, pacific ocean, sunlight, nature, marine landscape",
+   "page": "https://pixabay.com/videos/id-201422/",
+   "url": "https://cdn.pixabay.com/video/2024/02/21/201422-915387339_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 25,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/21/201422-915387339_medium.jpg",
+   "author": "Oleh_1977",
+   "author_url": "https://pixabay.com/users/Oleh_1977-42360493/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/02/21/201422-915387339_medium.jpg"
+   ],
+   "score": 0.802,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "201423",
+   "preview_video": "https://cdn.pixabay.com/video/2024/02/21/201423-915387343_tiny.mp4",
+   "title": "ocean, beach, cliff, aerial view, sea, waves, aerial video, summer, 4k resolution, pacific ocean, sunlight, nature, marine landscape",
+   "page": "https://pixabay.com/videos/id-201423/",
+   "url": "https://cdn.pixabay.com/video/2024/02/21/201423-915387343_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/21/201423-915387343_medium.jpg",
+   "author": "Oleh_1977",
+   "author_url": "https://pixabay.com/users/Oleh_1977-42360493/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/02/21/201423-915387343_medium.jpg"
+   ],
+   "score": 0.802,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "184069",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_tiny.mp4",
+   "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+   "page": "https://pixabay.com/videos/id-184069/",
+   "url": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 26,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg",
+   "author": "Radds",
+   "author_url": "https://pixabay.com/users/Radds-28253408/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg"
+   ],
+   "score": 0.802,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "13772",
+   "preview_video": "https://cdn.pixabay.com/video/2018/01/10/13772-251867974_tiny.mp4",
+   "title": "surfer, portugal, algarve, coast, sea, surfing, waves, atlantic, surfboard, nature, vacations, bordeira, arrifana, wind, beach, ocean, drone, aerial view, drone flight",
+   "page": "https://pixabay.com/videos/id-13772/",
+   "url": "https://cdn.pixabay.com/video/2018/01/10/13772-251867974_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 16,
+   "thumb": "https://cdn.pixabay.com/video/2018/01/10/13772-251867974_medium.jpg",
+   "author": "Wowa84",
+   "author_url": "https://pixabay.com/users/Wowa84-7649734/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/01/10/13772-251867974_medium.jpg"
+   ],
+   "score": 0.802,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "293788",
+   "preview_video": "https://cdn.pixabay.com/video/2025/07/27/293788_tiny.mp4",
+   "title": "ocean, sea, water, coastline, beach, shoreline, turquoise water, blue sea, aerial view, drone, drone shot, 4k drone, cinematic drone, drone footage, drone over ocean, remote island, clear water, ocean view, peaceful, relaxing, natural beauty, calm, travel, vacation, bali",
+   "page": "https://pixabay.com/videos/id-293788/",
+   "url": "https://cdn.pixabay.com/video/2025/07/27/293788_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2025/07/27/293788_medium.jpg",
+   "author": "Fidato78",
+   "author_url": "https://pixabay.com/users/Fidato78-51501943/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/07/27/293788_medium.jpg"
+   ],
+   "score": 0.765,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "102359",
+   "preview_video": "https://cdn.pixabay.com/video/2021/12/24/102359-659985589_tiny.mp4",
+   "title": "beach, sea, ocean, drone cam, drone camera, drone controller, flying drone, drone footage, drone landing, drone pilot, point of view drone, aerial footage, aerial shot, aerial video, sky, aerial view, nature",
+   "page": "https://pixabay.com/videos/id-102359/",
+   "url": "https://cdn.pixabay.com/video/2021/12/24/102359-659985589_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 21,
+   "thumb": "https://cdn.pixabay.com/video/2021/12/24/102359-659985589_medium.jpg",
+   "author": "ninosouza",
+   "author_url": "https://pixabay.com/users/ninosouza-8385382/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2021/12/24/102359-659985589_medium.jpg"
+   ],
+   "score": 0.765,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "205873",
+   "preview_video": "https://cdn.pixabay.com/video/2024/03/28/205873_tiny.mp4",
+   "title": "plane, wing, travel, flight, miami, tropical, golden hour, sunset, ocean, islands, night life, sky, plane window, aerial, explore, vacation, holiday",
+   "page": "https://pixabay.com/videos/id-205873/",
+   "url": "https://cdn.pixabay.com/video/2024/03/28/205873_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2024/03/28/205873_medium.jpg",
+   "author": "JoshuaWoroniecki",
+   "author_url": "https://pixabay.com/users/JoshuaWoroniecki-12734309/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/03/28/205873_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "21175",
+   "preview_video": "https://cdn.pixabay.com/video/2019/02/05/21175-315405446_tiny.mp4",
+   "title": "ocean, horizon, yellow clouds, waves, sunset, sea, calm",
+   "page": "https://pixabay.com/videos/id-21175/",
+   "url": "https://cdn.pixabay.com/video/2019/02/05/21175-315405446_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 13,
+   "thumb": "https://cdn.pixabay.com/video/2019/02/05/21175-315405446_medium.jpg",
+   "author": "ChristianBodhi",
+   "author_url": "https://pixabay.com/users/ChristianBodhi-9869182/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/02/05/21175-315405446_medium.jpg"
+   ],
+   "score": 0.728,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "scene": "f103",
+ "queries": [
+  "Gerardus Mercator portrait",
+  "Mercator Hondius portrait engraving",
+  "Mercator 1569 world map"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "134051",
+   "preview_video": "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_tiny.mp4",
+   "title": "map, cashew nuts, nuts, world, cashew, countries",
+   "page": "https://pixabay.com/videos/id-134051/",
+   "url": "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_medium.mp4",
+   "w": 2730,
+   "h": 1439,
+   "dur": 28,
+   "thumb": "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_medium.jpg",
+   "author": "Glitztk",
+   "author_url": "https://pixabay.com/users/Glitztk-30457936/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/10/08/134051-758552287_medium.jpg"
+   ],
+   "score": 0.712,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:Die Weltkarte von Mercator.webm",
+   "title": "Die Weltkarte von Mercator.webm In 1569, Gerhard Mercator presented his world map to the public for the first time. The 1 meter 34 by 2 meter 12 meter card was given the title addition: \"for marine use\". It was later divided into 20",
+   "page": "https://commons.wikimedia.org/wiki/File:Die_Weltkarte_von_Mercator.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Die_Weltkarte_von_Mercator.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1920,
+   "h": 1080,
+   "dur": 120.008,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Die_Weltkarte_von_Mercator.webm/960px-Die_Weltkarte_von_Mercator.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "ZDF/Terra X/SPIEGEL TV/Christopher Gerisch/Tilman Remme/Reiner Bauer, Oliver Gurr/Oliver Roetz/Hauke Ketelsen/Richard Sako",
+   "author_url": "https://commons.wikimedia.org/wiki/File:Die_Weltkarte_von_Mercator.webm",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Die_Weltkarte_von_Mercator.webm/960px-Die_Weltkarte_von_Mercator.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.68,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "wikimedia",
+   "id": "File:World Map by Geradus Mercator CC-By.mpg",
+   "title": "World Map by Geradus Mercator CC-By.mpg Short film illustrating the creation of the Mercator projection maps by Gerardus Mercator  in 1569. No audio, and section showing incorrect map projection technique is removed. The information is pres",
+   "page": "https://commons.wikimedia.org/wiki/File:World_Map_by_Geradus_Mercator_CC-By.mpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/World_Map_by_Geradus_Mercator_CC-By.mpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1280,
+   "h": 720,
+   "dur": 78.25773360655738,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/World_Map_by_Geradus_Mercator_CC-By.mpg/960px-World_Map_by_Geradus_Mercator_CC-By.mpg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+   "author": "ZDF/Terra X/SPIEGEL TV/Christopher Gerisch/Tilman Remme/Reiner Bauer, Oliver Gurr/Oliver Roetz/Hauke Ketelsen/Richard Sako",
+   "author_url": "https://commons.wikimedia.org/wiki/File:World_Map_by_Geradus_Mercator_CC-By.mpg",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "type": "video",
+   "attribution_required": true,
+   "previews": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/World_Map_by_Geradus_Mercator_CC-By.mpg/960px-World_Map_by_Geradus_Mercator_CC-By.mpg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+   ],
+   "score": 0.671,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "171044",
+   "preview_video": "https://cdn.pixabay.com/video/2023/07/11/171044-844787782_tiny.mp4",
+   "title": "man, smile, smiling, happy, male, person, outdoors, portrait",
+   "page": "https://pixabay.com/videos/id-171044/",
+   "url": "https://cdn.pixabay.com/video/2023/07/11/171044-844787782_medium.mp4",
+   "w": 2730,
+   "h": 1439,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2023/07/11/171044-844787782_medium.jpg",
+   "author": "magicmore",
+   "author_url": "https://pixabay.com/users/magicmore-37989617/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/07/11/171044-844787782_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "167029",
+   "preview_video": "https://cdn.pixabay.com/video/2023/06/13/167029-835960468_tiny.mp4",
+   "title": "cat, head, animal, domestic cat, portrait, wildlife, pet, cute",
+   "page": "https://pixabay.com/videos/id-167029/",
+   "url": "https://cdn.pixabay.com/video/2023/06/13/167029-835960468_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2023/06/13/167029-835960468_medium.jpg",
+   "author": "NickyPe",
+   "author_url": "https://pixabay.com/users/NickyPe-10327513/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/06/13/167029-835960468_medium.jpg"
+   ],
+   "score": 0.665,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "33237",
+   "preview_video": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_tiny.mp4",
+   "title": "map, world, medieval, old map",
+   "page": "https://pixabay.com/videos/id-33237/",
+   "url": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.jpg",
+   "author": "tarlamu",
+   "author_url": "https://pixabay.com/users/tarlamu-2185247/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30088",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/11/30088-379047807_tiny.mp4",
+   "title": "antarctica, map, global, international, earth, world, oceania",
+   "page": "https://pixabay.com/videos/id-30088/",
+   "url": "https://cdn.pixabay.com/video/2019/12/11/30088-379047807_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 16,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/11/30088-379047807_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/11/30088-379047807_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "29722",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_tiny.mp4",
+   "title": "africa, map, world, warm, light, maps, continent, earth, globe, europe, cartography, international, geography, asia, planet, land, blue, sea, ocean, global, sphere, country",
+   "page": "https://pixabay.com/videos/id-29722/",
+   "url": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 27,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/01/29722-377405092_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30091",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_tiny.mp4",
+   "title": "china, map, shiva, globe, earth, country, continent, asia, travel, geography, world, borders, chinese, global, planet, india, japan, australia, international, korea",
+   "page": "https://pixabay.com/videos/id-30091/",
+   "url": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/11/30091-379047792_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "30089",
+   "preview_video": "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_tiny.mp4",
+   "title": "australia, map, geography, earth, world, globe, asia, africa, global, europe, planet, international, compass, continent, cartography, south, antarctica, ocean, sea, country, continents",
+   "page": "https://pixabay.com/videos/id-30089/",
+   "url": "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 19,
+   "thumb": "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_medium.jpg",
+   "author": "caelan",
+   "author_url": "https://pixabay.com/users/caelan-12802865/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2019/12/11/30089-379047799_medium.jpg"
+   ],
+   "score": 0.655,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "15305",
+   "preview_video": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_tiny.mp4",
+   "title": "dog, pet, animal, small, furry, cute, fur, brown, looking, look, posing, adorable, portrait, tense, calm",
+   "page": "https://pixabay.com/videos/id-15305/",
+   "url": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 15,
+   "thumb": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_medium.jpg",
+   "author": "moshehar",
+   "author_url": "https://pixabay.com/users/moshehar-7046690/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_medium.jpg"
+   ],
+   "score": 0.608,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "273289",
+   "preview_video": "https://cdn.pixabay.com/video/2025/04/21/273289_tiny.mp4",
+   "title": "nature, animal, equine, portrait, mammal, horse",
+   "page": "https://pixabay.com/videos/id-273289/",
+   "url": "https://cdn.pixabay.com/video/2025/04/21/273289_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 8,
+   "thumb": "https://cdn.pixabay.com/video/2025/04/21/273289_medium.jpg",
+   "author": "MustaKor",
+   "author_url": "https://pixabay.com/users/MustaKor-42273067/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/04/21/273289_medium.jpg"
+   ],
+   "score": 0.608,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}

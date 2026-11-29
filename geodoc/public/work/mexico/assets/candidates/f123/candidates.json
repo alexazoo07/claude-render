@@ -1,0 +1,289 @@
+{
+ "scene": "f123",
+ "queries": [
+  "ocean waves aerial drone",
+  "deep blue sea aerial",
+  "Pacific ocean waves"
+ ],
+ "notes": [
+  "pexels: sin PEXELS_API_KEY"
+ ],
+ "candidates": [
+  {
+   "provider": "pixabay",
+   "id": "279814",
+   "preview_video": "https://cdn.pixabay.com/video/2025/05/17/279814_tiny.mp4",
+   "title": "sea, nature, ocean, beach, sunshine, sunlight, summer, blue, sky, deep, aquatic, drone, aerial, landscape, mountains",
+   "page": "https://pixabay.com/videos/id-279814/",
+   "url": "https://cdn.pixabay.com/video/2025/05/17/279814_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 17,
+   "thumb": "https://cdn.pixabay.com/video/2025/05/17/279814_medium.jpg",
+   "author": "NatureViewdaBeau",
+   "author_url": "https://pixabay.com/users/NatureViewdaBeau-5007791/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/05/17/279814_medium.jpg"
+   ],
+   "score": 0.867,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "276523",
+   "preview_video": "https://cdn.pixabay.com/video/2025/05/03/276523_tiny.mp4",
+   "title": "sea, ocean, marine, underwater, coral, fish, waves, beach, coast, island, diving, snorkeling, sailing, boat, yacht, cruise, wildlife, nature, travel, vacation, blue, deep, aerial, drone, explore",
+   "page": "https://pixabay.com/videos/id-276523/",
+   "url": "https://cdn.pixabay.com/video/2025/05/03/276523_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2025/05/03/276523_medium.jpg",
+   "author": "ffeeaarrplus",
+   "author_url": "https://pixabay.com/users/ffeeaarrplus-26821384/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/05/03/276523_medium.jpg"
+   ],
+   "score": 0.851,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "276522",
+   "preview_video": "https://cdn.pixabay.com/video/2025/05/03/276522_tiny.mp4",
+   "title": "sea, ocean, marine, underwater, coral, fish, waves, beach, coast, island, diving, snorkeling, sailing, boat, yacht, cruise, wildlife, nature, travel, vacation, blue, deep, aerial, drone, explore",
+   "page": "https://pixabay.com/videos/id-276522/",
+   "url": "https://cdn.pixabay.com/video/2025/05/03/276522_medium.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 11,
+   "thumb": "https://cdn.pixabay.com/video/2025/05/03/276522_medium.jpg",
+   "author": "ffeeaarrplus",
+   "author_url": "https://pixabay.com/users/ffeeaarrplus-26821384/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2025/05/03/276522_medium.jpg"
+   ],
+   "score": 0.851,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "184069",
+   "preview_video": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_tiny.mp4",
+   "title": "sea, coast, waves, mallorca, spain, aerial view, drone footage, nature, ocean",
+   "page": "https://pixabay.com/videos/id-184069/",
+   "url": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 26,
+   "thumb": "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg",
+   "author": "Radds",
+   "author_url": "https://pixabay.com/users/Radds-28253408/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/10/08/184069-872413642_medium.jpg"
+   ],
+   "score": 0.825,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "13772",
+   "preview_video": "https://cdn.pixabay.com/video/2018/01/10/13772-251867974_tiny.mp4",
+   "title": "surfer, portugal, algarve, coast, sea, surfing, waves, atlantic, surfboard, nature, vacations, bordeira, arrifana, wind, beach, ocean, drone, aerial view, drone flight",
+   "page": "https://pixabay.com/videos/id-13772/",
+   "url": "https://cdn.pixabay.com/video/2018/01/10/13772-251867974_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 16,
+   "thumb": "https://cdn.pixabay.com/video/2018/01/10/13772-251867974_medium.jpg",
+   "author": "Wowa84",
+   "author_url": "https://pixabay.com/users/Wowa84-7649734/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2018/01/10/13772-251867974_medium.jpg"
+   ],
+   "score": 0.825,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "201415",
+   "preview_video": "https://cdn.pixabay.com/video/2024/02/21/201415-915375410_tiny.mp4",
+   "title": "sea, ocean, beach, wave, aerial view, aerial shot, drone, seascape, sea view, summer, coastline, travel, pacific ocean, sunlight, splashing, nature",
+   "page": "https://pixabay.com/videos/id-201415/",
+   "url": "https://cdn.pixabay.com/video/2024/02/21/201415-915375410_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 9,
+   "thumb": "https://cdn.pixabay.com/video/2024/02/21/201415-915375410_medium.jpg",
+   "author": "Oleh_1977",
+   "author_url": "https://pixabay.com/users/Oleh_1977-42360493/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2024/02/21/201415-915375410_medium.jpg"
+   ],
+   "score": 0.825,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "338904",
+   "preview_video": "https://cdn.pixabay.com/video/2026/03/08/338904_tiny.mp4",
+   "title": "beach, nature, sea, sand, ocean, water, seascape, seashore, coast, landscape, aerial, drone, outdoors, wave, coastline",
+   "page": "https://pixabay.com/videos/id-338904/",
+   "url": "https://cdn.pixabay.com/video/2026/03/08/338904_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 23,
+   "thumb": "https://cdn.pixabay.com/video/2026/03/08/338904_medium.jpg",
+   "author": "TonyDias7",
+   "author_url": "https://pixabay.com/users/TonyDias7-26930749/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2026/03/08/338904_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "36609",
+   "preview_video": "https://cdn.pixabay.com/video/2020/04/19/36609-411342371_tiny.mp4",
+   "title": "surf, sea, ocean, wave, beach, water, surfing, travel, surfer, nature, surfboard, zenith, drone, live wallpaper, aerial",
+   "page": "https://pixabay.com/videos/id-36609/",
+   "url": "https://cdn.pixabay.com/video/2020/04/19/36609-411342371_medium.mp4",
+   "w": 2732,
+   "h": 1440,
+   "dur": 19,
+   "thumb": "https://cdn.pixabay.com/video/2020/04/19/36609-411342371_medium.jpg",
+   "author": "averproductora",
+   "author_url": "https://pixabay.com/users/averproductora-16110295/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2020/04/19/36609-411342371_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "111263",
+   "preview_video": "https://cdn.pixabay.com/video/2022/03/19/111263-690770660_tiny.mp4",
+   "title": "beach, ocean, waves, water, sand, aerial, drone, landscape, nature, live wallpaper",
+   "page": "https://pixabay.com/videos/id-111263/",
+   "url": "https://cdn.pixabay.com/video/2022/03/19/111263-690770660_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 22,
+   "thumb": "https://cdn.pixabay.com/video/2022/03/19/111263-690770660_medium.jpg",
+   "author": "j7126",
+   "author_url": "https://pixabay.com/users/j7126-1498387/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2022/03/19/111263-690770660_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "160767",
+   "preview_video": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_tiny.mp4",
+   "title": "ocean, beach, waves, breaking waves, drone, urban, european architecture, europe, coastal nature, nature, portugal, aerial",
+   "page": "https://pixabay.com/videos/id-160767/",
+   "url": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 10,
+   "thumb": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg",
+   "author": "CREY_zz",
+   "author_url": "https://pixabay.com/users/CREY_zz-35842619/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "182082",
+   "preview_video": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_tiny.mp4",
+   "title": "fishing boat, sea, offshore, blue, panoramic, aerial, drone, nature",
+   "page": "https://pixabay.com/videos/id-182082/",
+   "url": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.mp4",
+   "w": 2560,
+   "h": 1440,
+   "dur": 12,
+   "thumb": "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg",
+   "author": "HieuNghiaMini",
+   "author_url": "https://pixabay.com/users/HieuNghiaMini-25859970/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2023/09/24/182082-867762198_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  },
+  {
+   "provider": "pixabay",
+   "id": "1890",
+   "preview_video": "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_tiny.mp4",
+   "title": "cliff, island, aerial view, nature, landscape, ocean, sea, waves",
+   "page": "https://pixabay.com/videos/id-1890/",
+   "url": "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_medium.mp4",
+   "w": 1920,
+   "h": 1012,
+   "dur": 34,
+   "thumb": "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_medium.jpg",
+   "author": "bellergy",
+   "author_url": "https://pixabay.com/users/bellergy-1846871/",
+   "license": "Pixabay Content License",
+   "license_url": "https://pixabay.com/service/license-summary/",
+   "type": "video",
+   "previews": [
+    "https://cdn.pixabay.com/video/2016/01/08/1890-151167947_medium.jpg"
+   ],
+   "score": 0.784,
+   "geo_match": true,
+   "generic": false
+  }
+ ]
+}
