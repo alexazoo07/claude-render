@@ -1,0 +1,451 @@
+{
+"model": "eleven_v3",
+"lines": [
+{
+"id": "d6a",
+"voice": "JIfdwGbJNfJKbPNRYqP2",
+"text": "[excited] ¡Burundi, al saco!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "d6b",
+"voice": "7QXA3lh7d25G1SzsIJdv",
+"text": "[smug] Santo Tomé... ¡qué rico!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "d7a",
+"voice": "lwj51hDCMKjaHKMJZirf",
+"text": "[excited] ¡Macedonia del Norte, para mí!",
+"stability": 0.0,
+"language": "es",
+"owner": "5e923f84eab7a63c16b6eb7e6a8f82ee9f7fe231f38b2bea8b782a64b7dafbaf",
+"name": "Diego - Natural Spanish Male "
+},
+{
+"id": "d7b",
+"voice": "STFMZniNPVEtF1Ug6b81",
+"text": "[proud] Moldavia ya es nuestra.",
+"stability": 0.0,
+"language": "es",
+"owner": "5a402ea4222eee3f86d9c702fb3e3b3dbf7e0d69c3d0ebb9880aa0112581190b",
+"name": "Miguel - Warm, Confident, Insp"
+},
+{
+"id": "d8a",
+"voice": "uc1bP8ode9kpUoLa3zdR",
+"text": "[laughing] ¡Tú eliminaste a Dominica, y yo a ti!",
+"stability": 0.0,
+"language": "es",
+"owner": "3304d8ea9f57c71de39f3eb97a5e1f0a8f7ad44e0c46ed3504374de79d67473e",
+"name": "Yovanny - Institutional Broadc"
+},
+{
+"id": "d11a",
+"voice": "dF1Qg3iMRirscWEMtEKb",
+"text": "[proud] El Pacífico es mío.",
+"stability": 0.0,
+"language": "es",
+"owner": "496aa647200d98db80c9ee78b73422d535e38a7ef625ea477a7fa46879379cd5",
+"name": "Diego Cárdenas - Soothing and "
+},
+{
+"id": "d11b",
+"voice": "qoHnXuIkkICzacInt72I",
+"text": "[nervous] Uy... creo que yo soy el siguiente.",
+"stability": 0.0,
+"language": "es",
+"owner": "406c3f71546a498aa0eedd1184a66e1d5d7ce5b191bc75fedea662cb2ec430d0",
+"name": "Beto"
+},
+{
+"id": "d14a",
+"voice": "N9oBfGvJMOhmjRantK3L",
+"text": "[excited] ¡La isla entera es mía!",
+"stability": 0.0,
+"language": "es",
+"owner": "2c4c70854076fa14a857cfd0bb1890a0f5141e666827c6c9dc06c60aecae2260",
+"name": "Liuver Duran"
+},
+{
+"id": "d14b",
+"voice": "gYGgQoUerVKyZkkHX9tY",
+"text": "[angry] ¡Cuatro a cero, chico! ¿Qué es esto?",
+"stability": 0.0,
+"language": "es",
+"owner": "64abaabe06229c66649b255f3ccd8d8a8031d36c124ac6a746dbb0c925a02e13",
+"name": "Rey Maya"
+},
+{
+"id": "d15a",
+"voice": "ulJB4yAMefhHYn0FWgGy",
+"text": "[excited] ¡Seis goles a Bangladesh!",
+"stability": 0.0,
+"language": "es",
+"owner": "1ab0f088919515cd2b7e3841308b9b54a825f2895380690ede0ee65d13797eef",
+"name": "Terry - Gentle narration"
+},
+{
+"id": "d15b",
+"voice": "9VIVvGo8sgpRzsz9ndfa",
+"text": "[calm] Taiwán ya es Japón.",
+"stability": 0.0,
+"language": "es",
+"owner": "e33eb547f8af39719b57253a6230915455d19c17d3f7781cabe273337a2e5df2",
+"name": "Lorenzo - Epic & Cinematic"
+},
+{
+"id": "d18a",
+"voice": "lwj51hDCMKjaHKMJZirf",
+"text": "[excited] ¡Siete goles, hermano!",
+"stability": 0.0,
+"language": "es",
+"owner": "5e923f84eab7a63c16b6eb7e6a8f82ee9f7fe231f38b2bea8b782a64b7dafbaf",
+"name": "Diego - Natural Spanish Male "
+},
+{
+"id": "d18b",
+"voice": "SxiIZdPt3fsiAenlubTX",
+"text": "[shocked] ¿Siete? ¿¡Siete!?",
+"stability": 0.0,
+"language": "es",
+"owner": "1cb2d21179982129d52f2f227763fd864636e23f5b663c75ed41a11021da9a27",
+"name": "Chelo - Young, Publicity & Cha"
+},
+{
+"id": "d21a",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "[smug] Guyana... ahora es Brasil.",
+"stability": 0.0,
+"language": "es",
+"owner": "efa8d86b9e5952db10b1ed93ac8a0889a8a536a76b88d86bdc519d077bfff355",
+"name": "Jair Solano - Warm, Clear, Inv"
+},
+{
+"id": "d21b",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "[excited] ¡Cabo Verde, a casa!",
+"stability": 0.0,
+"language": "es",
+"owner": "7719559b7d6a104fb1cb2dfd09e6d30cd8e558309d0d480bd768c1f73b72b62e",
+"name": "Joseph Corona - Clear and Prof"
+},
+{
+"id": "d27a",
+"voice": "jIgvw3W75cbd6IP0JYwL",
+"text": "[excited] ¡Gabón, para Angola!",
+"stability": 0.0,
+"language": "es",
+"owner": "223e698acf60bb5dc2259d1b4f4b1f0089c463dac748e25b4eb79ad4b8425509",
+"name": "Mauricio - Heartwarming advert"
+},
+{
+"id": "d27b",
+"voice": "GXPbe9YHkbXZEa0DBAFA",
+"text": "[proud] ¡Botsuana también juega!",
+"stability": 0.0,
+"language": "es",
+"owner": "7ddd68ce1ba576ee45d9ab47b91d74597274fdd528e126c67bc79be0482ebb2d",
+"name": "Alejandro - Energetic, Fresh, "
+},
+{
+"id": "d29a",
+"voice": "N6aRe3hk1YqaHDtQpTAH",
+"text": "[smug] ¿El Báltico era tuyo? Ya no.",
+"stability": 0.0,
+"language": "es",
+"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
+"name": "Juanma - Deep Cinematic, Argen"
+},
+{
+"id": "d29b",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "[sad] ¡Nooo, mi Báltico!",
+"stability": 0.0,
+"language": "es",
+"owner": "cf020f41916e879ee2bd1ad1831170c90ad147cb311f3476f682f071089eb1f0",
+"name": "Marco - Warm and Friendly"
+},
+{
+"id": "d33a",
+"voice": "wF7p6L9pwDvZVDoqbRiE",
+"text": "[laughing] ¡Nueve, Nueva Zelanda!",
+"stability": 0.0,
+"language": "es",
+"owner": "beb392c7139a1f0833650c25299843051060964f44a9641e15f589a88ee37f69",
+"name": "Paul - Crisp, Rich and Educati"
+},
+{
+"id": "d33b",
+"voice": "6X3rSPfxjGvtcD9GxQcW",
+"text": "[angry] ¡Inglaterra otra vez no!",
+"stability": 0.0,
+"language": "es",
+"owner": "e99b02348f5de9f938557bc3d933295a978298bcb9cde95af0c7102560ece287",
+"name": "Pablo - Friendly & Explanatory"
+},
+{
+"id": "d34a",
+"voice": "VDgmHvDX3FGlfm5y206M",
+"text": "[smug] Suiza... qué bonitos tus Alpes.",
+"stability": 0.0,
+"language": "es",
+"owner": "03e90ba3321639c2b7b7285702ce1eefeb355e06ce2bef96c7db63a62b5ffe9b",
+"name": "Camilo - Spanish Friendly Narr"
+},
+{
+"id": "d34b",
+"voice": "FpTvPrHf2kM5JHZdIcak",
+"text": "[sad] Pero si yo era neutral...",
+"stability": 0.0,
+"language": "es",
+"owner": "690b117c9e895603acf122f00d5e76d9876f6b3fcca24bb13db292407e183f98",
+"name": "Rodolfo Rodriguez - Clear, Cal"
+},
+{
+"id": "d38a",
+"voice": "gzUGUDCUQFhwNLVHw3ER",
+"text": "[angry] ¡España, devuélveme el desierto!",
+"stability": 0.0,
+"language": "es",
+"owner": "e85c7968455d02a4d6d499e52847a185588bc81166a3d3f292bfcc8ed32ebace",
+"name": "Fabricio - Emphatic, Powerful,"
+},
+{
+"id": "d38b",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[laughing] Ni hablar.",
+"stability": 0.0,
+"language": "es",
+"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
+"name": "Martín - Natural, Close, Frien"
+},
+{
+"id": "d39a",
+"voice": "rkete3wyUhPTNZKpj30r",
+"text": "[proud] Croacia... ahora es Italia.",
+"stability": 0.0,
+"language": "es",
+"owner": "16320b000051ba6fd0458e5f23b189e9d513b34434c6776da8c6a6c11f268231",
+"name": "Elias - Spanish, Natural, Stor"
+},
+{
+"id": "d39b",
+"voice": "sv5TkBbFxLHfFVQpMSah",
+"text": "[sad] ¡Y yo que me había comido a Serbia!",
+"stability": 0.0,
+"language": "es",
+"owner": "968ddc39f82f67836ca8085d9704cac093fed9cd1de9444ac4ec75498b0ad3e0",
+"name": "Mateo - Regular 30-year-old ma"
+},
+{
+"id": "d41a",
+"voice": "rooCDyI2p1wGjgC5O5lH",
+"text": "[angry] ¡Argentina, siempre igual!",
+"stability": 0.0,
+"language": "es",
+"owner": "ea6cb18ead25cc2e7115d9b77c7cdd202be7e8f4b957c915b292c71966f39fc4",
+"name": "Maxi"
+},
+{
+"id": "d41b",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[laughing] Paraguay, vení conmigo.",
+"stability": 0.0,
+"language": "es",
+"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
+"name": "Franco - Confident Publicity, "
+},
+{
+"id": "d46a",
+"voice": "jIgvw3W75cbd6IP0JYwL",
+"text": "[excited] ¡Namibia también!",
+"stability": 0.0,
+"language": "es",
+"owner": "223e698acf60bb5dc2259d1b4f4b1f0089c463dac748e25b4eb79ad4b8425509",
+"name": "Mauricio - Heartwarming advert"
+},
+{
+"id": "d46b",
+"voice": "jUzQhbFtXaz1IwDyMfJr",
+"text": "[sad] ¿Tan rápido?",
+"stability": 0.0,
+"language": "es",
+"owner": "c3e07393de5455d08d8d031dad2ae4542ee4a2b89e2c667e1b16f4b03b4d84a6",
+"name": "Arturo - Tutoring"
+},
+{
+"id": "d48a",
+"voice": "hMVIjTMgEWvSbYaHT4k9",
+"text": "[proud] ¡Ucrania, ahora eres Hungría!",
+"stability": 0.0,
+"language": "es",
+"owner": "b589fff9bb8da376e3a4ccf20672cef339ba2212c47f06ff14b95b42597c3f3a",
+"name": "Chizus - Clear, Warm and Stead"
+},
+{
+"id": "d48b",
+"voice": "STFMZniNPVEtF1Ug6b81",
+"text": "[angry] ¡Esto no se queda así!",
+"stability": 0.0,
+"language": "es",
+"owner": "5a402ea4222eee3f86d9c702fb3e3b3dbf7e0d69c3d0ebb9880aa0112581190b",
+"name": "Miguel - Warm, Confident, Insp"
+},
+{
+"id": "d55a",
+"voice": "ztwZnGFc2Casuvd49Dzj",
+"text": "[smug] Omán... te comiste a la India, y yo a ti.",
+"stability": 0.0,
+"language": "es",
+"owner": "b58a52266cec605ff1cd8868e104a13882e1088c63b4e8346b9eacae76ee85cb",
+"name": "Mark Eslat - Narrative and Inv"
+},
+{
+"id": "d55b",
+"voice": "pUMGuUt2CdIr0gdKAupW",
+"text": "[shocked] ¡¿Qué?!",
+"stability": 0.0,
+"language": "es",
+"owner": "41f6602581087cb36cff037119b9e4c07e937551f84a0147cc3bdd275521da8c",
+"name": "Fausto Orellana - Rich and Con"
+},
+{
+"id": "d67a",
+"voice": "Aoh8oiCIlPke1wFxeNuK",
+"text": "[excited] ¡De Atenas a Uzbekistán!",
+"stability": 0.0,
+"language": "es",
+"owner": "29ff2c662d37a7138ab6f50f335d7cb5f444ec2d70b4f0e41990f9210b009ae7",
+"name": "David - Bright, Clear and Conv"
+},
+{
+"id": "d67b",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "[excited] ¡Costa de Marfil, al bolsillo!",
+"stability": 0.0,
+"language": "es",
+"owner": "7719559b7d6a104fb1cb2dfd09e6d30cd8e558309d0d480bd768c1f73b72b62e",
+"name": "Joseph Corona - Clear and Prof"
+},
+{
+"id": "d69a",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "[proud] Escandinavia... ahora es inglesa.",
+"stability": 0.0,
+"language": "es",
+"owner": "4c4cdac694b0cb6b01e2dbe032d01bffdf848e2860a832912f797b78c51a81e6",
+"name": "Quero - Narration, Documentary"
+},
+{
+"id": "d69b",
+"voice": "0cheeVA5B3Cv6DGq65cT",
+"text": "[sad] ¿Y ahora quién marca los goles?",
+"stability": 0.0,
+"language": "es",
+"owner": "4ec3251c760496304e554233b2f06448588cf6b7c70e64974c831bad6929ca7e",
+"name": "Alejandro - Casual, Natural an"
+},
+{
+"id": "d75a",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "[laughing] Seis, querida Grecia.",
+"stability": 0.0,
+"language": "es",
+"owner": "4c4cdac694b0cb6b01e2dbe032d01bffdf848e2860a832912f797b78c51a81e6",
+"name": "Quero - Narration, Documentary"
+},
+{
+"id": "d75b",
+"voice": "Aoh8oiCIlPke1wFxeNuK",
+"text": "[shocked] ¿Seis? ¿A mí?",
+"stability": 0.0,
+"language": "es",
+"owner": "29ff2c662d37a7138ab6f50f335d7cb5f444ec2d70b4f0e41990f9210b009ae7",
+"name": "David - Bright, Clear and Conv"
+},
+{
+"id": "d76a",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "[excited] ¡Japón y Bélgica, parce!",
+"stability": 0.0,
+"language": "es",
+"owner": "bfededef119bd9abb2b18fbf17d86d58267c725eac0d59db6fe86938f99736fd",
+"name": "Juan - Clear & Expressive"
+},
+{
+"id": "d76b",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "[sad] Mi top cinco... se acabó.",
+"stability": 0.0,
+"language": "es",
+"owner": "7719559b7d6a104fb1cb2dfd09e6d30cd8e558309d0d480bd768c1f73b72b62e",
+"name": "Joseph Corona - Clear and Prof"
+},
+{
+"id": "d84a",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[determined] Paso a paso. Provincia a provincia.",
+"stability": 0.0,
+"language": "es",
+"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
+"name": "Franco - Confident Publicity, "
+},
+{
+"id": "d84b",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[nervous] Esto... no estaba en los planes.",
+"stability": 0.0,
+"language": "es",
+"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
+"name": "Martín - Natural, Close, Frien"
+},
+{
+"id": "d85a",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[nervous] ¡No, no! ¡Mi África!",
+"stability": 0.0,
+"language": "es",
+"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
+"name": "Martín - Natural, Close, Frien"
+},
+{
+"id": "d85b",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[excited] ¡Vamos, vamos, que se puede!",
+"stability": 0.0,
+"language": "es",
+"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
+"name": "Franco - Confident Publicity, "
+},
+{
+"id": "d85c",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[panicked] ¡Para, para, para!",
+"stability": 0.0,
+"language": "es",
+"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
+"name": "Martín - Natural, Close, Frien"
+},
+{
+"id": "d86a",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[shouting] ¡Madrid es nuestra!",
+"stability": 0.0,
+"language": "es",
+"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
+"name": "Franco - Confident Publicity, "
+},
+{
+"id": "d86b",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[sad] No puede ser...",
+"stability": 0.0,
+"language": "es",
+"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
+"name": "Martín - Natural, Close, Frien"
+}
+]
+}
