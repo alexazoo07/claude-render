@@ -1,0 +1,12 @@
+name: sim198
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  sim:
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd w198sim && mkdir -p out && python3 shard.py $(( ${{ matrix.shard }} * 50 )) $(( ${{ matrix.shard }} * 50 + 50 ))
+      - uses: actions/upload-artifact@v4
+        with: {name: 'sim-${{ matrix.shard }}', path: w198sim/out/}
