@@ -1,1 +1,1 @@
-{"project": "mexico", "mode": "render", "machines": 20, "fps": 60, "id": "r6"}
+{"project": "mexico", "mode": "script", "args": "get_music.py", "id": "m1"}

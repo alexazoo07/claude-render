@@ -1,5 +1,5 @@
 # Motor geo-cinematic-documentary. Se activa al subir a una rama gcd-<proyecto> un geodoc/job.json:
-#   {"project": "mexico", "mode": "discover" | "fetch" | "render", "args": "...", "machines": 16, "fps": 60, "id": "único"}
+#   {"project": "mexico", "mode": "discover" | "fetch" | "render" | "script" (args = tools/cloud/<script> [args]), "args": "...", "machines": 16, "fps": 60, "id": "único"}
 # (se usa push y no workflow_dispatch para no tocar la rama principal del repositorio)
 name: geodoc
 on:
@@ -42,7 +42,8 @@ jobs:
         working-directory: geodoc
         env: {PEXELS_API_KEY: "${{ secrets.PEXELS_API_KEY }}", PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}"}
         run: |
-          if [ "${{ needs.cfg.outputs.mode }}" = discover ]; then python3 -I tools/assets/discover.py public/work/${{ needs.cfg.outputs.project }} --per 6 ${{ needs.cfg.outputs.args }};
+          if [ "${{ needs.cfg.outputs.mode }}" = script ]; then pip install -q scipy && python3 -I tools/cloud/${{ needs.cfg.outputs.args }};
+          elif [ "${{ needs.cfg.outputs.mode }}" = discover ]; then python3 -I tools/assets/discover.py public/work/${{ needs.cfg.outputs.project }} --per 6 ${{ needs.cfg.outputs.args }};
           else python3 -I tools/assets/fetch.py public/work/${{ needs.cfg.outputs.project }} ${{ needs.cfg.outputs.args }}; fi
       - name: commit
         run: |
@@ -50,6 +51,8 @@ jobs:
           find geodoc/public/work/${{ needs.cfg.outputs.project }}/assets -name tmp -type d -prune -exec rm -rf {} + || true
           git add -f geodoc/public/work/${{ needs.cfg.outputs.project }}
           [ -d geodoc/public/assets/clips ] && git add -f geodoc/public/assets/clips || true
+          [ -d geodoc/public/music ] && git add -f geodoc/public/music || true
+          [ -d geodoc/public/patches ] && git add -f geodoc/public/patches || true
           git commit -qm "geodoc ${{ needs.cfg.outputs.mode }} ${{ needs.cfg.outputs.project }}" || echo "sin cambios"
           git pull -q --rebase origin gcd-${{ needs.cfg.outputs.project }} || true
           git push -q origin HEAD:gcd-${{ needs.cfg.outputs.project }}
