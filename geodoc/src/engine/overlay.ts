@@ -134,7 +134,7 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
     ctx.textBaseline = 'middle';
     ctx.globalAlpha = alpha;
     ctx.shadowColor = 'rgba(0,0,0,0.75)';
-    ctx.shadowBlur = px(6);
+    ctx.shadowBlur = Math.min(px(6), 24);
     ctx.shadowOffsetY = px(2);
     ctx.fillStyle = color;
     ctx.fillText(text, 0, 0);
@@ -196,7 +196,7 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
           ctx.translate(px(4), lift + px(6));
           pathPolys(polys);
           ctx.fillStyle = 'rgba(0,0,0,0.45)';
-          ctx.filter = `blur(${px(6)}px)`;
+          ctx.filter = `blur(${Math.min(px(6), 14)}px)`;
           ctx.fill('evenodd');
           ctx.restore();
           for (let k = 0; k < 6; k++) {
@@ -294,7 +294,7 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
             ctx.lineTo(-a * 0.5, -a * 0.5);
             ctx.closePath();
             ctx.shadowColor = col;
-            ctx.shadowBlur = px(10);
+            ctx.shadowBlur = Math.min(px(10), 24);
             ctx.fill();
             ctx.restore();
           }
@@ -371,7 +371,7 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
         ctx.arc(0, 0, r0, 0, Math.PI * 2);
         ctx.fillStyle = col;
         ctx.shadowColor = col;
-        ctx.shadowBlur = px(14);
+        ctx.shadowBlur = Math.min(px(14), 24);
         ctx.fill();
         ctx.lineWidth = px(2.5);
         ctx.strokeStyle = '#ffffff';
@@ -404,7 +404,7 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
         ctx.lineWidth = px(5);
         ctx.strokeStyle = l.color ?? '#ffffff';
         ctx.shadowColor = 'rgba(0,0,0,0.5)';
-        ctx.shadowBlur = px(12);
+        ctx.shadowBlur = Math.min(px(12), 24);
         ctx.stroke();
         ctx.restore();
         break;
@@ -455,7 +455,7 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
         ctx.translate(px(5), lift);
         pathPolys(polys);
         ctx.fillStyle = `rgba(0,0,0,${0.35 * alpha})`;
-        ctx.filter = `blur(${px(8)}px)`;
+        ctx.filter = `blur(${Math.min(px(8), 16)}px)`; // desenfoque acotado: radios grandes bloquean el render
         ctx.fill('evenodd');
         ctx.restore();
         pathPolys(polys);
@@ -497,7 +497,7 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
         ctx.arc(0, 0, r * 1.25, 0, Math.PI * 2);
         ctx.fillStyle = l.color ?? PALETTE.danger;
         ctx.shadowColor = 'rgba(0,0,0,0.6)';
-        ctx.shadowBlur = px(10);
+        ctx.shadowBlur = Math.min(px(10), 24);
         ctx.shadowOffsetY = px(3);
         ctx.fill();
         ctx.shadowColor = 'transparent';

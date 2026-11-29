@@ -62,7 +62,7 @@ const getOv = (id: string, bbox: [number, number, number, number]) => {
     tex.anisotropy = 8;
     e = {canvas, tex, key: '', bbox};
     ovCache.set(id, e);
-    if (ovCache.size > 4) {
+    if (ovCache.size > 3) {
       const first = ovCache.keys().next().value as string;
       ovCache.get(first)!.tex.dispose();
       ovCache.delete(first);
@@ -196,7 +196,8 @@ const normalizeScenes = (scenes: Scene[]): Scene[] => {
     for (const l of out[i].layers!) {
       if (l.out === undefined || l.out <= out[i].end + 0.01) continue;
       for (let j = i + 1; j < out.length && out[j].start < l.out; j++) {
-        if (!out[j].layers!.some((m) => sig(m) === sig(l))) out[j].layers!.push({...l});
+        if (out[j].media && !out[j].media!.framed) continue; // las escenas de vídeo a pantalla completa no heredan capas del mapa
+        if (!out[j].layers!.some((m) => sig(m) === sig(l))) out[j].layers!.unshift({...l}); // debajo de las capas propias
       }
     }
   }

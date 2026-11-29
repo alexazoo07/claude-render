@@ -549,13 +549,13 @@
     "type": "dissolve",
     "dur": 0.35
    },
-   "patch": "mexico_f101",
    "media": {
     "src": "assets/clips/f101_pixabay_148317.mp4",
     "type": "video",
     "assetId": "pixabay:148317",
     "caption": "Ciudad de México"
-   }
+   },
+   "patch": "mexico_f101"
   },
   {
    "id": "f102",
@@ -2879,6 +2879,20 @@
        "at": [
         -97.5,
         37.8
+       ]
+      },
+      {
+       "t": 238.6,
+       "at": [
+        -97.5,
+        37.8
+       ]
+      },
+      {
+       "t": 239.5,
+       "at": [
+        -102.289,
+        23.92
        ]
       }
      ]

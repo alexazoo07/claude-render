@@ -80,7 +80,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {path: "geodoc/out/dl", pattern: "chunks-*", merge-multiple: true}
       - run: |
-          D=out/${{ needs.cfg.outputs.project }}/chunks_${{ needs.cfg.outputs.fps }}_1; mkdir -p $D && mv out/dl/*.mp4 $D/
+          D=out/${{ needs.cfg.outputs.project }}/chunks_${{ needs.cfg.outputs.fps }}_1; mkdir -p $D && find out/dl -name '*.mp4' -exec mv {} $D/ \; && ls $D | wc -l
           python3 -I tools/08_render.py public/work/${{ needs.cfg.outputs.project }} --fps ${{ needs.cfg.outputs.fps }}
           F=$(ls out/${{ needs.cfg.outputs.project }}/*.mp4 | grep -v video_noaudio | head -1)
           mkdir -p /tmp/o && md5sum "$F" | cut -d' ' -f1 > /tmp/o/md5 && split -b 90M -d -a 3 "$F" /tmp/o/part_

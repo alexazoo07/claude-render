@@ -10,6 +10,20 @@ import {applyCamera, full} from './camera';
 
 // ---------------- texturas con caché + delayRender ----------------
 const texCache: Record<string, THREE.Texture> = {};
+// las texturas de parches ocupan ~90 MB cada una en memoria (software GL): se conservan solo las más recientes
+const texUse: string[] = [];
+const touchTex = (src: string) => {
+  const i = texUse.indexOf(src);
+  if (i >= 0) texUse.splice(i, 1);
+  texUse.push(src);
+  while (texUse.length > 4) {
+    const old = texUse.shift()!;
+    if (old.startsWith('tex/')) continue;
+    texCache[old]?.dispose();
+    delete texCache[old];
+    delete texPending[old];
+  }
+};
 const texPending: Record<string, Promise<THREE.Texture>> = {};
 const loader = new THREE.TextureLoader();
 export const loadTex = (src: string) => {
@@ -49,6 +63,7 @@ export const useTex = (src: string | null) => {
       continueRender(h);
     });
   }, [src, ready]);
+  if (src && texCache[src]) touchTex(src);
   return src ? texCache[src] ?? null : null;
 };
 

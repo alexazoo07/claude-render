@@ -199,7 +199,8 @@ S("s036", 189.4, 195.47, "mitad de la UE", "De hecho, México es casi la mitad d
 S("f110", 195.47, 198.9, "Europa", "(interludio)", None, q=["Paris Eiffel tower aerial", "Europe old town aerial drone", "Rome aerial city"], caption=None)
 S("f111", 198.9, 202.3, "Europa 2", "(interludio)", None, q=["Madrid Gran Via aerial", "Berlin aerial city", "London Thames aerial"], caption=None)
 TRAVEL2 = L("moveShape", 202.0, iso3="MEX", flag=True, out=251.0, keys=[
-    {"t": 202.4, "at": [6.5, 46.0]}, {"t": 206.0, "at": MEXC}, {"t": 215.99, "at": MEXC}, {"t": 218.2, "at": [-97.5, 37.8]}])
+    {"t": 202.4, "at": [6.5, 46.0]}, {"t": 206.0, "at": MEXC}, {"t": 215.99, "at": MEXC}, {"t": 218.2, "at": [-97.5, 37.8]},
+    {"t": 238.6, "at": [-97.5, 37.8]}, {"t": 239.5, "at": MEXC}])   # vuelve a casa antes de "Texas cabe 3 veces"
 S("s037", 202.3, 207.04, "vuelta a América", "(interludio)", mv(202.3, 206.2, USA), [TRAVEL2], [fx(202.3, "whoosh_long", 0.45)], tin={"type": "whip", "dur": 0.4})
 
 # ============================ ESTADOS UNIDOS (206.5 - 254.2) ============================
