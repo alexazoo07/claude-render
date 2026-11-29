@@ -1,1 +1,1 @@
-{"project": "mexico", "mode": "script", "args": "patches.py mexico --until 135", "id": "p2"}
+{"project": "mexico", "mode": "fetch", "args": "f131=pixabay:341601 f132=pixabay:29722 f133=pixabay:29879", "id": "fe5"}
