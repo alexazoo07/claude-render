@@ -1,0 +1,29 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.54,
+  "text": " Escandinavia, ahora es inglesa.",
+  "words": [
+   {
+    "w": " Escandinavia,",
+    "s": 0.0,
+    "e": 1.0
+   },
+   {
+    "w": " ahora",
+    "s": 1.6,
+    "e": 1.8
+   },
+   {
+    "w": " es",
+    "s": 1.8,
+    "e": 2.16
+   },
+   {
+    "w": " inglesa.",
+    "s": 2.16,
+    "e": 2.54
+   }
+  ]
+ }
+]

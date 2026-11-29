@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.5,
+  "text": " Cagón, Parangola.",
+  "words": [
+   {
+    "w": " Cagón,",
+    "s": 0.0,
+    "e": 0.84
+   },
+   {
+    "w": " Parangola.",
+    "s": 1.0,
+    "e": 1.5
+   }
+  ]
+ }
+]

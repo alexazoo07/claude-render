@@ -1,0 +1,29 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.88,
+  "text": " España, devuélveme el desierto.",
+  "words": [
+   {
+    "w": " España,",
+    "s": 0.0,
+    "e": 0.84
+   },
+   {
+    "w": " devuélveme",
+    "s": 1.64,
+    "e": 2.2
+   },
+   {
+    "w": " el",
+    "s": 2.2,
+    "e": 2.38
+   },
+   {
+    "w": " desierto.",
+    "s": 2.38,
+    "e": 2.88
+   }
+  ]
+ }
+]
