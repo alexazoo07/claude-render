@@ -9,12 +9,37 @@ import * as THREE from 'three';
 // ---------- mover una silueta por la esfera a tamaño real ----------
 const D2R = Math.PI / 180;
 const toLL = (v: THREE.Vector3): LonLat => [Math.atan2(-v.z, v.x) / D2R, Math.asin(Math.max(-1, Math.min(1, v.y))) / D2R];
-export const rotateGeom = (polys: LonLat[][][], from: LonLat, to: LonLat, rotDeg = 0): LonLat[][][] => {
+export const moveQuat = (from: LonLat, to: LonLat, rotDeg = 0) => {
   const A = toXYZ(from[0], from[1]), B = toXYZ(to[0], to[1]);
   const q = new THREE.Quaternion().setFromUnitVectors(A, B);
   if (rotDeg) q.premultiply(new THREE.Quaternion().setFromAxisAngle(B, rotDeg * D2R));
+  return q;
+};
+// anillos continuos en longitud (sin saltos de 360° al cruzar el antimeridiano: evitaba "aros" atravesando el globo)
+const unwrapRing = (ring: LonLat[]): LonLat[] => {
+  const out: LonLat[] = [];
+  let prev = 0;
+  ring.forEach(([lo, la], i) => {
+    let x = lo;
+    if (i) { while (x - prev > 180) x -= 360; while (x - prev < -180) x += 360; }
+    out.push([x, la]); prev = x;
+  });
+  return out;
+};
+export const rotateGeom = (polys: LonLat[][][], from: LonLat, to: LonLat, rotDeg = 0): LonLat[][][] => {
+  const q = moveQuat(from, to, rotDeg);
   const v = new THREE.Vector3();
-  return polys.map((poly) => poly.map((ring) => ring.map(([x, y]) => toLL(v.copy(toXYZ(x, y)).applyQuaternion(q)))));
+  return polys.map((poly) => {
+    const rings = poly.map((ring) => unwrapRing(ring.map(([x, y]) => toLL(v.copy(toXYZ(x, y)).applyQuaternion(q)))));
+    // agujeros alineados con su anillo exterior
+    const c0 = rings[0].reduce((a, p) => a + p[0], 0) / rings[0].length;
+    return rings.map((r, k) => {
+      if (!k) return r;
+      const c = r.reduce((a, p) => a + p[0], 0) / r.length;
+      const d = Math.round((c0 - c) / 360) * 360;
+      return d ? r.map(([x, y]) => [x + d, y] as LonLat) : r;
+    });
+  });
 };
 const eioS = (u: number) => (u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2);
 export const moveShapePos = (keys: {t: number; at: LonLat; rot?: number}[], t: number): {at: LonLat; rot: number; moving: number} => {
@@ -70,6 +95,61 @@ export const layerAnimating = (l: Layer, t: number, sceneEnd: number) => {
   return (t >= l.t - 0.02 && t <= l.t + dur + 0.3) || (t >= out - 0.4 && t <= out + 0.02) || (pulsing && t >= l.t && t <= out);
 };
 
+// ---------- bandera "calcomanía": se pega a la silueta en su sitio original y viaja con ella por la esfera ----------
+// (así no se estira al subir de latitud ni gira de forma rara; el muestreo es por rejilla + interpolación, barato)
+const flagRaster = new Map<string, {w: number; h: number; d: Uint8ClampedArray}>();
+const decalCanvas: {cv: HTMLCanvasElement | null} = {cv: null};
+const flagDecal = (im: HTMLImageElement, home: LonLat, hb: number[], q: THREE.Quaternion, bx: number[], X: (x: number) => number, Y: (y: number) => number,
+                   W: number, N: number, kx: number, ky: number, sh: number): HTMLCanvasElement | null => {
+  const bw = bx[2] - bx[0], bh = bx[3] - bx[1];
+  if (bw < 2 || bh < 2) return null;
+  let fr = flagRaster.get(im.src);
+  if (!fr) {
+    const c = document.createElement('canvas'); c.width = 800; c.height = 600;
+    const g = c.getContext('2d')!; g.drawImage(im, 0, 0, 800, 600);
+    fr = {w: 800, h: 600, d: g.getImageData(0, 0, 800, 600).data}; flagRaster.set(im.src, fr);
+  }
+  const sc = Math.min(1, 1400 / Math.max(bw, bh));
+  const ow = Math.max(2, Math.round(bw * sc)), oh = Math.max(2, Math.round(bh * sc));
+  const cv = decalCanvas.cv ?? (decalCanvas.cv = document.createElement('canvas'));
+  cv.width = ow; cv.height = oh;
+  const g = cv.getContext('2d')!;
+  const out = g.createImageData(ow, oh);
+  // marco local de la silueta en su sitio: km este/norte, bandera 4:3 cubriendo la caja
+  const latc = home[1], cl = Math.cos(latc * D2R);
+  const ex = (hb[2] - hb[0]) * cl, ny = hb[3] - hb[1];
+  const fw = Math.max(ex, ny * 4 / 3), fh = fw * 3 / 4;
+  const cx0 = ((hb[0] + hb[2]) / 2 - home[0]) * cl, cy0 = (hb[1] + hb[3]) / 2 - home[1];
+  const qi = q.clone().invert();
+  const v = new THREE.Vector3();
+  const STEP = 8, gw = Math.ceil(ow / STEP) + 1, gh = Math.ceil(oh / STEP) + 1;
+  const GU = new Float32Array(gw * gh), GV = new Float32Array(gw * gh);
+  for (let j = 0; j < gh; j++)
+    for (let i = 0; i < gw; i++) {
+      const px_ = bx[0] + (i * STEP) / sc, py_ = bx[1] + (j * STEP) / sc;
+      const lon = W + px_ / kx - sh, lat = N - py_ / ky;
+      const [hl, ha] = toLL(v.copy(toXYZ(lon, lat)).applyQuaternion(qi));
+      let dl = hl - home[0]; while (dl > 180) dl -= 360; while (dl < -180) dl += 360;
+      GU[j * gw + i] = (dl * cl - cx0) / fw + 0.5;
+      GV[j * gw + i] = 0.5 - (ha - home[1] - cy0) / fh;
+    }
+  const D = out.data, F = fr.d, FW = fr.w, FH = fr.h;
+  for (let y = 0; y < oh; y++) {
+    const gy = y / STEP, j0 = Math.min(gh - 2, Math.floor(gy)), ty = gy - j0;
+    for (let x = 0; x < ow; x++) {
+      const gx = x / STEP, i0 = Math.min(gw - 2, Math.floor(gx)), tx = gx - i0;
+      const k = j0 * gw + i0;
+      const u = (GU[k] * (1 - tx) + GU[k + 1] * tx) * (1 - ty) + (GU[k + gw] * (1 - tx) + GU[k + gw + 1] * tx) * ty;
+      const w = (GV[k] * (1 - tx) + GV[k + 1] * tx) * (1 - ty) + (GV[k + gw] * (1 - tx) + GV[k + gw + 1] * tx) * ty;
+      const sx = Math.min(FW - 1, Math.max(0, (u * FW) | 0)), sy = Math.min(FH - 1, Math.max(0, (w * FH) | 0));
+      const si = (sy * FW + sx) * 4, di = (y * ow + x) * 4;
+      D[di] = F[si]; D[di + 1] = F[si + 1]; D[di + 2] = F[si + 2]; D[di + 3] = 255;
+    }
+  }
+  g.putImageData(out, 0, 0);
+  return cv;
+};
+
 export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
   const {ctx, cw, ch, bbox} = o;
   const [W, S, E, N] = bbox;
@@ -85,9 +165,18 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
   const pathPolys = (polys: LonLat[][][]) => {
     ctx.beginPath();
     for (const poly of polys)
-      for (const ring of poly) {
-        ring.forEach(([lo, la], i) => (i ? ctx.lineTo(X(lo), Y(la)) : ctx.moveTo(X(lo), Y(la))));
-        ctx.closePath();
+      for (const ring0 of poly) {
+        // anillos que cruzan el antimeridiano (Aleutianas, Chukotka, Fiyi): se desenrollan y se dibuja también la copia ±360
+        const ring = unwrapRing(ring0);
+        let mn = 1e9, mx = -1e9;
+        for (const [x] of ring) { mn = Math.min(mn, x); mx = Math.max(mx, x); }
+        const shifts = [0];
+        if (mx > 180) shifts.push(-360);
+        if (mn < -180) shifts.push(360);
+        for (const sh of shifts) {
+          ring.forEach(([lo, la], i) => (i ? ctx.lineTo(X(lo + sh), Y(la)) : ctx.moveTo(X(lo + sh), Y(la))));
+          ctx.closePath();
+        }
       }
   };
   const ringLen = (polys: LonLat[][][]) => {
@@ -445,12 +534,17 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
       }
       case 'moveShape': {
         const {at, rot, moving} = moveShapePos(l.keys, o.t);
-        const polys = movedPolys(o.db, l.iso3, l.admin1, at, rot);
-        if (!polys) break;
+        const polys0 = movedPolys(o.db, l.iso3, l.admin1, at, rot);
+        if (!polys0) break;
+        let mn = 1e9, mx = -1e9;
+        for (const poly of polys0) for (const [x] of poly[0]) { mn = Math.min(mn, x); mx = Math.max(mx, x); }
+        const shifts = [0];
+        if (mx > 180) shifts.push(-360);
+        if (mn < -180) shifts.push(360);
         const col = l.color ?? PALETTE.route;
         const lift = px(6 + 14 * moving);
-        // sombra proyectada (más separada mientras viaja: sensación de "levantar" el país)
-        // sombra proyectada barata (dos capas desplazadas, sin filtro de desenfoque: muy costoso en lienzos grandes)
+        const polys = polys0;
+        // sombra proyectada barata (dos capas desplazadas, sin filtro de desenfoque)
         for (const [k, a] of [[1, 0.18], [0.6, 0.2]] as const) {
           ctx.save();
           ctx.translate(px(5) * k, lift * k);
@@ -461,24 +555,30 @@ export function drawOverlay(o: OverlayCtx, layers: Layer[]) {
         }
         pathPolys(polys);
         ctx.save();
-        ctx.globalAlpha = alpha * (l.opacity ?? 0.62) * pe;
+        ctx.globalAlpha = alpha * (l.flag ? 0.85 : l.opacity ?? 0.62) * pe;
         ctx.fillStyle = col;
         ctx.fill('evenodd');
         ctx.restore();
         if (l.flag) {
           const iso2 = typeof l.flag === 'string' ? l.flag : o.db.countries[l.iso3]?.iso2;
           const im = o.img(`flags/4x3/${iso2}.svg`);
-          if (im) {
-            let bx = [1e9, 1e9, -1e9, -1e9];
-            for (const poly of polys) for (const [x, y] of poly[0]) bx = [Math.min(bx[0], X(x)), Math.min(bx[1], Y(y)), Math.max(bx[2], X(x)), Math.max(bx[3], Y(y))];
-            ctx.save();
-            pathPolys(polys);
-            ctx.clip('evenodd');
-            const w = bx[2] - bx[0], h = bx[3] - bx[1], sc = Math.max(w / 4, h / 3);
-            ctx.globalAlpha = alpha * pe * 0.9;
-            ctx.drawImage(im, bx[0] + (w - 4 * sc) / 2, bx[1] + (h - 3 * sc) / 2, 4 * sc, 3 * sc);
-            ctx.restore();
-          }
+          const home = anchorOf(o.db, l.iso3, l.admin1);
+          const hg = l.admin1 ? countryGeom(o.db, l.iso3, false, l.admin1) : o.db.countries[l.iso3]?.g;
+          if (im && home && hg)
+            for (const sh of shifts) {
+              const sp = sh ? polys.map((poly) => poly.map((r) => r.map(([x, y]) => [x + sh, y] as LonLat))) : polys;
+              let bx = [1e9, 1e9, -1e9, -1e9];
+              for (const poly of sp) for (const [x, y] of poly[0]) bx = [Math.min(bx[0], X(x)), Math.min(bx[1], Y(y)), Math.max(bx[2], X(x)), Math.max(bx[3], Y(y))];
+              bx = [Math.max(0, Math.floor(bx[0])), Math.max(0, Math.floor(bx[1])), Math.min(cw, Math.ceil(bx[2])), Math.min(ch, Math.ceil(bx[3]))];
+              const decal = flagDecal(im, home, geomBBox(hg), moveQuat(home, at, rot), bx, X, Y, W, N, kx, ky, sh);
+              if (!decal) continue;
+              ctx.save();
+              pathPolys(sp);
+              ctx.clip('evenodd');
+              ctx.globalAlpha = alpha * pe;
+              ctx.drawImage(decal, bx[0], bx[1], bx[2] - bx[0], bx[3] - bx[1]);
+              ctx.restore();
+            }
         }
         pathPolys(polys);
         glowStroke('#ffffff', px(2.6), 0.9, alpha * pe);

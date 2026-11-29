@@ -16,10 +16,10 @@ def fitc(b, pitch=30, bearing=0, margin=1.0):
 
 MEXC = C50["MEX"]["c"]                       # ancla de la silueta de México
 MEXV = fitc([-117.5, 14.0, -86.5, 33.0], 28, 0, 1.05)
-MEXV_T = fitc([-117.5, 14.0, -86.5, 33.0], 40, -8, 0.95)
-NATL = cam(-60, 52, 9500, 18, 10)            # Atlántico norte: México y Groenlandia
-GRL = cam(-42, 70, 5200, 30, 0)
-ALK = cam(-150, 61, 4800, 32, 0)
+MEXV_T = cam(-100.5, 22.0, 2700, 42, -10)
+NATL = cam(-62, 50, 7000, 24, 8)            # Atlántico norte: México y Groenlandia
+GRL = cam(-43, 69, 3900, 36, 0)
+ALK = cam(-150, 61, 3700, 36, 0)
 EUR = cam(8, 47, 4400, 28, 0)
 EURW = cam(12, 50, 6800, 22, 0)
 USA = cam(-98, 37, 6200, 25, 0)
@@ -49,8 +49,8 @@ def S(id, a, b, concept, text, camera=None, layers=(), sfx=(), tin=None, q=None,
     if q:
         d["mediaQueries"] = q; d["footageSlot"] = True
         d["mediaCaption"] = caption
-        d["transitionIn"] = tin or {"type": "zoomThrough", "dur": 0.45}
-        d["transitionOut"] = {"type": "dissolve", "dur": 0.35}
+        d["transitionIn"] = tin or {"type": "dissolve", "dur": 0.35}
+        d["transitionOut"] = {"type": "dissolve", "dur": 0.3}
     SC.append(d)
 
 def mv(t0, t1, to, move="flyTo", **k): return {"move": move, "to": to, "t0": t0, "t1": t1, **k}
@@ -58,77 +58,99 @@ def L(kind, t, **k): return {"kind": kind, "t": t, **k}
 def fx(t, name, g=0.45): return {"t": t, "name": name, "gain": g}
 
 # ============================ INTRO (0 - 28.3) ============================
-MERC1 = L("mercator", 0.0, dur=0.3, out=17.2, morph=[{"t": 0, "k": 1}, {"t": 16.2, "k": 1}, {"t": 17.0, "k": 0}],
-          highlights=[{"iso3": "MEX", "t": 2.73, "color": "#ffd21f", "label": "México", "out": 17.2},
-                      {"iso3": "GRL", "t": 7.67, "color": "#ff3b30", "label": "Groenlandia", "out": 17.2},
-                      {"iso3": "RUS", "t": 12.67, "color": "#ff3b30", "label": "Rusia", "out": 17.2}],
-          marks=[{"text": "Alaska", "lon": -152, "lat": 64, "t": 9.87, "out": 17.2}], centerLon=-10)
+# Mapa Mercator con cámara viva: cada mención = un zoom/barrido rápido (nunca un plano estático)
+MERC1 = L("mercator", 0.0, dur=0.25, out=17.3, morph=[{"t": 0, "k": 1}, {"t": 16.1, "k": 1}, {"t": 17.1, "k": 0}],
+          view=[{"t": 0.0, "lon": -101, "lat": 23, "zoom": 3.2}, {"t": 1.7, "lon": -15, "lat": 28, "zoom": 1.0},
+                {"t": 2.5, "lon": -15, "lat": 28, "zoom": 1.02}, {"t": 3.4, "lon": -101, "lat": 23, "zoom": 2.7},
+                {"t": 6.8, "lon": -100, "lat": 24, "zoom": 2.95}, {"t": 7.9, "lon": -45, "lat": 66, "zoom": 2.1},
+                {"t": 9.5, "lon": -42, "lat": 67, "zoom": 2.25}, {"t": 10.3, "lon": -150, "lat": 63, "zoom": 2.3},
+                {"t": 11.9, "lon": -148, "lat": 62, "zoom": 2.45}, {"t": 12.9, "lon": 95, "lat": 58, "zoom": 1.55},
+                {"t": 14.1, "lon": 92, "lat": 57, "zoom": 1.65}, {"t": 15.2, "lon": -15, "lat": 28, "zoom": 1.0},
+                {"t": 17.3, "lon": -15, "lat": 28, "zoom": 1.06}],
+          highlights=[{"iso3": "MEX", "t": 2.73, "color": "#ffd21f", "label": "México", "out": 17.3},
+                      {"iso3": "GRL", "t": 7.67, "color": "#ff3b30", "label": "Groenlandia", "out": 17.3},
+                      {"iso3": "RUS", "t": 12.67, "color": "#ff3b30", "label": "Rusia", "out": 17.3}],
+          marks=[{"text": "Alaska", "lon": -152, "lat": 64, "t": 9.87, "out": 17.3}], centerLon=-15)
 S("s001", 0.0, 4.27, "mapa engañoso", "Mira este mapa. Ahora, mira México.", mv(0, 4.27, cam(-100, 30, 21000, 0, 0), "slowDrift"),
-  [MERC1], [fx(0.0, "swish_soft", 0.35), fx(2.73, "pop", 0.4)])
+  [MERC1], [fx(0.05, "swish_soft", 0.3), fx(1.96, "swish_soft", 0.25), fx(2.73, "pop", 0.35)])
 S("s002", 4.27, 14.11, "comparaciones falsas", "Parece un país mediano... Groenlandia, Alaska, Rusia.", None,
-  [L("card", 4.6, title="¿Un país mediano?", icon="help-circle", pos="bl", dur=0.5, out=6.9)],
-  [fx(7.67, "pop", 0.35), fx(9.87, "pop", 0.35), fx(12.67, "pop", 0.35)])
+  [L("card", 4.45, title="¿Un país mediano?", icon="help-circle", pos="bl", dur=0.4, out=6.9)],
+  [fx(7.0, "swish_soft", 0.25), fx(7.67, "pop", 0.3), fx(9.6, "swish_soft", 0.25), fx(9.87, "pop", 0.3), fx(11.9, "swish_soft", 0.25), fx(12.67, "pop", 0.3)])
 S("s003", 14.11, 17.12, "mentira", "Pues todo eso es mentira.", None,
-  [L("stamp", 15.55, text="Mentira", dur=0.6, out=17.0)], [fx(15.55, "impact_soft", 0.6)])
+  [L("stamp", 15.55, text="Mentira", dur=0.5, out=17.0)], [fx(14.2, "swish_soft", 0.25), fx(15.55, "impact_soft", 0.5)])
 S("s004", 17.12, 20.96, "puesto 13", "México es el país número 13 más grande del mundo",
-  mv(16.4, 18.8, MEXV, "earthApproach"),
-  [L("border", 17.12, iso3="MEX", dur=1.0, glow=1.2, out=28.3), L("label", 17.4, lon=-102.5, lat=23.5, text="México", size=46, out=24.4),
-   L("stat", 18.62, value=13, prefix="Nº ", label="país más grande del mundo", pos="tr", dur=0.9, out=24.0)],
-  [fx(16.4, "whoosh_long", 0.5), fx(18.62, "tick_count", 0.3)])
-S("s005", 20.96, 24.56, "mucho más grande", "y es mucho, mucho más grande de lo que crees.", mv(20.96, 23.4, MEXV_T, "perspectiveShift"),
-  [L("fill", 21.12, iso3="MEX", color="#3dff8c", opacity=0.35, out=28.3)], [fx(21.1, "shimmer", 0.35)])
+  mv(17.12, 19.6, cam(-102.5, 23.0, 3100, 34, -6), "earthApproach"),
+  [L("border", 17.5, iso3="MEX", dur=0.9, glow=1.2, out=28.3), L("label", 17.8, lon=-102.5, lat=24.0, text="México", size=46, out=24.4),
+   L("stat", 18.62, value=13, prefix="Nº ", label="país más grande del mundo", pos="tr", dur=0.7, out=24.0)],
+  [fx(17.12, "whoosh_long", 0.4), fx(18.62, "tick_count", 0.25)], tin={"type": "dissolve", "dur": 0.4})
+S("s005", 20.96, 24.56, "mucho más grande", "y es mucho, mucho más grande de lo que crees.", mv(20.96, 23.6, cam(-97.5, 20.5, 2300, 50, 18), "perspectiveShift"),
+  [L("fill", 21.12, iso3="MEX", color="#3dff8c", opacity=0.35, out=28.3)], [fx(21.1, "shimmer", 0.3)])
 S("s006", 24.56, 28.29, "mover México", "Hoy te lo voy a demostrar moviendo México por todo el planeta.",
-  mv(25.4, 28.29, cam(-75, 28, 14000, 10, 0), "globalReveal"),
+  mv(25.2, 28.29, cam(-72, 30, 11000, 12, 0), "globalReveal"),
   [L("moveShape", 25.68, iso3="MEX", flag=True, keys=[{"t": 26.0, "at": MEXC}, {"t": 30.6, "at": [-30, 38]}, {"t": 33.0, "at": [-5, 45]}], out=33.2)],
-  [fx(25.68, "whoosh_long", 0.45)])
-# ---- interludio 1 (28.3-39.3): México viajando + título + montaje real
-S("i101", 28.29, 31.6, "título", "(interludio)", mv(28.29, 31.6, cam(-40, 35, 16000, 5, 0), "slowDrift"),
-  [L("chapter", 29.0, title="El tamaño real de México", kicker="Geografía", dur=0.8, out=31.5)], [fx(29.0, "impact_deep", 0.5)])
-S("f101", 31.6, 35.4, "Ciudad de México", "(interludio)", mv(31.6, 35.4, cam(-99.1, 19.4, 900, 40, 0), "focusZoom"),
-  q=["Mexico City aerial drone", "Mexico City skyline", "Mexico City Reforma avenue aerial", "Mexico City traffic aerial"], caption="Ciudad de México")
-S("f102", 35.4, 39.29, "paisaje de México", "(interludio)", None,
-  q=["Copper Canyon Chihuahua Mexico", "Mexico mountains aerial", "Sierra Madre Mexico landscape", "Mexico desert cactus landscape"], caption=None)
+  [fx(25.68, "whoosh_long", 0.4)])
+# ---- interludio 1: México viajando + título + dos planos reales cortos
+S("i101", 28.29, 32.4, "título", "(interludio)", mv(28.29, 32.4, cam(-38, 37, 12500, 8, 0), "slowDrift"),
+  [L("chapter", 28.9, title="El tamaño real de México", kicker="Geografía", dur=0.6, out=32.2)], [fx(28.9, "impact_deep", 0.45)])
+S("f101", 32.4, 35.9, "Ciudad de México", "(interludio)", None,
+  q=["Mexico City aerial drone", "Mexico City skyline"], caption="Ciudad de México", tin={"type": "dissolve", "dur": 0.35})
+S("f102", 35.9, 39.29, "paisaje de México", "(interludio)", None,
+  q=["Copper Canyon Chihuahua Mexico", "Mexico mountains aerial"], caption=None, tin={"type": "dissolve", "dur": 0.3})
 
 # ============================ MERCATOR (39.3 - 82.7) ============================
-MERC2 = L("mercator", 39.29, dur=0.4, out=82.4, morph=[{"t": 39.3, "k": 1}, {"t": 56.0, "k": 1}, {"t": 57.6, "k": 0}, {"t": 59.3, "k": 0}, {"t": 61.0, "k": 1}],
-          highlights=[{"iso3": "CAN", "t": 67.94, "color": "#ff3b30", "label": "Canadá", "out": 76.0},
-                      {"iso3": "RUS", "t": 68.82, "color": "#ff3b30", "label": "Rusia", "out": 76.0},
-                      {"iso3": "GRL", "t": 69.56, "color": "#ff3b30", "label": "Groenlandia", "out": 76.0},
-                      {"iso3": "MEX", "t": 71.78, "color": "#ffd21f", "label": "México", "out": 82.4}],
-          tissot={"t": 62.26, "out": 66.0}, ship={"t": 52.42, "from": [-9.2, 38.7], "to": [-66, 18.4], "dur": 2.6}, centerLon=-20)
-S("s010", 39.29, 43.8, "por qué engaña", "Pero primero, ¿por qué el mapa nos engaña?", mv(39.29, 43.8, cam(-20, 30, 22000, 0, 0), "slowDrift"),
-  [MERC2, L("chapter", 41.14, title="¿Por qué el mapa engaña?", dur=0.6, out=43.6)], [fx(39.4, "whoosh", 0.35), fx(41.0, "riser", 0.3)], tin={"type": "blur", "dur": 0.4})
+MERC_A = L("mercator", 39.29, dur=0.35, out=43.9, morph=[{"t": 39.3, "k": 1}],
+           view=[{"t": 39.29, "lon": -20, "lat": 30, "zoom": 1.0}, {"t": 43.9, "lon": -30, "lat": 35, "zoom": 1.35}], centerLon=-20)
+S("s010", 39.29, 43.8, "por qué engaña", "Pero primero, ¿por qué el mapa nos engaña?", None,
+  [MERC_A, L("chapter", 41.14, title="¿Por qué el mapa engaña?", dur=0.5, out=43.6)], [fx(39.4, "swish_soft", 0.3), fx(41.0, "riser", 0.25)],
+  tin={"type": "dissolve", "dur": 0.4})
 S("f103", 43.8, 48.91, "Gerardus Mercator", "La culpa la tiene este señor. Gerardus Mercator.", None,
-  [L("card", 45.68, title="Gerardus Mercator", lines=["Cartógrafo flamenco", "1512 – 1594"], icon="compass", pos="bl", lineTimes=[46.3, 46.9], dur=0.5)],
-  q=["Gerardus Mercator portrait", "Mercator Hondius portrait engraving", "Mercator 1569 world map"], caption=None,
+  [L("card", 45.68, title="Gerardus Mercator", lines=["Cartógrafo flamenco", "1512 – 1594"], icon="compass", pos="bl", lineTimes=[46.3, 46.9], dur=0.4)],
+  q=["Gerardus Mercator portrait", "Mercator 1569 world map"], caption=None, tin={"type": "dissolve", "dur": 0.35},
   src=("narración", "Encyclopaedia Britannica: Gerardus Mercator (1512-1594)"))
-S("s011", 48.91, 55.73, "1569 navegación", "En 1569 dibujó un mapa pensado para que los barcos pudieran navegar en línea recta.", None,
-  [L("stat", 49.05, value=1569, year=True, label="mapa de Mercator", pos="tr", dur=0.9, out=55.5),
-   L("card", 52.42, title="Rumbo constante", lines=["Una línea recta en el mapa = rumbo fijo con la brújula"], icon="ship", pos="bl", dur=0.5, out=55.6)],
-  [fx(49.05, "tick_count", 0.25), fx(52.42, "draw_line", 0.4)], tin={"type": "dissolve", "dur": 0.35})
-S("s012", 55.73, 62.26, "esfera a rectángulo", "El problema es que la Tierra es una esfera y para aplanarla en un rectángulo hay que estirarla.", None,
-  [L("card", 57.69, title="Esfera → rectángulo", lines=["Para aplanarla hay que estirarla"], lineTimes=[60.61], icon="globe", pos="tl", dur=0.5, out=62.0)],
-  [fx(57.5, "swish_soft", 0.4), fx(59.4, "riser", 0.3)])
+S("f131", 48.91, 52.3, "barcos 1569", "En 1569 dibujó un mapa pensado para que los barcos...", None,
+  [L("stat", 49.05, value=1569, year=True, label="mapa de Mercator", pos="tr", dur=0.7, out=52.2)],
+  q=["sailing ship ocean", "tall ship sailing sea", "old sailing ship waves", "sailboat ocean aerial"], caption=None, tin={"type": "dissolve", "dur": 0.3})
+MERC_B = L("mercator", 52.3, dur=0.3, out=55.8, morph=[{"t": 52.3, "k": 1}], ship={"t": 52.6, "from": [-9.2, 38.7], "to": [-66, 18.4], "dur": 2.4},
+           view=[{"t": 52.3, "lon": -25, "lat": 32, "zoom": 2.1}, {"t": 55.8, "lon": -45, "lat": 27, "zoom": 2.35}], centerLon=-20)
+S("s011", 52.3, 55.73, "rumbo constante", "...pudieran navegar en línea recta.", None,
+  [MERC_B, L("card", 52.6, title="Rumbo constante", lines=["Recta en el mapa = rumbo fijo con la brújula"], icon="ship", pos="bl", dur=0.4, out=55.6)],
+  [fx(52.6, "draw_line", 0.35)], tin={"type": "dissolve", "dur": 0.3})
+S("s011b", 55.73, 57.95, "la Tierra es una esfera", "El problema es que la Tierra es una esfera", mv(55.73, 57.95, cam(-30, 20, 15000, 0, 0), "orbit", orbitDeg=40),
+  [L("label", 56.85, lon=-30, lat=5, text="Esfera", size=56, out=57.9)], [fx(55.8, "whoosh", 0.3)], tin={"type": "dissolve", "dur": 0.35})
+MERC_C = L("mercator", 57.95, dur=0.35, out=76.3, morph=[{"t": 57.95, "k": 0}, {"t": 60.2, "k": 0}, {"t": 61.7, "k": 1}],
+           tissot={"t": 62.26, "out": 66.0},
+           view=[{"t": 57.95, "lon": -20, "lat": 22, "zoom": 1.0}, {"t": 61.7, "lon": -20, "lat": 26, "zoom": 1.0},
+                 {"t": 62.3, "lon": -20, "lat": 26, "zoom": 1.0}, {"t": 64.9, "lon": 10, "lat": 50, "zoom": 1.55},
+                 {"t": 66.1, "lon": 10, "lat": 50, "zoom": 1.6}, {"t": 67.9, "lon": -100, "lat": 60, "zoom": 1.9},
+                 {"t": 68.8, "lon": 95, "lat": 62, "zoom": 1.7}, {"t": 69.6, "lon": -42, "lat": 70, "zoom": 2.0},
+                 {"t": 70.5, "lon": -35, "lat": 48, "zoom": 1.15}, {"t": 71.4, "lon": -35, "lat": 46, "zoom": 1.18},
+                 {"t": 72.4, "lon": -100, "lat": 23, "zoom": 2.7}, {"t": 76.3, "lon": -101, "lat": 23, "zoom": 3.0}],
+           highlights=[{"iso3": "CAN", "t": 67.94, "color": "#ff3b30", "label": "Canadá", "out": 71.6},
+                       {"iso3": "RUS", "t": 68.82, "color": "#ff3b30", "label": "Rusia", "out": 71.6},
+                       {"iso3": "GRL", "t": 69.56, "color": "#ff3b30", "label": "Groenlandia", "out": 71.6},
+                       {"iso3": "MEX", "t": 71.78, "color": "#ffd21f", "label": "México", "out": 76.3}], centerLon=-20)
+S("s012", 57.95, 62.26, "esfera a rectángulo", "...y para aplanarla en un rectángulo hay que estirarla.", None,
+  [MERC_C, L("card", 58.4, title="Esfera → rectángulo", lines=["Para aplanarla hay que estirarla"], lineTimes=[60.61], icon="globe", pos="tl", dur=0.4, out=62.0)],
+  [fx(58.0, "swish_soft", 0.3), fx(60.3, "riser", 0.25)], tin={"type": "dissolve", "dur": 0.35})
 S("s013", 62.26, 66.14, "estiramiento", "Cuanto más te alejas del ecuador, más se estira todo.", None,
-  [L("card", 62.6, title="Círculos de Tissot", lines=["Todos miden lo mismo en la Tierra"], icon="circle", pos="bl", dur=0.5, out=66.0)],
-  [fx(62.3, "shimmer", 0.35)], src=("narración", "Indicatriz de Tissot (propiedad matemática de la proyección)"))
+  [L("card", 62.6, title="Círculos de Tissot", lines=["Todos miden lo mismo en la Tierra"], icon="circle", pos="bl", dur=0.4, out=66.0)],
+  [fx(62.3, "shimmer", 0.3)], src=("narración", "Indicatriz de Tissot (propiedad matemática de la proyección)"))
 S("s014", 66.14, 76.2, "norte gigante", "Por eso los países del Norte... se ven gigantes y México... sale encogido.", None,
-  [L("stamp", 70.56, text="Gigantes", color="#ff3b30", size=110, pos="top", dur=0.5, out=73.0),
-   L("stamp", 74.58, text="Encogido", color="#ffd21f", size=110, pos="bottom", rotate=6, dur=0.5, out=76.1)],
-  [fx(67.94, "pop", 0.3), fx(68.82, "pop", 0.3), fx(69.56, "pop", 0.3), fx(71.78, "pop", 0.35), fx(74.58, "impact_soft", 0.45)])
-S("s015", 76.2, 79.8, "400 años", "Más de 400 años después seguimos usando ese mapa", None,
-  [L("stat", 76.5, value=400, prefix="+", suffix=" años", label="usando el mismo mapa", pos="tr", dur=1.0, out=79.7)], [fx(76.5, "tick_count", 0.3)])
-S("f104", 79.8, 82.65, "escuelas", "en las escuelas, en internet y en los teléfonos.", None,
-  [L("card", 79.82, title="Mercator hoy", lines=["Escuelas", "Internet", "Teléfonos"], lineTimes=[79.9, 80.72, 81.7], icon="smartphone", pos="bl", dur=0.4)],
-  q=["classroom world map", "school children world map", "world map on classroom wall", "teacher pointing world map"], caption=None)
-# ---- interludio 2 (82.7-94.7)
-S("f105", 82.65, 86.2, "mapas en el móvil", "(interludio)", None,
-  q=["smartphone map navigation", "person using map app on phone", "phone gps map city"], caption=None)
-S("f106", 86.2, 89.6, "globo terráqueo", "(interludio)", None,
-  q=["spinning globe close up", "vintage world globe rotating", "world globe turning"], caption=None)
-S("s016", 89.6, 94.65, "a tamaño real", "(interludio)", mv(89.6, 92.6, MEXV, "earthApproach"),
-  [L("border", 90.6, iso3="MEX", dur=1.0, glow=1.2, out=102.0), L("chapter", 91.0, title="México a tamaño real", kicker="Sin distorsión", dur=0.6, out=94.4)],
-  [fx(89.6, "whoosh_long", 0.45)], tin={"type": "blur", "dur": 0.45})
+  [L("stamp", 70.56, text="Gigantes", color="#ff3b30", size=110, pos="top", dur=0.4, out=71.7),
+   L("stamp", 74.58, text="Encogido", color="#ffd21f", size=110, pos="bottom", rotate=6, dur=0.4, out=76.1)],
+  [fx(67.6, "swish_soft", 0.25), fx(67.94, "pop", 0.3), fx(68.5, "swish_soft", 0.25), fx(68.82, "pop", 0.3), fx(69.3, "swish_soft", 0.25), fx(69.56, "pop", 0.3),
+   fx(71.5, "swish_soft", 0.3), fx(71.78, "pop", 0.35), fx(74.58, "impact_soft", 0.4)])
+S("f132", 76.2, 79.8, "400 años", "Más de 400 años después seguimos usando ese mapa", None,
+  [L("stat", 76.5, value=400, prefix="+", suffix=" años", label="usando el mismo mapa", pos="tr", dur=0.8, out=79.7)],
+  q=["antique world globe", "old world map vintage", "vintage globe rotating", "old atlas map pages"], caption=None, tin={"type": "dissolve", "dur": 0.35})
+S("f104", 79.8, 80.66, "escuelas", "en las escuelas,", None, q=["classroom world map"], caption="Escuelas", tin={"type": "cut", "dur": 0.1})
+S("f133", 80.66, 81.5, "internet", "en internet", None, q=["laptop world map", "laptop browsing internet map", "computer screen world map"], caption="Internet", tin={"type": "cut", "dur": 0.1})
+S("f105", 81.5, 82.65, "teléfonos", "y en los teléfonos.", None, q=["smartphone map navigation"], caption="Teléfonos", tin={"type": "cut", "dur": 0.1})
+# ---- interludio 2: el globo sin distorsión
+S("f106", 82.65, 85.6, "globo terráqueo", "(interludio)", None, q=["spinning globe close up"], caption=None, tin={"type": "dissolve", "dur": 0.3})
+S("s016", 85.6, 94.65, "a tamaño real", "(interludio)", mv(85.6, 92.6, cam(-101, 23.5, 3400, 30, -4), "earthApproach"),
+  [L("border", 88.0, iso3="MEX", dur=0.9, glow=1.2, out=102.0), L("chapter", 88.6, title="México a tamaño real", kicker="Sin distorsión", dur=0.5, out=93.6)],
+  [fx(85.6, "whoosh_long", 0.4)], tin={"type": "dissolve", "dur": 0.4})
 
 # ============================ GROENLANDIA Y ALASKA (94.7 - 141.4) ============================
 TRAVEL1 = L("moveShape", 99.9, iso3="MEX", flag=True, out=196.5, keys=[
@@ -161,7 +183,7 @@ S("s026", 126.81, 131.38, "le sobra territorio", "Si pones México encima de Ala
 # ---- interludio 3 (131.4-141.4)
 S("f107", 131.38, 134.7, "Alaska", "(interludio)", None, q=["Alaska mountains aerial", "Alaska glacier aerial", "Denali Alaska landscape"], caption="Alaska")
 S("f108", 134.7, 137.9, "Groenlandia", "(interludio)", None, q=["Greenland ice aerial", "Greenland icebergs", "Greenland glacier drone"], caption="Groenlandia")
-S("s027", 137.9, 141.38, "viaje a Europa", "(interludio)", mv(137.9, 141.38, cam(-30, 52, 9800, 12, 0)), [], [fx(137.9, "whoosh_long", 0.4)], tin={"type": "whip", "dur": 0.4})
+S("s027", 137.9, 141.38, "viaje a Europa", "(interludio)", mv(137.9, 141.38, cam(-30, 52, 9800, 12, 0)), [], [fx(137.9, "whoosh_long", 0.4)], tin={"type": "dissolve", "dur": 0.4})
 
 # ============================ EUROPA (141.4 - 206.5) ============================
 EU5 = [("ESP", 150.54, "España", [-3.7, 40.2]), ("FRA", 151.71, "Francia", [2.4, 46.6]), ("DEU", 152.88, "Alemania", [10.3, 51.1]),
@@ -183,7 +205,7 @@ S("s032", 164.76, 171.72, "casi lo mismo", "te da casi exactamente lo mismo que 
 S("s033", 171.72, 176.43, "5 potencias", "5 de las mayores potencias de Europa caben dentro de México.", mv(171.72, 176.43, EUR, "orbit", orbitDeg=20),
   [L("icon", 173.0, name="crown", lon=3, lat=51.5, color="#ffd21f", label="5 potencias", out=176.3)], [fx(173.92, "shimmer", 0.35)])
 S("s034", 176.43, 181.01, "países sueltos", "Y si lo comparamos con países sueltos, la diferencia es brutal.", mv(176.5, 179.3, MEXV),
-  [L("border", 177.0, iso3="MEX", glow=1.2, dur=0.8, out=189.3)], [fx(176.5, "whoosh_long", 0.4), fx(179.43, "impact_soft", 0.4)], tin={"type": "whip", "dur": 0.4})
+  [L("border", 177.0, iso3="MEX", glow=1.2, dur=0.8, out=189.3)], [fx(176.5, "whoosh_long", 0.4), fx(179.43, "impact_soft", 0.4)], tin={"type": "dissolve", "dur": 0.4})
 SPAIN4 = [[-109.0, 29.6], [-102.0, 25.0], [-97.6, 19.6], [-90.4, 18.6]]
 S("s035", 181.01, 189.4, "cuántos caben", "En México caben casi 4 España, 8 Reinos Unidos, más de 6 Italia y más de 5 Alemania.", mv(181.01, 189.4, MEXV, "slowDrift"),
   [L("moveShape", 182.0, iso3="ESP", flag=True, opacity=0.7, keys=[{"t": 182.33 + i * 0.18, "at": [p[0], p[1] + 6]}, {"t": 183.1 + i * 0.18, "at": p}], out=189.3)
@@ -201,7 +223,7 @@ S("f111", 198.9, 202.3, "Europa 2", "(interludio)", None, q=["Madrid Gran Via ae
 TRAVEL2 = L("moveShape", 202.0, iso3="MEX", flag=True, out=251.0, keys=[
     {"t": 202.4, "at": [6.5, 46.0]}, {"t": 206.0, "at": MEXC}, {"t": 215.99, "at": MEXC}, {"t": 218.2, "at": [-97.5, 37.8]},
     {"t": 238.6, "at": [-97.5, 37.8]}, {"t": 239.5, "at": MEXC}])   # vuelve a casa antes de "Texas cabe 3 veces"
-S("s037", 202.3, 207.04, "vuelta a América", "(interludio)", mv(202.3, 206.2, USA), [TRAVEL2], [fx(202.3, "whoosh_long", 0.45)], tin={"type": "whip", "dur": 0.4})
+S("s037", 202.3, 207.04, "vuelta a América", "(interludio)", mv(202.3, 206.2, USA), [TRAVEL2], [fx(202.3, "whoosh_long", 0.45)], tin={"type": "dissolve", "dur": 0.4})
 
 # ============================ ESTADOS UNIDOS (206.5 - 254.2) ============================
 S("s040", 207.04, 214.49, "Estados Unidos", "Pero vamos al vecino del norte. Estados Unidos es unas 5 veces más grande que México, eso es verdad.", mv(207.04, 214.49, USA, "orbit", orbitDeg=18),
@@ -235,7 +257,7 @@ S("s046", 243.04, 248.52, "frontera 3152", "Y la frontera entre los dos países 
 S("f113", 248.52, 251.24, "frontera", "Es una de las fronteras más cruzadas del planeta.", None,
   q=["US Mexico border fence", "border wall Tijuana", "Tijuana San Diego border crossing", "border fence desert"], caption="Frontera México – EE. UU.")
 S("s047", 251.24, 254.16, "a Latinoamérica", "Ahora bajemos a Latinoamérica.", mv(251.3, 254.16, SAM), [L("label", 253.2, lon=-60, lat=-15, text="Latinoamérica", size=48, out=262.0)],
-  [fx(251.3, "whoosh_long", 0.45)], tin={"type": "whip", "dur": 0.4})
+  [fx(251.3, "whoosh_long", 0.45)], tin={"type": "dissolve", "dur": 0.4})
 # ---- interludio 5 (254.2-265.2)
 S("f114", 254.16, 257.8, "Latinoamérica", "(interludio)", None, q=["Rio de Janeiro aerial", "Brazil aerial landscape", "Buenos Aires aerial"], caption=None)
 S("f115", 257.8, 261.4, "Andes", "(interludio)", None, q=["Andes mountains aerial", "Patagonia landscape", "Amazon rainforest aerial"], caption=None)
@@ -266,7 +288,7 @@ S("s054", 285.71, 290.8, "México sobre Sudamérica", "Y si ponemos México sobr
 S("f116", 290.8, 294.4, "Sudamérica", "(interludio)", None, q=["Amazon river aerial", "Andes mountains road aerial", "Machu Picchu aerial"], caption=None)
 S("f117", 294.4, 297.6, "océano", "(interludio)", None, q=["Pacific ocean aerial waves", "ocean aerial view drone", "airplane window clouds ocean"], caption=None)
 S("s055", 297.6, 302.14, "a Asia", "Vamos a Asia.", mv(297.6, 301.0, ASIA), [L("label", 300.85, lon=105, lat=45, text="Asia", size=48, out=302.0)],
-  [fx(297.6, "whoosh_long", 0.45)], tin={"type": "whip", "dur": 0.4})
+  [fx(297.6, "whoosh_long", 0.45)], tin={"type": "dissolve", "dur": 0.4})
 
 # ============================ ASIA (299.8 - 326.2) ============================
 TRAVEL3 = L("moveShape", 302.2, iso3="MEX", flag=True, out=342.5, keys=[
@@ -289,7 +311,7 @@ S("s062", 311.64, 317.21, "Oriente Medio", "Y todo Oriente Medio, desde Turquía
 S("f119", 317.21, 320.7, "Oriente Medio", "(interludio)", None, q=["Istanbul aerial drone", "Bosphorus aerial", "Middle East desert aerial"], caption=None)
 S("f120", 320.7, 323.8, "carretera larga", "(interludio)", None, q=["long highway aerial desert", "road trip highway drone", "endless road aerial"], caption=None)
 S("s063", 323.8, 326.89, "distancias", "(interludio)", mv(323.8, 326.89, MEXV, "earthApproach"), [L("border", 324.6, iso3="MEX", glow=1.2, dur=0.8, out=331.5)],
-  [fx(323.8, "whoosh_long", 0.4)], tin={"type": "whip", "dur": 0.4})
+  [fx(323.8, "whoosh_long", 0.4)], tin={"type": "dissolve", "dur": 0.4})
 
 # ============================ DISTANCIAS Y HUSOS (326.2 - 375.8) ============================
 S("s070", 326.89, 331.6, "distancias", "Pero el tamaño no es solo superficie, también son distancias.", mv(326.89, 331.6, MEXV_T, "orbit", orbitDeg=18),
@@ -302,7 +324,7 @@ S("s072", 334.1, 338.36, "Lisboa-Varsovia, Londres-Estambul", "que de Lisboa a V
    L("distance", 334.95, a=LIS, b=VAR, text="2.760 KM", dur=0.8, out=338.3),
    L("marker", 336.24, lon=LON[0], lat=LON[1], label="Londres", style="dot", out=338.3), L("marker", 336.89, lon=EST[0], lat=EST[1], label="Estambul", style="dot", out=338.3),
    L("distance", 336.89, a=LON, b=EST, text="2.500 KM", color="#2fe6ff", dur=0.8, out=338.3)],
-  [fx(333.5, "whoosh", 0.35), fx(334.95, "draw_line", 0.3), fx(336.89, "draw_line", 0.3)], tin={"type": "blur", "dur": 0.35})
+  [fx(333.5, "whoosh", 0.35), fx(334.95, "draw_line", 0.3), fx(336.89, "draw_line", 0.3)], tin={"type": "dissolve", "dur": 0.4})
 S("s073", 338.36, 342.86, "atraviesas Europa", "Atraviesas casi toda Europa y sigues sin salir de México.", mv(338.36, 342.86, EURW, "slowDrift"),
   [L("distance", 340.6, a=[-1.5, 44.5], b=[30.5, 47.0], text="TIJUANA → CANCÚN", color="#3dff8c", dur=1.0, out=342.8)], [fx(338.4, "whoosh", 0.35)])
 ZONES = {"Noroeste": (["Baja California"], "#ff6b3d"), "Pacífico": (["Baja California Sur", "Sinaloa", "Sonora", "Nayarit"], "#ffd21f"),
@@ -338,7 +360,7 @@ S("s077", 358.49, 364.78, "costa en línea recta", "Si pusieras esa costa en lí
 S("f121", 364.78, 368.4, "costa mexicana", "(interludio)", None, q=["Cancun beach aerial", "Tulum beach aerial", "Mexico Caribbean coast drone"], caption="Caribe mexicano")
 S("f122", 368.4, 371.9, "Pacífico mexicano", "(interludio)", None, q=["Baja California coast aerial", "Cabo San Lucas aerial", "Mexico Pacific coast cliffs"], caption="Pacífico mexicano")
 S("s080", 371.9, 378.7, "los estados", "Ahora viene lo más loco.", mv(371.9, 375.4, cam(-102, 24.5, 3400, 38, 0), "earthApproach"),
-  [L("chapter", 376.4, title="Lo más loco", kicker="Los estados", dur=0.6, out=378.6)], [fx(371.9, "whoosh_long", 0.4), fx(376.4, "riser", 0.3)], tin={"type": "blur", "dur": 0.4})
+  [L("chapter", 376.4, title="Lo más loco", kicker="Los estados", dur=0.6, out=378.6)], [fx(371.9, "whoosh_long", 0.4), fx(376.4, "riser", 0.3)], tin={"type": "dissolve", "dur": 0.4})
 
 # ============================ ESTADOS (378.7 - 428.1) ============================
 STV = cam(-104, 25.5, 2300, 40, 0)
@@ -391,7 +413,7 @@ S("s092", 441.19, 448.14, "más que la UE y la India", "Eso es más que toda la 
 S("f125", 448.14, 451.6, "México", "(interludio)", None, q=["Mexico City night aerial", "Mexico City aerial sunset", "Zocalo Mexico City aerial"], caption="Ciudad de México")
 S("f126", 451.6, 455.0, "México paisaje", "(interludio)", None, q=["Mexico landscape aerial", "Oaxaca mountains aerial", "Chichen Itza aerial"], caption=None)
 S("s093", 455.0, 457.72, "México en el globo", "(interludio)", mv(455.0, 457.72, cam(-90, 20, 15000, 5, 0), "globalReveal"),
-  [L("fill", 455.1, iso3="MEX", color="#3dff8c", opacity=0.5, dur=0.6, out=459.3)], [fx(455.0, "whoosh_long", 0.4)], tin={"type": "blur", "dur": 0.4})
+  [L("fill", 455.1, iso3="MEX", color="#3dff8c", opacity=0.5, dur=0.6, out=459.3)], [fx(455.0, "whoosh_long", 0.4)], tin={"type": "dissolve", "dur": 0.4})
 
 # ============================ CIERRE (457.1 - 481.7) ============================
 MERC3 = L("mercator", 459.36, dur=0.4, out=465.5, morph=[{"t": 459.3, "k": 1}, {"t": 462.2, "k": 1}, {"t": 463.6, "k": 0}],
@@ -404,11 +426,24 @@ S("s101", 465.58, 473.91, "tu turno", "Y ahora te toca a ti. ¿Qué estado de M�
   [L("fill", 467.75 + (i % 8) * 0.06, iso3="MEX", admin1=s, color=["#ffd21f", "#3dff8c", "#2fe6ff", "#ff6b3d"][i % 4], opacity=0.45, mode="fade", dur=0.5, out=473.8)
    for i, s in enumerate(MXSTATES)] +
   [L("card", 468.6, title="¿Qué estado es el más subestimado?", lines=["Te leo en los comentarios"], lineTimes=[471.65], icon="message-circle", pos="tr", dur=0.4, out=473.8)],
-  [fx(465.6, "whoosh", 0.35), fx(467.75, "map_reveal", 0.4)], tin={"type": "blur", "dur": 0.4})
+  [fx(465.6, "whoosh", 0.35), fx(467.75, "map_reveal", 0.4)], tin={"type": "dissolve", "dur": 0.4})
 S("s102", 473.91, 481.67, "suscríbete", "Y si quieres descubrir qué tiene cada país, suscríbete a ¿Qué tiene? Porque esto apenas empieza.", mv(473.91, 481.67, cam(-60, 20, 21000, 0, 0), "globalReveal"),
   [L("flag", 474.95, iso3=k, out=481.6) for k in ["MEX", "USA", "BRA", "ARG", "CAN"]] +
   [L("card", 476.51, title="¿Qué tiene?", lines=["Suscríbete"], lineTimes=[476.8], icon="bell", pos="right", accent="#ff3b30", dur=0.4, out=481.6)],
   [fx(473.95, "whoosh_long", 0.4), fx(476.51, "pop", 0.4)])
+
+# --------- remapeo de tiempos (storyboard escrito sobre el alargamiento v1 -> alargamiento actual)
+from remap import remap
+TKEYS = {"t", "t0", "t1", "start", "end", "out"}
+def _rm(o, parent=None):
+    if isinstance(o, dict):
+        for k, v in list(o.items()):
+            if k in TKEYS and isinstance(v, (int, float)): o[k] = remap(v)
+            elif k == "lineTimes": o[k] = [remap(x) for x in v]
+            else: _rm(v, k)
+    elif isinstance(o, list):
+        for x in o: _rm(x, parent)
+_rm(SC)
 
 # --------- comprobaciones y escritura
 SC.sort(key=lambda s: s["start"])
@@ -419,15 +454,13 @@ SC[-1]["end"] = round(dur, 3)
 sb = {"meta": {"title": "El tamaño real de México", "fps": 60, "width": 1920, "height": 1080, "duration": round(dur, 3),
                "narration": "work/mexico/narration.wav", "burnSubtitles": False, "subtitles": "work/mexico/subtitles.srt", "language": "es"},
       "patches": [], "scenes": SC}
-old = W / "storyboard.json"
+old = W / "storyboard_v1.json"
 if old.exists():   # conserva clips ya aprobados y parches
     o = json.loads(old.read_text()); om = {s["id"]: s for s in o["scenes"]}
     for s in SC:
         if s["id"] in om and om[s["id"]].get("media"):
             s["media"] = om[s["id"]]["media"]; s["type"] = om[s["id"]]["type"]
-    sb["patches"] = o.get("patches", [])
-    for s in SC:
-        if s["id"] in om and om[s["id"]].get("patch"): s["patch"] = om[s["id"]]["patch"]
+    # los parches se recalculan (06_patches) con la nueva imagen Sentinel-2
     if o["meta"].get("mix"): sb["meta"]["mix"] = o["meta"]["mix"]
 (W / "storyboard.json").write_text(json.dumps(sb, ensure_ascii=False, indent=1))
 fs = [s for s in SC if s.get("footageSlot")]

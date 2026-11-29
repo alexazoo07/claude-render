@@ -23,14 +23,30 @@ export const morphK = (l: L, t: number) => {
   return m[m.length - 1].k;
 };
 
+// cámara del mapa plano: fotogramas clave {t, lon, lat, zoom} con interpolación suave (zoom geométrico)
+export const mercView = (l: L, t: number) => {
+  const v = l.view;
+  if (!v || !v.length) return null;
+  if (t <= v[0].t) return v[0];
+  for (let i = 1; i < v.length; i++)
+    if (t <= v[i].t) {
+      const a = v[i - 1], b = v[i], u = eio((t - a.t) / Math.max(0.001, b.t - a.t));
+      return {t, lon: a.lon + (b.lon - a.lon) * u, lat: a.lat + (b.lat - a.lat) * u, zoom: Math.exp(Math.log(a.zoom) + (Math.log(b.zoom) - Math.log(a.zoom)) * u)};
+    }
+  const z = v[v.length - 1];
+  // deriva lenta al final para que nunca quede quieto
+  return {...z, zoom: z.zoom * (1 + 0.012 * (t - z.t))};
+};
+
 export const MercatorMap: React.FC<{l: L; t: number; alpha: number; db: GeoDB; img: HTMLImageElement | null; w: number; h: number}> = ({l, t, alpha, db, img, w, h}) => {
   const ref = useRef<HTMLCanvasElement>(null);
   const k = morphK(l, t);
   const F = (phi: number) => (1 - k) * phi + k * mercDeg(phi);
   const PMIN = -58, PMAX = 82;
-  const s = (h * 0.98) / (F(PMAX) - F(PMIN));
-  const mid = (F(PMAX) + F(PMIN)) / 2;
-  const c = l.centerLon ?? -15;
+  const vw = mercView(l, t);
+  const s = ((h * 0.98) / (F(PMAX) - F(PMIN))) * (vw?.zoom ?? 1);
+  const mid = vw ? F(vw.lat) : (F(PMAX) + F(PMIN)) / 2;
+  const c = vw ? vw.lon : l.centerLon ?? -15;
   const X = (lon: number) => w / 2 + (((lon - c + 540) % 360) - 180) * s;
   const Y = (lat: number) => h / 2 - (F(lat) - mid) * s;
   const invF = (f: number) => {
@@ -47,7 +63,7 @@ export const MercatorMap: React.FC<{l: L; t: number; alpha: number; db: GeoDB; i
     if (!cv) return;
     const ctx = cv.getContext('2d')!;
     // fondo (textura reproyectada + retícula + fronteras) en caché por valor de k: solo se recalcula si cambia la proyección
-    const bkey = `${w}x${h}|${c}|${k.toFixed(4)}|${!!img}`;
+    const bkey = `${w}x${h}|${c.toFixed(4)}|${mid.toFixed(4)}|${s.toFixed(4)}|${k.toFixed(4)}|${!!img}`;
     if (baseCache.key === bkey && baseCache.cv) {
       ctx.drawImage(baseCache.cv, 0, 0);
     } else {

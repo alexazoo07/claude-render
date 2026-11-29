@@ -71,7 +71,7 @@ export type Layer = LayerBase &
     // sello/titular contundente en pantalla
     | {kind: 'stamp'; text: string; color?: string; rotate?: number; size?: number; pos?: 'center' | 'top' | 'bottom'}
     // mapa plano a pantalla completa: equirectangular (k=0) <-> Mercator (k=1), con resaltados y círculos de Tissot
-    | {kind: 'mercator'; morph?: {t: number; k: number}[]; highlights?: {iso3: string; t: number; color?: string; label?: string; out?: number}[]; tissot?: {t: number; out?: number}; marks?: {text: string; lon: number; lat: number; t: number; out?: number}[]; ship?: {t: number; dur?: number; from: LonLat; to: LonLat}; centerLon?: number}
+    | {kind: 'mercator'; morph?: {t: number; k: number}[]; highlights?: {iso3: string; t: number; color?: string; label?: string; out?: number}[]; tissot?: {t: number; out?: number}; marks?: {text: string; lon: number; lat: number; t: number; out?: number}[]; ship?: {t: number; dur?: number; from: LonLat; to: LonLat}; centerLon?: number; view?: {t: number; lon: number; lat: number; zoom: number}[]}
     | {kind: 'source'; text: string}
   );
 

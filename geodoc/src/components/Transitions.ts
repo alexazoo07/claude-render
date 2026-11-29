@@ -13,11 +13,11 @@ export const enterStyle = (tr: Transition | undefined, u: number): React.CSSProp
       return {opacity: u > 0 ? 1 : 0};
     case 'zoomThrough':
       // del mapa al vídeo real: el plano entra desde un zoom fuerte con desenfoque radial simulado
-      return {opacity: clamp(e * 1.6), transform: `scale(${1.35 - 0.35 * e})`, filter: `blur(${(1 - e) * 14}px)`};
+      return {opacity: e, transform: `scale(${1.08 - 0.08 * e})`};
     case 'whip':
-      return {opacity: clamp(e * 2), transform: `translateX(${(1 - e) * 60}%)`, filter: `blur(${(1 - e) * 22}px)`};
+      return {opacity: clamp(e * 1.4), transform: `translateX(${(1 - e) * 6}%)`, filter: `blur(${(1 - e) * 5}px)`};
     case 'blur':
-      return {opacity: e, filter: `blur(${(1 - e) * 18}px)`};
+      return {opacity: e, filter: `blur(${(1 - e) * 5}px)`};
     case 'mask':
       return {clipPath: `circle(${e * 80}% at 50% 50%)`};
     case 'timeWarp':

@@ -84,7 +84,38 @@ def bluemarble():
         _BM = np.asarray(Image.open(ROOT / "data/tex/bluemarble_src.jpg").convert("RGB"), np.float32) / 255
     return _BM
 
+S2 = "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg"
+
+def s2_color(W, S, E, N, w, h):
+    """Sentinel-2 cloudless 2016 (EOX, CC BY 4.0, ~10 m/px): teselas Web Mercator 256 px."""
+    deg_px = (E - W) / w
+    z = int(np.clip(math.ceil(math.log2(360 / (deg_px * 256))), 3, int(os.environ.get("S2_MAXZ", 13))))
+    n = 2 ** z
+    def tx(lon): return (lon + 180) / 360 * n
+    def ty(lat):
+        la = math.radians(max(-85.05, min(85.05, lat))); return (1 - math.log(math.tan(la) + 1 / math.cos(la)) / math.pi) / 2 * n
+    x0, x1 = int(tx(W)), int(tx(E - 1e-9)); y0, y1 = int(ty(N)), int(ty(S))
+    mos = np.zeros(((y1 - y0 + 1) * 256, (x1 - x0 + 1) * 256, 3), np.float32)
+    def get(t):
+        i, j, x, y = t
+        try:
+            b = fetch(S2.format(z=z, x=x % n, y=y), CACHE / f"s2/{z}/{x % n}/{y}.jpg")
+            return i, j, np.asarray(Image.open(io.BytesIO(b)).convert("RGB"), np.float32) / 255
+        except Exception as e:
+            print("tesela S2 fallida", z, x, y, e); return i, j, None
+    T = [(i, j, x, y) for i, x in enumerate(range(x0, x1 + 1)) for j, y in enumerate(range(y0, y1 + 1))]
+    print(f"S2 z{z}: {len(T)} teselas", flush=True)
+    with ThreadPoolExecutor(16) as ex:
+        for i, j, a in ex.map(get, T):
+            if a is not None: mos[j * 256:(j + 1) * 256, i * 256:(i + 1) * 256] = a
+    lon = W + (np.arange(w) + 0.5) / w * (E - W); lat = N - (np.arange(h) + 0.5) / h * (N - S)
+    px = (lon + 180) / 360 * n * 256 - x0 * 256
+    py = np.array([ty(v) for v in lat]) * 256 - y0 * 256
+    return bilinear(mos, px[None, :].repeat(h, 0), py[:, None].repeat(w, 1))
+
 def color_grid(W, S, E, N, w, h):
+    if os.environ.get("S2") == "1":
+        return s2_color(W, S, E, N, w, h)
     if os.environ.get("GIBS") == "1":
         try: return gibs_color(W, S, E, N, w, h)
         except Exception as e: print("GIBS no disponible, uso Blue Marble local:", e)
@@ -168,11 +199,12 @@ def compose(W, S, E, N, w, h, z):
     hs = hillshade(el, W, S, E, N, z)
     ao = np.clip(1 + (el - smooth(el, 6)) / 900, 0.75, 1.12)          # oclusión ambiental simulada
     # tierra: color satelital con contraste y saturación moderados + relieve
-    g = col.mean(-1, keepdims=True); c = np.clip(g + (col - g) * 1.18, 0, 1)
-    c = np.clip((c - 0.04) * 1.12, 0, 1)
-    shade = (0.42 + 0.95 * hs)[..., None] * ao[..., None]
+    g = col.mean(-1, keepdims=True)
+    if os.environ.get("S2") == "1": c = np.clip(g + (col - g) * 1.08, 0, 1); c = np.clip((c - 0.02) * 1.15, 0, 1) ** 0.92
+    else: c = np.clip(g + (col - g) * 1.18, 0, 1); c = np.clip((c - 0.04) * 1.12, 0, 1)
+    shade = ((0.62 + 0.6 * hs) if os.environ.get("S2") == "1" else (0.42 + 0.95 * hs))[..., None] * ao[..., None]
     landc = np.clip(c * shade, 0, 1)
-    if z >= 7:
+    if z >= 7 and os.environ.get("S2") != "1":
         # detalle procedural sutil (textura de suelo) para que los primeros planos no se vean lisos
         rng = np.random.default_rng(7)
         nz = sum(smooth(rng.standard_normal(el.shape).astype(np.float32), s_) * a_ for s_, a_ in ((1.2, .5), (3, .35), (8, .25)))
@@ -220,7 +252,7 @@ def build_patch(pid, W, S, E, N, px=4096):
     compose_banded(W, S, E, N, w, h, z).save(out / f"{pid}.jpg", quality=92)
     meta = out / "patches.json"
     d = json.loads(meta.read_text()) if meta.exists() else {}
-    d[pid] = {"bbox": [W, S, E, N], "w": w, "h": h}
+    d[pid] = {"bbox": [W, S, E, N], "w": w, "h": h, "src": "s2" if os.environ.get("S2") == "1" else "bluemarble"}
     meta.write_text(json.dumps(d, indent=1))
     print("OK patch", pid, w, h)
 

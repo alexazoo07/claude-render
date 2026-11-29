@@ -41,14 +41,20 @@ def main(a):
     for i in range(len(words) - 1):
         gap = words[i + 1]["start"] - words[i]["end"]
         if re.search(r"[.?!…]$", words[i]["w"]) or gap > 0.5:
-            # punto de corte: el mínimo de energía dentro del hueco (silencio real)
-            s0, s1 = int(words[i]["end"] * SR), int(words[i + 1]["start"] * SR)
-            if s1 - s0 < int(0.03 * SR):
-                c = (s0 + s1) // 2
-            else:
-                seg = np.abs(x[s0:s1].astype(np.int32)); k = 480
-                e = np.convolve(seg, np.ones(k), mode="same") if len(seg) > k else seg
-                c = s0 + int(np.argmin(e))
+            # punto de corte: centro del tramo de SILENCIO REAL más largo cerca del hueco (las marcas de Whisper
+            # pueden desviarse ~0,1 s). Si no hay al menos 40 ms por debajo de -42 dBFS, NO se corta aquí (evita voz cortada).
+            s0 = int(max(0, words[i]["end"] - 0.15) * SR); s1 = int(min(dur, words[i + 1]["start"] + 0.15) * SR)
+            hop = int(0.005 * SR); fr = x[s0:s1].astype(np.float32) / 32768
+            nfr = len(fr) // hop
+            if nfr < 8: continue
+            db = 20 * np.log10(np.sqrt(np.mean(fr[:nfr * hop].reshape(nfr, hop) ** 2, 1)) + 1e-9)
+            quiet = db < -42
+            best, run, bs = 0, 0, -1
+            for k in range(nfr):
+                run = run + 1 if quiet[k] else 0
+                if run > best: best, bs = run, k - run + 1
+            if best * 5 < 40: continue
+            c = s0 + (bs + best // 2) * hop
             kind = "q" if words[i]["w"].endswith("?") else ("." if re.search(r"[.!…]$", words[i]["w"]) else ",")
             cuts.append({"i": i, "t": c / SR, "kind": kind, "text_before": words[i]["w"]})
     extra = max(0.0, target - dur)
