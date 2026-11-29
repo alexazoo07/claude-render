@@ -29,7 +29,8 @@ jobs:
           print(f"machines={n}"); print(f"fps={j.get('fps',60)}"); print(f"list={json.dumps(list(range(n)))}")
           P
   assets:
-    if: inputs.mode != 'render'
+    needs: cfg
+    if: needs.cfg.outputs.mode != 'render'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
