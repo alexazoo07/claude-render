@@ -87,6 +87,7 @@ def wikimedia(q, per, media="video"):
     qs = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
                                  "gsrsearch": (f"filetype:video {q}" if media == "video" else f"filetype:bitmap {q}"), "gsrlimit": per,
                                  "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata|mediatype", "iiurlwidth": 640})
+    time.sleep(1.5)   # Wikimedia limita la frecuencia (429)
     d = get_json(f"https://commons.wikimedia.org/w/api.php?{qs}")
     out = []
     for pg in (d.get("query", {}).get("pages", {}) or {}).values():

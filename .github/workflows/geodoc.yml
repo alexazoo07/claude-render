@@ -48,7 +48,8 @@ jobs:
         run: |
           git config user.name geodoc-bot && git config user.email geodoc-bot@users.noreply.github.com
           find geodoc/public/work/${{ needs.cfg.outputs.project }}/assets -name tmp -type d -prune -exec rm -rf {} + || true
-          git add -f geodoc/public/work/${{ needs.cfg.outputs.project }} geodoc/public/assets/clips 2>/dev/null || true
+          git add -f geodoc/public/work/${{ needs.cfg.outputs.project }}
+          [ -d geodoc/public/assets/clips ] && git add -f geodoc/public/assets/clips || true
           git commit -qm "geodoc ${{ needs.cfg.outputs.mode }} ${{ needs.cfg.outputs.project }}" || echo "sin cambios"
           git pull -q --rebase origin gcd-${{ needs.cfg.outputs.project }} || true
           git push -q origin HEAD:gcd-${{ needs.cfg.outputs.project }}
