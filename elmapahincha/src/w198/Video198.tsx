@@ -132,24 +132,45 @@ const segTarget = (s: SegT): WCam => {
 	if (s.t === 'sleep') return fit(boxOfCells(cellsOfOwner(cellOwn(s.m), TI.ESP)), 3, 1.2, 3.2);
 	return WORLD;
 };
-const TGT = SEGS.map(segTarget);
+const RAW = SEGS.map(segTarget);
+// smooth the targets across neighbouring segments: in the fast stretch the zoom only goes as close as the widest of the nearby matches,
+// so the camera does not pump in and out every 2 seconds
+const TGT: WCam[] = RAW.map((t, i) => {
+	const s = SEGS[i];
+	if (!(isMatch(s) && !s.feat)) return t;
+	let z = t.z, sw = 0;
+	for (let k = -3; k <= 3; k++) {
+		const j = i + k, q = SEGS[j];
+		if (!q || !(isMatch(q) && !q.feat)) continue;
+		z = Math.min(z, RAW[j].z);
+		const w = k === 0 ? 2 : Math.abs(k) === 1 ? 1 : 0.5;
+		sw += w;
+	}
+	return {x: t.x, y: t.y, z: Math.max(0.6, Math.min(0.95, z))};
+});
 const CAM: Float32Array = (() => {
-	const lead = F(0.5);
+	const lead = F(0.9);
 	const out = new Float32Array(TOTAL * 3);
 	let x1 = TGT[0].x, y1 = TGT[0].y, z1 = Math.log(TGT[0].z), x2 = x1, y2 = y1, z2 = z1;
+	const MAXPAN = 45, MAXZ = 0.006; // screen px per frame, log-zoom per frame
 	for (let f = 0; f < TOTAL; f++) {
 		const si = SEG_AT[Math.min(TOTAL - 1, f + lead)];
 		const s = SEGS[si], tg = TGT[si];
 		const u = clamp01((f + lead - s.st) / s.len);
-		const tz = Math.log(tg.z) + 0.07 * u; // slow constant push-in
-		const a = isMatch(s) && !s.feat ? 0.055 : 0.045;
+		const tz = Math.log(tg.z) + (isMatch(s) && !s.feat ? 0 : 0.06 * u); // slow push-in on the longer shots
+		const a = 0.05;
 		x1 += (tg.x - x1) * a; y1 += (tg.y - y1) * a; z1 += (tz - z1) * a;
-		x2 += (x1 - x2) * a; y2 += (y1 - y2) * a; z2 += (z1 - z2) * a;
+		let dx = (x1 - x2) * a, dy = (y1 - y2) * a, dz = (z1 - z2) * a;
+		const zc = Math.exp(z2);
+		const sp = Math.hypot(dx, dy) * zc;
+		if (sp > MAXPAN) { dx *= MAXPAN / sp; dy *= MAXPAN / sp; }
+		dz = Math.max(-MAXZ, Math.min(MAXZ, dz));
+		x2 += dx; y2 += dy; z2 += dz;
 		out[f * 3] = x2; out[f * 3 + 1] = y2; out[f * 3 + 2] = z2;
 	}
 	return out;
 })();
-const camAt = (f: number): WCam => { const i = Math.max(0, Math.min(TOTAL - 1, f)) * 3; return {x: CAM[i], y: CAM[i + 1], z: Math.exp(CAM[i + 2])}; };
+export const camAt = (f: number): WCam => { const i = Math.max(0, Math.min(TOTAL - 1, f)) * 3; return {x: CAM[i], y: CAM[i + 1], z: Math.exp(CAM[i + 2])}; };
 
 // ---------------------------------------------------------------- overlays
 const ScoreCard: React.FC<{m: number; u: number; rev: number}> = ({m, u, rev}) => {
