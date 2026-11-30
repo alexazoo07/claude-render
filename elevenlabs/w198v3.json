@@ -8,8 +8,10 @@
 "text": "[excited] ¡Arranca! ¡Vamos!",
 "stability": 0.0,
 "language": "es",
-"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
-"name": "Franco - Confident Publicity, "
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "i_fav",
@@ -17,8 +19,10 @@
 "text": "[smug] Normal. Soy la favorita.",
 "stability": 0.0,
 "language": "es",
-"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
-"name": "Franco - Confident Publicity, "
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f0a",
@@ -26,8 +30,11 @@
 "text": "[excited] ¡El primer partido es nuestro!",
 "stability": 0.0,
 "language": "es",
-"owner": "beb392c7139a1f0833650c25299843051060964f44a9641e15f589a88ee37f69",
-"name": "Paul - Crisp, Rich and Educati"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f0b",
@@ -35,8 +42,11 @@
 "text": "[sad] ¿Yo, el primero? ¿En serio?",
 "stability": 0.0,
 "language": "es",
-"owner": "d80706583f685d1df5b8875d628176832061fd8e50c57d7d458c9160efe446cc",
-"name": "Robert - Colombian, Paisa"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f1a",
@@ -44,8 +54,11 @@
 "text": "[confident] Austria... los Alpes son míos.",
 "stability": 0.0,
 "language": "es",
-"owner": "690b117c9e895603acf122f00d5e76d9876f6b3fcca24bb13db292407e183f98",
-"name": "Rodolfo Rodriguez - Clear, Cal"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f2a",
@@ -53,8 +66,11 @@
 "text": "[nervous] Bueno... allá vamos.",
 "stability": 0.0,
 "language": "es",
-"owner": "cf020f41916e879ee2bd1ad1831170c90ad147cb311f3476f682f071089eb1f0",
-"name": "Marco - Warm and Friendly"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f2b",
@@ -62,8 +78,11 @@
 "text": "[shocked] ¿Estonia? ¿¡Estonia!?",
 "stability": 0.0,
 "language": "es",
-"owner": "92c7bf9e4487f0337a39cd8498cd71533b3350c9e53537bc1c570d0b9e7e3826",
-"name": "Mateo - News & Digital Stories"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f2c",
@@ -71,8 +90,11 @@
 "text": "[excited] ¡Uno a cero!",
 "stability": 0.0,
 "language": "es",
-"owner": "cf020f41916e879ee2bd1ad1831170c90ad147cb311f3476f682f071089eb1f0",
-"name": "Marco - Warm and Friendly"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f3a",
@@ -80,8 +102,11 @@
 "text": "[proud] Cuatro a cero, Portugal.",
 "stability": 0.0,
 "language": "es",
-"owner": "16320b000051ba6fd0458e5f23b189e9d513b34434c6776da8c6a6c11f268231",
-"name": "Elias - Spanish, Natural, Stor"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f3b",
@@ -89,8 +114,11 @@
 "text": "[angry] ¡Esto es un robo!",
 "stability": 0.0,
 "language": "es",
-"owner": "b5bb78175b6a1b6e791cc82f9715a2d12eed94c156a9021c1ee6d99e95e71a37",
-"name": "Juan Manuel - Soothing and Mel"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f4a",
@@ -98,8 +126,11 @@
 "text": "[confident] Suiza, eres un país muy pequeño.",
 "stability": 0.0,
 "language": "es",
-"owner": "767b137a4fd3e78530d1f1dac2cc93955155c50bc204d6bbf2d7c0aaec2aebc9",
-"name": "Fabriccio Gutierrez - Serious "
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f4b",
@@ -107,8 +138,11 @@
 "text": "[smug] Pequeño... pero ganador.",
 "stability": 0.0,
 "language": "es",
-"owner": "690b117c9e895603acf122f00d5e76d9876f6b3fcca24bb13db292407e183f98",
-"name": "Rodolfo Rodriguez - Clear, Cal"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f5a",
@@ -116,8 +150,11 @@
 "text": "[excited] ¡Maracaná otra vez!",
 "stability": 0.0,
 "language": "es",
-"owner": "049a49d28ca8d8be1231ba41455f26c0a116964931d209f2e122d868f766c4fd",
-"name": "Diego - Casual & Friendly"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f5b",
@@ -125,8 +162,11 @@
 "text": "[sad] ¡Cinco goles! ¡No puede ser!",
 "stability": 0.0,
 "language": "es",
-"owner": "efa8d86b9e5952db10b1ed93ac8a0889a8a536a76b88d86bdc519d077bfff355",
-"name": "Jair Solano - Warm, Clear, Inv"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f6a",
@@ -134,8 +174,11 @@
 "text": "[proud] Escocia... bienvenida a casa.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c4cdac694b0cb6b01e2dbe032d01bffdf848e2860a832912f797b78c51a81e6",
-"name": "Quero - Narration, Documentary"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f7a",
@@ -143,8 +186,11 @@
 "text": "[confident] Suiza, ya basta.",
 "stability": 0.0,
 "language": "es",
-"owner": "beb392c7139a1f0833650c25299843051060964f44a9641e15f589a88ee37f69",
-"name": "Paul - Crisp, Rich and Educati"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f7b",
@@ -152,8 +198,11 @@
 "text": "[laughing] ¡Cuatro a uno! ¿Quién es pequeño ahora?",
 "stability": 0.0,
 "language": "es",
-"owner": "690b117c9e895603acf122f00d5e76d9876f6b3fcca24bb13db292407e183f98",
-"name": "Rodolfo Rodriguez - Clear, Cal"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f8a",
@@ -161,8 +210,11 @@
 "text": "[excited] ¡Hoy hago historia!",
 "stability": 0.0,
 "language": "es",
-"owner": "e58a374b6174b48328400ae7787c3bf220dd967929ec43ce7211ea85de1477ff",
-"name": "Alejo - Colombian Costeño"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f8b",
@@ -170,8 +222,11 @@
 "text": "[relieved] Uf... por los pelos.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
-"name": "Martín - Natural, Close, Frien"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f8c",
@@ -179,8 +234,11 @@
 "text": "[sad] ¡Casi te elimino, España!",
 "stability": 0.0,
 "language": "es",
-"owner": "e58a374b6174b48328400ae7787c3bf220dd967929ec43ce7211ea85de1477ff",
-"name": "Alejo - Colombian Costeño"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f9a",
@@ -188,8 +246,11 @@
 "text": "[angry] ¡Suiza, otra vez tú!",
 "stability": 0.0,
 "language": "es",
-"owner": "16320b000051ba6fd0458e5f23b189e9d513b34434c6776da8c6a6c11f268231",
-"name": "Elias - Spanish, Natural, Stor"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f9b",
@@ -197,8 +258,11 @@
 "text": "[proud] Alemania, Francia, Italia... ¡y yo sin ningún Mundial!",
 "stability": 0.0,
 "language": "es",
-"owner": "690b117c9e895603acf122f00d5e76d9876f6b3fcca24bb13db292407e183f98",
-"name": "Rodolfo Rodriguez - Clear, Cal"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f10a",
@@ -206,8 +270,11 @@
 "text": "[angry] ¡Esta vez sí, Argentina!",
 "stability": 0.0,
 "language": "es",
-"owner": "6a293afcea2392ba30f4ff6fc8b488d8ac4a29bfacd75a65372655e642b32029",
-"name": "Cristian Cornejo - Spanish Chi"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f10b",
@@ -215,8 +282,10 @@
 "text": "[laughing] ¿Seguro, che?",
 "stability": 0.0,
 "language": "es",
-"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
-"name": "Franco - Confident Publicity, "
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f11a",
@@ -224,8 +293,11 @@
 "text": "[excited] ¡Penaltis, y ganamos!",
 "stability": 0.0,
 "language": "es",
-"owner": "03e90ba3321639c2b7b7285702ce1eefeb355e06ce2bef96c7db63a62b5ffe9b",
-"name": "Camilo - Spanish Friendly Narr"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f11b",
@@ -233,15 +305,22 @@
 "text": "[sad] Penaltis... siempre los penaltis.",
 "stability": 0.0,
 "language": "es",
-"owner": "94241f5fc573f444b632e7ce10ee15da8c56540b677f901e643f0bf12eaddab2",
-"name": "Joselo"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f12a",
 "voice": "qKiF0EEU7wtRm1G2mLMh",
 "text": "[excited] ¡Vamos, México, sí se puede!",
 "stability": 0.0,
-"language": "es"
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS"
+]
 },
 {
 "id": "f12b",
@@ -249,15 +328,23 @@
 "text": "[calm] Tres a dos. Lo siento, México.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c4cdac694b0cb6b01e2dbe032d01bffdf848e2860a832912f797b78c51a81e6",
-"name": "Quero - Narration, Documentary"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f13a",
 "voice": "9F4C8ztpNUmXkdDDbz3J",
 "text": "[confident] Puerto Rico... esto es un trámite.",
 "stability": 0.0,
-"language": "es"
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f13b",
@@ -265,8 +352,11 @@
 "text": "[excited] ¡Wepa! ¡Estados Unidos, fuera!",
 "stability": 0.0,
 "language": "es",
-"owner": "ccfc416636cb94908afeaabfb93ad4a6ae5c5c88160ae80284f6d9a03a9c066b",
-"name": "Marcus - Educational Narrative"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f14a",
@@ -274,8 +364,11 @@
 "text": "[sad] Mi imperio...",
 "stability": 0.0,
 "language": "es",
-"owner": "690b117c9e895603acf122f00d5e76d9876f6b3fcca24bb13db292407e183f98",
-"name": "Rodolfo Rodriguez - Clear, Cal"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f14b",
@@ -283,8 +376,11 @@
 "text": "[proud] Se acabó la fiesta, Suiza.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c4cdac694b0cb6b01e2dbe032d01bffdf848e2860a832912f797b78c51a81e6",
-"name": "Quero - Narration, Documentary"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f15a",
@@ -292,15 +388,23 @@
 "text": "[nervous] Penaltis no... penaltis no.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c4cdac694b0cb6b01e2dbe032d01bffdf848e2860a832912f797b78c51a81e6",
-"name": "Quero - Narration, Documentary"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f15b",
 "voice": "lLu7VwiNjffLb7HZ3LFW",
 "text": "[excited] ¡Turquía, señores!",
 "stability": 0.0,
-"language": "es"
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f16a",
@@ -308,15 +412,23 @@
 "text": "[excited] ¡Bangladesh tumba al imperio de Irak!",
 "stability": 0.0,
 "language": "es",
-"owner": "81438df8b9eb36e72814e7dbbeec9298bc7cfae975a321bccf6fd6809b411fdf",
-"name": "Eduardo - Mexican Spanish, War"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f16b",
 "voice": "MWqKtvxRYrsfKFZfU1He",
 "text": "[shocked] ¡¿Bangladesh?!",
 "stability": 0.0,
-"language": "es"
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f17a",
@@ -324,15 +436,23 @@
 "text": "[excited] ¡Rumanía! ¡Rumanía!",
 "stability": 0.0,
 "language": "es",
-"owner": "2eec7cdf593839dadfb7074279150a72a91bb51ddb1f66dbba7333b3480db9cc",
-"name": "Javier Riveros"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f17b",
 "voice": "lLu7VwiNjffLb7HZ3LFW",
 "text": "[sad] Siete países... y caigo en penaltis.",
 "stability": 0.0,
-"language": "es"
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f18a",
@@ -340,8 +460,11 @@
 "text": "[angry] ¡Yo eliminé a Brasil!",
 "stability": 0.0,
 "language": "es",
-"owner": "049a49d28ca8d8be1231ba41455f26c0a116964931d209f2e122d868f766c4fd",
-"name": "Diego - Casual & Friendly"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f18b",
@@ -349,8 +472,11 @@
 "text": "[smug] Y yo te elimino a ti.",
 "stability": 0.0,
 "language": "es",
-"owner": "03e90ba3321639c2b7b7285702ce1eefeb355e06ce2bef96c7db63a62b5ffe9b",
-"name": "Camilo - Spanish Friendly Narr"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f19a",
@@ -358,8 +484,11 @@
 "text": "[proud] Bélgica: el imperio de Europa.",
 "stability": 0.0,
 "language": "es",
-"owner": "03e90ba3321639c2b7b7285702ce1eefeb355e06ce2bef96c7db63a62b5ffe9b",
-"name": "Camilo - Spanish Friendly Narr"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f20a",
@@ -367,8 +496,11 @@
 "text": "[smug] ¿España? ¿Todavía sigues viva?",
 "stability": 0.0,
 "language": "es",
-"owner": "03e90ba3321639c2b7b7285702ce1eefeb355e06ce2bef96c7db63a62b5ffe9b",
-"name": "Camilo - Spanish Friendly Narr"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f20b",
@@ -376,8 +508,11 @@
 "text": "[confident] Llevo ciento ochenta partidos esperando.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
-"name": "Martín - Natural, Close, Frien"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f21a",
@@ -385,8 +520,11 @@
 "text": "[excited] ¡Seis!",
 "stability": 0.0,
 "language": "es",
-"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
-"name": "Martín - Natural, Close, Frien"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f21b",
@@ -394,8 +532,11 @@
 "text": "[sad] Vecino... ¿en serio?",
 "stability": 0.0,
 "language": "es",
-"owner": "0a5ed1f90cb93b8c40f962e0a8f0b4662ee13d2722f739d5011e8db0bc6edf58",
-"name": "Jhesus - Mexican"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f22a",
@@ -403,8 +544,10 @@
 "text": "[excited] ¡Vamos, parce, que esta es nuestra!",
 "stability": 0.0,
 "language": "es",
-"owner": "bfededef119bd9abb2b18fbf17d86d58267c725eac0d59db6fe86938f99736fd",
-"name": "Juan - Clear & Expressive"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f22b",
@@ -412,8 +555,10 @@
 "text": "[confident] Dos a uno. Sudamérica es celeste.",
 "stability": 0.0,
 "language": "es",
-"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
-"name": "Franco - Confident Publicity, "
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f23a",
@@ -421,8 +566,11 @@
 "text": "[proud] ¡Barbados, entre los cuatro mejores del mundo!",
 "stability": 0.0,
 "language": "es",
-"owner": "3304d8ea9f57c71de39f3eb97a5e1f0a8f7ad44e0c46ed3504374de79d67473e",
-"name": "Yovanny - Institutional Broadc"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f23b",
@@ -430,8 +578,11 @@
 "text": "[laughing] Hasta aquí, Barbados.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
-"name": "Martín - Natural, Close, Frien"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f24a",
@@ -439,8 +590,11 @@
 "text": "[nervous] ¿Kuwait en semifinales? ¡Increíble!",
 "stability": 0.0,
 "language": "es",
-"owner": "00dc4fe477ae0eb80cfffefc99b5733c83312cc0ce702f6239accef69e069336",
-"name": "Fa - Podcast and Academy"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "f24b",
@@ -448,8 +602,11 @@
 "text": "[confident] Y ahora... la final.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
-"name": "Martín - Natural, Close, Frien"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "fz1",
@@ -457,8 +614,11 @@
 "text": "[confident] Argentina, el mundo ya es casi mío.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
-"name": "Martín - Natural, Close, Frien"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "fz2",
@@ -466,8 +626,10 @@
 "text": "[determined] Casi... no es suficiente.",
 "stability": 0.0,
 "language": "es",
-"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
-"name": "Franco - Confident Publicity, "
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "fz3",
@@ -475,8 +637,11 @@
 "text": "[excited] ¡Golazo!",
 "stability": 0.0,
 "language": "es",
-"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
-"name": "Martín - Natural, Close, Frien"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "fz4",
@@ -484,8 +649,10 @@
 "text": "[excited] ¡Gol, gol, gol!",
 "stability": 0.0,
 "language": "es",
-"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
-"name": "Franco - Confident Publicity, "
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "fz5",
@@ -493,8 +660,10 @@
 "text": "[shouting] ¡Vamos, Argentina! ¡Campeones del mundo!",
 "stability": 0.0,
 "language": "es",
-"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
-"name": "Franco - Confident Publicity, "
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "fz6",
@@ -502,8 +671,11 @@
 "text": "[sad] Era mío... era mío.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
-"name": "Martín - Natural, Close, Frien"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "g_esp",
@@ -511,8 +683,11 @@
 "text": "[whispering] Shhh... estoy esperando mi momento.",
 "stability": 0.0,
 "language": "es",
-"owner": "4c36c8bcca2d3a36e972ff44a0e39138b803fce830936c9dd228edcd426d02a3",
-"name": "Martín - Natural, Close, Frien"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "m_vct",
@@ -520,22 +695,35 @@
 "text": "[excited] ¡San Vicente va en serio!",
 "stability": 0.0,
 "language": "es",
-"owner": "ec041107a61ca9b1ac68e69350bfd568f2a8188887196153084348ee59bc1c73",
-"name": "David - Neutral Latino "
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "m_tur",
 "voice": "lLu7VwiNjffLb7HZ3LFW",
 "text": "[laughing] ¡Siete a cero!",
 "stability": 0.0,
-"language": "es"
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "m_tur2",
 "voice": "lLu7VwiNjffLb7HZ3LFW",
 "text": "[proud] ¡El imperio turco ha vuelto!",
 "stability": 0.0,
-"language": "es"
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "m_brb",
@@ -543,8 +731,11 @@
 "text": "[excited] ¡Barbados sigue vivo!",
 "stability": 0.0,
 "language": "es",
-"owner": "3304d8ea9f57c71de39f3eb97a5e1f0a8f7ad44e0c46ed3504374de79d67473e",
-"name": "Yovanny - Institutional Broadc"
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "m_arg",
@@ -552,15 +743,22 @@
 "text": "[laughing] ¡Siete, Paraguay! ¡Siete!",
 "stability": 0.0,
 "language": "es",
-"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
-"name": "Franco - Confident Publicity, "
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "m_irq",
 "voice": "MWqKtvxRYrsfKFZfU1He",
 "text": "[proud] Polonia, Islandia, Suecia... ¡Irak no para!",
 "stability": 0.0,
-"language": "es"
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 },
 {
 "id": "end_arg",
@@ -568,8 +766,10 @@
 "text": "[curious] ¿Y tu selección? ¿Hasta dónde llegó?",
 "stability": 0.0,
 "language": "es",
-"owner": "9247931a3699ca89a50b57149126a9887258331e459511066fb862235f0e5148",
-"name": "Franco - Confident Publicity, "
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
 }
 ]
 }

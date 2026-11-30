@@ -48,9 +48,12 @@ def tts(job_path):
             except Exception as e: print('add voice (maybe already added)', ln['voice'])
         if job.get('plain'):
             audio = None
-            for b3 in (dict(body), {k: v for k, v in body.items() if k != 'language_code'}):
-                try: audio = raw(f"/v1/text-to-speech/{ln['voice']}?output_format=mp3_44100_192", b3); break
-                except Exception as e: print('plain failed', ln['id'], e)
+            for vid in [ln['voice']] + ln.get('fallback', []):
+                for b3 in (dict(body), {k: v for k, v in body.items() if k != 'language_code'}):
+                    try: audio = raw(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_192", b3); break
+                    except Exception as e: print('plain failed', ln['id'], vid, e)
+                if audio: break
+            if not audio: print('SKIPPED', ln['id']); continue
             open(f"{OUT}/{ln['id']}.mp3", 'wb').write(audio)
             json.dump({'id': ln['id'], 'text': ln['text']}, open(f"{OUT}/{ln['id']}.json", 'w'), ensure_ascii=False)
             print(ln['id'], 'ok'); continue
