@@ -9,6 +9,9 @@ import json, os, sys, base64, urllib.request, urllib.error
 KEY = os.environ.get('ELEVENLABS_API_KEY', '').strip()
 BASE = 'https://api.elevenlabs.io'
 OUT = 'out'; os.makedirs(OUT, exist_ok=True)
+def raw(path, body):
+    r = urllib.request.Request(BASE + path, data=json.dumps(body).encode(), method='POST', headers={'xi-api-key': KEY, 'Content-Type': 'application/json', 'Accept': 'audio/mpeg'})
+    return urllib.request.urlopen(r, timeout=300).read()
 def req(method, path, body=None):
     data = json.dumps(body).encode() if body is not None else None
     r = urllib.request.Request(BASE + path, data=data, method=method, headers={'xi-api-key': KEY, 'Content-Type': 'application/json', 'Accept': 'application/json'})
@@ -43,6 +46,14 @@ def tts(job_path):
         if ln.get('owner'):
             try: req('POST', f"/v1/voices/add/{ln['owner']}/{ln['voice']}", {'new_name': ln.get('name', ln['voice'])[:40]})
             except Exception as e: print('add voice (maybe already added)', ln['voice'])
+        if job.get('plain'):
+            audio = None
+            for b3 in (dict(body), {k: v for k, v in body.items() if k != 'language_code'}):
+                try: audio = raw(f"/v1/text-to-speech/{ln['voice']}?output_format=mp3_44100_192", b3); break
+                except Exception as e: print('plain failed', ln['id'], e)
+            open(f"{OUT}/{ln['id']}.mp3", 'wb').write(audio)
+            json.dump({'id': ln['id'], 'text': ln['text']}, open(f"{OUT}/{ln['id']}.json", 'w'), ensure_ascii=False)
+            print(ln['id'], 'ok'); continue
         d = None
         for m in [body['model_id'], 'eleven_v3', 'eleven_multilingual_v2']:
             body['model_id'] = m
@@ -54,7 +65,17 @@ def tts(job_path):
                     b2 = dict(body); b2.pop('language_code', None); d = req('POST', f"/v1/text-to-speech/{ln['voice']}/with-timestamps?output_format=mp3_44100_192", b2); break
                 except Exception: print('model failed', m)
         print(ln['id'], 'model', body['model_id'])
-        open(f"{OUT}/{ln['id']}.mp3", 'wb').write(base64.b64decode(d['audio_base64']))
+        audio = base64.b64decode(d['audio_base64'])
+        if job.get('full_audio', False):
+            # the timestamps endpoint can truncate the last syllable with v3: fetch the complete audio from the plain endpoint
+            try:
+                b3 = dict(body)
+                audio = raw(f"/v1/text-to-speech/{ln['voice']}?output_format=mp3_44100_192", b3)
+            except Exception as e:
+                try:
+                    b3.pop('language_code', None); audio = raw(f"/v1/text-to-speech/{ln['voice']}?output_format=mp3_44100_192", b3)
+                except Exception as e2: print('plain endpoint failed, keeping timestamped audio', ln['id'])
+        open(f"{OUT}/{ln['id']}.mp3", 'wb').write(audio)
         al = d.get('normalized_alignment') or d.get('alignment') or {}
         json.dump({'id': ln['id'], 'text': ln['text'], 'chars': al.get('characters', []), 'start': al.get('character_start_times_seconds', []), 'end': al.get('character_end_times_seconds', [])}, open(f"{OUT}/{ln['id']}.json", 'w'), ensure_ascii=False)
         print(ln['id'], 'ok')
