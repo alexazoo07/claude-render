@@ -1,0 +1,1405 @@
+[
+{
+"k": "USA",
+"es": "Estados Unidos",
+"st": "g",
+"fact": "Coorganizó el Mundial 2026",
+"n": "Estados Unidos. Se juega. Y acaba de organizar el Mundial 2026.",
+"line": "¿Fútbol? Aquí le decimos soccer.",
+"mood": "smug"
+},
+{
+"k": "CAN",
+"es": "Canadá",
+"st": "g",
+"fact": "Coorganizó el Mundial 2026",
+"n": "Canadá. Sí. También organizó el Mundial 2026."
+},
+{
+"k": "MEX",
+"es": "México",
+"st": "g",
+"fact": "Primer país con 3 Mundiales organizados",
+"n": "México. Sin problema.",
+"line": "¡Tres Mundiales organizados, güey! Nadie tiene más.",
+"mood": "happy"
+},
+{
+"k": "GBR",
+"es": "Reino Unido",
+"st": "g",
+"fact": "Inglaterra, Escocia, Gales e Irlanda del Norte",
+"n": "Reino Unido. Adelante. Pero no tiene una selección... tiene cuatro.",
+"line": "Cuatro selecciones... y en Inglaterra, el fútbol femenino estuvo vetado cincuenta años.",
+"mood": "worried"
+},
+{
+"k": "IRL",
+"es": "Irlanda",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Irlanda. Libre."
+},
+{
+"k": "FRA",
+"es": "Francia",
+"st": "g",
+"fact": "Fútbol femenino vetado de 1941 a 1970",
+"n": "Francia. Se juega. Aunque de 1941 a 1970, las mujeres no podían jugar."
+},
+{
+"k": "ESP",
+"es": "España",
+"st": "g",
+"fact": "Campeona del Mundial 2026",
+"n": "España. Sí. Y es la campeona del mundo de 2026.",
+"line": "¡Se juega, tío! Y ojo... campeones del mundo.",
+"mood": "cool"
+},
+{
+"k": "PRT",
+"es": "Portugal",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Portugal. Sin problema."
+},
+{
+"k": "AND",
+"es": "Andorra",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Andorra. Adelante."
+},
+{
+"k": "ITA",
+"es": "Italia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Italia. Libre."
+},
+{
+"k": "SMR",
+"es": "San Marino",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "San Marino. Se juega."
+},
+{
+"k": "MLT",
+"es": "Malta",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Malta. Sí."
+},
+{
+"k": "MCO",
+"es": "Mónaco",
+"st": "s",
+"fact": "No es miembro de la FIFA",
+"n": "Mónaco. Fuera de la FIFA.",
+"line": "Tenemos al AS Mónaco... pero juega en la liga francesa.",
+"mood": "smug"
+},
+{
+"k": "CHE",
+"es": "Suiza",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Suiza. Sin problema."
+},
+{
+"k": "LIE",
+"es": "Liechtenstein",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Liechtenstein. Adelante."
+},
+{
+"k": "AUT",
+"es": "Austria",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Austria. Libre."
+},
+{
+"k": "DEU",
+"es": "Alemania",
+"st": "g",
+"fact": "Fútbol femenino vetado de 1955 a 1970",
+"n": "Alemania. Se juega. Pero de 1955 a 1970, el fútbol femenino estuvo prohibido."
+},
+{
+"k": "LUX",
+"es": "Luxemburgo",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Luxemburgo. Sí."
+},
+{
+"k": "BEL",
+"es": "Bélgica",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Bélgica. Sin problema."
+},
+{
+"k": "NLD",
+"es": "Países Bajos",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Países Bajos. Adelante."
+},
+{
+"k": "DNK",
+"es": "Dinamarca",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Dinamarca. Libre."
+},
+{
+"k": "NOR",
+"es": "Noruega",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Noruega. Se juega."
+},
+{
+"k": "SWE",
+"es": "Suecia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Suecia. Sí."
+},
+{
+"k": "FIN",
+"es": "Finlandia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Finlandia. Sin problema."
+},
+{
+"k": "ISL",
+"es": "Islandia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Islandia. Adelante."
+},
+{
+"k": "POL",
+"es": "Polonia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Polonia. Libre."
+},
+{
+"k": "CZE",
+"es": "Chequia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Chequia. Se juega."
+},
+{
+"k": "SVK",
+"es": "Eslovaquia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Eslovaquia. Sí."
+},
+{
+"k": "HUN",
+"es": "Hungría",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Hungría. Sin problema."
+},
+{
+"k": "SVN",
+"es": "Eslovenia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Eslovenia. Adelante."
+},
+{
+"k": "HRV",
+"es": "Croacia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Croacia. Libre."
+},
+{
+"k": "BIH",
+"es": "Bosnia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Bosnia. Se juega."
+},
+{
+"k": "SRB",
+"es": "Serbia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Serbia. Sí."
+},
+{
+"k": "MNE",
+"es": "Montenegro",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Montenegro. Sin problema."
+},
+{
+"k": "KOS",
+"es": "Kosovo",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Kosovo. Adelante."
+},
+{
+"k": "ALB",
+"es": "Albania",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Albania. Libre."
+},
+{
+"k": "MKD",
+"es": "Macedonia del Norte",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Macedonia del Norte. Se juega."
+},
+{
+"k": "GRC",
+"es": "Grecia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Grecia. Sí."
+},
+{
+"k": "BGR",
+"es": "Bulgaria",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Bulgaria. Sin problema."
+},
+{
+"k": "ROU",
+"es": "Rumanía",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Rumanía. Adelante."
+},
+{
+"k": "MDA",
+"es": "Moldavia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Moldavia. Libre."
+},
+{
+"k": "UKR",
+"es": "Ucrania",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Ucrania. Se juega."
+},
+{
+"k": "BLR",
+"es": "Bielorrusia",
+"st": "y",
+"fact": "No puede jugar contra Ucrania",
+"n": "Bielorrusia. Con restricciones. La UEFA no le deja jugar contra Ucrania."
+},
+{
+"k": "LTU",
+"es": "Lituania",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Lituania. Sí."
+},
+{
+"k": "LVA",
+"es": "Letonia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Letonia. Sin problema."
+},
+{
+"k": "EST",
+"es": "Estonia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Estonia. Adelante."
+},
+{
+"k": "RUS",
+"es": "Rusia",
+"st": "r",
+"fact": "Vetada por FIFA y UEFA desde 2022",
+"n": "Rusia. Vetada. Fuera de la FIFA y la UEFA desde 2022.",
+"line": "Ni Mundial, ni Eurocopa... solo amistosos.",
+"mood": "angry"
+},
+{
+"k": "CYP",
+"es": "Chipre",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Chipre. Libre."
+},
+{
+"k": "TUR",
+"es": "Turquía",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Turquía. Se juega."
+},
+{
+"k": "COL",
+"es": "Colombia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Colombia. Sí."
+},
+{
+"k": "VEN",
+"es": "Venezuela",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Venezuela. Sin problema."
+},
+{
+"k": "ECU",
+"es": "Ecuador",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Ecuador. Adelante."
+},
+{
+"k": "PER",
+"es": "Perú",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Perú. Libre."
+},
+{
+"k": "BOL",
+"es": "Bolivia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Bolivia. Se juega."
+},
+{
+"k": "CHL",
+"es": "Chile",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Chile. Sí."
+},
+{
+"k": "ARG",
+"es": "Argentina",
+"st": "y",
+"fact": "Sin hinchas visitantes desde 2013",
+"n": "Argentina. Con restricciones. Desde 2013, sin hinchas visitantes en la liga.",
+"line": "¡Che, ahora vuelven de a poco... pero no en todas las canchas!",
+"mood": "worried"
+},
+{
+"k": "URY",
+"es": "Uruguay",
+"st": "g",
+"fact": "Campeón del primer Mundial (1930)",
+"n": "Uruguay. Sin problema. Ganó el primer Mundial de la historia, en 1930."
+},
+{
+"k": "PRY",
+"es": "Paraguay",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Paraguay. Adelante."
+},
+{
+"k": "BRA",
+"es": "Brasil",
+"st": "g",
+"fact": "Fútbol femenino vetado de 1941 a 1979",
+"n": "Brasil. Libre. Pero de 1941 a 1979, las mujeres tenían prohibido jugar.",
+"line": "Cinco Mundiales... y aun así tardamos en dejarlas jugar.",
+"mood": "sad"
+},
+{
+"k": "GUY",
+"es": "Guyana",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Guyana. Se juega."
+},
+{
+"k": "SUR",
+"es": "Surinam",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Surinam. Sí."
+},
+{
+"k": "PAN",
+"es": "Panamá",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Panamá. Sin problema."
+},
+{
+"k": "CRI",
+"es": "Costa Rica",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Costa Rica. Adelante."
+},
+{
+"k": "NIC",
+"es": "Nicaragua",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Nicaragua. Libre."
+},
+{
+"k": "HND",
+"es": "Honduras",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Honduras. Se juega."
+},
+{
+"k": "SLV",
+"es": "El Salvador",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "El Salvador. Sí."
+},
+{
+"k": "GTM",
+"es": "Guatemala",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Guatemala. Sin problema."
+},
+{
+"k": "BLZ",
+"es": "Belice",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Belice. Adelante."
+},
+{
+"k": "CUB",
+"es": "Cuba",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Cuba. Libre."
+},
+{
+"k": "JAM",
+"es": "Jamaica",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Jamaica. Se juega."
+},
+{
+"k": "HTI",
+"es": "Haití",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Haití. Sí."
+},
+{
+"k": "DOM",
+"es": "República Dominicana",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "República Dominicana. Sin problema."
+},
+{
+"k": "BHS",
+"es": "Bahamas",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Bahamas. Adelante."
+},
+{
+"k": "BRB",
+"es": "Barbados",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Barbados. Libre."
+},
+{
+"k": "TTO",
+"es": "Trinidad y Tobago",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Trinidad y Tobago. Se juega."
+},
+{
+"k": "GRD",
+"es": "Granada",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Granada. Sí."
+},
+{
+"k": "VCT",
+"es": "San Vicente",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "San Vicente. Sin problema."
+},
+{
+"k": "LCA",
+"es": "Santa Lucía",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Santa Lucía. Adelante."
+},
+{
+"k": "DMA",
+"es": "Dominica",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Dominica. Libre."
+},
+{
+"k": "ATG",
+"es": "Antigua y Barbuda",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Antigua y Barbuda. Se juega."
+},
+{
+"k": "KNA",
+"es": "San Cristóbal y Nieves",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "San Cristóbal y Nieves. Sí."
+},
+{
+"k": "GEO",
+"es": "Georgia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Georgia. Sin problema."
+},
+{
+"k": "ARM",
+"es": "Armenia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Armenia. Adelante."
+},
+{
+"k": "AZE",
+"es": "Azerbaiyán",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Azerbaiyán. Libre."
+},
+{
+"k": "KAZ",
+"es": "Kazajistán",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Kazajistán. Se juega."
+},
+{
+"k": "UZB",
+"es": "Uzbekistán",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Uzbekistán. Sí."
+},
+{
+"k": "TKM",
+"es": "Turkmenistán",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Turkmenistán. Sin problema."
+},
+{
+"k": "KGZ",
+"es": "Kirguistán",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Kirguistán. Adelante."
+},
+{
+"k": "TJK",
+"es": "Tayikistán",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Tayikistán. Libre."
+},
+{
+"k": "AFG",
+"es": "Afganistán",
+"st": "r",
+"fact": "Prohibido para las mujeres desde 2021",
+"n": "Afganistán. Prohibido. Desde 2021, las mujeres no pueden hacer deporte. Sus jugadoras huyeron... y hoy juegan en el exilio."
+},
+{
+"k": "IRN",
+"es": "Irán",
+"st": "y",
+"fact": "Mujeres en el estadio: muy limitado",
+"n": "Irán. Con restricciones. Durante décadas, las mujeres no podían entrar al estadio."
+},
+{
+"k": "IRQ",
+"es": "Irak",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Irak. Se juega."
+},
+{
+"k": "SYR",
+"es": "Siria",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Siria. Sí."
+},
+{
+"k": "LBN",
+"es": "Líbano",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Líbano. Sin problema."
+},
+{
+"k": "ISR",
+"es": "Israel",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Israel. Adelante."
+},
+{
+"k": "PSX",
+"es": "Palestina",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Palestina. Libre."
+},
+{
+"k": "JOR",
+"es": "Jordania",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Jordania. Se juega."
+},
+{
+"k": "SAU",
+"es": "Arabia Saudí",
+"st": "g",
+"fact": "Organizará el Mundial 2034",
+"n": "Arabia Saudí. Sí. Las mujeres van al estadio desde 2018... y en 2034, Mundial."
+},
+{
+"k": "YEM",
+"es": "Yemen",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Yemen. Sin problema."
+},
+{
+"k": "OMN",
+"es": "Omán",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Omán. Adelante."
+},
+{
+"k": "ARE",
+"es": "Emiratos Árabes",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Emiratos Árabes. Libre."
+},
+{
+"k": "QAT",
+"es": "Catar",
+"st": "g",
+"fact": "Organizó el Mundial 2022",
+"n": "Catar. Se juega. Organizó el Mundial 2022."
+},
+{
+"k": "BHR",
+"es": "Baréin",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Baréin. Sí."
+},
+{
+"k": "KWT",
+"es": "Kuwait",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Kuwait. Sin problema."
+},
+{
+"k": "IND",
+"es": "India",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "India. Adelante."
+},
+{
+"k": "PAK",
+"es": "Pakistán",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Pakistán. Libre."
+},
+{
+"k": "NPL",
+"es": "Nepal",
+"st": "r",
+"fact": "Suspendido por la FIFA desde junio de 2026",
+"n": "Nepal. Vetado. La FIFA lo suspendió en junio de 2026.",
+"line": "Sin partidos oficiales... hasta que la FIFA diga.",
+"mood": "sad"
+},
+{
+"k": "BTN",
+"es": "Bután",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Bután. Se juega."
+},
+{
+"k": "BGD",
+"es": "Bangladés",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Bangladés. Sí."
+},
+{
+"k": "LKA",
+"es": "Sri Lanka",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Sri Lanka. Sin problema."
+},
+{
+"k": "MDV",
+"es": "Maldivas",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Maldivas. Adelante."
+},
+{
+"k": "MMR",
+"es": "Myanmar",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Myanmar. Libre."
+},
+{
+"k": "THA",
+"es": "Tailandia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Tailandia. Se juega."
+},
+{
+"k": "LAO",
+"es": "Laos",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Laos. Sí."
+},
+{
+"k": "KHM",
+"es": "Camboya",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Camboya. Sin problema."
+},
+{
+"k": "VNM",
+"es": "Vietnam",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Vietnam. Adelante."
+},
+{
+"k": "MYS",
+"es": "Malasia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Malasia. Libre."
+},
+{
+"k": "SGP",
+"es": "Singapur",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Singapur. Se juega."
+},
+{
+"k": "IDN",
+"es": "Indonesia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Indonesia. Sí."
+},
+{
+"k": "BRN",
+"es": "Brunéi",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Brunéi. Sin problema."
+},
+{
+"k": "PHL",
+"es": "Filipinas",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Filipinas. Adelante."
+},
+{
+"k": "TLS",
+"es": "Timor Oriental",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Timor Oriental. Libre."
+},
+{
+"k": "CHN",
+"es": "China",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "China. Se juega."
+},
+{
+"k": "MNG",
+"es": "Mongolia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Mongolia. Sí."
+},
+{
+"k": "PRK",
+"es": "Corea del Norte",
+"st": "g",
+"fact": "2019: partido sin público ni televisión",
+"n": "Corea del Norte. Sin problema. Pero contra Corea del Sur, en 2019, jugaron sin público y sin tele.",
+"line": "¿Público? ¿Televisión? No hacía falta.",
+"mood": "smug"
+},
+{
+"k": "KOR",
+"es": "Corea del Sur",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Corea del Sur. Adelante."
+},
+{
+"k": "JPN",
+"es": "Japón",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Japón. Libre."
+},
+{
+"k": "TWN",
+"es": "Taiwán",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Taiwán. Se juega."
+},
+{
+"k": "AUS",
+"es": "Australia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Australia. Sí."
+},
+{
+"k": "NZL",
+"es": "Nueva Zelanda",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Nueva Zelanda. Sin problema."
+},
+{
+"k": "PNG",
+"es": "Papúa Nueva Guinea",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Papúa Nueva Guinea. Adelante."
+},
+{
+"k": "SLB",
+"es": "Islas Salomón",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Islas Salomón. Libre."
+},
+{
+"k": "VUT",
+"es": "Vanuatu",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Vanuatu. Se juega."
+},
+{
+"k": "FJI",
+"es": "Fiyi",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Fiyi. Sí."
+},
+{
+"k": "WSM",
+"es": "Samoa",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Samoa. Sin problema."
+},
+{
+"k": "TON",
+"es": "Tonga",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Tonga. Adelante."
+},
+{
+"k": "KIR",
+"es": "Kiribati",
+"st": "s",
+"fact": "No es miembro de la FIFA",
+"n": "Kiribati. Fuera de la FIFA."
+},
+{
+"k": "TUV",
+"es": "Tuvalu",
+"st": "s",
+"fact": "No es miembro de la FIFA",
+"n": "Tuvalu. Fuera de la FIFA."
+},
+{
+"k": "NRU",
+"es": "Nauru",
+"st": "s",
+"fact": "No es miembro de la FIFA",
+"n": "Nauru. Fuera de la FIFA.",
+"line": "Nuestro mejor campo estaba... dentro de una cárcel.",
+"mood": "worried"
+},
+{
+"k": "MHL",
+"es": "Islas Marshall",
+"st": "s",
+"fact": "Primer partido 11 contra 11 en 2025",
+"n": "Islas Marshall. Fuera de la FIFA. Su primer partido once contra once fue en 2025."
+},
+{
+"k": "FSM",
+"es": "Micronesia",
+"st": "s",
+"fact": "No es miembro de la FIFA",
+"n": "Micronesia. Fuera de la FIFA."
+},
+{
+"k": "PLW",
+"es": "Palaos",
+"st": "s",
+"fact": "Un solo campo de fútbol",
+"n": "Palaos. Fuera de la FIFA. Y tiene un solo campo de fútbol."
+},
+{
+"k": "MAR",
+"es": "Marruecos",
+"st": "g",
+"fact": "Coorganizará el Mundial 2030",
+"n": "Marruecos. Libre. Y organizará el Mundial 2030."
+},
+{
+"k": "DZA",
+"es": "Argelia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Argelia. Se juega."
+},
+{
+"k": "TUN",
+"es": "Túnez",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Túnez. Sí."
+},
+{
+"k": "LBY",
+"es": "Libia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Libia. Sin problema."
+},
+{
+"k": "EGY",
+"es": "Egipto",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Egipto. Adelante."
+},
+{
+"k": "SDN",
+"es": "Sudán",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Sudán. Libre."
+},
+{
+"k": "SDS",
+"es": "Sudán del Sur",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Sudán del Sur. Se juega."
+},
+{
+"k": "ETH",
+"es": "Etiopía",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Etiopía. Sí."
+},
+{
+"k": "ERI",
+"es": "Eritrea",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Eritrea. Sin problema."
+},
+{
+"k": "DJI",
+"es": "Yibuti",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Yibuti. Adelante."
+},
+{
+"k": "SOM",
+"es": "Somalia",
+"st": "y",
+"fact": "Prohibido en zonas de Al-Shabaab",
+"n": "Somalia. Con restricciones. En las zonas de Al-Shabaab, hasta verlo por la tele está prohibido."
+},
+{
+"k": "KEN",
+"es": "Kenia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Kenia. Libre."
+},
+{
+"k": "UGA",
+"es": "Uganda",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Uganda. Se juega."
+},
+{
+"k": "RWA",
+"es": "Ruanda",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Ruanda. Sí."
+},
+{
+"k": "BDI",
+"es": "Burundi",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Burundi. Sin problema."
+},
+{
+"k": "TZA",
+"es": "Tanzania",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Tanzania. Adelante."
+},
+{
+"k": "MOZ",
+"es": "Mozambique",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Mozambique. Libre."
+},
+{
+"k": "MWI",
+"es": "Malaui",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Malaui. Se juega."
+},
+{
+"k": "ZMB",
+"es": "Zambia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Zambia. Sí."
+},
+{
+"k": "ZWE",
+"es": "Zimbabue",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Zimbabue. Sin problema."
+},
+{
+"k": "BWA",
+"es": "Botsuana",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Botsuana. Adelante."
+},
+{
+"k": "NAM",
+"es": "Namibia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Namibia. Libre."
+},
+{
+"k": "ZAF",
+"es": "Sudáfrica",
+"st": "g",
+"fact": "Primer Mundial africano (2010)",
+"n": "Sudáfrica. Se juega. Primer Mundial en África, en 2010."
+},
+{
+"k": "LSO",
+"es": "Lesoto",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Lesoto. Sí."
+},
+{
+"k": "SWZ",
+"es": "Esuatini",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Esuatini. Sin problema."
+},
+{
+"k": "MDG",
+"es": "Madagascar",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Madagascar. Adelante."
+},
+{
+"k": "MUS",
+"es": "Mauricio",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Mauricio. Libre."
+},
+{
+"k": "COM",
+"es": "Comoras",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Comoras. Se juega."
+},
+{
+"k": "SYC",
+"es": "Seychelles",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Seychelles. Sí."
+},
+{
+"k": "AGO",
+"es": "Angola",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Angola. Sin problema."
+},
+{
+"k": "COD",
+"es": "R. D. del Congo",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "República Democrática del Congo. Adelante."
+},
+{
+"k": "COG",
+"es": "Congo",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Congo. Libre."
+},
+{
+"k": "GAB",
+"es": "Gabón",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Gabón. Se juega."
+},
+{
+"k": "GNQ",
+"es": "Guinea Ecuatorial",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Guinea Ecuatorial. Sí."
+},
+{
+"k": "CMR",
+"es": "Camerún",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Camerún. Sin problema."
+},
+{
+"k": "CAF",
+"es": "República Centroafricana",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "República Centroafricana. Adelante."
+},
+{
+"k": "TCD",
+"es": "Chad",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Chad. Libre."
+},
+{
+"k": "NER",
+"es": "Níger",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Níger. Se juega."
+},
+{
+"k": "NGA",
+"es": "Nigeria",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Nigeria. Sí."
+},
+{
+"k": "BEN",
+"es": "Benín",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Benín. Sin problema."
+},
+{
+"k": "TGO",
+"es": "Togo",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Togo. Adelante."
+},
+{
+"k": "GHA",
+"es": "Ghana",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Ghana. Libre."
+},
+{
+"k": "CIV",
+"es": "Costa de Marfil",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Costa de Marfil. Se juega."
+},
+{
+"k": "BFA",
+"es": "Burkina Faso",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Burkina Faso. Sí."
+},
+{
+"k": "MLI",
+"es": "Malí",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Malí. Sin problema."
+},
+{
+"k": "MRT",
+"es": "Mauritania",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Mauritania. Adelante."
+},
+{
+"k": "SEN",
+"es": "Senegal",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Senegal. Libre."
+},
+{
+"k": "GMB",
+"es": "Gambia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Gambia. Se juega."
+},
+{
+"k": "GNB",
+"es": "Guinea-Bisáu",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Guinea-Bisáu. Sí."
+},
+{
+"k": "GIN",
+"es": "Guinea",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Guinea. Sin problema."
+},
+{
+"k": "SLE",
+"es": "Sierra Leona",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Sierra Leona. Adelante."
+},
+{
+"k": "LBR",
+"es": "Liberia",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Liberia. Libre."
+},
+{
+"k": "CPV",
+"es": "Cabo Verde",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Cabo Verde. Se juega."
+},
+{
+"k": "STP",
+"es": "Santo Tomé",
+"st": "g",
+"fact": "Se juega sin restricciones",
+"n": "Santo Tomé. Sí."
+},
+{
+"k": "VAT",
+"es": "Vaticano",
+"st": "s",
+"fact": "No es miembro de la FIFA",
+"n": "Vaticano. Fuera de la FIFA.",
+"line": "No estamos en la FIFA... pero tenemos nuestro propio campeonato.",
+"mood": "happy"
+}
+]
