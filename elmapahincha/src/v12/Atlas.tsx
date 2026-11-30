@@ -13,7 +13,7 @@ export const BEIGE = '#F7ECCF';
 export const INK = '#15161C';
 const REL = {x: 0, y: 20, w: 3830, h: 1720};
 
-export type Fill = {color?: string; flag?: string; lift?: number; pop?: number; dim?: number};
+export type Fill = {color?: string; flag?: string; lift?: number; pop?: number; dim?: number; flagOp?: number};
 export type FaceMood = 'happy' | 'smug' | 'scared' | 'panic' | 'angry' | 'worried' | 'sad' | 'neutral' | 'love' | 'shock' | 'cool';
 export type FaceSpec = {mood: FaceMood; max?: number; size?: number; look?: [number, number]; blink?: number; talk?: number; pop?: number; dx?: number; dy?: number};
 
@@ -83,7 +83,7 @@ export const Atlas: React.FC<{cam: WCam; fills: Record<string, Fill>; faces?: Re
 							<g transform={tr}>
 								<path d={WORLD[k].d} fill="none" stroke="#fff" strokeWidth={7 / z} strokeLinejoin="round" opacity={L} />
 								<path d={WORLD[k].d} fill={fl.color ?? BEIGE} />
-								{fl.flag && <FlagFill k={k} flag={fl.flag} clip={`c${uid}${k}`} />}
+								{fl.flag && <g opacity={fl.flagOp ?? 1}><FlagFill k={k} flag={fl.flag} clip={`c${uid}${k}`} /></g>}
 								<image href={staticFile('tex/relief.jpg')} x={REL.x} y={REL.y} width={REL.w} height={REL.h} preserveAspectRatio="none" clipPath={`url(#c${uid}${k})`} style={{mixBlendMode: 'multiply'}} />
 								<path d={WORLD[k].d} fill="none" stroke={INK} strokeWidth={2.6 / z} strokeLinejoin="round" />
 							</g>

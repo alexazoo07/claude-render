@@ -27,6 +27,8 @@ export const COL: Record<St, string> = {g: '#46B95E', y: '#F3C232', s: '#9BA3AD'
 const BADGE: Record<St, string> = {g: 'SE JUEGA', y: 'RESTRICCIONES', s: 'FUERA DE LA FIFA', r: 'PROHIBIDO'};
 const badgeOf = (c: C) => (c.k === 'RUS' || c.k === 'NPL' ? 'VETADO' : BADGE[c.st]);
 const CREAM = '#FFF7E6';
+const hx = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+const mix = (a: string, b: string, t: number) => { const A = hx(a), B = hx(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * clamp01(t)).toString(16).padStart(2, '0')).join(''); };
 
 // main land box of a country (largest part), used for framing
 const mainBox = (k: string) => {
@@ -141,7 +143,11 @@ export const banCues = () => {
 		for (const q of s.say) sfx.push([s.st + F(q.at), 'VO:' + q.id, 1]);
 		if (s.t === 'c') {
 			const c = CS[s.i!];
-			sfx.push([s.st + F(s.rev!), c.st === 'r' ? 'error' : c.st === 'g' ? 'pop_1' : 'pop_3', c.st === 'g' ? 0.22 : 0.4]);
+			const r0 = s.st + F(s.rev!);
+			if (c.st === 'g') sfx.push([r0, 'sfx2/UIClick_CasualPopsConfirm_01', 0.42]);
+			if (c.st === 'y') { sfx.push([r0, 'whistle_short', 0.55]); sfx.push([r0 + 4, 'sfx3/qmark', 1.0]); }
+			if (c.st === 's') sfx.push([r0, 'sfx2/k_twoTone1', 1.0]);
+			if (c.st === 'r') { sfx.push([r0, 'whistle_long', 0.6]); sfx.push([r0 + 3, 'sfx2/UIAlert_CasualPopsError_01', 0.55]); }
 			if (s.pad && s.pad > 0.5) sfx.push([s.st, 'up', 0.18]);
 		}
 	}
@@ -342,7 +348,13 @@ export const VideoBan: React.FC = () => {
 	// hook: Afghanistan and Russia flash red while they are named
 	if (s.t === 'intro') {
 		const a = F(s.say[0].at), b = F(s.say[1].at);
-		if (u > a && u < b + 10) for (const kk of ['AFG', 'RUS']) fills[kk] = {color: COL.r, lift: easeOut((u - a) / 12) * (1 - easeOut((u - b) / 10))};
+		const e = easeOut((u - a) / 16) * (1 - easeInOut((u - b) / 30));
+		if (e > 0.001) for (const kk of ['AFG', 'RUS']) fills[kk] = {color: mix(BEIGE, COL.r, e), lift: e};
+	}
+	if (s.t === 'c' && s.i! > 0 && u < 18) {
+		const pc = CS[s.i! - 1], e = 1 - easeInOut(u / 18);
+		for (const kk of keysOf(pc.k)) fills[kk] = {color: COL[pc.st], flag: flagOf(pc.k), lift: e * (tiny(pc.k) ? 0.6 : 1), flagOp: e};
+		if (!tiny(pc.k)) faces[pc.k === 'GBR' ? 'ENG' : pc.k] = {mood: pc.st === 'g' ? 'happy' : pc.st === 'y' ? 'worried' : pc.st === 'r' ? 'sad' : 'shock', max: 200, size: 1.1, pop: e};
 	}
 	let bubble: React.ReactNode = null, tag: React.ReactNode = null;
 	const mapBalls: React.ReactNode[] = [];
@@ -358,7 +370,7 @@ export const VideoBan: React.FC = () => {
 		const look: [number, number] = cl && uc >= F(cl.at) ? [0.15, -0.1] : [Math.sin(f / 37) * 0.5, Math.cos(f / 53) * 0.25];
 		const ty = tiny(c.k);
 		for (const kk of keysOf(c.k)) {
-			fills[kk] = {color: rv > 0 ? COL[c.st] : BEIGE, flag: flagOf(c.k), lift: lift * (ty ? 0.6 : 1), pop: 1 + 0.05 * Math.max(0, 1 - Math.abs(rv) / 10)};
+			fills[kk] = {color: mix(BEIGE, COL[c.st], rv / 10), flag: flagOf(c.k), lift: lift * (ty ? 0.6 : 1), pop: 1 + 0.05 * Math.max(0, 1 - Math.abs(rv) / 10)};
 		}
 		const b = BOX[c.k];
 		if (!ty) faces[c.k === 'GBR' ? 'ENG' : c.k] = {mood, talk: tk, look, blink: blinkAt(f, cur), max: 200, size: 1.1, pop: lift};
