@@ -1,0 +1,29 @@
+name: push-final
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: {required: true}
+      branch: {required: true}
+permissions: {contents: write, actions: read}
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          gh run download ${{ inputs.run_id }} -R ${{ github.repository }} -n final -D f
+          ls -la f
+          mkdir -p /tmp/o && cd /tmp/o && git init -q && git checkout -q -b "${{ inputs.branch }}"
+          split -b 90M -d -a 3 "$GITHUB_WORKSPACE/f/final.mp4" part_
+          md5sum "$GITHUB_WORKSPACE/f/final.mp4" | cut -d' ' -f1 > md5
+          U="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}"
+          git -c user.name=r -c user.email=r@x commit -q --allow-empty -m init
+          git push -f "$U" "${{ inputs.branch }}"
+          set -- part_*
+          while [ $# -gt 0 ]; do
+            git add "$1" ${2:+"$2"} ${3:+"$3"} ${4:+"$4"} ${5:+"$5"}
+            git -c user.name=r -c user.email=r@x commit -q -m batch
+            for t in 1 2 3 4; do git push "$U" "${{ inputs.branch }}" && break; sleep 20; done
+            shift $(( $# < 5 ? $# : 5 ))
+          done
+          git add md5 && git -c user.name=r -c user.email=r@x commit -q -m md5 && git push "$U" "${{ inputs.branch }}"
+        env: {GH_TOKEN: '${{ github.token }}'}
