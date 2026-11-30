@@ -3,7 +3,7 @@ import React from 'react';
 import {Img, staticFile} from 'remotion';
 import {LILITA, RUBIK} from '../fonts';
 import {Face12, FaceMood, INK} from '../v12/Atlas';
-import {TEAMS, S} from './sim';
+import {TEAMS, S, M} from './sim3';
 
 export const CREAM = '#FFF7E6';
 export const GOLD = '#FFD23F';
@@ -278,59 +278,10 @@ export const BigTitle: React.FC<{u: number; dur: number}> = ({u, dur}) => {
 		</div>
 	);
 };
-// final: share of the planet over time
-export const ShareChart: React.FC<{u: number; dur: number; keys: string[]}> = ({u, dur, keys}) => {
-	const sh = S.share as unknown as Record<string, number[]> & {days: number[]};
-	const days = sh.days;
-	const W = 1000, H = 470;
-	const prog = easeInOut((u - 20) / 200);
-	const nShow = Math.max(2, Math.floor(days.length * prog));
-	const col: Record<string, string> = {ARG: '#74ACDF', ESP: '#E8394A', ENG: '#FFFFFF', COL: '#FCD116', MEX: '#1E8E4E', BRA: '#2BA84A', USA: '#3C5CC4', JPN: '#FF8FA3'};
-	const x = (i: number) => (i / (days.length - 1)) * W, y = (v: number) => H - (v / 100) * H;
-	return (
-		<Panel u={u} dur={dur} w={1400} top={150} dark>
-			<div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
-				<T size={50} color={GOLD}>CUOTA DE TODA LA TIERRA</T>
-				<span style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 22, color: 'rgba(255,255,255,0.7)'}}>% DE PROVINCIAS · DÍAS 0 - {S.days}</span>
-			</div>
-			<div style={{display: 'flex', gap: 20, marginTop: 10}}>
-				<svg width={W + 60} height={H + 40}>
-					<g transform="translate(50 10)">
-						{[0, 25, 50, 75, 100].map((v) => <g key={v}><line x1={0} x2={W} y1={y(v)} y2={y(v)} stroke="rgba(255,255,255,0.15)" /><text x={-10} y={y(v) + 6} textAnchor="end" fill="rgba(255,255,255,0.6)" style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 16}}>{v}%</text></g>)}
-						{keys.map((k) => {
-							const s = (sh as any)[k] as number[];
-							const pts = s.slice(0, nShow).map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
-							const lx = x(nShow - 1), ly = y(s[nShow - 1]);
-							return (
-								<g key={k}>
-									<polyline points={pts} fill="none" stroke={INK} strokeWidth={9} strokeLinejoin="round" />
-									<polyline points={pts} fill="none" stroke={col[k] ?? '#ccc'} strokeWidth={5} strokeLinejoin="round" />
-									<circle cx={lx} cy={ly} r={9} fill={col[k] ?? '#ccc'} stroke={INK} strokeWidth={3} />
-								</g>
-							);
-						})}
-					</g>
-				</svg>
-				<div style={{display: 'flex', flexDirection: 'column', gap: 10, justifyContent: 'center'}}>
-					{keys.map((k) => {
-						const s = (sh as any)[k] as number[];
-						return (
-							<div key={k} style={{display: 'flex', alignItems: 'center', gap: 8}}>
-								<span style={{width: 18, height: 18, borderRadius: 4, background: col[k], border: `2px solid ${INK}`}} />
-								<Flag f={tk(k).flag} w={36} r={3} />
-								<span style={{fontFamily: LILITA, fontSize: 28, color: '#fff', width: 82, textAlign: 'right'}}>{Math.round(s[nShow - 1])}%</span>
-							</div>
-						);
-					})}
-				</div>
-			</div>
-		</Panel>
-	);
-};
 // final ranking pages (198 -> 1)
 export const Ranking: React.FC<{u: number; dur: number; page: number}> = ({u, dur, page}) => {
-	const order: {i: number; place: number; day: number}[] = [{i: S.el[S.el.length - 1][2], place: 1, day: S.days}];
-	for (let j = S.el.length - 1; j >= 0; j--) order.push({i: S.el[j][1], place: S.el[j][3], day: S.el[j][0]});
+	const order: {i: number; place: number}[] = [{i: M[M.length - 1][6], place: 1}];
+	for (let j = M.length - 1; j >= 0; j--) order.push({i: M[j][7], place: 198 - j});
 	const per = 50;
 	const rows = order.slice(page * per, page * per + per);
 	return (
