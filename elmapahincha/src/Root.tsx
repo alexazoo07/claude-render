@@ -20,6 +20,7 @@ import {LogoA, BannerB} from './Brand';
 import {Thumb1, Thumb2, Thumb3, Thumb4, Thumb5} from './Thumbs';
 import './fonts';
 import {Video198, TOTAL as V198_TOTAL} from './w198/Video198';
+import {VideoBan, TOTAL as VBAN_TOTAL} from './ban/VideoBan';
 import {ArtTest} from './v9/ArtTest';
 import {T9a, T9b, T9c, T9d, T9e} from './v9/Thumbs9';
 import {Video9, V9_TOTAL} from './v9/Video9';
@@ -290,6 +291,7 @@ t	<Composition id="V23" component={Video23} durationInFrames={V23_TOTAL} fps={60
 		{[T10a, T10b, T10c, T10d, T10e].map((C, i) => <Still key={'t10' + i} id={`T10-${i + 1}`} component={C} width={1280} height={720} />)}
 		{[T9a, T9b, T9c, T9d, T9e].map((C, i) => <Still key={'t9' + i} id={`T9-${i + 1}`} component={C} width={1280} height={720} />)}
 		<Composition id="V198" component={Video198} durationInFrames={V198_TOTAL} fps={60} width={1920} height={1080} />
+		<Composition id="VBAN" component={VideoBan} durationInFrames={VBAN_TOTAL} fps={60} width={1920} height={1080} />
 		<Still id="ArtTest" component={ArtTest} width={1920} height={1080} />
 	</>
 );

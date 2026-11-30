@@ -1,7 +1,7 @@
 // "¿Dónde está prohibido el fútbol?" · 197 countries one by one, in the El Mapa Hincha map style
 import React from 'react';
 import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
-import {LILITA, RUBIK} from '../fonts';
+import {Fonts, LILITA, RUBIK} from '../fonts';
 import {Atlas, Face12, FaceMood, Fill, FaceSpec, BEIGE, INK, toScreen} from '../v12/Atlas';
 import {WORLD, WCam} from '../v5/WorldLayer5';
 import CJ from './countries.json';
@@ -220,7 +220,7 @@ const Counters: React.FC<{f: number; counts: Record<St, number>; bump: Record<St
 			{(['g', 'y', 's', 'r'] as St[]).map((s) => (
 				<div key={s} style={{width: 96, height: 104, borderRadius: 16, background: CREAM, border: `5px solid ${INK}`, boxShadow: `0 7px 0 rgba(0,0,0,0.35), inset 0 -10px 0 ${COL[s]}`, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `scale(${1 + 0.16 * bump[s]})`}}>
 					<span style={{fontFamily: LILITA, fontSize: 50, lineHeight: 1, color: s === 'g' ? '#1F7A39' : s === 'y' ? '#A07800' : s === 's' ? '#5B626C' : '#B3241B'}}>{counts[s]}</span>
-					<span style={{fontFamily: RUBIK, fontWeight: 900, fontSize: 12.5, color: '#5A5244', marginTop: 2, marginBottom: 8}}>{lab[s]}</span>
+					<span style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 12.5, color: '#5A5244', marginTop: 2, marginBottom: 8}}>{lab[s]}</span>
 				</div>
 			))}
 		</div>
@@ -385,6 +385,7 @@ export const VideoBan: React.FC = () => {
 	const hf = s.t === 'intro' ? u - (s.len - 30) : f;
 	return (
 		<AbsoluteFill style={{background: '#2A72BA'}}>
+			<Fonts />
 			<Atlas cam={cam} fills={fills} faces={faces} dark={s.t === 'intro' ? 0.35 * (1 - easeInOut((u - s.len + 30) / 30)) : 0}>{mapBalls}</Atlas>
 			{s.t === 'intro' && <Intro f={f} s={s} />}
 			{tag}
@@ -396,7 +397,7 @@ export const VideoBan: React.FC = () => {
 			{endVo && (
 				<div style={{position: 'absolute', left: 960, top: 420, transform: `translate(-50%, -50%) scale(${backOut((u - F(endVo.at)) / 14)})`, padding: '22px 40px', borderRadius: 26, background: CREAM, border: `6px solid ${INK}`, boxShadow: '0 10px 0 rgba(0,0,0,0.35)', textAlign: 'center'}}>
 					<div style={{fontFamily: LILITA, fontSize: 64, color: INK, lineHeight: 1.05}}>¿Y TÚ? ¿CON QUÉ<br />SELECCIÓN VAS?</div>
-					<div style={{fontFamily: RUBIK, fontWeight: 900, fontSize: 30, color: '#B3241B', marginTop: 8}}>¡DÉJALO EN LOS COMENTARIOS!</div>
+					<div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 30, color: '#B3241B', marginTop: 8}}>¡DÉJALO EN LOS COMENTARIOS!</div>
 				</div>
 			)}
 		</AbsoluteFill>
