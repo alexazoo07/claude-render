@@ -1,0 +1,31 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.88,
+  "text": " Siete, Paraguay.",
+  "words": [
+   {
+    "w": " Siete,",
+    "s": 0.0,
+    "e": 0.32
+   },
+   {
+    "w": " Paraguay.",
+    "s": 0.42,
+    "e": 0.88
+   }
+  ]
+ },
+ {
+  "start": 1.06,
+  "end": 1.28,
+  "text": " Siete.",
+  "words": [
+   {
+    "w": " Siete.",
+    "s": 1.06,
+    "e": 1.28
+   }
+  ]
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.24,
+  "text": " Escocia, bienvenida a casa.",
+  "words": [
+   {
+    "w": " Escocia,",
+    "s": 0.0,
+    "e": 1.02
+   },
+   {
+    "w": " bienvenida",
+    "s": 1.5,
+    "e": 1.88
+   },
+   {
+    "w": " a",
+    "s": 1.88,
+    "e": 2.02
+   },
+   {
+    "w": " casa.",
+    "s": 2.02,
+    "e": 2.24
+   }
+  ]
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.7,
+  "text": " Kuwait en semifinales? Increíble.",
+  "words": [
+   {
+    "w": " Kuwait",
+    "s": 0.0,
+    "e": 0.34
+   },
+   {
+    "w": " en",
+    "s": 0.34,
+    "e": 0.48
+   },
+   {
+    "w": " semifinales?",
+    "s": 0.48,
+    "e": 1.28
+   },
+   {
+    "w": " Increíble.",
+    "s": 1.3,
+    "e": 1.7
+   }
+  ]
+ }
+]
