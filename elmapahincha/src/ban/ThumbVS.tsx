@@ -7,7 +7,7 @@ import {WORLD} from '../v5/WorldLayer5';
 import {FlagCover} from '../flagCover';
 
 // draws a country shape fitted into a box, filled with its flag
-const Country: React.FC<{k: string; x: number; y: number; w: number; h: number; flag?: string; fill?: string; stroke: string; sw: number; id: string; children?: React.ReactNode}> = ({k, x, y, w, h, flag, fill, stroke, sw, id, children}) => {
+export const Country: React.FC<{k: string; x: number; y: number; w: number; h: number; flag?: string; fill?: string; stroke: string; sw: number; id: string; children?: React.ReactNode}> = ({k, x, y, w, h, flag, fill, stroke, sw, id, children}) => {
 	const W = WORLD[k];
 	const boxes = W.pb && W.pb.length ? W.pb : [[W.b[0][0], W.b[0][1], W.b[1][0], W.b[1][1]]];
 	const q = boxes.reduce((a, b) => ((b[2] - b[0]) * (b[3] - b[1]) > (a[2] - a[0]) * (a[3] - a[1]) ? b : a));
@@ -26,10 +26,10 @@ const Country: React.FC<{k: string; x: number; y: number; w: number; h: number; 
 		</g>
 	);
 };
-const Title: React.FC<{t: string; x: number}> = ({t, x}) => (
+export const Title: React.FC<{t: string; x: number}> = ({t, x}) => (
 	<div style={{position: 'absolute', left: x, top: 30, transform: 'translateX(-50%)', fontFamily: LILITA, fontSize: 150, lineHeight: 1, color: '#fff', WebkitTextStroke: `12px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 14px 0 ${INK}, 0 22px 24px rgba(0,0,0,0.45)`, whiteSpace: 'nowrap'}}>{t}</div>
 );
-const Football: React.FC<{r: number}> = ({r}) => (
+export const Football: React.FC<{r: number}> = ({r}) => (
 	<g>
 		<clipPath id="fbc"><circle r={r} /></clipPath>
 		<circle r={r} fill="#fff" />
