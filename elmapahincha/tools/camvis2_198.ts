@@ -7,7 +7,7 @@ for (const s of SEGS as any[]) {
 	tot++;
 	const own = cellOwn(s.m); const [, , , , , , w, l] = M[s.m];
 	const pw = faceAnchor(own, w)!, pl = faceAnchor(own, l)!, pt = contact(s.m).pt;
-	const fr = [s.st + Math.round(s.T.rev * 60), s.st + Math.round(s.T.waveEnd * 60) - 1];
+	const fr = [s.st + Math.round(s.T.rev * 60), s.st + Math.round(s.T.waveEnd * 60) - 1, s.st + s.len - 70];
 	const miss: string[] = [];
 	for (const f of fr) { const c = camAt(f); if (!on(pw, c)) miss.push('W@' + (f - s.st)); if (!on(pl, c)) miss.push('L@' + (f - s.st)); if (!on(pt, c)) miss.push('P@' + (f - s.st)); }
 	if (miss.length) bad.push(`${s.m}${s.feat ? '*' : ''}:${miss.join('/')}`);

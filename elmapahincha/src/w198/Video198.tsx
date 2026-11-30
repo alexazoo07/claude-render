@@ -144,7 +144,7 @@ const segTarget = (s: SegT): WCam => {
 		const hgt = b[3] - b[1];
 		b[1] -= hgt * (feat ? 0.45 : 0.3);
 		if (b[2] - b[0] > 3300) return WORLD;
-		return fit(b, feat ? 1.45 : 1.4, 0.48, feat ? 4.2 : 2.2);
+		return fit(b, feat ? 1.5 : 1.4, 0.48, feat ? 4.2 : 2.2);
 	}
 	if (s.t === 'rules') return {x: 1960, y: 560, z: 2.2};
 	if (s.t === 'sleep') return fit(boxOfCells(cellsOfOwner(cellOwn(s.m), TI.ESP)), 3, 1.2, 3.2);
@@ -178,7 +178,7 @@ const CAM: Float32Array = (() => {
 		// the picture never freezes: steady slow push-in on every shot (and a slow drift on the panel scenes)
 		const sec = (f + lead - s.st) / FPS;
 		const montage = isMatch(s) && !s.feat;
-		const tz = Math.log(tg.z) + (montage ? 0.07 * u : Math.min(0.28, 0.055 * sec) + 0.03 * Math.max(0, sec - 5.1));
+		const tz = Math.log(tg.z) + (montage ? 0.07 * u : Math.min(0.2, 0.045 * sec) + 0.025 * Math.max(0, sec - 4.4));
 		const tx = tg.x + (isMatch(s) || s.t === 'sleep' ? 0 : 30 * sec / tg.z);
 		const a = 0.05;
 		x1 += (tx - x1) * a; y1 += (tg.y - y1) * a; z1 += (tz - z1) * a;
