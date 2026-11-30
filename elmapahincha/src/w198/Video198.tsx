@@ -63,6 +63,8 @@ type MatchSeg = {t: 'match'; m: number; feat?: Feat; one?: [string, string]; T: 
 type Seg = {t: 'title'} | {t: 'rules'} | {t: 'thousand'} | MatchSeg | {t: 'grid'; m: number} | {t: 'top'; m: number} | {t: 'sleep'; m: number} | {t: 'final'} | {t: 'winner'} | {t: 'path'} | {t: 'rank'; page: number} | {t: 'cta'};
 type SegT = Seg & {st: number; len: number; say: [string, string, number][]; caps: [string, string | undefined, number, number][]; music?: string};
 const FINAL_M = NM - 1;
+const PENS_S = 5.4;
+const XPRE: Record<number, number> = {19: 1.0, 73: 1.4, 82: 1.1, 179: 0.8, 188: 0.6, 192: 0.9};
 const build = (): SegT[] => {
 	const out: SegT[] = [];
 	let t = 0;
@@ -78,32 +80,33 @@ const build = (): SegT[] => {
 		const music = m === 36 ? 'Run_Amok' : m === 131 ? 'm_tense' : m === 186 ? 'Run_Amok' : undefined;
 		if (feat) {
 			const Tm: Record<string, number> = {};
-			let c = 0.5;
+			let c = 0.35;
 			const say: [string, string, number][] = [];
-			for (const [id, k] of feat.pre ?? []) { say.push([id, k, c]); c += vd(id) + 0.3; }
-			Tm.fly = Math.max(1.6, c); Tm.rev = Tm.fly + 1.0;
-			let w0 = Tm.rev + 0.6;
-			if (feat.pens) { Tm.pens = Tm.rev + 0.6; w0 = Tm.pens + 7.2; }
-			Tm.wave = w0; Tm.waveEnd = w0 + 1.8; Tm.vsOut = w0 + 0.3; Tm.elim = Tm.waveEnd - 0.2;
-			let pc = w0 + 0.5;
-			for (const [id, k] of feat.post ?? []) { say.push([id, k, pc]); pc += vd(id) + 0.3; }
-			const end = Math.max(Tm.elim + 3.6, pc + 0.4);
+			for (const [id, k] of feat.pre ?? []) { say.push([id, k, c]); c += vd(id) + 0.15; }
+			Tm.fly = Math.max(1.1, c - 0.5); Tm.rev = Tm.fly + 0.8;
+			let w0 = Tm.rev + 0.25;
+			if (feat.pens) { Tm.pens = Tm.rev + 0.3; w0 = Tm.pens + PENS_S - 0.3; }
+			Tm.wave = w0; Tm.waveEnd = w0 + 1.5; Tm.vsOut = feat.pens ? Tm.pens : Tm.rev + 1.0; Tm.elim = Tm.waveEnd - 0.1;
+			let pc = feat.pens ? w0 + 0.2 : Tm.rev + 0.45;
+			for (const [id, k] of feat.post ?? []) { say.push([id, k, pc]); pc += vd(id) + 0.15; }
+			const end = Math.max(Tm.elim + 2.0, Tm.waveEnd + 0.5, pc);
 			const caps: SegT['caps'] = feat.cap ? [[feat.cap[0], feat.cap[1], 0.2, Math.min(Tm.rev, 3.8)]] : [];
 			push({t: 'match', m, feat, T: Tm}, end, say, caps, music);
 		} else {
 			const one = ONE[m];
-			const Tm = {fly: 0.2, rev: 0.95, wave: 1.0, waveEnd: 1.8};
-			const say: [string, string, number][] = one ? [[one[0], one[1], 1.0]] : [];
-			const d = Math.max(m < 20 ? 2.5 : 2.3, one ? 1.0 + vd(one[0]) + 0.5 : 0);
+			const x = XPRE[m] ?? 0; // long camera trips: give the camera time to arrive before the kick
+			const Tm = {fly: 0.2 + x, rev: 0.95 + x, wave: 1.0 + x, waveEnd: 1.8 + x};
+			const say: [string, string, number][] = one ? [[one[0], one[1], 1.0 + x]] : [];
+			const d = x + Math.max(m < 20 ? 2.5 : 2.3, one ? 1.0 + vd(one[0]) + 0.5 : 0);
 			const cap = MCAP[m];
 			push({t: 'match', m, one, T: Tm}, d, say, cap ? [[cap[0], cap[1], 0.15, Math.max(d - 0.3, 2.0)]] : [], music);
 		}
 	}
 	push({t: 'final'}, 26, [['fz1', 'ESP', 1.2], ['fz2', 'ARG', 4.4], ['fz3', 'ESP', 12.7], ['fz4', 'ARG', 17.6], ['fz5', 'ARG', 22.2]], [], 'm_tense');
-	push({t: 'winner'}, 8, [['fz6', 'ESP', 1.4]], [], 'm_triumph');
-	push({t: 'path'}, 8, [], [['El camino de Argentina hasta la copa.', 'Argentina', 0.3, 7.4]]);
-	push({t: 'top', m: NM}, 7, [], [['Argentina solo ganaba el 7,5 % de las veces... y aquí ganó.', '7,5 %', 0.4, 6.4]], 'Investigations');
-	for (let p = 0; p < 4; p++) push({t: 'rank', page: p}, 6);
+	push({t: 'winner'}, 6, [['fz6', 'ESP', 1.0]], [], 'm_triumph');
+	push({t: 'path'}, 7, [], [['El camino de Argentina hasta la copa.', 'Argentina', 0.3, 6.4]]);
+	push({t: 'top', m: NM}, 6, [], [['Argentina solo ganaba el 7,5 % de las veces... y aquí ganó.', '7,5 %', 0.4, 5.4]], 'Investigations');
+	for (let p = 0; p < 4; p++) push({t: 'rank', page: p}, 5);
 	push({t: 'cta'}, 8.5, [['end_arg', 'ARG', 0.6]], [['Escribe tu país y su puesto en los comentarios.', 'comentarios', 3.2, 5]]);
 	return out;
 };
@@ -115,7 +118,7 @@ const segAt = (f: number) => SEGS[SEG_AT[Math.max(0, Math.min(TOTAL - 1, f))]];
 const isMatch = (s: SegT): s is SegT & MatchSeg => s.t === 'match';
 
 // ---------------------------------------------------------------- camera: desired target per frame + critically damped smoothing (no overshoot, no bounce)
-const WORLD: WCam = {x: 1915, y: 880, z: 0.56};
+const WORLD: WCam = {x: 1915, y: 860, z: 0.48};
 const fit = (b: [number, number, number, number], pad: number, zMin: number, zMax: number): WCam => {
 	const w = Math.max(80, b[2] - b[0]) * pad, h = Math.max(50, b[3] - b[1]) * pad;
 	return {x: (b[0] + b[2]) / 2, y: (b[1] + b[3]) / 2, z: Math.max(zMin, Math.min(zMax, Math.min(1920 / w, 1080 / h)))};
@@ -124,9 +127,16 @@ const segTarget = (s: SegT): WCam => {
 	if (isMatch(s)) {
 		const c = contact(s.m);
 		const feat = !!s.feat;
-		const b: [number, number, number, number] = [Math.min(c.lbox[0], c.from[0]), Math.min(c.lbox[1], c.from[1]), Math.max(c.lbox[2], c.from[0]), Math.max(c.lbox[3], c.from[1])];
-		if (b[2] - b[0] > 2400) return {...WORLD, x: c.pt[0] * 0.3 + 1915 * 0.7};
-		return fit(b, feat ? 1.6 : 2.4, feat ? 0.6 : 0.62, feat ? 4.6 : 2.2);
+		const own0 = cellOwn(s.m);
+		const [, , , , , , w, l] = M[s.m];
+		const pts: [number, number][] = [c.from, c.pt, faceAnchor(own0, w) ?? c.from, faceAnchor(own0, l) ?? c.pt];
+		const b: [number, number, number, number] = [c.lbox[0], c.lbox[1], c.lbox[2], c.lbox[3]];
+		for (const p of pts) { b[0] = Math.min(b[0], p[0] - 70); b[1] = Math.min(b[1], p[1] - 70); b[2] = Math.max(b[2], p[0] + 70); b[3] = Math.max(b[3], p[1] + 70); }
+		// the VS card / scoreboard cover the top of the screen: keep the action in the lower part
+		const hgt = b[3] - b[1];
+		b[1] -= hgt * (feat ? 0.45 : 0.3);
+		if (b[2] - b[0] > 3300) return WORLD;
+		return fit(b, feat ? 1.25 : 1.35, 0.48, feat ? 4.2 : 2.2);
 	}
 	if (s.t === 'rules') return {x: 1960, y: 560, z: 2.2};
 	if (s.t === 'sleep') return fit(boxOfCells(cellsOfOwner(cellOwn(s.m), TI.ESP)), 3, 1.2, 3.2);
@@ -146,18 +156,18 @@ const TGT: WCam[] = RAW.map((t, i) => {
 		const w = k === 0 ? 2 : Math.abs(k) === 1 ? 1 : 0.5;
 		sw += w;
 	}
-	return {x: t.x, y: t.y, z: Math.max(0.6, Math.min(0.95, z))};
+	return {x: t.x, y: t.y, z: Math.max(0.48, Math.min(1.1, z))};
 });
 const CAM: Float32Array = (() => {
 	const lead = F(0.9);
 	const out = new Float32Array(TOTAL * 3);
 	let x1 = TGT[0].x, y1 = TGT[0].y, z1 = Math.log(TGT[0].z), x2 = x1, y2 = y1, z2 = z1;
-	const MAXPAN = 45, MAXZ = 0.006; // screen px per frame, log-zoom per frame
+	const MAXPAN = 45, MAXZ = 0.010; // screen px per frame, log-zoom per frame
 	for (let f = 0; f < TOTAL; f++) {
 		const si = SEG_AT[Math.min(TOTAL - 1, f + lead)];
 		const s = SEGS[si], tg = TGT[si];
 		const u = clamp01((f + lead - s.st) / s.len);
-		const tz = Math.log(tg.z) + (isMatch(s) && !s.feat ? 0 : 0.06 * u); // slow push-in on the longer shots
+		const tz = Math.log(tg.z) + (isMatch(s) && !s.feat ? 0.03 * u : 0.14 * u); // constant slow push-in: the picture never freezes
 		const a = 0.05;
 		x1 += (tg.x - x1) * a; y1 += (tg.y - y1) * a; z1 += (tz - z1) * a;
 		let dx = (x1 - x2) * a, dy = (y1 - y2) * a, dz = (z1 - z2) * a;
@@ -173,10 +183,10 @@ const CAM: Float32Array = (() => {
 export const camAt = (f: number): WCam => { const i = Math.max(0, Math.min(TOTAL - 1, f)) * 3; return {x: CAM[i], y: CAM[i + 1], z: Math.exp(CAM[i + 2])}; };
 
 // ---------------------------------------------------------------- overlays
-const ScoreCard: React.FC<{m: number; u: number; rev: number}> = ({m, u, rev}) => {
+const ScoreCard: React.FC<{m: number; u: number; rev: number; t0?: number}> = ({m, u, rev, t0 = 0}) => {
 	const [a, b, ga, gb, pa, pb, w] = M[m];
 	const shown = u >= rev;
-	const pIn = easeOut(u / 8);
+	const pIn = easeOut((u - t0) / 8);
 	const side = (i: number, right: boolean) => {
 		const lost = shown && w !== i;
 		return (
@@ -234,7 +244,7 @@ const pensSeq = (pa: number, pb: number): [boolean[], boolean[]] => {
 	for (let i = n - 1; i >= 0 && miss > 0; i--) if (Ln[i]) { Ln[i] = false; miss--; }
 	return [Wn, Ln];
 };
-const PENS_LEN = F(7.0);
+const PENS_LEN = F(PENS_S);
 const pensKickFrames = (m: number) => { const [, , , , pa, pb] = M[m]; const [A] = pensSeq(pa, pb); const n = A.length * 2; const per = (PENS_LEN - F(1.2)) / n; return Array.from({length: n}, (_, j) => Math.round(F(0.6) + j * per)); };
 const Pens: React.FC<{m: number; u: number}> = ({m, u}) => {
 	const [a, b, , , pa, pb] = M[m];
@@ -602,12 +612,12 @@ export const Video198: React.FC = () => {
 			{!finalPitch && <Counter alive={alive} last={lastL} flash={flash} p={hudP} />}
 			{!finalPitch && <Status m={done} p={hudP} end={ended} />}
 			{isMatch(s) && <Results done={done} f={f} />}
-			{isMatch(s) && !s.feat && <ScoreCard m={s.m} u={u} rev={F(s.T.rev)} />}
+			{isMatch(s) && (!s.feat || u >= F(s.T.vsOut) - 8) && <ScoreCard m={s.m} u={u} rev={F(s.T.rev)} t0={s.feat ? F(s.T.vsOut) - 8 : 0} />}
 			{isMatch(s) && s.feat && (
 				<>
 					<VSBig m={s.m} u={u} rev={F(s.T.rev)} out={F(s.T.vsOut)} moods={[faceOv[K(M[s.m][0])]?.mood ?? 'angry', faceOv[K(M[s.m][1])]?.mood ?? 'angry']} />
 					{s.feat.pens && u >= F(s.T.pens) && u < F(s.T.pens) + PENS_LEN && <Pens m={s.m} u={u - F(s.T.pens)} />}
-					{u >= F(s.T.elim) && u < F(s.T.elim) + F(3.6) && (() => { const [a, b, ga, gb, pa, pb, w, l] = M[s.m]; return <ElimCard l={l} w={w} place={198 - s.m} score={`${K(a)} ${ga}-${gb} ${K(b)}${pa >= 0 ? ` (${pa}-${pb} pen.)` : ''}`} days={s.m + 1} u={u - F(s.T.elim)} dur={F(3.6)} />; })()}
+					{u >= F(s.T.elim) && u < s.len && (() => { const [a, b, ga, gb, pa, pb, w, l] = M[s.m]; return <ElimCard l={l} w={w} place={198 - s.m} score={`${K(a)} ${ga}-${gb} ${K(b)}${pa >= 0 ? ` (${pa}-${pb} pen.)` : ''}`} days={s.m + 1} u={u - F(s.T.elim)} dur={s.len - F(s.T.elim)} />; })()}
 				</>
 			)}
 			{isMatch(s) && CHAP[s.m] && u < F(2.4) && <Chapter n={CHAP[s.m][0]} title={CHAP[s.m][1]} u={u} dur={F(2.4)} />}
@@ -624,7 +634,7 @@ export const Video198: React.FC = () => {
 			{s.t === 'cta' && <Cta u={u} />}
 			{s.caps.map(([text, hl, at, du], j) => { const st = F(at), len = F(du); if (u < st || u > st + len) return null; return <Caption key={j} text={text} hl={hl} u={u - st} dur={len} />; })}
 			{s.say.map(([id, k, at]) => {
-				const st = F(at), en = st + F(vd(id)) + 30;
+				const st = F(at), en = st + F(vd(id)) + 10;
 				if (u < st || u > en) return null;
 				let x: number, y: number;
 				if (s.t === 'final') { x = k === 'ESP' ? 470 : 1440; y = 470; }

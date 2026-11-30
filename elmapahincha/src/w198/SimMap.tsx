@@ -4,7 +4,7 @@ import {staticFile, useCurrentFrame} from 'remotion';
 import {WORLD, WCam} from '../v5/WorldLayer5';
 import {FlagCover} from '../flagCover';
 import {Face12, FaceMood, INK, BEIGE} from '../v12/Atlas';
-import {G, TEAMS, CELL_T, TBOX, faceAnchor} from './sim3';
+import {G, TEAMS, CELL_T, TBOX, faceAnchor, boxOfCells} from './sim3';
 
 const KEYS = Object.keys(WORLD);
 const REL = {x: 0, y: 20, w: 3830, h: 1720};
@@ -44,7 +44,33 @@ export const SimMap: React.FC<MapProps> = ({cam, own, faces = 'auto', faceOv = {
 		// owner borders: shared edges whose cells have different owners
 		let bd = '';
 		for (const [a, b, d] of G.edges) if (own[a] !== own[b]) bd += d;
-		return {groups: [...groups.entries()], byOwner: [...byOwner.entries()], bd};
+		// conquered land: very wide/tall countries get several flag copies (one per slice) so the whole flag
+		// is always readable (a single stretched copy over Russia only showed the middle stripe)
+		const parts: {key: string; t: number; o: number; ids: number[]; b: [number, number, number, number]}[] = [];
+		for (const [key, ids] of groups) {
+			const t = Math.floor(key / 1000), o = key % 1000;
+			const b = boxOfCells(ids);
+			const w = b[2] - b[0], h = b[3] - b[1];
+			const ar = w / Math.max(1, h);
+			const GS = 230; // conquered land: one flag copy per ~230 px tile, so a big conquest always shows the whole flag
+			if (o === t || (w < GS * 1.5 && h < GS * 1.5 && ar < 2.2 && ar > 0.6)) { parts.push({key: String(key), t, o, ids, b}); continue; }
+			const nx = Math.max(1, Math.round(w / GS)), ny = Math.max(1, Math.round(h / GS));
+			const tiles = new Map<number, number[]>();
+			for (const c of ids) {
+				const [cx, cy] = G.cells[c].c;
+				const ix = Math.min(nx - 1, Math.floor(((cx - b[0]) / Math.max(1, w)) * nx)), iy = Math.min(ny - 1, Math.floor(((cy - b[1]) / Math.max(1, h)) * ny));
+				const k2 = iy * 100 + ix;
+				let tl = tiles.get(k2); if (!tl) { tl = []; tiles.set(k2, tl); } tl.push(c);
+			}
+			for (const [k2, sub] of tiles) {
+				const ix = k2 % 100, iy = Math.floor(k2 / 100);
+				const tb: [number, number, number, number] = [b[0] + (ix * w) / nx, b[1] + (iy * h) / ny, b[0] + ((ix + 1) * w) / nx, b[1] + ((iy + 1) * h) / ny];
+				const cb = boxOfCells(sub);
+				// the flag covers the tile, extended to the cells that stick out of it
+				parts.push({key: key + '_' + k2, t, o, ids: sub, b: [Math.min(tb[0], cb[0]), Math.min(tb[1], cb[1]), Math.max(tb[2], cb[2]), Math.max(tb[3], cb[3])]});
+			}
+		}
+		return {parts, byOwner: [...byOwner.entries()], bd};
 	}, [own]);
 	const vis = (x0: number, y0: number, x1: number, y1: number) => {
 		const sx0 = 960 + (x0 - cam.x) * z, sx1 = 960 + (x1 - cam.x) * z, sy0 = 540 + (y0 - cam.y) * z, sy1 = 540 + (y1 - cam.y) * z;
@@ -57,7 +83,7 @@ export const SimMap: React.FC<MapProps> = ({cam, own, faces = 'auto', faceOv = {
 					<image href={staticFile('tex/waves.png')} width={448} height={112} />
 				</pattern>
 				<clipPath id={`land${uid}`}>{KEYS.map((k) => <path key={k} d={WORLD[k].d} />)}</clipPath>
-				{view.groups.map(([key, ids]) => <clipPath key={key} id={`g${uid}${key}`}><path d={ids.map((i) => G.cells[i].d).join('')} /></clipPath>)}
+				{view.parts.map((q) => <clipPath key={q.key} id={`g${uid}${q.key}`}><path d={q.ids.map((i) => G.cells[i].d).join('')} /></clipPath>)}
 				<radialGradient id={`vg${uid}`} cx="50%" cy="48%" r="75%">
 					<stop offset="55%" stopColor="#000" stopOpacity={0} />
 					<stop offset="100%" stopColor="#031024" stopOpacity={0.42} />
@@ -74,9 +100,8 @@ export const SimMap: React.FC<MapProps> = ({cam, own, faces = 'auto', faceOv = {
 				<g transform={`translate(${2 / z} ${4 / z})`} opacity={0.28}>{KEYS.map((k) => <path key={k} d={WORLD[k].d} fill="#0A2342" />)}</g>
 				{KEYS.map((k) => <path key={k} d={WORLD[k].d} fill={BEIGE} />)}
 				{/* owner flags, one copy per original country (like the reference) */}
-				{view.groups.map(([key, ids]) => {
-					const t = Math.floor(key / 1000), o = key % 1000;
-					const b = TBOX[t];
+				{view.parts.map(({key, t, o, b: pb}) => {
+					const b = o === t ? TBOX[t] : pb;
 					if (!vis(b[0], b[1], b[2], b[3])) return null;
 					const dimmed = hl && !hl.includes(TEAMS[o].k);
 					return (
