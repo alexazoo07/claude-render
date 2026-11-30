@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.24,
+  "text": " Kyrgyzstan, adelante.",
+  "words": [
+   {
+    "w": " Kyrgyzstan,",
+    "s": 0.0,
+    "e": 0.74
+   },
+   {
+    "w": " adelante.",
+    "s": 1.0,
+    "e": 1.24
+   }
+  ]
+ }
+]

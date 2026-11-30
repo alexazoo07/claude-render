@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.32,
+  "text": " Barbados, libre.",
+  "words": [
+   {
+    "w": " Barbados,",
+    "s": 0.0,
+    "e": 0.8
+   },
+   {
+    "w": " libre.",
+    "s": 1.16,
+    "e": 1.32
+   }
+  ]
+ }
+]

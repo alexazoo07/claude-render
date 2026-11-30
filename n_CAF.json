@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.12,
+  "text": " República Centroafricana. Adelante.",
+  "words": [
+   {
+    "w": " República",
+    "s": 0.0,
+    "e": 0.6
+   },
+   {
+    "w": " Centroafricana.",
+    "s": 0.6,
+    "e": 1.5
+   },
+   {
+    "w": " Adelante.",
+    "s": 1.8,
+    "e": 2.12
+   }
+  ]
+ }
+]

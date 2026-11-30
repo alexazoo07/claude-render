@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.1,
+  "text": " Madagascar, adelante.",
+  "words": [
+   {
+    "w": " Madagascar,",
+    "s": 0.0,
+    "e": 0.72
+   },
+   {
+    "w": " adelante.",
+    "s": 0.86,
+    "e": 1.1
+   }
+  ]
+ }
+]

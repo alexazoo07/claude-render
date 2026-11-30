@@ -1,0 +1,31 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.64,
+  "text": " Bulgaria.",
+  "words": [
+   {
+    "w": " Bulgaria.",
+    "s": 0.0,
+    "e": 0.64
+   }
+  ]
+ },
+ {
+  "start": 1.0,
+  "end": 1.46,
+  "text": " Sin problema.",
+  "words": [
+   {
+    "w": " Sin",
+    "s": 1.0,
+    "e": 1.1
+   },
+   {
+    "w": " problema.",
+    "s": 1.1,
+    "e": 1.46
+   }
+  ]
+ }
+]

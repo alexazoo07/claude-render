@@ -1,0 +1,34 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.2,
+  "text": " República Democrática del Congo. Adelante.",
+  "words": [
+   {
+    "w": " República",
+    "s": 0.0,
+    "e": 0.58
+   },
+   {
+    "w": " Democrática",
+    "s": 0.58,
+    "e": 1.16
+   },
+   {
+    "w": " del",
+    "s": 1.16,
+    "e": 1.34
+   },
+   {
+    "w": " Congo.",
+    "s": 1.34,
+    "e": 1.64
+   },
+   {
+    "w": " Adelante.",
+    "s": 1.88,
+    "e": 2.2
+   }
+  ]
+ }
+]

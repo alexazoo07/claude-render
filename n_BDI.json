@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.4,
+  "text": " Burundi, sin problema.",
+  "words": [
+   {
+    "w": " Burundi,",
+    "s": 0.0,
+    "e": 0.78
+   },
+   {
+    "w": " sin",
+    "s": 0.82,
+    "e": 1.02
+   },
+   {
+    "w": " problema.",
+    "s": 1.02,
+    "e": 1.4
+   }
+  ]
+ }
+]

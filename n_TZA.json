@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.04,
+  "text": " Tanzania, adelante.",
+  "words": [
+   {
+    "w": " Tanzania,",
+    "s": 0.0,
+    "e": 0.58
+   },
+   {
+    "w": " adelante.",
+    "s": 0.82,
+    "e": 1.04
+   }
+  ]
+ }
+]

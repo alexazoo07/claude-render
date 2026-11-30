@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.5,
+  "text": " Botsuana. Adelante.",
+  "words": [
+   {
+    "w": " Botsuana.",
+    "s": 0.0,
+    "e": 0.72
+   },
+   {
+    "w": " Adelante.",
+    "s": 1.14,
+    "e": 1.5
+   }
+  ]
+ }
+]

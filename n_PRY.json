@@ -1,0 +1,26 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.86,
+  "text": " Paraguay.",
+  "words": [
+   {
+    "w": " Paraguay.",
+    "s": 0.0,
+    "e": 0.86
+   }
+  ]
+ },
+ {
+  "start": 1.08,
+  "end": 1.46,
+  "text": " Adelante.",
+  "words": [
+   {
+    "w": " Adelante.",
+    "s": 1.08,
+    "e": 1.46
+   }
+  ]
+ }
+]

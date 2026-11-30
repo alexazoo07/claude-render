@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.28,
+  "text": " Armenia. Adelante.",
+  "words": [
+   {
+    "w": " Armenia.",
+    "s": 0.0,
+    "e": 0.54
+   },
+   {
+    "w": " Adelante.",
+    "s": 0.98,
+    "e": 1.28
+   }
+  ]
+ }
+]

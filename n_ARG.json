@@ -1,0 +1,64 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.4,
+  "text": " Argentina, con restricciones. Desde 2013, sin hinchas visitantes en la Liga.",
+  "words": [
+   {
+    "w": " Argentina,",
+    "s": 0.0,
+    "e": 0.58
+   },
+   {
+    "w": " con",
+    "s": 1.04,
+    "e": 1.22
+   },
+   {
+    "w": " restricciones.",
+    "s": 1.22,
+    "e": 2.1
+   },
+   {
+    "w": " Desde",
+    "s": 2.42,
+    "e": 2.72
+   },
+   {
+    "w": " 2013,",
+    "s": 2.72,
+    "e": 3.52
+   },
+   {
+    "w": " sin",
+    "s": 3.76,
+    "e": 3.88
+   },
+   {
+    "w": " hinchas",
+    "s": 3.88,
+    "e": 4.34
+   },
+   {
+    "w": " visitantes",
+    "s": 4.34,
+    "e": 4.88
+   },
+   {
+    "w": " en",
+    "s": 4.88,
+    "e": 5.08
+   },
+   {
+    "w": " la",
+    "s": 5.08,
+    "e": 5.22
+   },
+   {
+    "w": " Liga.",
+    "s": 5.22,
+    "e": 5.4
+   }
+  ]
+ }
+]

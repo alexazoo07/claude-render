@@ -1,0 +1,29 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.78,
+  "text": " Nueva Zelanda, sin problema.",
+  "words": [
+   {
+    "w": " Nueva",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": " Zelanda,",
+    "s": 0.44,
+    "e": 1.04
+   },
+   {
+    "w": " sin",
+    "s": 1.28,
+    "e": 1.44
+   },
+   {
+    "w": " problema.",
+    "s": 1.44,
+    "e": 1.78
+   }
+  ]
+ }
+]

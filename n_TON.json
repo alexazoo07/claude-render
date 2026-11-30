@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.36,
+  "text": " Tonga. Adelante.",
+  "words": [
+   {
+    "w": " Tonga.",
+    "s": 0.0,
+    "e": 0.82
+   },
+   {
+    "w": " Adelante.",
+    "s": 0.88,
+    "e": 1.36
+   }
+  ]
+ }
+]

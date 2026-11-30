@@ -1,0 +1,26 @@
+[
+ {
+  "start": 0.0,
+  "end": 0.74,
+  "text": " Islandia.",
+  "words": [
+   {
+    "w": " Islandia.",
+    "s": 0.0,
+    "e": 0.74
+   }
+  ]
+ },
+ {
+  "start": 1.06,
+  "end": 1.34,
+  "text": " Adelante.",
+  "words": [
+   {
+    "w": " Adelante.",
+    "s": 1.06,
+    "e": 1.34
+   }
+  ]
+ }
+]

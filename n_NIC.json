@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.46,
+  "text": " Nicaragua Libre.",
+  "words": [
+   {
+    "w": " Nicaragua",
+    "s": 0.0,
+    "e": 0.78
+   },
+   {
+    "w": " Libre.",
+    "s": 0.78,
+    "e": 1.46
+   }
+  ]
+ }
+]

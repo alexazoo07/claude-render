@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.36,
+  "text": " Dinamarca. Libre.",
+  "words": [
+   {
+    "w": " Dinamarca.",
+    "s": 0.0,
+    "e": 0.78
+   },
+   {
+    "w": " Libre.",
+    "s": 1.06,
+    "e": 1.36
+   }
+  ]
+ }
+]

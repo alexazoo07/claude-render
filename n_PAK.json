@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.72,
+  "text": " Pakistan. Libre.",
+  "words": [
+   {
+    "w": " Pakistan.",
+    "s": 0.0,
+    "e": 0.66
+   },
+   {
+    "w": " Libre.",
+    "s": 1.42,
+    "e": 1.72
+   }
+  ]
+ }
+]

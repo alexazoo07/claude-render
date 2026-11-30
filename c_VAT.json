@@ -1,0 +1,59 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.22,
+  "text": " No estamos en la FIFA, pero tenemos nuestro propio campeonato.",
+  "words": [
+   {
+    "w": " No",
+    "s": 0.0,
+    "e": 0.2
+   },
+   {
+    "w": " estamos",
+    "s": 0.2,
+    "e": 0.42
+   },
+   {
+    "w": " en",
+    "s": 0.42,
+    "e": 0.58
+   },
+   {
+    "w": " la",
+    "s": 0.58,
+    "e": 0.74
+   },
+   {
+    "w": " FIFA,",
+    "s": 0.74,
+    "e": 0.96
+   },
+   {
+    "w": " pero",
+    "s": 1.58,
+    "e": 1.76
+   },
+   {
+    "w": " tenemos",
+    "s": 1.76,
+    "e": 2.08
+   },
+   {
+    "w": " nuestro",
+    "s": 2.08,
+    "e": 2.44
+   },
+   {
+    "w": " propio",
+    "s": 2.44,
+    "e": 2.66
+   },
+   {
+    "w": " campeonato.",
+    "s": 2.66,
+    "e": 3.22
+   }
+  ]
+ }
+]

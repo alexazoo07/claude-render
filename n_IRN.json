@@ -1,0 +1,69 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.3,
+  "text": " Irán, con restricciones. Durante décadas, las mujeres no podían entrar al estadio.",
+  "words": [
+   {
+    "w": " Irán,",
+    "s": 0.0,
+    "e": 0.62
+   },
+   {
+    "w": " con",
+    "s": 0.86,
+    "e": 1.04
+   },
+   {
+    "w": " restricciones.",
+    "s": 1.04,
+    "e": 1.98
+   },
+   {
+    "w": " Durante",
+    "s": 2.42,
+    "e": 2.72
+   },
+   {
+    "w": " décadas,",
+    "s": 2.72,
+    "e": 3.18
+   },
+   {
+    "w": " las",
+    "s": 3.36,
+    "e": 3.44
+   },
+   {
+    "w": " mujeres",
+    "s": 3.44,
+    "e": 3.7
+   },
+   {
+    "w": " no",
+    "s": 3.7,
+    "e": 3.98
+   },
+   {
+    "w": " podían",
+    "s": 3.98,
+    "e": 4.26
+   },
+   {
+    "w": " entrar",
+    "s": 4.26,
+    "e": 4.56
+   },
+   {
+    "w": " al",
+    "s": 4.56,
+    "e": 4.8
+   },
+   {
+    "w": " estadio.",
+    "s": 4.8,
+    "e": 5.3
+   }
+  ]
+ }
+]

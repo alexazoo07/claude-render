@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.2,
+  "text": " Camboya, sin problema.",
+  "words": [
+   {
+    "w": " Camboya,",
+    "s": 0.0,
+    "e": 0.54
+   },
+   {
+    "w": " sin",
+    "s": 0.72,
+    "e": 0.82
+   },
+   {
+    "w": " problema.",
+    "s": 0.82,
+    "e": 1.2
+   }
+  ]
+ }
+]

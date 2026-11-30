@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.34,
+  "text": " Países Bajos. Adelante.",
+  "words": [
+   {
+    "w": " Países",
+    "s": 0.0,
+    "e": 0.52
+   },
+   {
+    "w": " Bajos.",
+    "s": 0.52,
+    "e": 0.84
+   },
+   {
+    "w": " Adelante.",
+    "s": 0.9,
+    "e": 1.34
+   }
+  ]
+ }
+]

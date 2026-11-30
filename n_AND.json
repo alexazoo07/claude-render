@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.54,
+  "text": " Andorra. Adelante.",
+  "words": [
+   {
+    "w": " Andorra.",
+    "s": 0.0,
+    "e": 0.86
+   },
+   {
+    "w": " Adelante.",
+    "s": 1.1,
+    "e": 1.54
+   }
+  ]
+ }
+]

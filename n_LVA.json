@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.42,
+  "text": " Letonia, sin problema.",
+  "words": [
+   {
+    "w": " Letonia,",
+    "s": 0.0,
+    "e": 0.6
+   },
+   {
+    "w": " sin",
+    "s": 0.94,
+    "e": 1.06
+   },
+   {
+    "w": " problema.",
+    "s": 1.06,
+    "e": 1.42
+   }
+  ]
+ }
+]

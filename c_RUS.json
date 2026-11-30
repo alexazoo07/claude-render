@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.1,
+  "text": " ni mundial ni Eurocopa, solo amistosos.",
+  "words": [
+   {
+    "w": " ni",
+    "s": 0.0,
+    "e": 0.2
+   },
+   {
+    "w": " mundial",
+    "s": 0.2,
+    "e": 0.48
+   },
+   {
+    "w": " ni",
+    "s": 0.48,
+    "e": 0.7
+   },
+   {
+    "w": " Eurocopa,",
+    "s": 0.7,
+    "e": 1.44
+   },
+   {
+    "w": " solo",
+    "s": 1.54,
+    "e": 1.64
+   },
+   {
+    "w": " amistosos.",
+    "s": 1.64,
+    "e": 2.1
+   }
+  ]
+ }
+]

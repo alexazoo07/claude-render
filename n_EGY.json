@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.38,
+  "text": " Egipto. Adelante.",
+  "words": [
+   {
+    "w": " Egipto.",
+    "s": 0.0,
+    "e": 0.88
+   },
+   {
+    "w": " Adelante.",
+    "s": 0.94,
+    "e": 1.38
+   }
+  ]
+ }
+]

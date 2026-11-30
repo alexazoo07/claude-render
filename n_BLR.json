@@ -1,0 +1,64 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.82,
+  "text": " Bielorrusia. Con restricciones. La UEFA no le deja jugar contra Ucrania.",
+  "words": [
+   {
+    "w": " Bielorrusia.",
+    "s": 0.0,
+    "e": 0.98
+   },
+   {
+    "w": " Con",
+    "s": 1.28,
+    "e": 1.42
+   },
+   {
+    "w": " restricciones.",
+    "s": 1.42,
+    "e": 2.22
+   },
+   {
+    "w": " La",
+    "s": 2.72,
+    "e": 2.84
+   },
+   {
+    "w": " UEFA",
+    "s": 2.84,
+    "e": 3.18
+   },
+   {
+    "w": " no",
+    "s": 3.18,
+    "e": 3.36
+   },
+   {
+    "w": " le",
+    "s": 3.36,
+    "e": 3.52
+   },
+   {
+    "w": " deja",
+    "s": 3.52,
+    "e": 3.66
+   },
+   {
+    "w": " jugar",
+    "s": 3.66,
+    "e": 4.02
+   },
+   {
+    "w": " contra",
+    "s": 4.02,
+    "e": 4.32
+   },
+   {
+    "w": " Ucrania.",
+    "s": 4.32,
+    "e": 4.82
+   }
+  ]
+ }
+]

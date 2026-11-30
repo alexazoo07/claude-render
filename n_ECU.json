@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.26,
+  "text": " Ecuador. Adelante.",
+  "words": [
+   {
+    "w": " Ecuador.",
+    "s": 0.0,
+    "e": 0.58
+   },
+   {
+    "w": " Adelante.",
+    "s": 0.92,
+    "e": 1.26
+   }
+  ]
+ }
+]

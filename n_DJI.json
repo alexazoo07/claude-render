@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.36,
+  "text": " Djibouti, adelante.",
+  "words": [
+   {
+    "w": " Djibouti,",
+    "s": 0.0,
+    "e": 0.86
+   },
+   {
+    "w": " adelante.",
+    "s": 1.06,
+    "e": 1.36
+   }
+  ]
+ }
+]

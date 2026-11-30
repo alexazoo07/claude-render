@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.36,
+  "text": " Georgia, sin problema.",
+  "words": [
+   {
+    "w": " Georgia,",
+    "s": 0.0,
+    "e": 0.58
+   },
+   {
+    "w": " sin",
+    "s": 0.86,
+    "e": 1.0
+   },
+   {
+    "w": " problema.",
+    "s": 1.0,
+    "e": 1.36
+   }
+  ]
+ }
+]

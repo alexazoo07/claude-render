@@ -1,0 +1,19 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.16,
+  "text": " ¡Maldivas, adelante!",
+  "words": [
+   {
+    "w": " ¡Maldivas,",
+    "s": 0.0,
+    "e": 0.62
+   },
+   {
+    "w": " adelante!",
+    "s": 0.84,
+    "e": 1.16
+   }
+  ]
+ }
+]
