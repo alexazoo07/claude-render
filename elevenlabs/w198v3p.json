@@ -1,0 +1,775 @@
+{
+"model": "eleven_v3",
+"plain": true,
+"lines": [
+{
+"id": "i_arg",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[excited] ¡Arranca! ¡Vamos! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "i_fav",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[smug] Normal. Soy la favorita. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f0a",
+"voice": "wF7p6L9pwDvZVDoqbRiE",
+"text": "[excited] ¡El primer partido es nuestro! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f0b",
+"voice": "AQkGeuTY47dqKKfZBMOO",
+"text": "[sad] ¿Yo, el primero? ¿En serio? [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f1a",
+"voice": "FpTvPrHf2kM5JHZdIcak",
+"text": "[confident] Austria... los Alpes son míos. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f2a",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "[nervous] Bueno... allá vamos. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f2b",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "[shocked] ¿Estonia? ¿¡Estonia!? [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f2c",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "[excited] ¡Uno a cero! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f3a",
+"voice": "rkete3wyUhPTNZKpj30r",
+"text": "[proud] Cuatro a cero, Portugal. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f3b",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "[angry] ¡Esto es un robo! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f4a",
+"voice": "YYSDvkDDnQXWMDjhmB8P",
+"text": "[confident] Suiza, eres un país muy pequeño. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f4b",
+"voice": "FpTvPrHf2kM5JHZdIcak",
+"text": "[smug] Pequeño... pero ganador. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f5a",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "[excited] ¡Maracaná otra vez! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f5b",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "[sad] ¡Cinco goles! ¡No puede ser! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f6a",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "[proud] Escocia... bienvenida a casa. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f7a",
+"voice": "wF7p6L9pwDvZVDoqbRiE",
+"text": "[confident] Suiza, ya basta. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f7b",
+"voice": "FpTvPrHf2kM5JHZdIcak",
+"text": "[laughing] ¡Cuatro a uno! ¿Quién es pequeño ahora? [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f8a",
+"voice": "SsO7anq9lnFq4QW8bfch",
+"text": "[excited] ¡Hoy hago historia! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f8b",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[relieved] Uf... por los pelos. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f8c",
+"voice": "SsO7anq9lnFq4QW8bfch",
+"text": "[sad] ¡Casi te elimino, España! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f9a",
+"voice": "rkete3wyUhPTNZKpj30r",
+"text": "[angry] ¡Suiza, otra vez tú! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f9b",
+"voice": "FpTvPrHf2kM5JHZdIcak",
+"text": "[proud] Alemania, Francia, Italia... ¡y yo sin ningún Mundial! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f10a",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "[angry] ¡Esta vez sí, Argentina! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f10b",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[laughing] ¿Seguro, che? [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f11a",
+"voice": "VDgmHvDX3FGlfm5y206M",
+"text": "[excited] ¡Penaltis, y ganamos! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f11b",
+"voice": "UK00oAtGYBrHBUbesfMv",
+"text": "[sad] Penaltis... siempre los penaltis. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f12a",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[excited] ¡Vamos, México, sí se puede! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS"
+]
+},
+{
+"id": "f12b",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "[calm] Tres a dos. Lo siento, México. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f13a",
+"voice": "9F4C8ztpNUmXkdDDbz3J",
+"text": "[confident] Puerto Rico... esto es un trámite. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f13b",
+"voice": "xOIP6U1wFJZGZqtVhMKY",
+"text": "[excited] ¡Wepa! ¡Estados Unidos, fuera! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f14a",
+"voice": "FpTvPrHf2kM5JHZdIcak",
+"text": "[sad] Mi imperio... [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f14b",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "[proud] Se acabó la fiesta, Suiza. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f15a",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "[nervous] Penaltis no... penaltis no. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f15b",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[excited] ¡Turquía, señores! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f16a",
+"voice": "tBkfgTXKnmHoYewBvh7e",
+"text": "[excited] ¡Bangladesh tumba al imperio de Irak! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f16b",
+"voice": "MWqKtvxRYrsfKFZfU1He",
+"text": "[shocked] ¡¿Bangladesh?! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f17a",
+"voice": "HtFUbkhkGhVk2L0Z9I2L",
+"text": "[excited] ¡Rumanía! ¡Rumanía! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f17b",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[sad] Siete países... y caigo en penaltis. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f18a",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "[angry] ¡Yo eliminé a Brasil! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f18b",
+"voice": "VDgmHvDX3FGlfm5y206M",
+"text": "[smug] Y yo te elimino a ti. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f19a",
+"voice": "VDgmHvDX3FGlfm5y206M",
+"text": "[proud] Bélgica: el imperio de Europa. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f20a",
+"voice": "VDgmHvDX3FGlfm5y206M",
+"text": "[smug] ¿España? ¿Todavía sigues viva? [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f20b",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[confident] Llevo ciento ochenta partidos esperando. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f21a",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[excited] ¡Seis! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f21b",
+"voice": "53zazRZNkgiwJQWyiFTp",
+"text": "[sad] Vecino... ¿en serio? [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f22a",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "[excited] ¡Vamos, parce, que esta es nuestra! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f22b",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[confident] Dos a uno. Sudamérica es celeste. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f23a",
+"voice": "uc1bP8ode9kpUoLa3zdR",
+"text": "[proud] ¡Barbados, entre los cuatro mejores del mundo! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f23b",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[laughing] Hasta aquí, Barbados. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f24a",
+"voice": "2Sy5ix8lbjfxqVPGtlt7",
+"text": "[nervous] ¿Kuwait en semifinales? ¡Increíble! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "f24b",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[confident] Y ahora... la final. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "fz1",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[confident] Argentina, el mundo ya es casi mío. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "fz2",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[determined] Casi... no es suficiente. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "fz3",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[excited] ¡Golazo! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "fz4",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[excited] ¡Gol, gol, gol! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "fz5",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[shouting] ¡Vamos, Argentina! ¡Campeones del mundo! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "fz6",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[sad] Era mío... era mío. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "g_esp",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[whispering] Shhh... estoy esperando mi momento. [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "m_vct",
+"voice": "hsPqKgfWI5YayyFu0nuN",
+"text": "[excited] ¡San Vicente va en serio! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "m_tur",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[laughing] ¡Siete a cero! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "m_tur2",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[proud] ¡El imperio turco ha vuelto! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "m_brb",
+"voice": "uc1bP8ode9kpUoLa3zdR",
+"text": "[excited] ¡Barbados sigue vivo! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "m_arg",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[laughing] ¡Siete, Paraguay! ¡Siete! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "m_irq",
+"voice": "MWqKtvxRYrsfKFZfU1He",
+"text": "[proud] Polonia, Islandia, Suecia... ¡Irak no para! [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"jbWMqMKDKL7X0v1DXTHH",
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+},
+{
+"id": "end_arg",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[curious] ¿Y tu selección? ¿Hasta dónde llegó? [pause] [pause]",
+"stability": 0.0,
+"language": "es",
+"fallback": [
+"FA1FBP9TKxnBiw45fHmS",
+"qKiF0EEU7wtRm1G2mLMh"
+]
+}
+]
+}
