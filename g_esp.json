@@ -1,0 +1,34 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.4,
+  "text": " ¡Shhh! Estoy esperando mi momento.",
+  "words": [
+   {
+    "w": " ¡Shhh!",
+    "s": 0.0,
+    "e": 0.66
+   },
+   {
+    "w": " Estoy",
+    "s": 0.98,
+    "e": 1.2
+   },
+   {
+    "w": " esperando",
+    "s": 1.2,
+    "e": 1.72
+   },
+   {
+    "w": " mi",
+    "s": 1.72,
+    "e": 1.9
+   },
+   {
+    "w": " momento.",
+    "s": 1.9,
+    "e": 2.4
+   }
+  ]
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.9,
+  "text": " Barbados, entre los cuatro mejores del mundo.",
+  "words": [
+   {
+    "w": " Barbados,",
+    "s": 0.0,
+    "e": 0.82
+   },
+   {
+    "w": " entre",
+    "s": 1.22,
+    "e": 1.32
+   },
+   {
+    "w": " los",
+    "s": 1.32,
+    "e": 1.62
+   },
+   {
+    "w": " cuatro",
+    "s": 1.62,
+    "e": 2.04
+   },
+   {
+    "w": " mejores",
+    "s": 2.04,
+    "e": 2.4
+   },
+   {
+    "w": " del",
+    "s": 2.4,
+    "e": 2.66
+   },
+   {
+    "w": " mundo.",
+    "s": 2.66,
+    "e": 2.9
+   }
+  ]
+ }
+]

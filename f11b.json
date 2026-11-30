@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.4,
+  "text": " siempre los penaltis",
+  "words": [
+   {
+    "w": " siempre",
+    "s": 0.0,
+    "e": 1.12
+   },
+   {
+    "w": " los",
+    "s": 1.12,
+    "e": 1.4
+   },
+   {
+    "w": " penaltis",
+    "s": 1.4,
+    "e": 2.4
+   }
+  ]
+ }
+]

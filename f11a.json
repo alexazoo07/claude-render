@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.66,
+  "text": " ¡Penalties y ganamos!",
+  "words": [
+   {
+    "w": " ¡Penalties",
+    "s": 0.0,
+    "e": 0.7
+   },
+   {
+    "w": " y",
+    "s": 0.7,
+    "e": 1.0
+   },
+   {
+    "w": " ganamos!",
+    "s": 1.0,
+    "e": 1.66
+   }
+  ]
+ }
+]
