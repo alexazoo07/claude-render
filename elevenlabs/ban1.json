@@ -1,0 +1,2574 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "h1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En Afganistán, las mujeres tienen prohibido jugar al fútbol. Y en Rusia, la selección lleva años vetada.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy revisamos los 197 países. ¿Dónde se puede jugar al fútbol y dónde no?",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Verde: se juega. Amarillo: con restricciones.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Gris: fuera de la FIFA. Y rojo: prohibido o vetado. ¡Vamos!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_USA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estados Unidos. Se juega. Y acaba de organizar el Mundial 2026.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_USA",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "¿Fútbol? Aquí le decimos soccer.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CAN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá. Sí. También organizó el Mundial 2026.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MEX",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_MEX",
+"voice": "9ZVfdvBemUaGEWZgCiv0",
+"text": "¡Tres Mundiales organizados, güey! Nadie tiene más.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GBR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido. Adelante. Pero no tiene una selección... tiene cuatro.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_GBR",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "Cuatro selecciones... y en Inglaterra, el fútbol femenino estuvo vetado cincuenta años.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IRL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irlanda. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_FRA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia. Se juega. Aunque de 1941 a 1970, las mujeres no podían jugar.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ESP",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España. Sí. Y es la campeona del mundo de 2026.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_ESP",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Se juega, tío! Y ojo... campeones del mundo.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PRT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AND",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Andorra. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ITA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SMR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "San Marino. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MLT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malta. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MCO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mónaco. Fuera de la FIFA.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_MCO",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "Tenemos al AS Mónaco... pero juega en la liga francesa.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CHE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suiza. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LIE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Liechtenstein. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AUT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DEU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania. Se juega. Pero de 1955 a 1970, el fútbol femenino estuvo prohibido.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LUX",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Luxemburgo. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BEL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bélgica. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NLD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Países Bajos. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DNK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dinamarca. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NOR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Noruega. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SWE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suecia. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_FIN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Finlandia. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ISL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islandia. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_POL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CZE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chequia. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SVK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovaquia. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_HUN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hungría. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SVN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovenia. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_HRV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Croacia. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BIH",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bosnia. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SRB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Serbia. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MNE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Montenegro. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KOS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kosovo. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ALB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Albania. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MKD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Macedonia del Norte. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GRC",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grecia. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BGR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bulgaria. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ROU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rumanía. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MDA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Moldavia. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_UKR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ucrania. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BLR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bielorrusia. Con restricciones. La UEFA no le deja jugar contra Ucrania.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LTU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Lituania. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LVA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Letonia. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_EST",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estonia. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_RUS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia. Vetada. Fuera de la FIFA y la UEFA desde 2022.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_RUS",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "Ni Mundial, ni Eurocopa... solo amistosos.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CYP",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chipre. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TUR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_COL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Colombia. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_VEN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Venezuela. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ECU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ecuador. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PER",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Perú. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BOL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bolivia. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CHL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chile. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ARG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina. Con restricciones. Desde 2013, sin hinchas visitantes en la liga.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_ARG",
+"voice": "N6aRe3hk1YqaHDtQpTAH",
+"text": "¡Che, ahora vuelven de a poco... pero no en todas las canchas!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_URY",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uruguay. Sin problema. Ganó el primer Mundial de la historia, en 1930.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PRY",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Paraguay. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BRA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil. Libre. Pero de 1941 a 1979, las mujeres tenían prohibido jugar.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_BRA",
+"voice": "ZuuXsIgssLuaZ8Slz3yX",
+"text": "Cinco Mundiales... y aun así tardamos en dejarlas jugar.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GUY",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guyana. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SUR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Surinam. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PAN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Panamá. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CRI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Costa Rica. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NIC",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nicaragua. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_HND",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Honduras. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SLV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Salvador. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GTM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guatemala. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BLZ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Belice. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CUB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuba. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_JAM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Jamaica. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_HTI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Haití. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DOM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Dominicana. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BHS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bahamas. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BRB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Barbados. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TTO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Trinidad y Tobago. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GRD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Granada. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_VCT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "San Vicente. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LCA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Santa Lucía. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DMA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dominica. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ATG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Antigua y Barbuda. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KNA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "San Cristóbal y Nieves. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GEO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Georgia. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ARM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Armenia. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AZE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Azerbaiyán. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KAZ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kazajistán. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_UZB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uzbekistán. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TKM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turkmenistán. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KGZ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kirguistán. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TJK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tayikistán. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AFG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Afganistán. Prohibido. Desde 2021, las mujeres no pueden hacer deporte. Sus jugadoras huyeron... y hoy juegan en el exilio.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IRN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irán. Con restricciones. Durante décadas, las mujeres no podían entrar al estadio.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IRQ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irak. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SYR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Siria. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LBN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Líbano. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ISR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Israel. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PSX",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Palestina. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_JOR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Jordania. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SAU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí. Sí. Las mujeres van al estadio desde 2018... y en 2034, Mundial.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_YEM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Yemen. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_OMN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Omán. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ARE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Emiratos Árabes. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_QAT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Catar. Se juega. Organizó el Mundial 2022.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BHR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Baréin. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KWT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kuwait. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IND",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PAK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pakistán. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NPL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nepal. Vetado. La FIFA lo suspendió en junio de 2026.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_NPL",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "Sin partidos oficiales... hasta que la FIFA diga.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BTN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bután. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BGD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bangladés. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LKA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sri Lanka. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MDV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Maldivas. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MMR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Myanmar. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_THA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tailandia. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LAO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Laos. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KHM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Camboya. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_VNM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vietnam. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MYS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malasia. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SGP",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Singapur. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IDN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Indonesia. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BRN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brunéi. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PHL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Filipinas. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TLS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Timor Oriental. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CHN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MNG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mongolia. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PRK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Corea del Norte. Sin problema. Pero contra Corea del Sur, en 2019, jugaron sin público y sin tele.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_PRK",
+"voice": "6ZDFxWiAykFxCoe683WK",
+"text": "¿Público? ¿Televisión? No hacía falta.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KOR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Corea del Sur. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_JPN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Japón. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TWN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Taiwán. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AUS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Australia. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NZL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nueva Zelanda. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PNG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Papúa Nueva Guinea. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SLB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islas Salomón. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_VUT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vanuatu. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_FJI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Fiyi. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_WSM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Samoa. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TON",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tonga. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KIR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kiribati. Fuera de la FIFA.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TUV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tuvalu. Fuera de la FIFA.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NRU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nauru. Fuera de la FIFA.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_NRU",
+"voice": "xOIP6U1wFJZGZqtVhMKY",
+"text": "Nuestro mejor campo estaba... dentro de una cárcel.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MHL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islas Marshall. Fuera de la FIFA. Su primer partido once contra once fue en 2025.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_FSM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Micronesia. Fuera de la FIFA.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PLW",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Palaos. Fuera de la FIFA. Y tiene un solo campo de fútbol.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MAR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Marruecos. Libre. Y organizará el Mundial 2030.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DZA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argelia. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TUN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Túnez. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LBY",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Libia. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_EGY",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Egipto. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SDN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudán. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SDS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudán del Sur. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ETH",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Etiopía. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ERI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eritrea. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DJI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Yibuti. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SOM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Somalia. Con restricciones. En las zonas de Al-Shabaab, hasta verlo por la tele está prohibido.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KEN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kenia. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_UGA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uganda. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_RWA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ruanda. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BDI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Burundi. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TZA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tanzania. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MOZ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mozambique. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MWI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malaui. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ZMB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zambia. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ZWE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zimbabue. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BWA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Botsuana. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NAM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Namibia. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ZAF",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudáfrica. Se juega. Primer Mundial en África, en 2010.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LSO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Lesoto. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SWZ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Esuatini. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MDG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Madagascar. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MUS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mauricio. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_COM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Comoras. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SYC",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Seychelles. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AGO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Angola. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_COD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Democrática del Congo. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_COG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Congo. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GAB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Gabón. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GNQ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guinea Ecuatorial. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CMR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Camerún. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CAF",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Centroafricana. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TCD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chad. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NER",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Níger. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NGA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nigeria. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BEN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Benín. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TGO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Togo. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GHA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ghana. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CIV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Costa de Marfil. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BFA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Burkina Faso. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MLI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malí. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MRT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mauritania. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SEN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Senegal. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GMB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Gambia. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GNB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guinea-Bisáu. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GIN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guinea. Sin problema.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SLE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sierra Leona. Adelante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LBR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Liberia. Libre.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CPV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cabo Verde. Se juega.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_STP",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Santo Tomé. Sí.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_VAT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vaticano. Fuera de la FIFA.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_VAT",
+"voice": "1hB7zCGWj11SeMuBseeI",
+"text": "No estamos en la FIFA... pero tenemos nuestro propio campeonato.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "end",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y tú? ¿Con qué selección vas? Comenta.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}
