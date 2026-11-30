@@ -3,7 +3,7 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile, useCurrentFrame} from 'remotion';
 import {Fonts, LILITA, RUBIK} from '../fonts';
 import {Atlas, Face12, FaceMood, Fill, FaceSpec, BEIGE, INK, toScreen} from '../v12/Atlas';
-import {WORLD, WCam} from '../v5/WorldLayer5';
+import {WORLD, WCam, isTiny} from '../v5/WorldLayer5';
 import CJ from './countries.json';
 import VO from './vo.json';
 import ISO from '../iso3flag.json';
@@ -43,7 +43,7 @@ const mainBox = (k: string) => {
 	return {x0, y0, x1, y1, cx: (x0 + x1) / 2, cy: (y0 + y1) / 2, w: x1 - x0, h: y1 - y0};
 };
 const BOX = Object.fromEntries(CS.map((c) => [c.k, mainBox(c.k)]));
-export const tiny = (k: string) => Math.max(BOX[k].w, BOX[k].h) < 9;
+export const tiny = (k: string) => Math.max(BOX[k].w, BOX[k].h) < 9 || keysOf(k).every((kk) => isTiny(kk));
 
 // ------------------------------------------------------------------ timeline
 type Say = {id: string; at: number; who: 'n' | 'c'};
@@ -423,12 +423,13 @@ export const VideoSel: React.FC = () => {
 		}
 		const b = BOX[c.k];
 		if (!ty) faces[c.k] = {mood, talk: tk, look, blink: blinkAt(f, cur), max: 200, size: 1.1, pop: lift};
-		const ballR = ty ? 46 / cam.z : 0;
-		if (ty) mapBalls.push(<MapBall key="cur" k={c.k} x={b.cx} y={b.cy} r={ballR} mood={mood} talk={tk} blink={blinkAt(f, cur)} col={rv > 0 ? COL[c.st] : undefined} pop={lift} />);
-		const [tx, tyy] = toScreen(cam, b.cx, b.y0);
-		tag = <NameTag x={tx} y={Math.max(150, (ty ? toScreen(cam, b.cx, b.cy)[1] - 56 : tyy) - 14)} text={c.es} p={backOut((uc - F(sc.pad ?? 0)) / 10) * (s.t === 'end' ? 1 - easeOut((u - F(1.2)) / 12) : 1)} />;
+		const ballR = ty ? 60 / cam.z : 0;
+		const bc = ty ? WORLD[c.k].c : [b.cx, b.cy];
+		if (ty) mapBalls.push(<MapBall key="cur" k={c.k} x={bc[0]} y={bc[1]} r={ballR} mood={mood} talk={tk} blink={blinkAt(f, cur)} col={rv > 0 ? COL[c.st] : undefined} pop={lift} />);
+		const [tx, tyy] = toScreen(cam, ty ? WORLD[c.k].c[0] : b.cx, b.y0);
+		tag = <NameTag x={tx} y={Math.max(150, (ty ? toScreen(cam, bc[0], bc[1])[1] - 56 : tyy) - 14)} text={c.es} p={backOut((uc - F(sc.pad ?? 0)) / 10) * (s.t === 'end' ? 1 - easeOut((u - F(1.2)) / 12) : 1)} />;
 		if (cl && s.t === 'c') {
-			const [fx, fy] = toScreen(cam, b.cx, b.cy);
+			const [fx, fy] = toScreen(cam, bc[0], bc[1]);
 			bubble = <Bubble x={fx} y={fy - (ty ? 50 : 70)} text={c.line!} u={uc - F(cl.at)} dur={vd(cl.id)} />;
 		}
 	}
@@ -438,7 +439,7 @@ export const VideoSel: React.FC = () => {
 		const k = CS[j].k;
 		if (!tiny(k)) continue;
 		const b = BOX[k];
-		mapBalls.push(<circle key={k} cx={b.cx} cy={b.cy} r={Math.max(3, 9 / cam.z)} fill={COL[CS[j].st]} stroke={INK} strokeWidth={2.2 / cam.z} />);
+		mapBalls.push(<circle key={k} cx={WORLD[k].c[0]} cy={WORLD[k].c[1]} r={Math.max(3, 9 / cam.z)} fill={COL[CS[j].st]} stroke={INK} strokeWidth={2.2 / cam.z} />);
 	}
 	const endVo = s.t === 'end' ? s.say[1] : null;
 	const prog = s.t === 'c' ? easeInOut(u / 16) : 1;
