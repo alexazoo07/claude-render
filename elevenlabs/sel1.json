@@ -1,0 +1,2610 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "h1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "La selección más cara del mundo vale casi 1.700 millones de dólares. Y otras... ni siquiera tienen valor.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy revisamos 200 selecciones. ¿Cuánto vale cada una?",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dorado: más de 100 millones. Verde: más de un millón.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rojo: menos de un millón. Y gris: sin valor. ¡Vamos!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_USA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estados Unidos. 362 millones de dólares. Y vale más que México.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_USA",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "Más que México. Eso es lo importante.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CAN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá. 191 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MEX",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México. 252 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ENG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Inglaterra. 1.690 millones de dólares. La selección más cara del mundo.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_ENG",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "¿Caros? No... exclusivos.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SCT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Escocia. 224 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_WLS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Gales. 245 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NIR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irlanda del Norte. 125 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IRL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irlanda. 261 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_FRA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia. 1.540 millones de dólares. La tercera más cara.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ESP",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España. 1.620 millones de dólares. La segunda más cara del mundo.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_ESP",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Y encima campeones del mundo, tío!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PRT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal. 1.160 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AND",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Andorra. 4,9 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ITA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia. 979 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SMR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "San Marino. 1,5 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MLT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malta. 18 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MCO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mónaco. Sin valor. No está en la FIFA.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_MCO",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "Tenemos al AS Mónaco... pero juega en Francia.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CHE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suiza. 338 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LIE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Liechtenstein. 515.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AUT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria. 293 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DEU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania. 996 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LUX",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Luxemburgo. 12 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BEL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bélgica. 637 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NLD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Países Bajos. 904 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DNK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dinamarca. 434 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NOR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Noruega. 682 millones de dólares. Y vale más que Bélgica.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SWE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suecia. 474 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_FIN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Finlandia. 75 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ISL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islandia. 94 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_POL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia. 245 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CZE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chequia. 168 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SVK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovaquia. 146 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_HUN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hungría. 221 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SVN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovenia. 113 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_HRV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Croacia. 479 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BIH",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bosnia. 216 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SRB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Serbia. 270 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MNE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Montenegro. 102 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KOS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kosovo. 139 millones de dólares. Más que Egipto.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ALB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Albania. 95 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MKD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Macedonia del Norte. 41 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GRC",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grecia. 371 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BGR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bulgaria. 47 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ROU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rumanía. 124 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MDA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Moldavia. 14 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_UKR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ucrania. 290 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BLR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bielorrusia. 20 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LTU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Lituania. 24 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LVA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Letonia. 18 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_EST",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estonia. 21 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_RUS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia. 253 millones de dólares. Y sin poder jugar ni un partido oficial.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_RUS",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "Tanto dinero... para jugar amistosos.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CYP",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chipre. 29 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TUR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía. 475 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_COL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Colombia. 238 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_VEN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Venezuela. 102 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ECU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ecuador. 391 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PER",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Perú. 14 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BOL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bolivia. 19 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CHL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chile. 87 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ARG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina. 1.030 millones de dólares. Y vale más que Brasil... por muy poco.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_ARG",
+"voice": "N6aRe3hk1YqaHDtQpTAH",
+"text": "¡Por poquito, pero más que Brasil, che!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_URY",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uruguay. 434 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PRY",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Paraguay. 178 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BRA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil. 1.020 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_BRA",
+"voice": "ZuuXsIgssLuaZ8Slz3yX",
+"text": "Cinco Mundiales... eso no tiene precio.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GUY",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guyana. 5,9 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SUR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Surinam. 29 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PAN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Panamá. 48 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CRI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Costa Rica. 34 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NIC",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nicaragua. 3,8 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_HND",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Honduras. 24 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SLV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Salvador. 11 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GTM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guatemala. 9,4 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BLZ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Belice. 980.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CUB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuba. 3,3 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_JAM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Jamaica. 10 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_HTI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Haití. 44 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DOM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Dominicana. 19 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BHS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bahamas. Sin valor.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BRB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Barbados. 855.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TTO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Trinidad y Tobago. 14 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GRD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Granada. 170.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_VCT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "San Vicente. 285.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LCA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Santa Lucía. 2,5 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DMA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dominica. 380.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ATG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Antigua y Barbuda. 285.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KNA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "San Cristóbal y Nieves. 1,1 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GEO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Georgia. 146 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ARM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Armenia. 24 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AZE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Azerbaiyán. 21 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KAZ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kazajistán. 25 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_UZB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uzbekistán. 95 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TKM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turkmenistán. 3,8 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KGZ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kirguistán. 8,5 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TJK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tayikistán. 10 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AFG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Afganistán. 3,5 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IRN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irán. 36 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IRQ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irak. 17 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SYR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Siria. 15 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LBN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Líbano. 9,6 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ISR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Israel. 86 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PSX",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Palestina. 9,8 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_JOR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Jordania. 22 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SAU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí. 43 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_YEM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Yemen. 1,9 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_OMN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Omán. 8,7 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ARE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Emiratos Árabes. 49 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_QAT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Catar. 25 millones de dólares. Y organizó un Mundial.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BHR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Baréin. 7,8 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KWT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kuwait. 5,4 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IND",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India. 8 millones de dólares. Menos que Tayikistán.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PAK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pakistán. 5 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NPL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nepal. 1,4 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BTN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bután. 965.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BGD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bangladés. 8,2 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LKA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sri Lanka. 1,6 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MDV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Maldivas. 115.000 dólares. La más barata de todas las que tienen valor.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_MDV",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "¿Tan poco? ¡Somos una ganga!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MMR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Myanmar. 3 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_THA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tailandia. 13 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LAO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Laos. 800.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KHM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Camboya. 2,7 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_VNM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vietnam. 5,4 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MYS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malasia. 6,5 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SGP",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Singapur. 3,9 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IDN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Indonesia. 26 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BRN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brunéi. 845.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PHL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Filipinas. 4,4 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TLS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Timor Oriental. 845.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CHN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China. 15 millones de dólares. Mil cuatrocientos millones de habitantes... y vale menos que Malta.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_CHN",
+"voice": "1hB7zCGWj11SeMuBseeI",
+"text": "Mucha gente... pero poco fútbol.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MNG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mongolia. 820.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PRK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Corea del Norte. 7,7 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KOR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Corea del Sur. 148 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_JPN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Japón. 340 millones de dólares. La selección más cara de Asia.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TWN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Taiwán. 1,2 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AUS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Australia. 81 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NZL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nueva Zelanda. 23 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PNG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Papúa Nueva Guinea. 200.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SLB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islas Salomón. 995.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_VUT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vanuatu. 650.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_FJI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Fiyi. 1,7 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_WSM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Samoa. 135.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TON",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tonga. Sin valor.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KIR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kiribati. Sin valor.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TUV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tuvalu. Sin valor.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NRU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nauru. Sin valor.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MHL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islas Marshall. Sin valor.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_FSM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Micronesia. Sin valor.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PLW",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Palaos. Sin valor.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MAR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Marruecos. 573 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DZA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argelia. 246 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TUN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Túnez. 44 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LBY",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Libia. 12 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_EGY",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Egipto. 135 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SDN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudán. 2,2 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SDS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudán del Sur. 600.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ETH",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Etiopía. 3,6 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ERI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eritrea. 5,2 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DJI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Yibuti. 540.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SOM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Somalia. 1,7 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_KEN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kenia. 17 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_UGA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uganda. 15 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_RWA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ruanda. 5,6 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BDI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Burundi. 13 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TZA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tanzania. 9,1 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MOZ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mozambique. 46 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MWI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malaui. 1,7 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ZMB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zambia. 11 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ZWE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zimbabue. 31 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BWA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Botsuana. 2,5 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NAM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Namibia. 4,1 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ZAF",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudáfrica. 71 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LSO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Lesoto. 625.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SWZ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Esuatini. 1,2 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MDG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Madagascar. 7,7 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MUS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mauricio. 1,6 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_COM",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Comoras. 32 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SYC",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Seychelles. 340.000 dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AGO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Angola. 30 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_COD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Democrática del Congo. 201 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_COG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Congo. 18 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GAB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Gabón. 36 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GNQ",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guinea Ecuatorial. 16 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CMR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Camerún. 172 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CAF",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Centroafricana. 11 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TCD",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chad. 9,3 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NER",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Níger. 12 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NGA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nigeria. 254 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BEN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Benín. 24 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TGO",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Togo. 49 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GHA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ghana. 209 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CIV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Costa de Marfil. 593 millones de dólares. La selección más cara de África.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BFA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Burkina Faso. 140 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MLI",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malí. 177 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MRT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mauritania. 34 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SEN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Senegal. 489 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GMB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Gambia. 93 millones de dólares. Más que Chile, Israel o Australia.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_GMB",
+"voice": "xOIP6U1wFJZGZqtVhMKY",
+"text": "¡Más que Chile y que Australia!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GNB",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guinea-Bisáu. 48 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GIN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guinea. 32 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SLE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sierra Leona. 18 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_LBR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Liberia. 9,8 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CPV",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cabo Verde. 68 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_STP",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Santo Tomé. 1,8 millones de dólares.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_VAT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vaticano. Sin valor. Ni siquiera está en la FIFA.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_VAT",
+"voice": "1hB7zCGWj11SeMuBseeI",
+"text": "No valemos nada... pero tenemos la bendición.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Las más caras: Inglaterra, España y Francia. Las más baratas: Maldivas, Samoa y Granada.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "end",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y tu selección, cuánto vale? Comenta.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}
