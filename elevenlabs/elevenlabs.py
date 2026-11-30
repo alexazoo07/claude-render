@@ -12,6 +12,12 @@ OUT = 'out'; os.makedirs(OUT, exist_ok=True)
 def raw(path, body):
     r = urllib.request.Request(BASE + path, data=json.dumps(body).encode(), method='POST', headers={'xi-api-key': KEY, 'Content-Type': 'application/json', 'Accept': 'audio/mpeg'})
     return urllib.request.urlopen(r, timeout=300).read()
+def isolate(audio):
+    # ElevenLabs Voice Isolator: removes any background noise, keeps only the voice
+    bnd = '----emh198boundary'
+    body = (f'--{bnd}\r\nContent-Disposition: form-data; name="audio"; filename="a.mp3"\r\nContent-Type: audio/mpeg\r\n\r\n').encode() + audio + f'\r\n--{bnd}--\r\n'.encode()
+    r = urllib.request.Request(BASE + '/v1/audio-isolation', data=body, method='POST', headers={'xi-api-key': KEY, 'Content-Type': f'multipart/form-data; boundary={bnd}', 'Accept': 'audio/mpeg'})
+    return urllib.request.urlopen(r, timeout=300).read()
 def req(method, path, body=None):
     data = json.dumps(body).encode() if body is not None else None
     r = urllib.request.Request(BASE + path, data=data, method=method, headers={'xi-api-key': KEY, 'Content-Type': 'application/json', 'Accept': 'application/json'})
@@ -54,6 +60,10 @@ def tts(job_path):
                     except Exception as e: print('plain failed', ln['id'], vid, e)
                 if audio: break
             if not audio: print('SKIPPED', ln['id']); continue
+            if job.get('isolate'):
+                open(f"{OUT}/{ln['id']}_raw.mp3", 'wb').write(audio)
+                try: audio = isolate(audio); print(ln['id'], 'isolated')
+                except Exception as e: print('isolate failed', ln['id'], e)
             open(f"{OUT}/{ln['id']}.mp3", 'wb').write(audio)
             json.dump({'id': ln['id'], 'text': ln['text']}, open(f"{OUT}/{ln['id']}.json", 'w'), ensure_ascii=False)
             print(ln['id'], 'ok'); continue
