@@ -1,0 +1,198 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "n5a",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "Islandia, esto va a ser fácil.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n5b",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "¡Fácil, sí... para nosotros!",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n37a",
+"voice": "6ZDFxWiAykFxCoe683WK",
+"text": "¿Sri Lanka? Somos muchísimos más.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n37b",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "Y aun así... tres a uno.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n38a",
+"voice": "1hB7zCGWj11SeMuBseeI",
+"text": "Vietnam, no tienes nada que hacer.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n38b",
+"voice": "ZuuXsIgssLuaZ8Slz3yX",
+"text": "¡Cuatro goles, vecino!",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n90a",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "Cinco a cero. Saludos, Finlandia.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n90b",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "Hace demasiado frío para esto...",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n103a",
+"voice": "xOIP6U1wFJZGZqtVhMKY",
+"text": "México, aquí no pasas.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n103b",
+"voice": "9ZVfdvBemUaGEWZgCiv0",
+"text": "¡Órale! Cuba ya es mía.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n140a",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "Mongolia ni siquiera tiene mar.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n140b",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "No tengo mar... pero tengo goles.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n142a",
+"voice": "xOIP6U1wFJZGZqtVhMKY",
+"text": "¿Singapur? Si eres una ciudad.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n142b",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "Una ciudad... que gana penaltis.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n160a",
+"voice": "ztwZnGFc2Casuvd49Dzj",
+"text": "¡Tayikistán! Apréndete el nombre.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n160b",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Taya... qué?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}
