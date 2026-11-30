@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.74,
+  "text": " República Dominicana, 19 millones de dólares.",
+  "words": [
+   {
+    "w": " República",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": " Dominicana,",
+    "s": 0.56,
+    "e": 1.18
+   },
+   {
+    "w": " 19",
+    "s": 1.62,
+    "e": 1.76
+   },
+   {
+    "w": " millones",
+    "s": 1.76,
+    "e": 2.22
+   },
+   {
+    "w": " de",
+    "s": 2.22,
+    "e": 2.46
+   },
+   {
+    "w": " dólares.",
+    "s": 2.46,
+    "e": 2.74
+   }
+  ]
+ }
+]

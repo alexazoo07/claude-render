@@ -1,0 +1,34 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.4,
+  "text": " Dominica, trescientos ochenta mil dólares.",
+  "words": [
+   {
+    "w": " Dominica,",
+    "s": 0.0,
+    "e": 0.68
+   },
+   {
+    "w": " trescientos",
+    "s": 1.14,
+    "e": 1.62
+   },
+   {
+    "w": " ochenta",
+    "s": 1.62,
+    "e": 1.92
+   },
+   {
+    "w": " mil",
+    "s": 1.92,
+    "e": 2.06
+   },
+   {
+    "w": " dólares.",
+    "s": 2.06,
+    "e": 2.4
+   }
+  ]
+ }
+]

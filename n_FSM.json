@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.36,
+  "text": " Micronesia. Sin valor.",
+  "words": [
+   {
+    "w": " Micronesia.",
+    "s": 0.0,
+    "e": 0.76
+   },
+   {
+    "w": " Sin",
+    "s": 0.96,
+    "e": 1.1
+   },
+   {
+    "w": " valor.",
+    "s": 1.1,
+    "e": 1.36
+   }
+  ]
+ }
+]

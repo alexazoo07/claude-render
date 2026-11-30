@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.9,
+  "text": " República Centroafricana, 11 millones de dólares.",
+  "words": [
+   {
+    "w": " República",
+    "s": 0.0,
+    "e": 0.54
+   },
+   {
+    "w": " Centroafricana,",
+    "s": 0.54,
+    "e": 1.54
+   },
+   {
+    "w": " 11",
+    "s": 1.82,
+    "e": 1.98
+   },
+   {
+    "w": " millones",
+    "s": 1.98,
+    "e": 2.36
+   },
+   {
+    "w": " de",
+    "s": 2.36,
+    "e": 2.64
+   },
+   {
+    "w": " dólares.",
+    "s": 2.64,
+    "e": 2.9
+   }
+  ]
+ }
+]
