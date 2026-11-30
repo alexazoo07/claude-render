@@ -175,9 +175,13 @@ const CAM: Float32Array = (() => {
 		const si = SEG_AT[Math.min(TOTAL - 1, f + lead)];
 		const s = SEGS[si], tg = TGT[si];
 		const u = clamp01((f + lead - s.st) / s.len);
-		const tz = Math.log(tg.z) + (isMatch(s) && !s.feat ? 0.03 * u : 0.14 * u); // constant slow push-in: the picture never freezes
+		// the picture never freezes: steady slow push-in on every shot (and a slow drift on the panel scenes)
+		const sec = (f + lead - s.st) / FPS;
+		const montage = isMatch(s) && !s.feat;
+		const tz = Math.log(tg.z) + (montage ? 0.07 * u : Math.min(0.28, 0.055 * sec) + 0.03 * Math.max(0, sec - 5.1));
+		const tx = tg.x + (isMatch(s) || s.t === 'sleep' ? 0 : 30 * sec / tg.z);
 		const a = 0.05;
-		x1 += (tg.x - x1) * a; y1 += (tg.y - y1) * a; z1 += (tz - z1) * a;
+		x1 += (tx - x1) * a; y1 += (tg.y - y1) * a; z1 += (tz - z1) * a;
 		let dx = (x1 - x2) * a, dy = (y1 - y2) * a, dz = (z1 - z2) * a;
 		const zc = Math.exp(z2);
 		const sp = Math.hypot(dx, dy) * zc;
