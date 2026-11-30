@@ -44,6 +44,14 @@ const FEAT: Record<number, Feat> = {
 	187: {post: [['f21a', 'ESP'], ['f21b', 'MAR']], cap: ['España contra Marruecos.', 'Marruecos']},
 	191: {pre: [['f22a', 'COL']], post: [['f22b', 'ARG']], cap: ['Argentina contra Colombia: quedan 7.', 'quedan 7']},
 	194: {pre: [['f23a', 'BRB']], post: [['f23b', 'ESP']], cap: ['Barbados... entre los 4 mejores del mundo.', 'Barbados']},
+	5: {pre: [['n5a', 'DNK']], post: [['n5b', 'ISL']], cap: ['Dinamarca contra Islandia.', 'Islandia']},
+	37: {pre: [['n37a', 'IND']], post: [['n37b', 'LKA']], cap: ['Sri Lanka contra la India.', 'India']},
+	38: {pre: [['n38a', 'CHN']], post: [['n38b', 'VNM']], cap: ['Vietnam contra China.', 'China']},
+	90: {post: [['n90a', 'NOR'], ['n90b', 'FIN']], cap: ['Noruega contra Finlandia.', 'Finlandia']},
+	103: {pre: [['n103a', 'CUB']], post: [['n103b', 'MEX']], cap: ['Cuba contra México.', 'México']},
+	140: {pre: [['n140a', 'JPN']], post: [['n140b', 'MNG']], cap: ['Mongolia contra Japón.', 'Mongolia']},
+	142: {pre: [['n142a', 'AUS']], post: [['n142b', 'SGP']], pens: true, cap: ['Australia contra Singapur.', 'Singapur']},
+	160: {post: [['n160a', 'TJK'], ['n160b', 'PAK']], cap: ['Tayikistán contra Pakistán.', 'Tayikistán']},
 	195: {pre: [['f24a', 'KWT']], post: [['f24b', 'ESP']], cap: ['Semifinal: España contra Kuwait.', 'Semifinal']},
 };
 // one-liners during the fast stretch
@@ -136,7 +144,7 @@ const segTarget = (s: SegT): WCam => {
 		const hgt = b[3] - b[1];
 		b[1] -= hgt * (feat ? 0.45 : 0.3);
 		if (b[2] - b[0] > 3300) return WORLD;
-		return fit(b, feat ? 1.25 : 1.35, 0.48, feat ? 4.2 : 2.2);
+		return fit(b, feat ? 1.45 : 1.4, 0.48, feat ? 4.2 : 2.2);
 	}
 	if (s.t === 'rules') return {x: 1960, y: 560, z: 2.2};
 	if (s.t === 'sleep') return fit(boxOfCells(cellsOfOwner(cellOwn(s.m), TI.ESP)), 3, 1.2, 3.2);
