@@ -1,0 +1,632 @@
+{{Short description|none}}<!-- See this article's self-explanatory title and [[WP:SDNONE]] -->
+{{Redirect|List of largest countries|the largest countries by population|List of countries and dependencies by population}}
+{{Pp|vandalism|small=yes}}
+{{Use dmy dates|date=January 2022}}
+[[File:Fuller projection with largest countries.svg|thumb|upright=1.5|[[Dymaxion map]] of the world with the 30 largest countries and territories by area]]
+
+This is a list of the world's countries and their [[Dependent territory|dependencies]], ranked by total [[Geographic surface area|area]], including land and water.
+
+This list includes entries that are not limited to those in the [[ISO 3166-1]] standard, which covers [[sovereign state]]s and [[dependent territory|dependent territories]]. All 193 [[member states of the United Nations]] plus the two observer states are given a rank number. [[List of states with limited recognition|Largely unrecognised states]] not in ISO 3166-1 are included in the list in ranked order. The areas of such largely unrecognised [[state (polity)|states]] are in most cases also included in the areas of the more widely recognised states that claim the same territory; see the notes in the "Notes" column for each country for clarification.
+
+Not included in the list are entities such as the [[European Union]]{{efn| The [[European Union]] is a unique [[supranational union]]. It covers a total area of {{cvt|4236351|km2}},<ref name="ciastats">{{cite web |url = https://www.cia.gov/the-world-factbook/field/area/country-comparison |title = Country Comparisons – Area |date = 6 July 2023 |website = CIA |access-date = 8 July 2023 |archive-date = 4 February 2021 |archive-url = https://web.archive.org/web/20210204222711/https://www.cia.gov/the-world-factbook/field/area/country-comparison |url-status = dead }}</ref> and would be ranked 7th if it were included (3.0% of world's total land area).}} which do not encompass any non-overlapping preclaimed land. 
+
+This list includes three measurements of area:
+
+* '''Total area:''' the sum of land and water areas within international boundaries and coastlines.
+* '''Land area:''' the aggregate of all land within international boundaries and coastlines, excluding water area.
+* '''Inland water area:''' the sum of the surface areas of all inland water bodies (lakes, [[reservoir]]s, and rivers) within international boundaries and coastlines.<ref>{{cite web|author=Central Intelligence Agency|title=Definitions and notes: Area|url=https://www.cia.gov/the-world-factbook/references/definitions-and-notes/|work=The World Factbook|publisher=Government of the United States|access-date=3 October 2023|archive-date=18 April 2022|archive-url=https://web.archive.org/web/20220418002622/https://www.cia.gov/the-world-factbook/references/definitions-and-notes/|url-status=dead}}</ref> Coastal [[internal waters]] may be included. [[Territorial waters#Territorial sea|Territorial seas]], contiguous zones and [[exclusive economic zone]]s are not included unless otherwise noted.
+
+Total area is taken from the [[United Nations Statistics Division]] unless otherwise noted.<ref>Under "World Summary", see Table 3 and select 'pdf' or 'xls'.{{cite web |url = https://unstats.un.org/unsd/demographic-social/products/dyb/dyb_2022/ |title = Demographic Yearbook – 2022 |date = 2023 |website = unstats.un.org |access-date = 26 December 2023 |archive-date = 22 December 2023 |archive-url = https://web.archive.org/web/20231222095253/https://unstats.un.org/unsd/demographic-social/products/dyb/dyb_2022/ |url-status = live }}</ref> Land and water are taken from the [[Food and Agriculture Organization]] unless otherwise noted.<ref>{{cite web |url = https://www.fao.org/faostat/en/#data/RL |title = FAOSTAT |website = fao.org |access-date = 3 January 2024 |archive-date = 12 November 2016 |archive-url = https://web.archive.org/web/20161112130804/https://www.fao.org/faostat/en/#data/RL |url-status = live }}</ref> The [[CIA World Factbook|CIA ''World Factbook'']] is most often used when different UN departments disagree.<ref name="ciastats"/> Other sources and details for each entry may be specified in the relevant footnote.
+
+{| style=margin:100
+|- style=vertical-align:top
+| [[File:Countries by area.svg|center|thumb|upright=4|Countries of the world by area (legend in {{km2}})]]
+|}
+
+== Countries and dependencies by area ==
+{{For|country rankings by total maritime area|Exclusive economic zone#Rankings by total maritime area}}
+
+{{sticky header}}{{table alignment}}
+{| class="wikitable sortable sticky-header col2left" {{right}}
+!  !! style=width:18em | Country / dependency
+! style=width:9.7em data-sort-type="number" | Total<br/>in {{km2}} (mi<sup>2</sup>)
+! style=width:9.7em data-sort-type="number" | Land<br/>in {{km2}} (mi<sup>2</sup>)
+! style=width:7.5em data-sort-type="number" | Inland water<br/>in {{km2}} (mi<sup>2</sup>)
+! data-sort-type="number" | %<br/>water !! class="unsortable" |
+|-
+| {{ntsh|0}} – || '''{{noflag|[[Earth]]}}''' || {{km2 mi2|510072000}} || {{km2 mi2|148940000}} || {{km2 mi2|361132000}} || 70.8 || 
+|-
+| {{nts|1}} || {{flag|Russia}} || {{km2 mi2|17098246}} || {{km2 mi2|16376870}} || {{km2 mi2|721380}} || 4.2 || {{efn|The largest country in the world, which spans two continents, and most of northern [[Eurasia]]; with about 1/9th of the world's total landmass. Russia's [[European Russia|European portion]] is roughly 4,000,000 {{km2}}, which is around 40% of the total landmass of [[Europe]], making Russia the [[List of European countries by area|largest country]] in Europe; and its [[Siberia|Asian portion]], which covers all of [[North Asia|Northern Asia]], is around 13,100,000 {{km2}}, making Russia the [[List of Asian countries by area|largest country]] in [[Asia]].}}
+|-
+| {{hs|1vend}} – || [[Antarctica]] || {{km2 mi2|14200000}} || {{km2 mi2|14200000}} || 0 || 0 || {{efn|98% of the land area is covered by [[ice]] and [[snow]]. The following countries have [[territorial claims in Antarctica]]: [[Argentine Antarctica|Argentina]] (969,000 {{km2}}), [[Australian Antarctic Territory|Australia]] (5,896,500 {{km2}}), [[Antártica Chilena Province|Chile]] (1,250,000 {{km2}}), [[Adélie Land|France]] (432,000 {{km2}}), [[Ross Dependency|New Zealand]] (450,000 {{km2}}), [[Queen Maud Land|Norway]] (including [[Peter I Island]]) (2,500,000 {{km2}}) and [[British Antarctic Territory|United Kingdom]] (1,395,000 {{km2}}), which to some extent overlap. The area from {{coor d Antarctic|90|W}} to {{coor d Antarctic|150|W}} (2,100,000 {{km2}}) is unclaimed territory. These areas normally have no human inhabitants except scientists.}}
+|-
+| {{nts|2}} || {{flag|Canada}} || {{km2 mi2|9984670}} || {{km2 mi2|9093507}} || {{km2 mi2|891163}} || 8.9 || {{efn|Largest country completely in the [[Western Hemisphere]] by total area (second-largest by land area after the [[United States]]); with the largest surface area of water; largest contiguous country in North America. Total area and water area figures include area covered by freshwater only and do not include internal waters (non-freshwater) of about 1,600,000 {{km2}}, nor territorial waters of 200,000 {{km2}}.<ref>{{cite web |url = https://www150.statcan.gc.ca/n1/pub/11-402-x/2010000/chap/geo/tbl/tbl07-eng.htm |title = Land and freshwater area, by province and territory |author = Statistics Canada |website = www.statcan.gc.ca |access-date = 9 January 2024 |archive-date = 9 December 2023 |archive-url = https://web.archive.org/web/20231209055601/https://www150.statcan.gc.ca/n1/pub/11-402-x/2010000/chap/geo/tbl/tbl07-eng.htm |url-status = live }}</ref><ref>{{cite web|url=https://www.dfo-mpo.gc.ca/oceans/marinezones-zonesmarines/index-eng.html|title=Canada's Ocean Estate|author=Fisheries and Oceans Canada|website=www.dfo-mpo.gc.ca|access-date=4 March 2016|archive-url=https://web.archive.org/web/20160307062818/https://www.dfo-mpo.gc.ca/oceans/marinezones-zonesmarines/index-eng.html|archive-date=7 March 2016}}</ref>}}
+|-
+| {{nowrap| {{nts|3}}}}
+| {{flag|China}} || {{km2 mi2|9596960}} || {{km2 mi2|9326410}} || {{km2 mi2|270550}} || 2.8 || {{efn|Largest country entirely in Asia, and second-largest country in the world by land area. Excludes [[Taiwan]], [[Sino-Indian border dispute|disputed territories with India]], and [[South China Sea Islands|disputed islands in the South China Sea]]. Figures for total area and water area also exclude all coastal and territorial waters.<ref name="ciastats"/>}} {{efn|The [[United Nations Statistics Division]], the ''[[The World Factbook|CIA World Factbook]]'', and the ''[[Encyclopædia Britannica]]'' all rank the United States ahead of China in total area. However, the figures used by each source ''include'' coastal and territorial waters for the United States but ''exclude'' coastal and territorial waters for China. China's coastal and territorial water figures are unknown (no official publication) and thus cannot be added into China's total area figure. But ''Encyclopædia Britannica'' specifies the United States' area excluding coastal and territorial waters as 9,525,067 {{km2}},<ref name="US britan">{{cite encyclopedia |url=https://www.britannica.com/facts/United-States |title=United States |encyclopedia=Encyclopædia Britannica |access-date=4 December 2017 |archive-date=27 September 2021 |archive-url=https://web.archive.org/web/20210927011311/https://www.britannica.com/facts/United-States |url-status=live }}</ref> less than the figure given for China's area by any of the three sources. Therefore, while it can be determined that China has a larger area excluding coastal and territorial waters, it is unclear which country has a larger area including coastal and territorial waters.}}
+|-
+| {{nowrap| {{nts|4}}}}
+| {{left}} {{flag|United States}} || {{right}} {{km2 mi2|9525067}} || {{km2 mi2|9147593}} || {{km2 mi2|377424}} || 4.0 || {{efn|Figures are from the U.S. Census and include "inland" water and "Great Lakes" water, but exclude coastal and territorial water.<ref name=Geography>{{cite web |url = https://www.census.gov/geographies/reference-files/2010/geo/state-area.html |title = State Area Measurements and Internal Point Coordinates |date = 2010 |website = census.gov |access-date = 20 February 2024}}</ref> The [[NOAA]] cites the Great Lakes as an example of internal water,<ref>"Examples of internal waters include rivers, canals, and lakes, including The Great Lakes." {{cite web |url = https://www.noaa.gov/maritime-zones-and-boundaries#internal |title = Maritime Zones and Boundaries |date = 15 February 2024 |website = noaa.gov |access-date = 20 February 2024}}</ref> but the federal government sometimes treats the Great Lakes as "high seas".<ref>"a number of U.S. federal court decisions have treated the Great Lakes as "high seas" for purposes of federal admiralty and maritime jurisdiction as well as for federal criminal jurisdiction." {{cite web |url = https://www.noaa.gov/general-counsel/gc-international-section/great-lakes |title = The Great Lakes |date = 20 March 2023 |website = noaa.gov |access-date = 20 February 2024}}</ref>}}
+|-
+| {{nts|5}} || {{flag|Brazil}} || {{km2 mi2|8510346}} || {{km2 mi2|8460415}} || {{km2 mi2|55352}} || 0.6 || {{efn|Data are from the ''CIA World Factbook''. Largest country in [[South America]], and largest country in the [[Southern Hemisphere]], even discounting its territory north of the Equator.}}
+|-
+| {{nts|6}} || {{flag|Australia}} || {{km2 mi2|7741220}} || {{km2 mi2|7682300}} || {{km2 mi2|58920}} || 0.8 || {{efn|Data are from the ''CIA World Factbook''. [[Geoscience Australia]] gives an official total of 7,668,287 {{km2}}.<ref>{{cite web |url = https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories |title = Land areas of States and Territories |website = ga.gov.au |date = 27 June 2014 |access-date = 15 January 2024 |archive-date = 18 January 2024 |archive-url = https://web.archive.org/web/20240118174336/https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories |url-status = live }}</ref> Largest country in [[Oceania]]. Figures exclude [[States and territories of Australia#External territories|external territories]].<ref>{{cite web |title = Remote Offshore Territories |url = https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/remote-offshore-territories |website = ga.gov.au |date = 27 June 2014 |access-date = 15 January 2024 |archive-date = 15 January 2024 |archive-url = https://web.archive.org/web/20240115161552/https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/remote-offshore-territories |url-status = live}}</ref> and the [[Australian Antarctic Territory]] (5,896,500 {{km2}}).}}
+|-
+| {{hs|end}} – || [[Australian Antarctic Territory]] ([[Australia]])|| {{km2 mi2|5896500 }}|| {{km2 mi2|0}} || {{km2 mi2|0}} || 0.0 || {{efn| Claimed between 160°E–142°E and 136°E–44°38′E 
+<ref>{{cite web | title = Australian Antarctic Territory – Australian Antarctic Program | url = https://www.antarctica.gov.au/about-antarctica/australia-in-antarctica/australian-antarctic-territory/ | website = antarctica.gov.au | date = 15 April 2016 | access-date = 16 March 2026 | archive-date = 12 March 2026 | archive-url = https://web.archive.org/web/20260312070350/https://www.antarctica.gov.au/about-antarctica/australia-in-antarctica/australian-antarctic-territory/ | url-status = live}}</ref>}}
+|-
+| {{nts|7}} || {{flag|India}} || {{km2 mi2|3287263 }}|| {{km2 mi2|2973190}} || {{km2 mi2|314070}} || 9.6 || {{efn|Includes [[List of territorial disputes#Asia|disputed territories]] claimed by India but not under Indian control.}}
+|-
+| {{nts|8}} || {{flag|Argentina}} || {{km2 mi2|2780400}} || {{km2 mi2|2736690}} || {{km2 mi2|43710}} || 1.6 || {{efn|Data are from the ''CIA World Factbook''. Largest [[Spanish language|Spanish]]-speaking country and second-largest country in [[South America]]. Excludes claims on [[Argentine Antarctica]] (969,000 {{km2}}), on [[Falkland Islands|Malvinas/Falkland Islands]] (12,173 {{km2}}) and on [[South Georgia and the South Sandwich Islands]] (3,903 {{km2}}).}}
+|-
+| {{nts|9}} || {{flag|Kazakhstan}} || {{km2 mi2|2724910}} || {{km2 mi2|2699700}} || {{km2 mi2|25202}} || 0.9 || {{efn|Largest [[landlocked country]]. Transcontinental country located in [[Asia]] and [[Europe]].}}
+|-
+| {{hs|end}} – || {{flag|Queen Maud Land}} ([[Norway]]) || {{km2 mi2|2700000}} || {{km2 mi2|0}} || {{km2 mi2|0}} || 0.0 || 
+|-
+| {{nts|10}} || {{flag|Algeria}} || {{km2 mi2|2381741}} || {{km2 mi2|2381741}} || 0 || 0 || {{efn|Largest country in [[Africa]]; also largest in the [[Arab world]] and the [[Mediterranean Basin]]. The area of internal waters is officially reported as 0<ref>{{cite report |title=Global Forest Resources Assessment 2015: Country Report Algeria |language=fr |url=https://www.fao.org/3/a-az147f.pdf |page=12 |publisher=[[Food and Agriculture Organization|FAO]] |access-date=29 December 2015 |archive-date=22 December 2022 |archive-url=https://web.archive.org/web/20221222083508/https://www.fao.org/3/a-az147f.pdf |url-status=live }}</ref> even though several [[chott|seasonal lakes]] and permanent [[List of dams and reservoirs#Algeria|reservoirs]] exist in the country.}}
+|-
+| {{nts|11}} || {{flag|Democratic Republic of the Congo}} || {{km2 mi2|2344858}} || {{km2 mi2|2267048}} || {{km2 mi2|77810}} || 3.3 || {{efn|Second-largest [[French language|French]]-speaking country. Largest country in [[Central Africa|Central]] and [[Sub-Saharan Africa]]. Second-largest country in Africa, has the largest French-speaking city ([[Kinshasa]]). Data are from the ''CIA World Factbook''.}}
+|-
+| {{hs|end}} – || ''{{flagicon|Denmark}} [[Danish Realm|Kingdom of Denmark]]'' || {{km2 mi2|2210573}} || {{km2 mi2|2209913}} || {{km2 mi2|660}} || 0.0 || {{efn|Comprising the total areas of [[Greenland]], the [[Faroes]] and mainland [[Denmark]]. Data are from the ''CIA World Factbook''.}}
+|-
+| {{hs|end}} – || {{flag|Greenland}} ([[Denmark]]) || {{km2 mi2|2166086}} || {{km2 mi2|2166086}} || 0 || 0 || {{efn|Largest [[island]] in the world, largest territory in the [[Danish Realm|Kingdom of Denmark]], and the largest inhabited [[dependent territory|non-sovereign territory]] in the world. A total of 1,755,636 {{km2}} (81%) of the land area is covered by [[ice]]; the ice-free area amounts to 410,450 {{km2}}. Data are from the ''CIA World Factbook''.}}
+|-
+| {{nts|12}} || {{flag|Saudi Arabia}} || {{km2 mi2|2149690}} || {{km2 mi2|2149690}} || 0 || 0 || {{efn|Data are from the ''CIA World Factbook''.|name="ciadata"}}
+|-
+| {{nts|13}} || {{flag|Mexico}} || {{km2 mi2|1964375}} || {{km2 mi2|1943950}} || {{km2 mi2|20425}} || 1.0 || 
+|-
+| {{nts|14}} || {{flag|Indonesia}} || {{km2 mi2|1904569}} || {{km2 mi2|1811569}} || {{km2 mi2|93000}} || 4.9 || {{efn|Transcontinental country located in [[Asia]] and [[Oceania]]. Largest country in [[Southeast Asia]]. Largest [[island country]] and [[archipelagic state]] in the world by area and population. Data are from the ''CIA World Factbook''.}}
+|-
+| {{nts|15}} || {{flag|Sudan}} || {{km2 mi2|1878000}} || {{km2 mi2|1868000}} || {{km2 mi2|10010}} || 0.6 || 
+|-
+| {{nts|16}} || {{flag|Libya}} || {{km2 mi2|1759540}} || {{km2 mi2|1759540}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|British Antarctic Territory}} ([[UK]]) || {{km2 mi2|1709400}} || {{km2 mi2|0}} || {{km2 mi2|0}} || 0.0 ||
+|-
+| {{nts|17}} || {{flag|Iran}} || {{km2 mi2|1648195}} || {{km2 mi2|1622500}} || {{km2 mi2|25695}} || 1.6 || {{efn|Data are from the CIA<ref name="ciastats"/> The UN lists a figure of 1,628,750 {{km2}}, which refers to land area only.}}
+|-
+| {{hs|end}} – || [[Marie Byrd Land]] ([[Terra_nullius|Unclaimed]]) || {{km2 mi2|1610400}} || {{km2 mi2|0}} || {{km2 mi2|0}} || 0.0 ||
+|-
+| {{nts|18}} || {{flag|Mongolia}} || {{km2 mi2|1564116}} || {{km2 mi2|1557507}} || {{km2 mi2|6609}} || 0.4 || 
+|-
+| {{hs|end}} – || {{flag|Argentine Antarctica}} ([[Argentina]])|| {{km2 mi2|1461597}} || {{km2 mi2|0}} || {{km2 mi2|0}} || 0.0 ||{{efn|[[Departments of Argentina|Department]] of [[Tierra del Fuego Province, Argentina|Tierra del Fuego]]}}
+|-
+| {{nts|19}} || {{flag|Peru}} || {{km2 mi2|1285216}} || {{km2 mi2|1279996}} || {{km2 mi2|5220}} || 0.4 || 
+|-
+| {{nts|20}} || {{flag|Chad}} || {{km2 mi2|1284000}} || {{km2 mi2|1259200}} || {{km2 mi2|24800}} || 1.9 || {{efn|Largest landlocked country in Africa.}}
+|-
+| {{nts|21}} || {{flag|Niger}} || {{km2 mi2|1267000}} || {{km2 mi2|1266700}} || {{km2 mi2|300}} || 0 || 
+|-
+|{{hs|end}} –||{{flagdeco|Chilean Antarctic Territory}} [[Chilean Antarctic Territory]] ([[Chile]]) || {{km2 mi2|1250268}} || {{km2 mi2|0}} || {{km2 mi2|0}} || 0 || {{efn|[[Antártica (commune)|Commune of Antártica]], in the [[Magallanes Region]]}}
+|-
+| {{nts|22}} || {{flag|Angola}} || {{km2 mi2|1246700}} || {{km2 mi2|1246700}} || 0 || 0 || 
+|-
+| {{nts|23}} || {{flag|Mali}} || {{km2 mi2|1240192}} || {{km2 mi2|1220190}} || {{km2 mi2|20000}} || 1.6 || 
+|-
+| {{nts|24}} || {{flag|South Africa}} || {{km2 mi2|1219090}} || {{km2 mi2|1214470}} || {{km2 mi2|4620}} || 0.4 || {{efn|name="ciadata"}}
+|-
+| {{nts|25}} || {{flag|Colombia}} || {{km2 mi2|1138910}} || {{km2 mi2|1038700}} || {{km2 mi2|100210}} || 8.8 || {{efn|name="ciadata"}}
+|-
+| {{nts|26}} || {{flag|Ethiopia}} || {{km2 mi2|1104300}} || {{km2 mi2|1096570}} || {{km2 mi2|7730}} || 0.7 || {{efn|Excludes the [[Ilemi Triangle]] (14,000 {{km2}}). Data are from the ''CIA World Factbook''.}}
+|-
+| {{nts|27}} || {{flag|Bolivia}} || {{km2 mi2|1098581}} || {{km2 mi2|1083300}} || {{km2 mi2|15280}} || 1.4 || 
+|-
+| {{nts|28}} || {{flag|Mauritania}} || {{km2 mi2|1030700}} || {{km2 mi2|1030700}} || 0 || 0 || 
+|-
+| {{nts|29}} || {{flag|Egypt}} || {{km2 mi2|1001450}} || {{km2 mi2|995450}} || {{km2 mi2|6000}} || 0.6 || {{efn|Transcontinental country located in [[Asia]] and [[Africa]]. Data are from the ''CIA World Factbook''.}}
+|-
+| {{nts|30}} || {{flag|Tanzania}} || {{km2 mi2|947303}} || {{km2 mi2|885800}} || {{km2 mi2|61500}} || 6.5 || 
+|-
+| {{nts|31}} || {{flag|Nigeria}} || {{km2 mi2|923768}} || {{km2 mi2|910770}} || {{km2 mi2|13000}} || 1.4 || 
+|-
+| {{nts|32}} || {{flag|Venezuela}} || {{km2 mi2|912050}} || {{km2 mi2|882050}} || {{km2 mi2|30000}} || 3.3 || {{efn|Excludes claims in [[Guyana–Venezuela territorial dispute]] (160,000 {{km2}}). Data are from the ''CIA World Factbook''.}}
+|-
+| {{nts|33}} || {{flag|Pakistan}} || {{km2 mi2|882363}} || {{km2 mi2|857143}} || {{km2 mi2|25220}} || 2.9 || {{efn|Data from the CIA<ref name="ciastats"/> has been supplemented with commonly-given figures for disputed areas administered by Pakistan: [[Azad Kashmir]] (13,297 {{km2}})
+<ref>{{cite book |url = https://books.google.com/books?id=g09bDwAAQBAJ |title = Kashmir: History, Politics, Representation |date = 2018 |isbn = 978-1-107-18197-7 |access-date = 18 January 2024 |last1 = Zutshi |first1 = Chitralekha |publisher = Cambridge University Press |archive-date = 18 February 2024 |archive-url = https://web.archive.org/web/20240218174520/https://books.google.com/books?id=g09bDwAAQBAJ |url-status = live }}</ref> and [[Gilgit-Baltistan]] (72,971 {{km2}}),<ref>{{cite web |url = https://unpo.org/article/15483 |title = Gilgit Baltistan: Impact Of Climate Change On Biodiversity |date = 11 February 2013 |website = unpo.org |access-date = 18 January 2024 |archive-date = 18 January 2024 |archive-url = https://web.archive.org/web/20240118070033/https://unpo.org/article/15483 |url-status = live }}</ref> assumed to be land.}}
+|-
+| {{nts|34}} || {{flag|Namibia}} || {{km2 mi2|824292}} || {{km2 mi2|823290}} || {{km2 mi2|1002}} || 0.1 || {{efn|name="ciadata"}}
+|-
+| {{nts|35}} || {{flag|Mozambique}} || {{km2 mi2|799380}} || {{km2 mi2|786380}} || {{km2 mi2|13000}} || 1.6 || 
+|-
+| {{nts|36}} || {{flag|Turkey}} || {{km2 mi2|783562}} || {{km2 mi2|769632}} || {{km2 mi2|13930}} || 1.8 || {{efn|Data are from the ''CIA World Factbook''. Transcontinental country located in [[Asia]] and [[Europe]].}}
+|-
+| {{nts|37}} || {{flag|Chile}} || {{km2 mi2|756102}} || {{km2 mi2|743812}} || {{km2 mi2|12290}} || 1.6 || {{efn|Excludes [[Antártica Chilena Province|claims in Antarctica]]. Data are from the ''CIA World Factbook''.}}
+|-
+| {{nts|38}} || {{flag|Zambia}} || {{km2 mi2|752612}} || {{km2 mi2|743390}} || {{km2 mi2|9220}} || 1.2 || 
+|-
+| {{nts|39}} || {{flag|Myanmar}} || {{km2 mi2|676578}} || {{km2 mi2|653508}} || {{km2 mi2|23070}} || 3.4 || 
+|-
+| {{nts|40}} || {{flag|Afghanistan}} || {{km2 mi2|652864}} || {{km2 mi2|652230}} || {{km2 mi2|630}} || 0.1 || 
+|-
+| {{nts|41}} || {{flag|South Sudan}} || {{km2 mi2|644329}} ||  ||  ||  || {{efn|Figure is from the CIA<ref name="ciastats"/> and South Sudan's official site.<ref>{{cite web |url = https://www.ssnbss.org/ |title = The National Bureau of Statistics |access-date = 18 January 2024 |archive-date = 4 January 2024 |archive-url = https://web.archive.org/web/20240104140223/https://www.ssnbss.org/ |url-status = live }}</ref> The UN Statistics division gives a figure of 658,841, while the UN FAO gives a water area of 1,980 {{km2}} and a land area of only 631,930 {{km2}}. Academic articles give varying totals between 619,000 {{km2}}<ref>{{cite journal |last1=Jordan |first1=L. |title=Applying Thiessen Polygon Catchment Areas and Gridded Population Weights to Estimate Conflict-Driven Population Changes in South Sudan |journal=ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences |date=19 October 2017 |volume=IV-4/W2 |pages=23–30 |doi=10.5194/isprs-annals-IV-4-W2-23-2017 |doi-access=free |bibcode=2017ISPAn44W2...23J }}</ref> and 658,842 {{km2}}.<ref>{{cite journal |url = https://dergipark.org.tr/en/pub/ejar/issue/81751/1410470 |title = The Challenges and Prospects of South Sudan Agriculture |date = 26 December 2023 |journal = Eurasian Journal of Agricultural Research |volume = 7 |issue = 2 |pages = 101–108 |access-date = 18 January 2024 |last1 = Kose |first1 = Musa |last2 = Kongas |first2 = Kuyu |archive-date = 18 January 2024 |archive-url = https://web.archive.org/web/20240118201723/https://dergipark.org.tr/en/pub/ejar/issue/81751/1410470 |url-status = live }}</ref>}}
+|-
+| {{nts|42}} || {{flag|France}} || {{km2 mi2|643801}} || {{km2 mi2|640427}} || {{km2 mi2|3374}} || 0.5 || {{efn|Figures include [[metropolitan France]] (in Europe) as well as the five [[overseas departments and regions of France|overseas regions]]. This does not include [[New Caledonia]], the five autonomous [[overseas collectivity|overseas collectivities]], and the two uninhabited territories (the [[French Southern and Antarctic Lands|French Southern Territories]] and [[Clipperton Island]]). The [[Institut national de la statistique et des études économiques]] (National Institute for Statistics and Economic Studies), gives an area figure of 632,702 {{km2}}.<ref>{{cite web |url = https://www.insee.fr/fr/statistiques/1405599?geo=METRO-1+FE-1+METRO-1 |title = Territory comparator |access-date = 12 January 2024 |archive-date = 13 January 2024 |archive-url = https://web.archive.org/web/20240113032154/https://www.insee.fr/fr/statistiques/1405599?geo=METRO-1+FE-1+METRO-1 |url-status = live }}</ref> Largest country in the European Union.}}
+|-
+| {{nts|43}} || {{flag|Somalia}} || {{km2 mi2|637657}} || {{km2 mi2|627340}} || {{km2 mi2|10320}} || 1.6 || {{efn|Includes [[Somaliland]].}}
+|-
+| {{nts|44}} || {{flag|Central African Republic}} || {{km2 mi2|622984}} || {{km2 mi2|622984}} || 0 || 0 || 
+|-
+| {{nts|45}} || {{flag|Ukraine}} || {{km2 mi2|603550}} || {{km2 mi2|579330}} || {{km2 mi2|24220}} || 4.0 || {{efn| Includes [[Crimea]] (26,945 {{km2}}) and other territories annexed by Russia but internationally recognized as part of Ukraine.<ref>{{cite web |url = https://www.citypopulation.de/en/ukraine/cities/ |title = Ukraine: Provinces and Major Cities |date = 22 October 2022 |website = City Population |access-date = 29 October 2023}}</ref> 115,440 {{km2}} or 19% [[Territorial control during the Russo-Ukrainian War|occupied by the Russian Federation]] as of 22 July 2025.<ref>[https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-july-23-2025 The Russia-Ukraine War Report Card, July 23, 2025]</ref>}}
+|-
+| {{nts|46}} || {{flag|Madagascar}} || {{km2 mi2|587041}} || {{km2 mi2|581540}} || {{km2 mi2|5501}} || 0.9 || 
+|-
+| {{nts|47}} || {{flag|Botswana}} || {{km2 mi2|582000}} || {{km2 mi2|566730}} || {{km2 mi2|15000}} || 2.6 || {{efn|name="ciadata"}}
+|-
+| {{nts|48}} || {{flag|Kenya}} || {{km2 mi2|580367}} || {{km2 mi2|569140}} || {{km2 mi2|11227}} || 1.9 || 
+|-
+| {{hs|end}} – || ''{{flag|France}} ([[Metropolitan France|metropolitan]])'' || {{km2 mi2|551500}} || {{km2 mi2|549970}} || {{km2 mi2|1530}} || 0.3 || {{efn|[[Metropolitan France]] (the part of [[France]] located in Europe). Data are from the ''CIA World Factbook''.}}
+|-
+| {{nts|49}} || {{flag|Thailand}} || {{km2 mi2|513120}} || {{km2 mi2|510890}} || {{km2 mi2|2230}} || 0.4 || 
+|-
+| {{nts|50}} || {{flag|Spain}} || {{km2 mi2|505370}} || {{km2 mi2|498980}} || {{km2 mi2|6390}} || 1.3 || 
+|-
+| {{nts|51}} || {{flag|Turkmenistan}} || {{km2 mi2|488100}} || {{km2 mi2|469930}} || {{km2 mi2|18170}} || 3.7 || 
+|-
+| {{nts|52}} || {{flag|Cameroon}} || {{km2 mi2|475650}} || {{km2 mi2|472710}} || {{km2 mi2|2730}} || 0.6 || {{efn|name="ciadata"}}
+|-
+| {{nts|53}} || {{flag|Papua New Guinea}} || {{km2 mi2|462840}} || {{km2 mi2|452860}} || {{km2 mi2|9980}} || 2.2 || 
+|-
+| {{nts|54}} || {{flag|Yemen}} || {{km2 mi2|455503}} || {{km2 mi2|455503}} || 0 || 0 || {{efn| Figure is from Yemen's Ministry of Water and Environment.<ref name="area">{{cite web|url=https://ye.chm-cbd.net/sites/ye/files/2022-05/NSES.pdf|title=THE NATIONAL STRATEGY FOR ENVIRONMENTAL SUSTAINABILITY 2005-2015 AND NATIONAL ENVIRONMENTAL ACTION PLAN 2005-2010|publisher=Republic of Yemen Ministry of Water and Environment Environment Protection Agency}}</ref> May not include territory ceded by Saudi Arabia in the [[Treaty of Jeddah (2000)|Jeddah Treaty]] due to the [[Saudi–Yemen barrier]]. The ''CIA World Factbook'' gives a much larger figure of 527,968 {{km2}}.}}
+|-
+| {{nts|55}} || {{flag|Sweden}} || {{km2 mi2|450295}} || {{km2 mi2|407284}} || {{km2 mi2|40142}} || 9.0 || {{efn|Data by the World Factbook.<ref>{{Cite web|url=https://www.cia.gov/the-world-factbook/countries/sweden/#geography|title=Sweden|date=16 March 2024|publisher=Central Intelligence Agency|via=CIA.gov|access-date=16 March 2024|archive-date=10 January 2021|archive-url=https://web.archive.org/web/20210110072816/https://www.cia.gov/the-world-factbook/countries/sweden#geography|url-status=dead}}</ref>}}
+|-
+| {{hs|end}} – || [[File:Flag_of_the_Ross_Dependency_(unofficial).svg|Ross Dependency flag (unofficial)|23px|border]] [[Ross Dependency]] ([[New Zealand]]) || {{km2 mi2|450000}} || {{km2 mi2|0}} || {{km2 mi2|0}} || 0.0 || 
+|-
+| {{nts|56}} || {{flag|Uzbekistan}} || {{km2 mi2|447400}} || {{km2 mi2|425400}} || {{km2 mi2|22000}} || 4.9 || 
+|-
+| {{nts|57}} || {{flag|Morocco}} || {{km2 mi2|446550}} || {{km2 mi2|446300}} || {{km2 mi2|250}} || 0.1 || {{efn|Does not include the disputed [[Western Sahara]], shown separately. If the whole of Western Sahara is included (which Morocco controls approximately two-thirds of), the area would be 710,800 {{km2}} and the rank would be #39.}}
+|-
+| {{nts|58}} || {{flag|Iraq}} || {{km2 mi2|438317}} || {{km2 mi2|437367}} || {{km2 mi2|950}} || 0.2 || {{efn|Data are from the ''CIA World Factbook''. The UN figure of 435,052 {{km2}} excludes the three autonomous provinces of [[Iraqi Kurdistan]].}}
+|-
+| {{nts|59}} || {{flag|Paraguay}} || {{km2 mi2|406752}} || {{km2 mi2|397300}} || {{km2 mi2|9452}} || 2.3 || 
+|-
+| {{nts|60}} || {{flag|Zimbabwe}} || {{km2 mi2|390757}} || {{km2 mi2|386850}} || {{km2 mi2|3910}} || 1.0 || 
+|-
+| {{nts|61}} || {{flag|Norway}} || {{km2 mi2|386224}} || {{km2 mi2|366704}} || {{km2 mi2|19520}} || 5.1 || {{efn|Data are from the ''CIA World Factbook''. The [[Norway|Kingdom of Norway]], including [[Jan Mayen]] and [[Svalbard]], but excluding [[Bouvet Island]] and the [[territorial claims in Antarctica|Antarctic territorial claims]] of ''[[Peter I Island]]'' and ''[[Queen Maud Land]]''.}}
+|-
+| {{nts|62}} || {{flag|Japan}} || {{km2 mi2|377915}} || {{km2 mi2|364485}} || {{km2 mi2|13430}} || 3.6 || {{efn|Data are from the ''CIA World Factbook''. The [[Geospatial Information Authority of Japan]] gives a total of 377,975 {{km2}}.<ref>{{cite web |title=Area Survey by Prefectures, Cities, Towns and Villages in Japan |url=https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm |publisher=[[Geospatial Information Authority of Japan]] |access-date=8 July 2021 |language=ja |date=29 June 2023 |archive-date=1 January 2021 |archive-url=https://web.archive.org/web/20210101044323/https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm |url-status=live}}</ref>}}
+|-
+| {{nts|63}} || {{flag|Germany}} || {{km2 mi2|357581}} || {{km2 mi2|349390}} || {{km2 mi2|7860}} || 2.2 || {{efn|Before the 1990 [[German reunification]], [[West Germany]] was 248,577 {{km2}} and [[East Germany]] was 108,333 {{km2}}.}}
+|-
+| {{hs|end}} – || {{flag|Adélie Land}} ([[France]])|| {{km2 mi2|351000}} || {{km2 mi2|0}} || {{km2 mi2|0}} || 0 ||{{efn|Province of [[French Southern and Antarctic Lands]]}} 
+|-
+| {{nts|64}} || {{flag|Republic of the Congo}} || {{km2 mi2|342000}} || {{km2 mi2|341500}} || {{km2 mi2|500}} || 0.1 || 
+|-
+| {{nts|65}} || {{flag|Finland}} || {{km2 mi2|338145}} || {{km2 mi2|303815}} || {{km2 mi2|34330}} || 10.2 || {{efn|Includes [[Åland]] (1,552 {{km2}}). Data are from the ''CIA World Factbook''.}}
+|-
+| {{nts|66}} || {{flag|Vietnam}} || {{km2 mi2|331340}} || {{km2 mi2|313429}} || {{km2 mi2|17801}} || 5.4 || 
+|-
+| {{nts|67}} || {{flag|Malaysia}} || {{km2 mi2|330621}} || {{km2 mi2|329432}} || {{km2 mi2|1190}} || 0.4 || 
+|-
+| {{hs|end}} – || ''{{flag|Norway}} (mainland)'' || {{km2 mi2|323802}} || {{km2 mi2|304282}} || {{km2 mi2|19520}} || 6.0 || {{efn|Data are from the ''CIA World Factbook''. Excluding [[Bouvet Island]] (49 {{km2}}), [[Jan Mayen]] (377 {{km2}}), and [[Svalbard]] (62,045 {{km2}}), shown separately, and the [[territorial claims in Antarctica|Antarctic territorial claims]] of ''[[Peter I Island]]'' (154 {{km2}}) and ''[[Queen Maud Land]]'' (2,700,000 {{km2}}).}}
+|-
+| {{nts|68}} || {{flag|Ivory Coast}} || {{km2 mi2|322462}} || {{km2 mi2|318000}} || {{km2 mi2|4460}} || 1.4 || 
+|-
+| {{nts|69}} || {{flag|Poland}} || {{km2 mi2|312685}} || {{km2 mi2|304255}} || {{km2 mi2|8430}} || 3.7 || 
+|-
+| {{nts|70}} || {{flag|Oman}} || {{km2 mi2|309500}} || {{km2 mi2|309500}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{nts|71}} || {{flag|Italy}} || {{km2 mi2|302068}} || {{km2 mi2|295717}} || {{km2 mi2|6350}} || 2.1 || 
+|-
+| {{nts|72}} || {{flag|Philippines}} || {{km2 mi2|300000}} || {{km2 mi2|298170}} || {{km2 mi2|1830}} || 0.6 || {{efn|The UN and CIA agree on the figure of exactly 300 thousand {{km2}}, but some academic sources give a much higher total of 343,448 {{km2}}.<ref>{{cite journal |title = "I Want to See a Drowning-Free Philippines": A Qualitative Study of the Current Situation, Key Challenges and Future Recommendations for Drowning Prevention in the Philippines |date = 2021 |journal = International Journal of Environmental Research and Public Health |doi = 10.3390/ijerph18020381 |doi-access = free |last1 = Guevarra |first1 = Jonathan P. |last2 = Franklin |first2 = Richard C. |last3 = Peden |first3 = Amy E. |volume = 18 |issue = 2 |page = 381 |pmid = 33419053 |pmc = 7825393 }}</ref><ref>{{cite web |url = https://www.dlsu.edu.ph/wp-content/uploads/dlsu-research-congress-proceedings/2013/SEE/SEE-I-007.pdf |title = Land Use Efficiency in Southern Philippines Provinces |date = 2013 |website = dlsu.edu.ph/ |access-date = 18 January 2024 |archive-date = 18 February 2024 |archive-url = https://web.archive.org/web/20240218174705/https://www.dlsu.edu.ph/wp-content/uploads/dlsu-research-congress-proceedings/2013/SEE/SEE-I-007.pdf |url-status = live }}</ref>}}
+|-
+| {{nts|73}} || {{flag|Ecuador}} || {{km2 mi2|283561}} || {{km2 mi2|276841}} || {{km2 mi2|6720}} || 2.4 || {{efn|Data are from the ''CIA World Factbook'', which includes the [[Galápagos Islands]] (7,880 {{km2}}).<ref name="ciastats"/> UN figures give a total of 257,215 {{km2}}.}}
+|-
+| {{nts|74}} || {{flag|Burkina Faso}} || {{km2 mi2|274200}} || {{km2 mi2|273800}} || {{km2 mi2|400}} || 0.2 || {{efn|name="ciadata"}}
+|-
+| {{nts|75}} || {{flag|New Zealand}} || {{km2 mi2|268838}} || {{km2 mi2|264537}} || {{km2 mi2|4301}} || 1.6 || {{efn|Data are from the ''CIA World Factbook''. Figures exclude the [[Cook Islands]], [[Niue]], and [[Tokelau]], shown separately, as well as the Antarctic claim of [[Ross Dependency]].}}
+|-
+| {{nts|76}} || {{flag|Gabon}} || {{km2 mi2|267668}} || {{km2 mi2|257670}} || {{km2 mi2|10000}} || 3.7 || 
+|-
+| {{hs|end}} – || {{flag|Western Sahara}} [[Western Sahara conflict|(disputed)]] || {{km2 mi2|266000}} || {{km2 mi2|266000}} || 0 || 0 ||
+|-
+| {{nts|77}} || {{flag|Guinea}} || {{km2 mi2|245857}} || {{km2 mi2|245717}} || {{km2 mi2|140}} || 0.1 || {{efn|name="ciadata"}}
+|-
+| {{nts|78}} || {{flag|United Kingdom}} || {{km2 mi2|244376}} || {{km2 mi2|242741}} || {{km2 mi2|1635}} || 0.7 || {{efn|Data is from the UK [[Office for National Statistics]] as supplied to the UN.<ref name="ONS Standard Area Measurement">{{cite web |url=https://geoportal.statistics.gov.uk/datasets/ons::standard-area-measurements-for-administrative-areas-december-2023-in-the-uk/about |title=Standard Area Measurements for Administrative Areas (December 2023) in the UK |author=<!--Not stated--> |date=31 May 2024 |website=[[ONS Open Geography Portal|Open Geography Portal]] |publisher=Office for National Statistics |access-date=7 June 2024 }}</ref> Excludes the three [[Crown Dependencies]] (768 {{km2}}) and the 14 [[British Overseas Territories]] (1,742,857 {{km2}}), each shown separately.}}
+|-
+| {{nts|79}} || {{flag|Uganda}} || {{km2 mi2|241550}} || {{km2 mi2|200520}} || {{km2 mi2|41030}} || 17.0 || 
+|-
+| {{nts|80}} || {{flag|Ghana}} || {{km2 mi2|238537}} || {{km2 mi2|227533}} || {{km2 mi2|11000}} || 4.6 || 
+|-
+| {{nts|81}} || {{flag|Romania}} || {{km2 mi2|238398}} || {{km2 mi2|230080}} || {{km2 mi2|8320}} || 3.5 || 
+|-
+| {{nts|82}} || {{flag|Laos}} || {{km2 mi2|236800}} || {{km2 mi2|230800}} || {{km2 mi2|6000}} || 2.5 || {{efn|Only landlocked country in [[Southeast Asia]].}}
+|-
+| {{nts|83}} || {{flag|Guyana}} || {{km2 mi2|214969}} || {{km2 mi2|196850}} || {{km2 mi2|18120}} || 8.4 || 
+|-
+| {{nts|84}} || {{flag|Belarus}} || {{km2 mi2|207600}} || {{km2 mi2|202900}} || {{km2 mi2|4700}} || 2.3 || {{efn|Data are from the ''CIA World Factbook''. Largest [[landlocked country]] in [[Europe]].}}
+|-
+| {{nts|85}} || {{flag|Kyrgyzstan}} || {{km2 mi2|199949}} || {{km2 mi2|191800}} || {{km2 mi2|8150}} || 4.1 || 
+|-
+| {{nts|86}} || {{flag|Senegal}} || {{km2 mi2|196712}} || {{km2 mi2|192530}} || {{km2 mi2|4180}} || 2.1 || 
+|-
+| {{nts|87}} || {{flag|Syria}} || {{km2 mi2|185180}} || {{km2 mi2|183630}} || {{km2 mi2|1550}} || 0.8 || {{efn|Includes the parts of the [[Golan Heights]] (1,295 {{km2}}) occupied by [[Israel]].}}
+|-
+| {{nts|88}} || {{flag|Cambodia}} || {{km2 mi2|181035}} || {{km2 mi2|176520}} || {{km2 mi2|4520}} || 2.5 || 
+|-
+| {{hs|end}} – || {{flag|Somaliland}} || {{km2 mi2|177000}} ||  ||  ||  || {{efn|Somaliland is claimed in whole by [[Somalia]].<ref>{{cite web |url = https://www.bbc.com/news/world-africa-14115069 |title = Somaliland profile |date = 2 January 2024 |website = BBC |access-date = 18 January 2024 |archive-date = 16 December 2020 |archive-url = https://web.archive.org/web/20201216233149/https://www.bbc.com/news/world-africa-14115069 |url-status = live }}</ref>}}
+|-
+| {{nts|89}} || {{flag|Uruguay}} || {{km2 mi2|176215}} || {{km2 mi2|175015}} || {{km2 mi2|1200}} || 0.7 || 
+|-
+| {{nts|90}} || {{flag|Suriname}} || {{km2 mi2|163820}} || {{km2 mi2|156000}} || {{km2 mi2|7820}} || 4.8 || {{efn|Smallest country in [[South America]].}}
+|-
+| {{nts|91}} || {{flag|Tunisia}} || {{km2 mi2|163610}} || {{km2 mi2|155360}} || {{km2 mi2|8250}} || 5.0 || 
+|-
+|-
+| {{nts|92}} || {{flag|Bangladesh}} || {{km2 mi2|148460}} || {{km2 mi2|130170}} || {{km2 mi2|18290}} || 12.3 || {{efn|Area according to [[Bangladesh Bureau of Statistics]] is 147,570 {{km2}}.<ref>{{cite web |url = https://bbs.portal.gov.bd/sites/default/files/files/bbs.portal.gov.bd/page/da60336f_6399_4573_b903_6a137aef7805/2022-09-01-08-57-770ed16219162249611768b8dcd9de5d.pdf |title = Bangladesh Selected Statistics |date = 1 July 2022 |website = bbs.gov.bd |access-date = 8 July 2023 |archive-date = 8 July 2023 |archive-url = https://web.archive.org/web/20230708211142/https://bbs.portal.gov.bd/sites/default/files/files/bbs.portal.gov.bd/page/da60336f_6399_4573_b903_6a137aef7805/2022-09-01-08-57-770ed16219162249611768b8dcd9de5d.pdf |url-status = live }}</ref>}}
+|-
+| {{nts|93}} || {{flag|Nepal}} || {{km2 mi2|147181}} || {{km2 mi2|143350}} || {{km2 mi2|3830}} || 2.6 || {{efn|The Government of Nepal gives its area as 147,516 {{km2}}, which includes an additional 335 square kilometers of disputed territory under Indian administration.<ref>{{cite web |title = Government unveils new political map including Kalapani, Lipulekh and Limpiyadhura inside Nepal borders |url = https://kathmandupost.com/national/2020/05/20/government-unveils-new-political-map-including-kalapani-lipulekh-and-limpiyadhura-inside-nepal-borders |website = kathmandupost.com |access-date = 20 May 2020 |archive-date = 4 January 2023 |archive-url = https://web.archive.org/web/20230104090716/https://kathmandupost.com/national/2020/05/20/government-unveils-new-political-map-including-kalapani-lipulekh-and-limpiyadhura-inside-nepal-borders |url-status = live }}</ref>}}
+|-
+| {{nts|94}} || {{flag|Tajikistan}} || {{km2 mi2|144100}} || {{km2 mi2|141510}} || {{km2 mi2|2590}} || 1.8 || 
+|-
+| {{hs|end}} – || {{flag|England}} || {{km2 mi2|132932}} || {{km2 mi2|130310}} || {{km2 mi2|2622}} || 2.0 || {{efn|England is a constituent country of the [[UK]].<ref name="ONS Standard Area Measurement"/>}}
+|-
+| {{nts|95}} || {{flag|Greece}} || {{km2 mi2|131957}} || {{km2 mi2|128900}} || {{km2 mi2|1310}} || 2.3 || 
+|-
+| {{nts|96}} || {{flag|Nicaragua}} || {{km2 mi2|130373}} || {{km2 mi2|120340}} || {{km2 mi2|10030}} || 7.7 || {{efn|Largest country in [[Central America]].}}
+|-
+| {{nts|97}} || {{flag|North Korea}} || {{km2 mi2|120538}} || {{km2 mi2|120410}} || {{km2 mi2|130}} || 0.1 || {{efn|Excludes claim on South Korea.}}
+|-
+| {{nts|98}} || {{flag|Malawi}} || {{km2 mi2|118484}} || {{km2 mi2|94080}} || {{km2 mi2|24404}} || 20.6 || {{efn|Data are from the ''CIA World Factbook''. The UN Statistics division gives an area of 94,552 {{km2}} which may exclude parts of [[Lake Malawi]] considered integral by some definitions.}}
+|-
+| {{nts|99}} || {{flag|Eritrea}} || {{km2 mi2|117600}} || {{km2 mi2|101000}} || {{km2 mi2|16600}} || 14.1 || {{efn|Data are from the ''CIA World Factbook''. The UN FAO gives land and water figures of 121041 {{km2}} and 589 {{km2}}, respectively.}}
+|-
+| {{nts|100}} || {{flag|Benin}} || {{km2 mi2|114763}} || {{km2 mi2|112760}} || {{km2 mi2|2000}} || 1.7 || 
+|-
+| {{nts|101}} || {{flag|Honduras}} || {{km2 mi2|112492}} || {{km2 mi2|111890}} || {{km2 mi2|600}} || 0.5 || 
+|-
+| {{nts|102}} || {{flag|Liberia}} || {{km2 mi2|111369}} || {{km2 mi2|96320}} || {{km2 mi2|15049}} || 13.5 || {{efn|name="ciadata"}}
+|-
+| {{nts|103}} || {{flag|Bulgaria}} || {{km2 mi2|110879}} || {{km2 mi2|108489}} || {{km2 mi2|2390}} || 2.2 || {{efn|Data are from the ''CIA World Factbook''. Largest country in the [[Balkans]] by continental area within the Balkans.}}
+|-
+| {{nts|104}} || {{flag|Cuba}} || {{km2 mi2|109884}} || {{km2 mi2|109884}} || 0 || 0 || {{efn|Largest country in the [[West Indies]]. Official area.}}
+|-
+| {{nts|105}} || {{flag|Guatemala}} || {{km2 mi2|108889}} || {{km2 mi2|107160}} || {{km2 mi2|1730}} || 1.6 || 
+|-
+| {{nts|106}} || {{flag|Iceland}} || {{km2 mi2|103000}} || {{km2 mi2|100830}} || {{km2 mi2|2170}} || 2.1 || 
+|-
+| {{nts|107}} || {{flag|South Korea}} || {{km2 mi2|100432}} || {{km2 mi2|97600}} || {{km2 mi2|2800}} || 2.8 || {{efn|Excludes claim on North Korea.}}
+|-
+| {{nts|108}} || {{flag|Hungary}} || {{km2 mi2|93025}} || {{km2 mi2|91260}} || {{km2 mi2|1770}} || 1.9 || 
+|-
+| {{nts|109}} || {{flag|Portugal}} || {{km2 mi2|92090}} || {{km2 mi2|91470}} || {{km2 mi2|620}} || 0.45 || 
+|-
+| {{nts|110}} || {{flag|Jordan}} || {{km2 mi2|89318}} || {{km2 mi2|88794}} || {{km2 mi2|524}} || 0.6 || 
+|-
+| {{nts|111}} || {{flag|Serbia}} || {{km2 mi2|88499}} || {{km2 mi2|88499}} || 0 || 0 || {{efn|Figures are official and include Serbia's claim on [[Kosovo]]. The 2023 Statistical Yearbook describes its figure as "provisional" and "land area".<ref>{{cite web |url = https://publikacije.stat.gov.rs/G2023/PdfE/G20232056.pdf |title = Statistical Yearbook 2023 |date = 2023 |website = stat.gov.rs |access-date = 18 January 2024 |archive-date = 5 February 2024 |archive-url = https://web.archive.org/web/20240205200328/https://publikacije.stat.gov.rs/G2023/PdfE/G20232056.pdf |url-status = live }}</ref> The UN FAO estimates some 900 {{km2}} of water area. The ''CIA World Factbook'' gives separate figures for Serbia (77,474 {{km2}}) and Kosovo (10,877 {{km2}}).<ref name="ciastats"/>}}
+|-
+| {{nts|112}} || {{flag|Azerbaijan}} || {{km2 mi2|86600}} || {{km2 mi2|82650}} || {{km2 mi2|3950}} || 4.6 || {{efn|Largest country in the [[Caucasus]]. Transcontinental country located in [[Asia]] and [[Europe]].}}
+|-
+| {{nts|113}} || {{flag|Austria}} || {{km2 mi2|83878}} || {{km2 mi2|82520}} || {{km2 mi2|1359}} || 1.6 || 
+|-
+| {{nts|114}} || {{flag|United Arab Emirates}} || {{km2 mi2|83600}} || {{km2 mi2|82880}} || {{km2 mi2|720}} || 0.9 || {{efn|Total figure is official sum of provinces, land area is official<ref>{{cite web |url = https://u.ae/en/about-the-uae/fact-sheet |title = Fact sheet |website = u.ae |access-date = 20 January 2024 |archive-date = 18 November 2023 |archive-url = https://web.archive.org/web/20231118101755/https://u.ae/en/about-the-uae/fact-sheet |url-status = live }}</ref> and water area is implied, excluding some of the reported 27,625 {{km2}} of "territorial water". The UN replicates the land-only figure while the CIA reports 83,600 {{km2}} of land and no water.<ref name="ciastats"/>}}
+|-
+| {{hs|end}} – || {{flag|Scotland}} || {{km2 mi2|80231}} || {{km2 mi2|77901}} || {{km2 mi2|2330}} || 2.9 || {{efn|Scotland is a constituent country of the [[UK]].<ref name="ONS Standard Area Measurement"/>}}
+|-
+| {{nts|115}} || {{flag|Czech Republic}} || {{km2 mi2|78871}} || {{km2 mi2|77187}} || {{km2 mi2|1684}} || 2.1 || 
+|-
+| {{nts|116}} || {{flag|Panama}} || {{km2 mi2|75320}} || {{km2 mi2|74180}} || {{km2 mi2|1143}} || 1.5 || 
+|-
+| {{nts|117}} || {{flag|Sierra Leone}} || {{km2 mi2|72300}} || {{km2 mi2|72180}} || {{km2 mi2|120}} || 0.2 || 
+|-
+| {{nts|118}} || {{flag|Ireland}} || {{km2 mi2|70273}} || {{km2 mi2|68883}} || {{km2 mi2|1390}} || 2.0 || {{efn|The figure shown is for the [[Republic of Ireland]]; the [[Ireland|island of Ireland]] is 84,421 {{km2}}.<ref>{{cite web |url=http://www.gov.ie/en/essays/geography.html |title=Geography of Ireland |access-date=15 October 2009 |url-status=dead |archive-url=https://web.archive.org/web/20091124012641/http://www.gov.ie/en/essays/geography.html |archive-date=24 November 2009 }}</ref>}}
+|-
+| {{nts|119}} || {{flag|Georgia}} || {{km2 mi2|69700}} || {{km2 mi2|69490}} || {{km2 mi2|210}} || 0.3 || {{efn|Transcontinental country located in [[Asia]] and [[Europe]]. The figure shown includes [[Abkhazia]] (8,665 {{km2}})<ref name="Abkhazia profile">{{cite web |url = https://www.bbc.com/news/world-europe-18175030 |title = Abkhazia profile |date = 28 August 2023 |website = BBC |access-date = 13 January 2024 |archive-date = 31 August 2023 |archive-url = https://web.archive.org/web/20230831002827/https://www.bbc.com/news/world-europe-18175030 |url-status = live }}</ref> and [[South Ossetia]] (3,900 {{km2}}),<ref name="South Ossetia profile">{{cite web |url = https://www.bbc.com/news/world-europe-18269210 |title = South Ossetia profile |date = 28 August 2023 |website = BBC |access-date = 13 January 2024 |archive-date = 29 July 2018 |archive-url = https://web.archive.org/web/20180729082549/https://www.bbc.com/news/world-europe-18269210 |url-status = live }}</ref> both ''[[de facto]]'' independent from Georgia.}}
+|-
+| {{nts|120}} || {{flag|Sri Lanka}} || {{km2 mi2|67240}} || {{km2 mi2|61860}} || {{km2 mi2|3750}} || 5.7 || {{efn|<ref>{{cite web|title=Recalculation of Country Extent|author=Survey Department of Sri Lanka|date=2 August 2024|url=https://survey.gov.lk/sdweb/pdf/latestpost/Recalculation%20of%20Country%20Extent_to%20WEB.pdf}}</ref>}}
+|-
+| {{nts|121}} || {{flag|Lithuania}} || {{km2 mi2|65286}} || {{km2 mi2|62610}} || {{km2 mi2|2680}} || 4.1 || 
+|-
+| {{nts|122}} || {{flag|Latvia}} || {{km2 mi2|64594}} || {{km2 mi2|62230}} || {{km2 mi2|2370}} || 3.7 || 
+|-
+| {{hs|end}} – || {{flag|Svalbard}} ([[Norway]]) || {{km2 mi2|62045}} || {{km2 mi2|62045}} || 0 || 0 || {{efn|The UN gives a combined area for Svalbard and [[Jan Mayen]] as 62,422 {{km2}}. The separate figures shown are from the ''CIA World Factbook''.<ref name="ciastats"/>}}
+|-
+| {{nts|123}} || {{flag|Togo}} || {{km2 mi2|56785}} || {{km2 mi2|54390}} || {{km2 mi2|2400}} || 4.2 || 
+|-
+| {{nts|124}} || {{flag|Croatia}} || {{km2 mi2|56594}} || {{km2 mi2|55974}} || {{km2 mi2|620}} || 1.1 || {{efn|name="ciadata"}}
+|-
+| {{nts|125}} || {{flag|Bosnia and Herzegovina}} || {{km2 mi2|51209}} || {{km2 mi2|51200}} || {{km2 mi2|10}} || 0.0 || 
+|-
+| {{nts|126}} || {{flag|Costa Rica}} || {{km2 mi2|51180}} || {{km2 mi2|51140}} || {{km2 mi2|40}} || 0.1 || 
+|-
+| {{nts|127}} || {{flag|Slovakia}} || {{km2 mi2|49035}} || {{km2 mi2|48080}} || {{km2 mi2|950}} || 1.9 || 
+|-
+| {{nts|128}} || {{flag|Dominican Republic}} || {{km2 mi2|48670}} || {{km2 mi2|48320}} || {{km2 mi2|350}} || 0.7 || 
+|-
+| {{nts|129}} || {{flag|Estonia}} || {{km2 mi2|45339}} || {{km2 mi2|42388}} || {{km2 mi2|2840}} || 6.3 || 
+|-
+| {{nts|130}} || {{flag|Denmark}} || {{km2 mi2|42947}} || {{km2 mi2|42434}} || {{km2 mi2|660}} || 1.5 || {{efn|Includes [[Denmark|Denmark proper]] only, but excludes the [[autonomous administrative division|autonomous territories]] in the [[Danish Realm|Kingdom of Denmark]], shown separately.}}
+|-
+| {{nts|131}} || {{flag|Netherlands}} || {{km2 mi2|41865}} || {{km2 mi2|33893}} || {{km2 mi2|7650}} || 19.0 || {{efn|Data are from the ''CIA World Factbook''<ref name="ciastats"/> and are for Netherlands proper, which includes the [[Caribbean Netherlands]]. May include coastal water. Excludes [[Aruba]], [[Curaçao]] and [[Sint Maarten]]. The [[Kingdom of the Netherlands]] totals to 42,201 {{km2}}.}}
+|-
+| {{nts|132}} || {{flag|Switzerland}} || {{km2 mi2|41291}} || {{km2 mi2|39510}} || {{km2 mi2|1781}} || 4.3 || 
+|-
+| {{nts|133}} || {{flag|Bhutan}} || {{km2 mi2|38394}} || {{km2 mi2|38140}} || {{km2 mi2|250}} || 0.7 || 
+|-
+| {{nts|134}} || {{flag|Guinea-Bissau}} || {{km2 mi2|36125}} || {{km2 mi2|28120}} || {{km2 mi2|8010}} || 22.2 || 
+|-
+| {{hs|end}} – || {{flag|Taiwan}} || {{km2 mi2|35980}} || {{km2 mi2|32260}} || {{km2 mi2|3720}} || 10.3 || {{efn|Data are from the ''CIA World Factbook''. Excludes claim on [[mainland China]]. Taiwan's official figure is 36,197 {{km2}} of land area.<ref>{{cite web |url = https://www.taiwan.gov.tw/content_1.php |title = Natural Taiwan |website = taiwan.gov.tw |access-date = 19 January 2024 |archive-date = 13 January 2024 |archive-url = https://web.archive.org/web/20240113054855/https://www.taiwan.gov.tw/content_1.php |url-status = live }}</ref>}}
+|-
+| {{nts|135}} || {{flag|Moldova}} || {{km2 mi2|33847}} || {{km2 mi2|32970}} || {{km2 mi2|880}} || 2.6 || {{efn|The figure shown includes the area of [[Transnistria]] (4,163 {{km2}}), which is ''[[de facto]]'' independent from Moldova.}}
+|-
+| {{nts|136}} || {{flag|Belgium}} || {{km2 mi2|30528}} || {{km2 mi2|30280}} || {{km2 mi2|250}} || 0.8 || 
+|-
+| {{nts|137}} || {{flag|Lesotho}} || {{km2 mi2|30355}} || {{km2 mi2|30355}} || 0 || 0 || 
+|-
+| {{nts|138}} || {{flag|Armenia}} || {{km2 mi2|29743}} || {{km2 mi2|28470}} || {{km2 mi2|1270}} || 4.3 || 
+|-
+| {{nts|139}} || {{flag|Solomon Islands}} || {{km2 mi2|28896}} || {{km2 mi2|27990}} || {{km2 mi2|910}} || 3.1 || 
+|-
+| {{nts|140}} || {{flag|Albania}} || {{km2 mi2|28748}} || {{km2 mi2|27400}} || {{km2 mi2|330}} || 1.1 || 
+|-
+| {{nts|141}} || {{flag|Equatorial Guinea}} || {{km2 mi2|28051}} || {{km2 mi2|28051}} || 0 || 0 || 
+|-
+| {{nts|142}} || {{flag|Burundi}} || {{km2 mi2|27834}} || {{km2 mi2|25680}} || {{km2 mi2|2150}} || 7.7 || 
+|-
+| {{nts|143}} || {{flag|Haiti}} || {{km2 mi2|27750}} || {{km2 mi2|27560}} || {{km2 mi2|190}} || 0.7 || 
+|-
+| {{nts|144}} || {{flag|Rwanda}} || {{km2 mi2|26338}} || {{km2 mi2|24670}} || {{km2 mi2|1670}} || 6.3 || 
+|-
+| {{nts|145}} || {{flag|North Macedonia}} || {{km2 mi2|25713}} || {{km2 mi2|25220}} || {{km2 mi2|490}} || 1.9 || 
+|-
+| {{nts|146}} || {{flag|Djibouti}} || {{km2 mi2|23200}} || {{km2 mi2|23180}} || {{km2 mi2|20}} || 0.1 || {{efn|name="ciadata"}}
+|-
+| {{nts|147}} || {{flag|Belize}} || {{km2 mi2|22965}} || {{km2 mi2|22810}} || {{km2 mi2|160}} || 0.7 || 
+|-
+| {{nts|148}} || {{flag|Israel}} || {{km2 mi2|21937}} || {{km2 mi2|21497}} || {{km2 mi2|440}} || 2.1 || {{efn|Data are from the ''CIA World Factbook''. The UN/[[Israel Central Bureau of Statistics]] figure of 22,072 {{km2}} includes the [[Golan Heights]] (1,200 {{km2}}) and [[East Jerusalem]] (70 {{km2}}), which are not internationally recognised as part of Israel.}}
+|-
+| {{hs|end}} – || {{flag|Wales}} || {{km2 mi2|21218}} || {{km2 mi2|20737}} || {{km2 mi2|481}} || 2.3 || {{efn|Wales is a constituent country of the [[UK]].<ref name="ONS Standard Area Measurement"/>}}
+|-
+| {{nts|149}} || {{flag|El Salvador}} || {{km2 mi2|21041}} || {{km2 mi2|20720}} || {{km2 mi2|320}} || 1.5 || {{efn|Smallest country on the [[Americas|American continent]].}}
+|-
+| {{nts|150}} || {{flag|Slovenia}} || {{km2 mi2|20273}} || {{km2 mi2|20151}} || {{km2 mi2|122}} || 0.6 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|New Caledonia|FLNKS}} ([[France]]) || {{km2 mi2|18575}} || {{km2 mi2|18275}} || {{km2 mi2|300}} || 1.6 || {{efn|name="ciadata"}}
+|-
+| {{nts|151}} || {{flag|Fiji}} || {{km2 mi2|18272}} || {{km2 mi2|18272}} || 0 || 0 || 
+|-
+| {{nts|152}} || {{flag|Kuwait}} || {{km2 mi2|17818}} || {{km2 mi2|17818}} || 0 || 0 || 
+|-
+| {{nts|153}} || {{flag|Eswatini}} || {{km2 mi2|17363}} || {{km2 mi2|17200}} || {{km2 mi2|160}} || 0.9 || 
+|-
+| {{nts|154}} || {{flag|Timor-Leste}} || {{km2 mi2|14874}} || {{km2 mi2|14874}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Northern Ireland}} || {{km2 mi2|14330}} || {{km2 mi2|13547}} || {{km2 mi2|783}} || 5.5 || {{efn|Northern Ireland is a constituent country of the [[UK]].<ref name="ONS Standard Area Measurement"/>}}
+|-
+| {{nts|155}} || {{flag|Montenegro}} || {{km2 mi2|13888}} || {{km2 mi2|13450}} || {{km2 mi2|438}} || 3.2 || 
+|-
+| {{nts|156}} || {{flag|Bahamas}} || {{km2 mi2|13880}} || {{km2 mi2|10010}} || {{km2 mi2|3870}} || 27.8 || 
+|-
+| {{nts|157}} || {{flag|Vanuatu}} || {{km2 mi2|12189}} || {{km2 mi2|12189}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Falkland Islands}} ([[UK]]) || {{km2 mi2|12173}} || {{km2 mi2|12173}} || 0 || 0 || 
+|-
+| {{nts|158}} || {{flag|Qatar}} || {{km2 mi2|11586}} || {{km2 mi2|11586}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{nts|159}} || data-sort-value=Gambia| {{flag|The Gambia}}|| {{km2 mi2|11295}} || {{km2 mi2|10120}} || {{km2 mi2|1180}} || 10.4 || {{efn|Smallest country in continental [[Africa]].}}
+|-
+| {{nts|160}} || {{flag|Jamaica}} || {{km2 mi2|10991}} || {{km2 mi2|10830}} || {{km2 mi2|160}} || 1.5 || 
+|-
+| {{hs|end}} – || {{flag|Kosovo}} || {{km2 mi2|10887}} || {{km2 mi2|10887}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{nts|161}} || {{flag|Lebanon}} || {{km2 mi2|10452}} || {{km2 mi2|10230}} || {{km2 mi2|220}} || 2.1 || 
+|-
+| {{nts|162}} || {{flag|Cyprus}} || {{km2 mi2|9251}} || {{km2 mi2|9241}} || {{km2 mi2|10}} || 0.1 || {{efn|Includes the largely unrecognized but ''[[de facto]]'' independent [[Northern Cyprus]] (3,355 {{km2}}), the [[United Nations Buffer Zone in Cyprus|UN buffer zone]] (346 {{km2}}) and [[Akrotiri and Dhekelia]] (254 {{km2}}).<ref name="ciastats"/>}}
+|-
+| {{hs|end}} – || {{flag|Puerto Rico}} ([[US]]) || {{km2 mi2|9100}} || {{km2 mi2|8868}} || 232 (89) || 2.5 || <ref name=Geography/>
+|-
+| {{hs|end}} – || {{flag|Abkhazia}} || {{km2 mi2|8665}} ||  ||  ||  || {{efn|Abkhazia is claimed in whole by [[Georgia (country)|Georgia]], and has [[International recognition of Abkhazia and South Ossetia|limited international recognition]].<ref name="Abkhazia profile"/>}}
+|-
+| {{hs|end}} – || {{flag|French Southern Territories}} ([[France]]) || {{km2 mi2|7747}} || {{km2 mi2|7668}} || {{km2 mi2|80}} || 1.0 || {{efn|Excludes claim on [[Adélie Land]] in Antarctica. Data are from the ''CIA World Factbook''.}}
+|-
+| {{nts|163}} || {{flag|Palestine}} || {{km2 mi2|6020}} || {{km2 mi2|6025}} || 0 || 0 || {{efn|The ''CIA World Factbook'' gives the areas of the [[West Bank]] and the [[Gaza Strip]] separately as 5,860 {{km2}} and 360 {{km2}} respectively. The figure for the West Bank includes [[East Jerusalem]] and [[Green Line (Israel)|Jerusalem No Man's Land]], but excludes [[Mount Scopus]].<ref name="ciastats"/> The UN source differs by 200 {{km2}} and may exclude the area of the Dead Sea pertaining to the West Bank.}}
+|-
+| {{nts|164}} || {{flag|Brunei}} || {{km2 mi2|5765}} || {{km2 mi2|5270}} || {{km2 mi2|500}} || 8.7 || 
+|-
+| {{nts|165}} || {{flag|Trinidad and Tobago}} || {{km2 mi2|5127}} || {{km2 mi2|5131}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|French Polynesia}} ([[France]]) || {{km2 mi2|4167}} || {{km2 mi2|3827}} || {{km2 mi2|340}} || 8.2 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Transnistria}} || {{km2 mi2|4163}} ||  ||  ||  || {{efn|Transnistria is claimed in whole by [[Moldova]], and has [[International recognition of Transnistria|limited international recognition]]}}
+|-
+| {{nts|166}} || {{flag|Cape Verde}} || {{km2 mi2|4033}} || {{km2 mi2|4033}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{nowrap|{{flag|South Georgia and the South Sandwich Islands}} ([[UK]])}} || {{km2 mi2|3903}} || {{km2 mi2|3903}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|South Ossetia}} || {{km2 mi2|3900}} ||  ||  ||  || {{efn|South Ossetia is claimed in whole by [[Georgia (country)|Georgia]].<ref name="South Ossetia profile"/>}}
+|-
+| {{hs|end}} – || {{flag|Northern Cyprus}} || {{km2 mi2|3355}} ||  ||  ||  || {{efn|Academic articles most frequently give the figure shown,<ref>{{cite journal |last1=Kliot |first1=N. |last2=Mansfield |first2=Y. |title=The political landscape of partition |journal=Political Geography |date=August 1997 |volume=16 |issue=6 |pages=495–521 |doi=10.1016/S0962-6298(96)00020-0 }}</ref> while an official brochure gives 3,248 {{km2}}.<ref>{{cite web |url = https://mfa.gov.ct.tr/wp-content/uploads/2023/07/brosuren.pdf |title = Facts on the Turkish Republic of Northern Cyprus |website = mfa.gov.ct.tr |access-date = 16 January 2024 |archive-date = 16 January 2024 |archive-url = https://web.archive.org/web/20240116204943/https://mfa.gov.ct.tr/wp-content/uploads/2023/07/brosuren.pdf |url-status = live }}</ref> Turkish Republic of Northern Cyprus is a [[self-declared]] state recognised only by [[Turkey]].}}
+|-
+| {{nts|167}} || {{flag|Samoa}} || {{km2 mi2|2842}} || {{km2 mi2|2780}} || {{km2 mi2|10}} || 0.4 || 
+|-
+| {{nts|168}} || {{flag|Luxembourg}} || {{km2 mi2|2586}} || {{km2 mi2|2574}} || {{km2 mi2|16}} || 0.6 || 
+|-
+| {{nts|169}} || {{flag|Mauritius}} || {{km2 mi2|2096}} || {{km2 mi2|2086}} || {{km2 mi2|10}} || 0.5 || {{efn|Data are from the ''CIA World Factbook''. The UN figure of 1,969 {{km2}} excludes the [[Agaléga|Agaléga Islands]] and [[St. Brandon|Saint Brandon]] (Cargados Carajos).}}
+|-
+| {{nts|170}} || {{flag|Comoros}} || {{km2 mi2|1861}} || {{km2 mi2|1861}} || 0 || 0 || {{efn|All figures are from the UN FAO. The CIA<ref name="ciastats"/> and the UN Statistics department give an area of 2,235 {{km2}}, which includes [[Mayotte]] (374 {{km2}}), an [[overseas departments and regions of France|overseas department and region]] of [[French Fifth Republic|France]].}}
+|-
+| {{hs|end}} – || {{flag|Åland}} ([[Finland]]) || {{km2 mi2|1581}} || {{km2 mi2|1553}} || {{km2 mi2|28}} || 1.8 || {{efn|[[Åland]] is an autonomous region of [[Finland]], and thus is a part of the [[European Union]].<ref>{{cite web |url = https://www.norden.org/en/information/about-aland |title = About Åland |website = norden.org |access-date = 3 January 2024 |archive-date = 1 March 2022 |archive-url = https://web.archive.org/web/20220301194904/https://www.norden.org/en/information/about-aland |url-status = live }}</ref>}}
+|-
+| {{hs|end}} – || {{flag|Faroe Islands}} ([[Danish Realm|Denmark]]) || {{km2 mi2|1393}} || {{km2 mi2|1393}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Hong Kong}} ([[China]]) || {{km2 mi2|1114}} || {{km2 mi2|1050}} || {{km2 mi2|60}} || 5.4 || {{efn|UN figures are given, including only land and internal water. Official figures include "sea area" of 1,640 {{km2}}.<ref>{{cite web|url=https://www.landsd.gov.hk/en/resources/mapping-information/hk-geographic-data.html|title=Lands Department – Hong Kong Geographic Data|website=www.landsd.gov.hk|access-date=10 June 2021|archive-date=31 March 2023|archive-url=https://web.archive.org/web/20230331083925/https://www.landsd.gov.hk/en/resources/mapping-information/hk-geographic-data.html|url-status=live}}</ref>}}
+|-
+| {{nts|171}} || {{flag|São Tomé and Príncipe}} || {{km2 mi2|964}} || {{km2 mi2|964}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Turks and Caicos Islands}} ([[UK]]) || {{km2 mi2|948}} || {{km2 mi2|948}} || 0 || 0 || 
+|-
+| {{nts|172}} || {{flag|Kiribati}} || {{km2 mi2|811}} || {{km2 mi2|811}} || 0 || 0 || {{efn|Data are from the ''CIA World Factbook''. The UN figure of 726 {{km2}} excludes 84 {{km2}} of uninhabited islands.}}
+|-
+| {{nts|173}} || {{flag|Bahrain}} || {{km2 mi2|778}} || {{km2 mi2|778}} || 0 || 0 || {{efn|Due to ongoing extensive land reclamation, Bahrain's total land area is variable and depends on the source and year of publication, typically ranging from 740 {{km2}} to 780 {{km2}} during the 2010s and 2020s. The ''CIA World Factbook'' reports a figure of 760 {{km2}} excluding territorial waters,<ref name="ciastats"/> the [[United Nations Statistics Division]] lists 778 {{km2}}, the [[Food and Agriculture Organization|UN FAO]] gives 790 {{km2}} excluding territorial waters, while Bahrain's official figure is 786.5 {{km2}}, also excluding territorial waters.<ref>{{cite web |url = https://www.bahrain.bh/wps/wcm/connect/bnp_en/about%20the%20kingdom/about%20bahrain/related%20topics/facts%20and%20figures |title = Facts & Figures |website = data.gov.bh |access-date = 3 January 2024 |archive-date = 3 January 2024 |archive-url = https://web.archive.org/web/20240103190112/https://www.bahrain.bh/wps/wcm/connect/bnp_en/about%20the%20kingdom/about%20bahrain/related%20topics/facts%20and%20figures |url-status = live }}</ref>}}
+|-
+| {{nts|174}} || {{flag|Dominica}} || {{km2 mi2|750}} || {{km2 mi2|750}} || 0 || 0 || 
+|-
+| {{nts|175}} || {{flag|Tonga}} || {{km2 mi2|747}} || {{km2 mi2|720}} || {{km2 mi2|30}} || 4.0 || 
+|-
+| {{nts|176}} || {{flag|Singapore}} || {{km2 mi2|745}} || {{km2 mi2|735}} || {{km2 mi2|10}} || 1.4 || {{efn|Due to ongoing extensive land reclamation, Singapore's total land area is variable and depends on the source and year of publication, typically ranging from 740 {{km2}} to 770 {{km2}} during the 2010s and 2020s. The most recent figures are sourced from the [[Singapore Department of Statistics]], which operates under the [[Ministry of Trade and Industry (Singapore)|Ministry of Trade and Industry]] of the [[Government of Singapore]].<ref>{{cite web |title=Environment – Latest Data |publisher=Singapore Department of Statistics |url=https://www.singstat.gov.sg/find-data/search-by-theme/society/environment/latest-data |access-date=11 February 2026 |archive-date=11 February 2026 |archive-url=https://web.archive.org/web/20260211210300/https://www.singstat.gov.sg/find-data/search-by-theme/society/environment/latest-data |url-status=live}}</ref>}}
+|-
+| {{nts|177}} || {{flag|Micronesia}} || {{km2 mi2|702}} || {{km2 mi2|700|3}} || 0 || 0 || 
+|-
+| {{nts|178}} || {{flag|Saint Lucia}} || {{km2 mi2|616}} || {{km2 mi2|610}} || {{km2 mi2|10}} || 1.6 || 
+|-
+| {{hs|end}} – || {{flag|Isle of Man}} ([[UK]]) || {{km2 mi2|572}} || {{km2 mi2|570}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Guam}} ([[US]]) || {{km2 mi2|541}} || {{km2 mi2|540}} || 0 || 0 || 
+|-
+| {{nts|179}} || {{flag|Andorra}} || {{km2 mi2|468}} || {{km2 mi2|468}} || 0 || 0 || {{efn|[[European microstates|European microstate]].}}
+|-
+| {{nts|180}} || {{flag|Palau}} || {{km2 mi2|459}} || {{km2 mi2|459}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Northern Mariana Islands}} ([[US]]) || {{km2 mi2|457}} || {{km2 mi2|457}} || 0 || 0 || 
+|-
+| {{nts|181}} || {{flag|Seychelles}} || {{km2 mi2|457}} || {{km2 mi2|457}} || 0 || 0 || {{efn|Smallest country in [[Africa]].}}
+|-
+| {{hs|end}} – || {{flag|Curaçao}} ([[Netherlands]]) || {{km2 mi2|444}} || {{km2 mi2|444}} || 0 || 0 || {{efn|Data are from official statistics.<ref>{{cite web |url = https://www.government.nl/topics/caribbean-parts-of-the-kingdom/question-and-answer/what-are-the-different-parts-of-the-kingdom-of-the-netherlands |title = What are the different parts of the Kingdom of the Netherlands? |website = government.nl |date = 12 September 2017 |access-date = 16 January 2024 |archive-date = 4 January 2024 |archive-url = https://web.archive.org/web/20240104032847/https://www.government.nl/topics/caribbean-parts-of-the-kingdom/question-and-answer/what-are-the-different-parts-of-the-kingdom-of-the-netherlands |url-status = live }}</ref> |name="neth"}}
+|-
+| {{nts|182}} || {{flag|Antigua and Barbuda}} || {{km2 mi2|442}} || {{km2 mi2|442}} || 0 || 0 || 
+|-
+| {{nts|183}} || {{flag|Barbados}} || {{km2 mi2|431}} || {{km2 mi2|431}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Heard Island and McDonald Islands}} ([[Australia]]) || {{km2 mi2|412}} || {{km2 mi2|412}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Saint Helena, Ascension and Tristan da Cunha}} ([[UK]]) || {{km2 mi2|394}} || {{km2 mi2|394}} || 0 || 0 || {{efn|Comprising [[Saint Helena]] (122 {{km2}}), [[Ascension Island]] (88 {{km2}}), and [[Tristan da Cunha]] (184 {{km2}}). Data are from the ''CIA World Factbook''.}}
+|-
+| {{nts|184}} || {{flag|Saint Vincent and the Grenadines}} || {{km2 mi2|389}} || {{km2 mi2|389}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Jan Mayen}} ([[Norway]]) || {{km2 mi2|377}} || {{km2 mi2|377}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|U.S. Virgin Islands}} ([[US]]) || {{km2 mi2|347}} || {{km2 mi2|347}} || 0 || 0 || 
+|-
+| {{nts|185}} || {{flag|Grenada}} || {{km2 mi2|345}} || {{km2 mi2|340}} || 0 || 0 || 
+|-
+| {{nts|186}} || {{flag|Malta}} || {{km2 mi2|315}} || {{km2 mi2|315}} || 0 || 0 || {{efn|[[European microstates|European microstate]]. Smallest [[European Union]] member state.}}
+|-
+| {{nts|187}} || {{flag|Maldives}} || {{km2 mi2|300|3}} || {{km2 mi2|300|3}} || 0 || 0 || {{efn|Smallest country in [[Asia]].}}
+|-
+| {{hs|end}} – || {{flag|Bonaire}} ([[Netherlands]]) || {{km2 mi2|288}} || {{km2 mi2|288}} || 0 || 0 || {{efn|name="neth"}}
+|-
+| {{hs|end}} – || {{flag|Cayman Islands}} ([[UK]]) || {{km2 mi2|264}} || {{km2 mi2|264}} || 0 || 0 || 
+|-
+| {{nts|188}} || {{flag|Saint Kitts and Nevis}} || {{km2 mi2|261}} || {{km2 mi2|261}} || 0 || 0 || {{efn|Smallest country in the [[Americas]] and the [[Western Hemisphere]].}}
+|-
+| {{hs|end}} – || {{flag|Niue}} || {{km2 mi2|260}} || {{km2 mi2|260}} || 0 || 0 ||
+|-
+| {{hs|end}} – || {{flag|Akrotiri and Dhekelia}} ([[UK]]) || {{km2 mi2|254}} ||  ||  ||  || {{efn|Comprises Akrotiri ({{km2|123}}) and Dhekelia ({{km2|131}}),<ref name="ciastats"/> together making up 3% of the island of [[Cyprus]].}}
+|-
+| {{hs|end}} – || {{flag|Saint Pierre and Miquelon|local}} ([[France]]) || {{km2 mi2|242}} || {{km2 mi2|230}} || {{km2 mi2|10}} || 4.2 || 
+|-
+| {{hs|end}} – || {{flag|Cook Islands}} || {{km2 mi2|236}} || {{km2 mi2|236}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|American Samoa}} ([[US]]) || {{km2 mi2|199}} || {{km2 mi2|199}} || 0 || 0 || 
+|-
+| {{nts|189}} || {{flag|Marshall Islands}} || {{km2 mi2|181}} || {{km2 mi2|180}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Aruba}} ([[Netherlands]]) || {{km2 mi2|180}} || {{km2 mi2|180}} || 0 || 0 || {{efn|name="neth"}}
+|-
+| {{hs|end}} – || {{flag|Easter Island}} ([[Chile]]) || {{km2 mi2|163}} || {{km2 mi2|163}} || 0 || 0 || {{efn|Various sources give figures between 161 {{km2}}<ref>{{cite book |last1=Glückler |first1=Johannes |last2=Herrigel |first2=Gary |last3=Handke |first3=Michael |title=Knowledge for Governance |series=Knowledge and Space |date=2020 |volume=15 |doi=10.1007/978-3-030-47150-7 |isbn=978-3-030-47149-1 |url=https://library.oapen.org/handle/20.500.12657/46785 }}{{pn|date=January 2026}}</ref> and 166 {{km2}}.<ref>{{cite journal |last1=Mieth |first1=Andreas |last2=Bork |first2=Hans-Rudolf |title=History, origin and extent of soil erosion on Easter Island (Rapa Nui) |journal=CATENA |date=October 2005 |volume=63 |issue=2–3 |pages=244–260 |doi=10.1016/j.catena.2005.06.011 |bibcode=2005Caten..63..244M }}</ref>}}
+|-
+| {{nts|190}} || {{flag|Liechtenstein}} || {{km2 mi2|160}} || {{km2 mi2|160}} || 0 || 0 || {{efn|[[European microstates|European microstate]].}}
+|-
+| {{hs|end}} – || {{flag|Peter I Island}} ([[Norway]]) || {{km2 mi2|154}} || {{km2 mi2|0}} || {{km2 mi2|0}} || 0.0 || 
+|-
+| {{hs|end}} – || {{flag|British Virgin Islands}} ([[UK]]) || {{km2 mi2|151}} || {{km2 mi2|151}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Wallis and Futuna|local}} ([[France]]) || {{km2 mi2|142}} || {{km2 mi2|142}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Christmas Island}} ([[Australia]]) || {{km2 mi2|135}} || {{km2 mi2|135}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Jersey}} ([[UK]]) || {{km2 mi2|116}} || {{km2 mi2|116}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Montserrat}} ([[UK]]) || {{km2 mi2|103}} || {{km2 mi2|100}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Anguilla}} ([[UK]]) || {{km2 mi2|91}} || {{km2 mi2|91}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Bailiwick of Guernsey|name=Guernsey}} ([[UK]]) || {{km2 mi2|78}} || {{km2 mi2|78}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{nts|191}} || {{flag|San Marino}} || {{km2 mi2|61}} || {{km2 mi2|61}} || 0 || 0 || {{efn|[[European microstates|European microstate]].}}
+|-
+| {{hs|end}} – || {{flag|British Indian Ocean Territory}} ([[UK]]) || {{km2 mi2|60|2}} || {{km2 mi2|60|2}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Bermuda}} ([[UK]]) || {{km2 mi2|54}} || {{km2 mi2|54}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{Flagicon image|Local flag of the Collectivity of Saint Martin.svg}} [[Saint Martin (France)|Saint Martin]] ([[France]]) || {{km2 mi2|53}} || {{km2 mi2|53}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Bouvet Island}} ([[Norway]]) || {{km2 mi2|49}} || {{km2 mi2|49}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Pitcairn Islands}} ([[UK]]) || {{km2 mi2|47}} || {{km2 mi2|47}} || 0 || 0 || {{efn|The figure shown is from the CIA Factbook, and includes [[Henderson Island (Pitcairn Islands)|Henderson]], [[Ducie Island|Ducie]], and [[Oeno Island]].<ref name="ciastats"/> The UN figure is 5 {{km2}}, and only includes area for Pitcairn island itself, the only inhabited island in the group.}}
+|-
+| {{hs|end}} – || {{flag|Norfolk Island}} ([[Australia]]) || {{km2 mi2|36}} || {{km2 mi2|36}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Sint Maarten}} ([[Netherlands]]) || {{km2 mi2|34}} || {{km2 mi2|34}} || 0 || 0 || {{efn|name="neth"}}
+|-
+| {{hs|end}} – || {{flag|United States Minor Outlying Islands|name=U.S. Minor Outlying Islands}} ([[US]]) || {{km2 mi2|34}} || {{km2 mi2|34}} || 0 || 0 || {{efn|Includes CIA figures of Wake Island,<ref>{{cite web |url = https://www.cia.gov/the-world-factbook/countries/wake-island/ |title = Wake Island |date = 17 January 2024 |website = cia.gov |access-date = 19 January 2024 |archive-date = 20 January 2021 |archive-url = https://web.archive.org/web/20210120170347/https://www.cia.gov/the-world-factbook/countries/wake-island/ |url-status = dead }}</ref> Navassa Island<ref>{{cite web |url = https://www.cia.gov/the-world-factbook/countries/navassa-island/ |title = Navassa Island |date = 17 January 2024 |website = cia.gov |access-date = 19 January 2024 |archive-date = 27 January 2021 |archive-url = https://web.archive.org/web/20210127010047/https://www.cia.gov/the-world-factbook/countries/navassa-island/ |url-status = dead }}</ref> and all of the [[United States Pacific Island Wildlife Refuges]].<ref name="USPI NWR">{{cite web |url = https://www.cia.gov/the-world-factbook/countries/united-states-pacific-island-wildlife-refuges/ |title = United States Pacific Island Wildlife Refuges |date = 22 December 2022 |website = cia.gov |access-date = 19 January 2024 |archive-date = 8 April 2022 |archive-url = https://web.archive.org/web/20220408014336/https://www.cia.gov/the-world-factbook/countries/united-states-pacific-island-wildlife-refuges/ |url-status = dead }}</ref> May exclude some lagoon water or classify lagoon water as land.}}
+|-
+| {{hs|end}} – || {{flag|Macau}} ([[China]]) || {{km2 mi2|33}} || {{km2 mi2|33}} || 0 || 0 || 
+|-
+| {{nts|192}} || {{flag|Tuvalu}} || {{km2 mi2|26}} || {{km2 mi2|26}} || 0 || 0 || <ref name=":1">{{Cite book |url=https://spccfpstore1.blob.core.windows.net/digitallibrary-docs/files/f6/f63bae1b56af7cbcc4b51f8568ce4985.pdf?sv=2015-12-11&sr=b&sig=RRqqoeJ0R%2FrDqckPotySlFcUX1UYLrD%2FbrTMfyGNh40%3D&se=2025-10-03T10%3A38%3A37Z&sp=r&rscc=public%2C%20max-age%3D864000%2C%20max-stale%3D86400&rsct=application%2Fpdf&rscd=inline%3B%20filename%3D%22Tuvalu_2022_Census_Report.pdf%22 |title=Tuvalu 2022 census on population and housing: analytical report |date=March 2025 |publisher=Pacific Community |isbn=978-982-00-1617-0 |location=Noumea Cedex, New Caledonia}}</ref>
+|-
+| {{hs|end}} – || {{flag|Saint Barthélemy|local}} ([[France]]) || {{km2 mi2|22}} || {{km2 mi2|20}} || 0 || 0 || 
+|-
+| {{nts|193}} || {{flag|Nauru}} || {{km2 mi2|21}} || {{km2 mi2|20}} || 0 || 0 || {{efn|Smallest [[island country]], and smallest country that is not a [[city-state]].}}
+|-
+| {{hs|end}} – || {{flag|Sint Eustatius}} ([[Netherlands]]) || {{km2 mi2|21}} ||  ||  ||  || {{efn|name="neth"}}
+|-
+| {{hs|end}} – || [[File:Flag of the Cocos (Keeling) Island.svg|Cocos (Keeling) Islands flag|23px|border]] [[Cocos (Keeling) Islands]] ([[Australia]]) || {{km2 mi2|14}} || {{km2 mi2|14}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Saba}} ([[Netherlands]]) || {{km2 mi2|13}} ||  ||  ||  || {{efn|name="neth"}}
+|-
+| {{hs|end}} – || {{flag|Tokelau}} ([[New Zealand]]) || {{km2 mi2|12}} || {{km2 mi2|12}} || 0 || 0 || 
+|-
+| {{hs|end}} – || {{flag|Gibraltar}} ([[UK]]) || {{km2 mi2|6.8|2|d}} || {{km2 mi2|6.8|2|d}} || 0 || 0 || {{efn|Land figure is official<ref>{{cite web |url = https://www.gibraltar.gov.gi/statistics/key-indicators |title = Key indicators |website = gibraltar.gov.gi |access-date = 9 July 2023 |archive-date = 6 March 2023 |archive-url = https://web.archive.org/web/20230306051806/https://www.gibraltar.gov.gi/statistics/key-indicators |url-status = live }}</ref> while the CIA states zero water area.<ref name="ciastats"/>}}
+|-
+| {{hs|end}} – || {{flag|Clipperton Island}} ([[France]]) || {{km2 mi2|6|2|d}} || {{km2 mi2|2|2|d}} || {{km2 mi2|4|2|d}} || 66.7 || {{efn|The ''CIA World Factbook'' gives a total area of 6 {{km2}} and no water, but ''Britannica'' gives a land area of 2 {{km2}}<ref>{{cite web |url = https://www.britannica.com/place/Clipperton-Island |title = Clipperton Island |date = 27 September 2023 |website = britannica.com |access-date = 9 January 2024 |archive-date = 4 May 2022 |archive-url = https://web.archive.org/web/20220504205134/https://www.britannica.com/place/Clipperton-Island |url-status = live }}</ref> and ''Coral Reefs'' has given a water area of 4 {{km2}}.<ref>{{cite journal |last1=Charpy |first1=L. |last2=Rodier |first2=M. |last3=Couté |first3=A. |last4=Perrette-Gallet |first4=C. |last5=Bley-Loëz |first5=C. |title=Clipperton, a possible future for atoll lagoons |journal=Coral Reefs |date=September 2010 |volume=29 |issue=3 |pages=771–783 |doi=10.1007/s00338-010-0627-0 |bibcode=2010CorRe..29..771C }}</ref>}}
+|-
+| {{hs|end}} – || {{flag|Ashmore and Cartier Islands}} ([[Australia]]) || {{km2 mi2|5|2|d}} || {{km2 mi2|5|2|d}} || 0 || 0 || {{efn|name="ciadata"}}
+|-
+| {{hs|end}} – || {{flag|Coral Sea Islands}} ([[Australia]]) || {{km2 mi2|3|2|d}} || {{km2 mi2|3|2|d}} || 0 || 0 || {{efn|The ''CIA World Factbook'' gives an estimate of less than 3 {{km2}}.<ref name="ciastats"/> The territory comprises many low atolls and reefs, spanning some 780,000 {{km2}} of territorial water.}}
+|-
+| {{hs|end}} – || ''{{flagicon image|Flag.svg}} [[Spratly Islands]] ([[Spratly Islands dispute|disputed]])'' || {{km2 mi2|2|2|d}} || {{km2 mi2|2|2|d}} || 0 || 0 || <ref>"Natural land area in the Spratly Islands does not exceed 2 {{km2}}" {{cite book |last1=Carmen |first1=Ma. |last2=Ablan-Lagman |first2=A. |title=World Seas: An Environmental Evaluation |chapter=The Spratly Islands |date=2019 |pages=583–591 |doi=10.1016/B978-0-08-100853-9.00026-9 |isbn=978-0-08-100853-9 }}</ref>
+|-
+| {{nts|194}} || {{flag|Monaco}} || {{km2 mi2|2|2|d}} || {{km2 mi2|2|2|d}} || 0 || 0 || {{efn|[[European microstates|European microstate]]. Smallest [[United Nations]] member state.<ref>{{cite web |url = https://monacodc.org/monacohome.html |title = Key Facts About Monaco |date = 2020 |website = Embassy of Monaco in Washington DC |access-date = 28 October 2023 |archive-date = 8 November 2023 |archive-url = https://web.archive.org/web/20231108002054/https://monacodc.org/monacohome.html |url-status = live }}</ref>}}
+|-
+| {{nts|195}} || {{flag|Vatican City}} || {{km2 mi2|0.44|2|d}} || {{km2 mi2|0.44|2|d}} || 0 || 0 || {{efn|[[European microstates|European microstate]]. Smallest country in the world. The [[:it:Calendario Atlante De Agostini|De Agostini Atlas Calendar]] listed the area of Vatican City as 0.44 {{km2}} in its 1930 edition<ref>[https://books.google.com/books?id=JqlIZ70Jn9gC&q=vaticano De Agostini Atlas Calendar] {{Webarchive|url=https://web.archive.org/web/20221016055707/https://books.google.com/books?id=JqlIZ70Jn9gC&q=vaticano |date=16 October 2022 }}, 1930, p. 99. {{in lang|it}}</ref> but corrected it to 0.49 {{km2}} in its 1945–46 edition.<ref name=agostini1945>[https://books.google.com/books?id=ZpJXsBX_6uUC&q=vaticano De Agostini Atlas Calendar] {{Webarchive|url=https://web.archive.org/web/20221016055707/https://books.google.com/books?id=ZpJXsBX_6uUC&q=vaticano |date=16 October 2022 }}, 1945–46, p. 128. {{in lang|it}}</ref> However, the figure of 0.44&nbsp;{{km2}} is widely cited by many sources (e.g. Encyclopedia Britannica) and it is the official{{Clarify|date=July 2026}} figure.{{Dubious|date=July 2026}}}}
+|}
+
+== See also ==
+{{Portal|Countries}}
+* [[List of countries and dependencies by population density]]
+* [[List of countries and dependencies by population]]
+* [[List of largest cities]]
+* [[List of largest empires]]
+* [[Lists of political and geographic subdivisions by total area]]
+* [[List of sovereign states]]
+* [[Orders of magnitude (area)]]
+* regional lists:
+**[[List of African countries by area]]
+**[[List of Asian countries by area]]
+**[[List of European countries by area]]
+**[[List of North American countries by area]]
+**[[List of Oceanian countries by area]]
+**[[List of South American countries by area]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+* [https://www.britannica.com/topic/list-of-the-total-areas-of-the-worlds-countries-dependencies-and-territories-2130540 ''Encyclopaedia Britannica'': List of the world's countries, dependencies, and territories by total area]
+* https://www.sciencefocus.com/planet-earth/largest-countries-in-the-world
+* https://www.nationsonline.org/oneworld/countries_by_area.htm
+* [https://web.archive.org/web/20260114155034/https://www.cia.gov/the-world-factbook/field/area/country-comparison/ cia.gov]
+
+{{Geography country lists}}
+
+{{DEFAULTSORT:Countries and dependencies by area, List of}}
+[[Category:Water by country| ]]
+[[Category:Lists by area]]
+[[Category:Lists of countries by geography|Area]]
+[[Category:Geography-related lists]]
+[[Category:International rankings|Area]]
