@@ -34,7 +34,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: {ref: "gcd-${{ needs.cfg.outputs.project }}"}
+        with: {ref: "${{ github.ref_name }}"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && pip install -q numpy pillow
@@ -55,8 +55,8 @@ jobs:
           [ -d geodoc/public/voices ] && git add -f geodoc/public/voices || true
           [ -d geodoc/public/patches ] && git add -f geodoc/public/patches || true
           git commit -qm "geodoc ${{ needs.cfg.outputs.mode }} ${{ needs.cfg.outputs.project }}" || echo "sin cambios"
-          git pull -q --rebase origin gcd-${{ needs.cfg.outputs.project }} || true
-          git push -q origin HEAD:gcd-${{ needs.cfg.outputs.project }}
+          git pull -q --rebase origin ${{ github.ref_name }} || true
+          git push -q origin HEAD:${{ github.ref_name }}
   render:
     needs: cfg
     if: needs.cfg.outputs.mode == 'render'
@@ -65,7 +65,7 @@ jobs:
     defaults: {run: {working-directory: geodoc}}
     steps:
       - uses: actions/checkout@v4
-        with: {ref: "gcd-${{ needs.cfg.outputs.project }}"}
+        with: {ref: "${{ github.ref_name }}"}
       - uses: actions/setup-node@v4
         with: {node-version: "22"}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && npm ci --no-audit --no-fund && npx remotion browser ensure
@@ -81,7 +81,7 @@ jobs:
     defaults: {run: {working-directory: geodoc}}
     steps:
       - uses: actions/checkout@v4
-        with: {ref: "gcd-${{ needs.cfg.outputs.project }}"}
+        with: {ref: "${{ github.ref_name }}"}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - uses: actions/download-artifact@v4
         with: {path: "geodoc/out/dl", pattern: "chunks-*", merge-multiple: true}
