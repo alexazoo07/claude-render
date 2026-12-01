@@ -1,0 +1,2407 @@
+{
+ "model": "eleven_multilingual_v2",
+ "plain": true,
+ "isolate": true,
+ "lines": [
+  {
+   "id": "n_CUB",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Cuba. Ciento diez mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_JAM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Jamaica. Once mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_HTI",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Haití. Veintiocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_DOM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "República Dominicana. Cuarenta y nueve mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BHS",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Bahamas. Catorce mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_KNA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "San Cristóbal y Nieves. Doscientos sesenta y un kilómetros cuadrados. El más pequeño de América.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ATG",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Antigua y Barbuda. Cuatrocientos cuarenta y dos kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_DMA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Dominica. Setecientos cincuenta kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LCA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Santa Lucía. Seiscientos dieciséis kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_VCT",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "San Vicente y las Granadinas. Trescientos ochenta y nueve kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BRB",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Barbados. Cuatrocientos treinta y un kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GRD",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Granada. Trescientos cuarenta y cinco kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TTO",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Trinidad y Tobago. Cinco mil cien.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_COL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Colombia. Un millón cien mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_VEN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Venezuela. Novecientos doce mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GUY",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Guyana. Doscientos quince mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SUR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Surinam. Ciento sesenta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ECU",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Ecuador. Doscientos ochenta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_PER",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Perú. Un millón trescientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BRA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Brasil. Ocho millones quinientos mil. El quinto más grande del mundo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_BRA",
+   "voice": "ZuuXsIgssLuaZ8Slz3yX",
+   "text": "Somos más grandes que toda Europa sin contar a Rusia.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BOL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Bolivia. Un millón cien mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_PRY",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Paraguay. Cuatrocientos siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_URY",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Uruguay. Ciento setenta y seis mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ARG",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Argentina. Dos millones ochocientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_ARG",
+   "voice": "N6aRe3hk1YqaHDtQpTAH",
+   "text": "¡Che, el octavo más grande del mundo!",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CHL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Chile. Setecientos cincuenta y seis mil. Más de cuatro mil kilómetros de largo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ESP",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "España. Quinientos cinco mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_ESP",
+   "voice": "j1FA2WmkBpQd2hSw1caE",
+   "text": "¡Más grande que Alemania, tío!",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_PRT",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Portugal. Noventa y dos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_AND",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Andorra. Cuatrocientos sesenta y ocho kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_FRA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Francia. Seiscientos cuarenta y cuatro mil. Contando sus regiones de ultramar.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MCO",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Mónaco. Dos kilómetros cuadrados. El segundo más pequeño del mundo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_MCO",
+   "voice": "rBqbBncz61jpuaOTI1GW",
+   "text": "Pequeñitos... ¡pero tenemos Gran Premio de Fórmula 1!",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GBR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Reino Unido. Doscientos cuarenta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_GBR",
+   "voice": "xuWkhjhJVDpt7iU0oRDd",
+   "text": "Y eso sin contar los territorios de ultramar.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_IRL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Irlanda. Setenta mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ISL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Islandia. Ciento tres mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_NOR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Noruega. Trescientos ochenta y seis mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SWE",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Suecia. Cuatrocientos cincuenta mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_FIN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Finlandia. Trescientos treinta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_DNK",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Dinamarca. Cuarenta y tres mil. Sin contar Groenlandia.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_NLD",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Países Bajos. Cuarenta y dos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BEL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Bélgica. Treinta y ún mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LUX",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Luxemburgo. Dos mil seiscientos.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_DEU",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Alemania. Trescientos cincuenta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CHE",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Suiza. Cuarenta y ún mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LIE",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Liechtenstein. Ciento sesenta kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_AUT",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Austria. Ochenta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ITA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Italia. Trescientos dos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SMR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "San Marino. Sesenta y un kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MLT",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Malta. Trescientos quince kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SVN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Eslovenia. Veinte mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_HRV",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Croacia. Cincuenta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BIH",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Bosnia y Herzegovina. Cincuenta y ún mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MNE",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Montenegro. Catorce mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ALB",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Albania. Veintinueve mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_KOS",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Kosovo. Once mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SRB",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Serbia. Ochenta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MKD",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Macedonia del Norte. Veintiséis mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GRC",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Grecia. Ciento treinta y dos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BGR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Bulgaria. Ciento once mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ROU",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Rumanía. Doscientos treinta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MDA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Moldavia. Treinta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_HUN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Hungría. Noventa y tres mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SVK",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Eslovaquia. Cuarenta y nueve mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CZE",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Chequia. Setenta y nueve mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_POL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Polonia. Trescientos trece mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LTU",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Lituania. Sesenta y cinco mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LVA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Letonia. Sesenta y cinco mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_EST",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Estonia. Cuarenta y cinco mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BLR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Bielorrusia. Doscientos ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_UKR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Ucrania. Seiscientos cuatro mil. El más grande que está entero en Europa.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_RUS",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Rusia. Diecisiete millones cien mil. El más grande del mundo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_RUS",
+   "voice": "fawH90GsqqfRlrMoVpk5",
+   "text": "¡Once husos horarios! Nadie tiene más territorio que yo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CYP",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Chipre. Nueve mil trescientos.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TUR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Turquía. Setecientos ochenta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GEO",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Georgia. Setenta mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ARM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Armenia. Treinta mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_AZE",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Azerbaiyán. Ochenta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_KAZ",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Kazajistán. Dos millones setecientos mil. El país sin mar más grande del mundo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_UZB",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Uzbekistán. Cuatrocientos cuarenta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TKM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Turkmenistán. Cuatrocientos ochenta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_KGZ",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Kirguistán. Doscientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TJK",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Tayikistán. Ciento cuarenta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_AFG",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Afganistán. Seiscientos cincuenta y tres mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_IRN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Irán. Un millón seiscientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_IRQ",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Irak. Cuatrocientos treinta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SYR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Siria. Ciento ochenta y cinco mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LBN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Líbano. Diez mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ISR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Israel. Veintidós mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_PSX",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Palestina. Seis mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_JOR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Jordania. Ochenta y nueve mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SAU",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Arabia Saudí. Dos millones cien mil. El más grande de Oriente Medio.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_KWT",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Kuwait. Dieciocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BHR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Baréin. Setecientos setenta y ocho kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_QAT",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Catar. Doce mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ARE",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Emiratos Árabes Unidos. Ochenta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_OMN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Omán. Trescientos diez mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_YEM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Yemen. Cuatrocientos cincuenta y seis mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_PAK",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Pakistán. Ochocientos ochenta y dos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_IND",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "India. Tres millones trescientos mil. El séptimo del mundo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_NPL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Nepal. Ciento cuarenta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_NPL",
+   "voice": "OFrdGXwCzoE56a9sp1fk",
+   "text": "Pequeño... pero aquí está el Everest.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BTN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Bután. Treinta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BGD",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Bangladés. Ciento cuarenta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LKA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Sri Lanka. Sesenta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MDV",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Maldivas. Trescientos kilómetros cuadrados. El más pequeño de Asia.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CHN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "China. Nueve millones seiscientos mil. Tercero o cuarto, según cómo se mida.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MNG",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Mongolia. Un millón seiscientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_PRK",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Corea del Norte. Ciento veintiún mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_PRK",
+   "voice": "6ZDFxWiAykFxCoe683WK",
+   "text": "Más grande que Corea del Sur.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_KOR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Corea del Sur. Cien mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_JPN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Japón. Trescientos setenta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TWN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Taiwán. Treinta y seis mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MMR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Birmania. Seiscientos setenta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_THA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Tailandia. Quinientos trece mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LAO",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Laos. Doscientos treinta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_KHM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Camboya. Ciento ochenta y ún mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_VNM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Vietnam. Trescientos treinta y ún mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MYS",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Malasia. Trescientos treinta y ún mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SGP",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Singapur. Setecientos cuarenta y cinco kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BRN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Brunéi. Cinco mil ochocientos.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_IDN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Indonesia. Un millón novecientos mil. Con más de diecisiete mil islas.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TLS",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Timor Oriental. Quince mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_PHL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Filipinas. Trescientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_AUS",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Australia. Siete millones setecientos mil. El sexto del mundo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_PNG",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Papúa Nueva Guinea. Cuatrocientos sesenta y tres mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_NZL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Nueva Zelanda. Doscientos sesenta y nueve mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_FJI",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Fiyi. Dieciocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SLB",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Islas Salomón. Veintinueve mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_VUT",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Vanuatu. Doce mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_WSM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Samoa. Dos mil ochocientos.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TON",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Tonga. Setecientos cuarenta y siete kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_KIR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Kiribati. Ochocientos once kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TUV",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Tuvalu. Veintiséis kilómetros cuadrados. El cuarto más pequeño del mundo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_NRU",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Nauru. Veintiún kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_NRU",
+   "voice": "xOIP6U1wFJZGZqtVhMKY",
+   "text": "¡Me das la vuelta entera en bici en una hora!",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MHL",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Islas Marshall. Ciento ochenta y un kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_FSM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Micronesia. Setecientos dos kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_PLW",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Palaos. Cuatrocientos cincuenta y nueve kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_EGY",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Egipto. Un millón.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LBY",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Libia. Un millón ochocientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TUN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Túnez. Ciento sesenta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_DZA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Argelia. Dos millones cuatrocientos mil. El más grande de África.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MAR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Marruecos. Cuatrocientos cuarenta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MRT",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Mauritania. Un millón.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MLI",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Malí. Un millón doscientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_NER",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Níger. Un millón trescientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TCD",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Chad. Un millón trescientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SDN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Sudán. Un millón novecientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SDS",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Sudán del Sur. Seiscientos cuarenta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ERI",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Eritrea. Ciento dieciocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_DJI",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Yibuti. Veintitrés mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ETH",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Etiopía. Un millón cien mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SOM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Somalia. Seiscientos treinta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_KEN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Kenia. Quinientos ochenta mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_UGA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Uganda. Doscientos cuarenta y dos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_RWA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Ruanda. Veintiséis mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BDI",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Burundi. Veintiocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TZA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Tanzania. Novecientos cuarenta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_COD",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "R. D. del Congo. Dos millones trescientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_COG",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Congo. Trescientos cuarenta y dos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CAF",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "República Centroafricana. Seiscientos veintitrés mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CMR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Camerún. Cuatrocientos setenta y seis mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_NGA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Nigeria. Novecientos veinticuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BEN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Benín. Ciento quince mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_TGO",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Togo. Cincuenta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GHA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Ghana. Doscientos treinta y nueve mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CIV",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Costa de Marfil. Trescientos veintidós mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LBR",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Liberia. Ciento once mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SLE",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Sierra Leona. Setenta y dos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GIN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Guinea. Doscientos cuarenta y seis mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GNB",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Guinea-Bisáu. Treinta y seis mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SEN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Senegal. Ciento noventa y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GMB",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Gambia. Once mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CPV",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Cabo Verde. Cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BFA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Burkina Faso. Doscientos setenta y cuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GAB",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Gabón. Doscientos sesenta y ocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GNQ",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Guinea Ecuatorial. Veintiocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_STP",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Santo Tomé y Príncipe. Novecientos sesenta y cuatro kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_AGO",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Angola. Un millón doscientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ZMB",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Zambia. Setecientos cincuenta y tres mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MWI",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Malaui. Ciento dieciocho mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MOZ",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Mozambique. Setecientos noventa y nueve mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ZWE",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Zimbabue. Trescientos noventa y ún mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BWA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Botsuana. Quinientos ochenta y dos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_NAM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Namibia. Ochocientos veinticuatro mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_ZAF",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Sudáfrica. Un millón doscientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_LSO",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Lesoto. Treinta mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SWZ",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Esuatini. Diecisiete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MDG",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Madagascar. Quinientos ochenta y siete mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_COM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Comoras. Mil novecientos.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MUS",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Mauricio. Dos mil cien.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SYC",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Seychelles. Cuatrocientos cincuenta y siete kilómetros cuadrados. El más pequeño de África.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_VAT",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Vaticano. Cero coma cuarenta y cuatro kilómetros cuadrados.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_VAT",
+   "voice": "1hB7zCGWj11SeMuBseeI",
+   "text": "Somos el país más pequeño del mundo... y estamos dentro de Roma.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "e1",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Y aquí está el resultado final.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "e2",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Veintinueve países gigantes, cuarenta y tres grandes, cincuenta y cuatro medianos... y setenta y un pequeños.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "e3",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "¿Y el tuyo? ¿Cuánto mide tu país? Te leo en los comentarios.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  }
+ ]
+}
