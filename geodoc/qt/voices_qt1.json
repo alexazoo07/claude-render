@@ -1,0 +1,199 @@
+{
+ "model": "eleven_multilingual_v2",
+ "plain": true,
+ "isolate": true,
+ "lines": [
+  {
+   "id": "h1",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Rusia mide más de diecisiete millones de kilómetros cuadrados... Y el Vaticano, ni uno solo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "h2",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Hoy medimos los 197 países del mundo. ¿Cuánto territorio tiene cada uno?",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "h3",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Rojo: gigante, más de un millón. Naranja: grande, más de trescientos mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "h4",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Amarillo: mediano, más de cincuenta mil. Y verde: pequeño. ¡Vamos!",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_MEX",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "México. Casi dos millones de kilómetros cuadrados. Gigante.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_MEX",
+   "voice": "9ZVfdvBemUaGEWZgCiv0",
+   "text": "¡Aquí caben casi cuatro Españas, güey!",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_USA",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Estados Unidos. Nueve millones y medio.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "c_USA",
+   "voice": "SIpDYvpsUzCaJ0WmnSA8",
+   "text": "Big, big country... ¡pero Canadá es todavía más grande!",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CAN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Canadá. Casi diez millones. El segundo más grande del mundo.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_GTM",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Guatemala. Ciento nueve mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_BLZ",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Belice. Veintitrés mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_SLV",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "El Salvador. Veintiún mil. El más pequeño de Centroamérica.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_HND",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Honduras. Ciento doce mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_NIC",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Nicaragua. Ciento treinta mil. El más grande de Centroamérica.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_CRI",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Costa Rica. Cincuenta y un mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  },
+  {
+   "id": "n_PAN",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "text": "Panamá. Setenta y cinco mil.",
+   "stability": 0.5,
+   "similarity": 0.8,
+   "style": 0.3,
+   "language": "es",
+   "fallback": [
+    "j1FA2WmkBpQd2hSw1caE"
+   ]
+  }
+ ]
+}

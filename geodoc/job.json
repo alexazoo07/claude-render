@@ -1,1 +1,1 @@
-{"project": "mexico", "mode": "render", "machines": 20, "fps": 60, "args": "--until 123.9", "id": "r7"}
+{"project": "mexico", "mode": "script", "args": "voices.py qt/voices_qt1.json qt1", "id": "v1"}
