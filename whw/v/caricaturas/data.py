@@ -8,12 +8,12 @@ def it(items):
         out.append((txt, sv, key, lo, la))
     return out
 COUNTRIES = [
- dict(iso='MEX', name='México', say='México tiene', col=(215,190,35), bbox=(-117.5,-86.5,14.3,32.8), iw=16,
-      items=it([('El Chavo animado','chavo',-107,28.6),('Villanos','villanos',-101,23.2),('Las Leyendas','leyendas',-94.8,18.0)])),
  dict(iso='USA', name='Estados Unidos', say='Estados Unidos tiene', col=(232,150,110), bbox=(-125,-67,25,49), iw=24,
       items=it([('Los Simpson','simpsons',-112,41),('Bob Esponja','bobesponja',-96,35.5),('Tom y Jerry','tomjerry',-81,39.5)])),
  dict(iso='CAN', name='Canadá', say='Canadá tiene', col=(150,210,40), bbox=(-140,-52,41.5,70), iw=40,
       items=it([('Isla del Drama','totaldrama',-110,57.5),('Caillou','caillou',-83,50.5)])),
+ dict(iso='MEX', name='México', say='México tiene', col=(215,190,35), bbox=(-117.5,-86.5,14.3,32.8), iw=16,
+      items=it([('El Chavo animado','chavo',-107,28.6),('Villanos','villanos',-101,23.2),('Las Leyendas','leyendas',-94.8,18.0)])),
  dict(iso='COL', name='Colombia', say='Colombia tiene', col=(250,205,40), bbox=(-79.5,-66.8,-4.3,12.5), iw=12,
       items=it([('Guillermina y Candelario','guillermina',-73.6,4.4)])),
  dict(iso='BRA', name='Brasil', say='Brasil tiene', col=(60,190,90), bbox=(-74,-34.5,-34,5.5), iw=24,
