@@ -294,9 +294,9 @@ const TopBar: React.FC<{f: number; n: number; counts: Record<St, number>}> = ({f
 const CR7Box: React.FC<{f: number; p: number; big?: number}> = ({f, p, big = 0}) => {
 	const v = cr7At(f);
 	const s = 1 + big * 1.25;
-	const x = 26 + big * (960 - 26 - 190 * s), y = 22 + big * 330;
+	const x = 26 + 165 + big * (960 - 191), y = 22 + 45 + big * (400 - 67);
 	return (
-		<div style={{position: 'absolute', left: x, top: y, transform: `scale(${s * p})`, transformOrigin: '0 0', display: 'flex', alignItems: 'center', gap: 12, padding: '8px 16px 8px 10px', background: CREAM, border: `4px solid ${INK}`, borderRadius: 18, boxShadow: '0 7px 0 rgba(0,0,0,0.35)'}}>
+		<div style={{position: 'absolute', left: x, top: y, width: 330, boxSizing: 'border-box', transform: `translate(-50%, -50%) scale(${s * p})`, display: 'flex', alignItems: 'center', gap: 12, padding: '8px 16px 8px 10px', background: CREAM, border: `4px solid ${INK}`, borderRadius: 18, boxShadow: '0 7px 0 rgba(0,0,0,0.35)'}}>
 			<div style={{position: 'relative'}}>
 				<BallI k="PRT" d={62} mood="cool" blink={blinkAt(f, 7)} />
 				<div style={{position: 'absolute', left: -6, bottom: -8, padding: '0 6px', borderRadius: 7, background: INK, color: '#FFD23F', fontFamily: LILITA, fontSize: 18}}>CR7</div>
@@ -370,7 +370,7 @@ const Card: React.FC<{f: number; c: CC; u: number; revealed: number}> = ({f, c, 
 	);
 };
 // left object: pile of banknotes + Spanish-salary meter
-const billsOf = (e: number) => Math.max(1, Math.round(2 + 3.4 * Math.log2(e / 600)));
+const billsOf = (e: number) => Math.max(1, Math.min(11, Math.round(1 + 10 * Math.log(e / 600) / Math.log(350000 / 600))));
 const MoneyStack: React.FC<{f: number; c: CC; u: number; rv: number}> = ({f, c, u, rv}) => {
 	const pIn = easeOut((u - 8) / 18);
 	const nb = billsOf(c.eur);
@@ -392,7 +392,7 @@ const MoneyStack: React.FC<{f: number; c: CC; u: number; rv: number}> = ({f, c, 
 			<div style={{marginTop: 22, background: CREAM, border: `4px solid ${INK}`, borderRadius: 16, padding: '8px 10px 10px', boxShadow: '0 6px 0 rgba(0,0,0,0.3)', opacity: clamp01((rv - 6) / 10)}}>
 				<div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 14, color: '#5A5244', textAlign: 'center'}}>= SUELDOS MEDIOS EN ESPAÑA</div>
 				<div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 2, marginTop: 4, minHeight: 34}}>
-					{xs < 1 ? <div style={{width: 32, overflow: 'hidden'}}><div style={{width: 32 * xs, overflow: 'hidden'}}><Worker d={32} /></div></div> : Array.from({length: icons}).map((_, j) => <Worker key={j} d={22} on={clamp01(meter * icons - j)} />)}
+					{xs < 1 ? <Worker d={30} on={0.2} /> : Array.from({length: icons}).map((_, j) => <Worker key={j} d={22} on={clamp01(meter * icons - j)} />)}
 				</div>
 				<div style={{fontFamily: LILITA, fontSize: 36, textAlign: 'center', color: xs < 1 ? '#B3241B' : '#1F7A39', lineHeight: 1}}>× {(xs * meter).toFixed(1).replace('.', ',')}</div>
 			</div>
@@ -535,7 +535,7 @@ const Quiz: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		const tlk = cl && it.who === c.k ? talkAt(f, s.st + F(cl.at), vd(cl.id)) : 0;
 		const mood: FaceMood = tlk > 0 ? (it.mood ?? 'smug') : isW ? 'happy' : isL ? 'sad' : cnt > 0 ? 'worried' : 'neutral';
 		return (
-			<div style={{position: 'absolute', left: x, top: 470, transform: `translate(-50%, -50%) scale(${pIn * sc})`, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+			<div style={{position: 'absolute', left: x, top: 560, transform: `translate(-50%, -50%) scale(${pIn * sc})`, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
 				{isW && <div style={{position: 'absolute', top: -96, transform: `scale(${backOut(r / 12)})`}}><Crown /></div>}
 				<BallI k={c.k} d={300} mood={mood} talk={tlk} blink={blinkAt(f, x)} look={[x < 960 ? 0.4 : -0.4, 0]} ring={isW ? '#FFD23F' : undefined} />
 				<div style={{marginTop: 18, padding: '6px 22px', borderRadius: 14, background: INK, border: '3px solid #fff', fontFamily: LILITA, fontSize: 42, color: '#fff'}}>{c.es.toUpperCase()}</div>
@@ -543,16 +543,16 @@ const Quiz: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			</div>
 		);
 	};
-	const bub = cl && it.line ? <Bubble x={it.who === a.k ? 640 : 1280} y={300} text={it.line} u={u - F(cl.at)} dur={vd(cl.id)} /> : null;
+	const bub = cl && it.line ? <Bubble x={it.who === a.k ? 640 : 1280} y={370} text={it.line} u={u - F(cl.at)} dur={vd(cl.id)} /> : null;
 	return (
 		<AbsoluteFill style={{opacity: 1 - out}}>
-			<div style={{position: 'absolute', top: 70, left: 0, right: 0, textAlign: 'center', transform: `scale(${pIn})`}}>
+			<div style={{position: 'absolute', top: 118, left: 0, right: 0, textAlign: 'center', transform: `scale(${pIn})`}}>
 				<div style={{display: 'inline-block', padding: '6px 26px', borderRadius: 14, background: '#FFD23F', border: `5px solid ${INK}`, fontFamily: LILITA, fontSize: 34, color: INK, transform: 'rotate(-2deg)'}}>PREGUNTA {(it.i ?? 0) + 1}</div>
 				<div style={{fontFamily: LILITA, fontSize: 92, color: '#fff', ...Outline}}>¿QUIÉN COBRA MÁS?</div>
 			</div>
 			{ball(a, 560)}
 			{ball(b, 1360)}
-			<div style={{position: 'absolute', left: 960, top: 470, transform: `translate(-50%, -50%) scale(${pIn})`, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+			<div style={{position: 'absolute', left: 960, top: 560, transform: `translate(-50%, -50%) scale(${pIn})`, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
 				{cnt > 0 ? (
 					<div style={{width: 170, height: 170, borderRadius: 85, background: CREAM, border: `8px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: LILITA, fontSize: 110, color: '#E2453C', transform: `scale(${1 + 0.25 * (1 - clamp01(((u - tk) % F(0.8)) / 12))})`, boxShadow: '0 8px 0 rgba(0,0,0,0.35)'}}>{cnt}</div>
 				) : r > 0 ? (
@@ -585,8 +585,10 @@ const Stairs: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const step = at.filter((x) => u >= x).length - 1;
 	const hop = clamp01((u - at[Math.max(0, step)]) / 18);
 	const sx = (j: number) => 330 + j * 250, sy = (j: number) => 300 + j * 150;
-	const bx = sx(Math.max(0, step - 1)) + (sx(step) - sx(Math.max(0, step - 1))) * easeInOut(hop);
-	const by = sy(Math.max(0, step - 1)) + (sy(step) - sy(Math.max(0, step - 1))) * easeInOut(hop) - Math.sin(hop * Math.PI) * 110;
+	const bxOf = (j: number) => sx(j) - 210, byOf = (j: number) => sy(j) + 86;
+	const j0 = Math.max(0, step - 1), j1 = Math.max(0, step);
+	const bx = bxOf(j0) + (bxOf(j1) - bxOf(j0)) * easeInOut(hop);
+	const by = byOf(j0) + (byOf(j1) - byOf(j0)) * easeInOut(hop) - Math.sin(hop * Math.PI) * (j1 > j0 ? 110 : 0);
 	return (
 		<AbsoluteFill style={{opacity: 1 - out}}>
 			<div style={{position: 'absolute', top: 54, left: 0, right: 0, textAlign: 'center', transform: `scale(${backOut(u / 16)})`}}>
@@ -610,7 +612,7 @@ const Stairs: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 					</div>
 				);
 			})}
-			<div style={{position: 'absolute', left: bx - 70, top: by - 100}}><BallI k="ENG" d={120} mood={step >= 3 ? 'smug' : 'cool'} blink={blinkAt(f, 2)} /></div>
+			<div style={{position: 'absolute', left: bx - 60, top: by - 60}}><BallI k="ENG" d={120} mood={step >= 3 ? 'smug' : 'cool'} blink={blinkAt(f, 2)} /></div>
 		</AbsoluteFill>
 	);
 };
@@ -655,8 +657,9 @@ const Scale: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 						</div>
 						<div style={{position: 'absolute', left: rx - 150, top: ry - 40, width: 300, height: 10}}>
 							{Array.from({length: balls}).map((_, j) => {
-								const row = Math.floor(Math.sqrt(j * 1.4)), col = j - Math.round((row * row) / 1.4);
-								const x = 150 + (col - row / 2) * 34 + Math.sin(j) * 6, y = -row * 30 - 20;
+								let row = 0, rest = j, w = 11;
+								while (rest >= w && w > 1) { rest -= w; row++; w--; }
+								const x = 150 + (rest - (w - 1) / 2) * 34, y = -row * 30 - 22;
 								return <div key={j} style={{position: 'absolute', left: x - 18, top: y - 18}}><BallI k={k} d={38} mood="worried" /></div>;
 							})}
 						</div>
@@ -743,7 +746,7 @@ const End: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			<div style={{position: 'absolute', left: 960, top: 960, transform: `translate(-50%, -50%) scale(${backOut((u - a3 - F(1.2)) / 14)})`}}>
 				<Panel style={{padding: '10px 30px', display: 'flex', alignItems: 'center', gap: 18}}>
 					<BallI k="PRT" d={70} mood="cool" blink={blinkAt(f, 5)} />
-					<div style={{fontFamily: LILITA, fontSize: 36, color: INK}}>MIENTRAS VEÍAS EL VÍDEO, CRISTIANO GANÓ <span style={{color: '#1F7A39', fontSize: 46}}>{fmt(cr7At(f))} €</span></div>
+					<div style={{fontFamily: LILITA, fontSize: 34, color: INK, whiteSpace: 'nowrap'}}>MIENTRAS VEÍAS EL VÍDEO, CRISTIANO GANÓ <span style={{color: '#1F7A39', fontSize: 44}}>{fmt(cr7At(f))} €</span></div>
 				</Panel>
 			</div>
 		</AbsoluteFill>
@@ -828,7 +831,7 @@ export const VideoSal: React.FC = () => {
 	const hudF = f - SEGS[firstC].st;
 	const hud = si >= firstC && s.t !== 'end';
 	const overlay = s.t !== 'c';
-	const dimT = overlay ? (s.t === 'intro' ? 0.45 : 0.5) * (1 - easeInOut((u - s.len + 22) / 22)) * easeOut(u / 14 + (si > 0 && SEGS[si - 1].t !== 'c' ? 1 : 0)) : 0;
+	const dimT = overlay ? (s.t === 'intro' ? 0.3 : 0.32) * (1 - easeInOut((u - s.len + 22) / 22)) * easeOut(u / 14 + (si > 0 && SEGS[si - 1].t !== 'c' ? 1 : 0)) : 0;
 	const Scene = SCENES[s.t];
 	const introBig = s.t === 'intro' ? 1 - easeInOut((u - sayAt(s, 'intro2') + 10) / 26) : 0;
 	return (
@@ -837,7 +840,7 @@ export const VideoSal: React.FC = () => {
 			<Atlas cam={cam} fills={fills} faces={faces} dark={dimT}>{mapBalls}</Atlas>
 			{tag}
 			{stack}
-			{hud && <TopBar f={hudF} n={revealedK.size} counts={counts} />}
+			{hud && (s.t === 'c' || s.t === 'q') && <TopBar f={hudF} n={revealedK.size} counts={counts} />}
 			{hud && !overlay && <Counters f={hudF} counts={counts} bump={bump} />}
 			{hud && qi >= 0 && s.t === 'c' && <Queue f={hudF} i={qi} prog={easeInOut(u / 16)} revealedK={revealedK} />}
 			{card}

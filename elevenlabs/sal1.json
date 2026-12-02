@@ -171,6 +171,30 @@
 ]
 },
 {
+"id": "race1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Cuánto tarda cada uno en ganar lo que un español medio gana en un año? Un jugador normal de la Premier: menos de tres días. Uno de LaLiga: unos diez días.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "race2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uno de Argentina, algo más de tres meses... Y uno de Estonia, ¡más de tres años y medio!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
 "id": "recap1",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "Así va el mapa. Rojo y amarillo por todas partes... y lo más caro todavía está por llegar.",
@@ -255,6 +279,18 @@
 ]
 },
 {
+"id": "c_IND",
+"voice": "ztwZnGFc2Casuvd49Dzj",
+"text": "¡Es que nosotros somos más de críquet!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
 "id": "n_CAN",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "Canadá. Unos dos mil trescientos euros. Y eso que tiene al lado la MLS.",
@@ -282,6 +318,18 @@
 "id": "n_FIN",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "Finlandia. Unos dos mil cuatrocientos euros. Casi igual que un trabajador medio en España.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_FIN",
+"voice": "ZuuXsIgssLuaZ8Slz3yX",
+"text": "Bueno... con una buena sauna ya somos felices.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -363,6 +411,18 @@
 ]
 },
 {
+"id": "c_NOR",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "¡Haaland, manda algo para casa!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
 "id": "n_ARG",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "Argentina. Unos nueve mil cuatrocientos euros. Los campeones del mundo de 2022... por debajo de Polonia y Portugal.",
@@ -399,9 +459,33 @@
 ]
 },
 {
+"id": "c_POL",
+"voice": "xOIP6U1wFJZGZqtVhMKY",
+"text": "¡Más que los campeones del mundo!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
 "id": "n_PRT",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "Portugal. Lo mismo: once mil cuatrocientos. Y su mejor pagado, Jhon Durán, cobra más de cien veces eso.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_PRT",
+"voice": "6ZDFxWiAykFxCoe683WK",
+"text": "¡Durán, por lo menos invita a algo!",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -579,6 +663,18 @@
 ]
 },
 {
+"id": "c_TUR",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "¡Y encima tenemos a Salah!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
 "id": "n_RUS",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "Rusia. Unos sesenta y dos mil euros. Más que Turquía... y sin poder jugar en Europa.",
@@ -639,6 +735,18 @@
 ]
 },
 {
+"id": "q4d",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eso sí: Mbappé cobra en una semana lo que un español medio en más de veinte años.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
 "id": "n_SAU",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "Arabia Saudí. Unos noventa y nueve mil euros. Y Cristiano cobra casi ciento ochenta veces eso.",
@@ -651,9 +759,33 @@
 ]
 },
 {
+"id": "c_SAU",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "Lo de Cristiano... es otra liga.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
 "id": "n_DEU",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "Alemania. Unos ciento veinticinco mil euros. Más de cincuenta sueldos españoles. Y solo el Bayern se lleva una cuarta parte de todos los sueldos de la liga.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_DEU",
+"voice": "ztwZnGFc2Casuvd49Dzj",
+"text": "¡Bayern, comparte un poco!",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,

@@ -31,7 +31,9 @@
 "st": "r",
 "xs": 0.8,
 "n": "India. Unos mil novecientos euros. Menos que el sueldo medio en España... en un país de más de mil cuatrocientos millones de personas.",
-"fact": "Menos que el sueldo medio español"
+"fact": "Menos que el sueldo medio español",
+"line": "¡Es que nosotros somos más de críquet!",
+"mood": "happy"
 },
 {
 "t": "fifpro",
@@ -61,7 +63,9 @@
 "st": "r",
 "xs": 1.0,
 "n": "Finlandia. Unos dos mil cuatrocientos euros. Casi igual que un trabajador medio en España.",
-"fact": "Como un sueldo medio español"
+"fact": "Como un sueldo medio español",
+"line": "Bueno... con una buena sauna ya somos felices.",
+"mood": "cool"
 },
 {
 "t": "q",
@@ -122,7 +126,9 @@
 "st": "y",
 "xs": 2.7,
 "n": "Noruega. Unos seis mil ochocientos euros. El país de Haaland... pero Haaland cobra en Inglaterra.",
-"fact": "Haaland juega en la Premier"
+"fact": "Haaland juega en la Premier",
+"line": "¡Haaland, manda algo para casa!",
+"mood": "worried"
 },
 {
 "t": "c",
@@ -148,7 +154,9 @@
 "st": "y",
 "xs": 4.6,
 "n": "Polonia. Unos once mil cuatrocientos euros. Fíjate: más que Argentina, la campeona del mundo de 2022.",
-"fact": "Más que Argentina"
+"fact": "Más que Argentina",
+"line": "¡Más que los campeones del mundo!",
+"mood": "smug"
 },
 {
 "t": "c",
@@ -160,7 +168,9 @@
 "st": "y",
 "xs": 4.6,
 "n": "Portugal. Lo mismo: once mil cuatrocientos. Y su mejor pagado, Jhon Durán, cobra más de cien veces eso.",
-"fact": "Durán cobra 136 veces más"
+"fact": "Durán cobra 136 veces más",
+"line": "¡Durán, por lo menos invita a algo!",
+"mood": "worried"
 },
 {
 "t": "c",
@@ -311,7 +321,9 @@
 "st": "g",
 "xs": 17.7,
 "n": "Turquía. Unos cuarenta y tres mil setecientos euros. Más que Brasil y que Estados Unidos... y aquí juega ahora Salah.",
-"fact": "Aquí juega Salah"
+"fact": "Aquí juega Salah",
+"line": "¡Y encima tenemos a Salah!",
+"mood": "happy"
 },
 {
 "t": "c",
@@ -350,7 +362,8 @@
 },
 "line": "Ya, pero el Mundial lo tenemos nosotros.",
 "mood": "cool",
-"who": "ESP"
+"who": "ESP",
+"extra": 1
 },
 {
 "t": "c",
@@ -362,7 +375,9 @@
 "st": "g",
 "xs": 40.1,
 "n": "Arabia Saudí. Unos noventa y nueve mil euros. Y Cristiano cobra casi ciento ochenta veces eso.",
-"fact": "Cristiano cobra 180 veces más"
+"fact": "Cristiano cobra 180 veces más",
+"line": "Lo de Cristiano... es otra liga.",
+"mood": "smug"
 },
 {
 "t": "scale",
@@ -382,7 +397,9 @@
 "st": "o",
 "xs": 50.7,
 "n": "Alemania. Unos ciento veinticinco mil euros. Más de cincuenta sueldos españoles. Y solo el Bayern se lleva una cuarta parte de todos los sueldos de la liga.",
-"fact": "Más de 50 sueldos españoles"
+"fact": "Más de 50 sueldos españoles",
+"line": "¡Bayern, comparte un poco!",
+"mood": "angry"
 },
 {
 "t": "c",
@@ -411,6 +428,10 @@
 "fact": "140 sueldos españoles",
 "line": "¿Caro? No... exclusivo.",
 "mood": "cool"
+},
+{
+"t": "race",
+"n": 2
 },
 {
 "t": "end",
