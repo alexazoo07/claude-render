@@ -74,7 +74,8 @@ def arrive_view(c):
     lon0, lon1, lat0, lat1 = c['bbox']
     x0, y1 = merc(lon0, lat0); x1, y0 = merc(lon1, lat1)
     wx = (x1 - x0) * 1.22; wy = (y1 - y0) * 1.12
-    return ((x0 + x1) / 2, (y0 + y1) / 2 + (y1 - y0) * 0.04, max(wx, wy * W / H))
+    # arrival shot always wider than the logo shot, so the first move is a zoom IN (tiny countries like Jamaica)
+    return ((x0 + x1) / 2, (y0 + y1) / 2 + (y1 - y0) * 0.04, max(wx, wy * W / H, c['iw'] / 360 * 1.35))
 
 def item_view(c, it):
     w = c['iw'] / 360; h = w * H / W
@@ -141,7 +142,8 @@ def camera(t):
     return KEYS[-1][1:4]
 
 def alpha_country(ci, t):
-    t0 = CSTART[ci] - 0.42
+    # colour fills in at the end of the whip (camera arrival), never while we still show the previous country
+    t0 = (LAND[ci] if ci in LAND else CSTART[ci] - 0.08) - 0.34
     return float(np.clip((t - t0) / 0.38, 0, 1))
 
 # ---------------------------------------------------------------- logos
@@ -240,7 +242,7 @@ def draw_scene(t, cam):
         img = img + (1 - img) * L * 0.9
     img *= vignette()
     # logos
-    cur_ci = max([k for k, st in CSTART.items() if st - 0.7 <= t] or [0])
+    cur_ci = max([k for k in CSTART if (LAND[k] if k in LAND else CSTART[k] - 0.08) - 0.62 <= t] or [0])
     for ci, c in enumerate(COUNTRIES):
         for ii, it in enumerate(c['items']):
             ta = APPEAR[(ci, ii)]
