@@ -2,7 +2,7 @@
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
 import { DISPLAY, BODY } from '../engine/theme';
-import { BY_ID } from '../engine/world';
+import { BY_ID, CONTINENTS } from '../engine/world';
 import { useFlags, flagUrl } from '../engine/MapLayer';
 import { FaceSvg } from '../engine/Face';
 import type { Mood } from '../engine/builder';
@@ -13,13 +13,13 @@ const COL: Record<string, string> = Object.fromEntries((DATA.cats as { k: string
 const ST: Record<string, string> = Object.fromEntries((DATA.rows as { c: string; st: string }[]).map((r) => [r.c, r.st]));
 const num = (v: unknown) => (typeof v === 'string' ? JSON.parse(v) : v);
 
-const MapBg: React.FC<{ cx: number; cy: number; w: number; blur?: number; dim?: number }> = ({ cx, cy, w, blur = 10, dim = 0.35 }) => {
+const MapBg: React.FC<{ cx: number; cy: number; w: number; blur?: number; dim?: number; fillOf?: (id: string) => string }> = ({ cx, cy, w, blur = 10, dim = 0.35, fillOf }) => {
   const s = 1920 / w;
   return (<AbsoluteFill>
     <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 45%, #2F8CD6 0%, #1F6DB8 45%, #123F78 100%)' }} />
     <svg width={1920} height={1080} style={{ position: 'absolute', filter: `blur(${blur}px)` }}>
       <g transform={`translate(${960 - cx * s},${540 - cy * s}) scale(${s})`}>
-        {Object.values(BY_ID).map((c) => <path key={c.id} d={c.d} fill={ST[c.id] ? COL[ST[c.id]] : '#DADEE5'} stroke="#1A2340" strokeOpacity={0.4} strokeWidth={1.4 / s} />)}
+        {Object.values(BY_ID).map((c) => <path key={c.id} d={c.d} fill={fillOf ? fillOf(c.id) : ST[c.id] ? COL[ST[c.id]] : '#DADEE5'} stroke="#1A2340" strokeOpacity={0.4} strokeWidth={1.4 / s} />)}
       </g>
     </svg>
     <AbsoluteFill style={{ background: `rgba(8,18,40,${dim})` }} />
@@ -81,6 +81,42 @@ export const KfcThumb: React.FC<{ n: number }> = ({ n }) => {
       {pill(984, '#F5A623', '↩', 'SE FUE')}
       {pill(1584, '#EE4646', '✕', 'NUNCA LLEGÓ')}
       <div style={{ position: 'absolute', left: 960, top: 1050, transform: 'translate(-50%, -50%)', background: '#EE4646', color: '#fff', fontFamily: DISPLAY, fontSize: 88, lineHeight: 1, padding: '18px 60px 34px', borderRadius: 46, border: '5px solid #fff', boxShadow: '0 6px 0 rgba(10,15,35,0.55)', whiteSpace: 'nowrap', WebkitTextStroke: '2px ' + INK, paintOrder: 'stroke fill' }}>¿EN TU PAÍS?</div>
+    </AbsoluteFill>);
+  }
+  if (n === 6) {
+    // Versión "SIN KFC" con China / Rusia / Corea del Norte (la que eligió Jordi), a máxima calidad
+    const ORANGE = ['RU', 'CN', 'MN', 'KZ'];
+    const fillOf = (id: string) => {
+      if (ORANGE.includes(id)) return '#E39A2D';
+      if (id === 'GL') return '#C9CED6';
+      const st = ST[id];
+      if (st === 'none' || st === 'gone') return '#C8433F';
+      if (CONTINENTS.oceania.includes(id)) return '#E2C53A';
+      if (CONTINENTS.asia.includes(id)) return st ? '#3E9E55' : '#C8433F';
+      return st ? '#3E9E55' : '#C9CED6';
+    };
+    const sil = (id: string, cx: number, cy: number, mood: Mood, w: number, h: number, ring: string, main?: boolean, fa: [number, number] = [0.5, 0.5], face = 0.42) => (
+      <div style={{ position: 'absolute', left: cx, top: cy, transform: 'translate(-50%, -50%)', filter: 'drop-shadow(0 12px 16px rgba(0,0,0,0.5))' }}>
+        <Shape id={id} h={h} maxW={w} mood={mood} ring={ring} main={main} faceAt={fa} face={face} />
+      </div>);
+    const pill = (cx: number, bg: string, icon: string, label: string, color = '#fff') => (
+      <div style={{ position: 'absolute', left: cx, top: 760, transform: 'translate(-50%, -50%)', display: 'flex', alignItems: 'center', gap: 16, background: bg, color, fontFamily: DISPLAY, fontSize: 64, lineHeight: 1.1, padding: '10px 44px', borderRadius: 60, border: `6px solid ${INK}`, boxShadow: `0 8px 0 ${INK}`, whiteSpace: 'nowrap' }}>
+        <span style={{ fontSize: 58 }}>{icon}</span>{label}</div>);
+    return (<AbsoluteFill>
+      <MapBg cx={1900} cy={720} w={3150} blur={3.5} dim={0.06} fillOf={fillOf} />
+      <svg width={1920} height={1080} style={{ position: 'absolute', inset: 0, mixBlendMode: 'overlay', opacity: 0.55 }}>
+        <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} stitchTiles="stitch" /><feColorMatrix type="saturate" values="0" /></filter>
+        <rect width="100%" height="100%" filter="url(#grain)" /></svg>
+      <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 50%, rgba(0,10,30,0.45) 100%)' }} />
+      <div style={{ position: 'absolute', top: 58, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 40 }}>
+        <Txt t="SIN" size={170} color="#fff" /><Txt t="KFC" size={170} color="#FFD23F" /></div>
+      {sil('CN', 335, 478, 'happy', 540, 420, '#2fbf63', false, [0.5, 0.5], 0.62)}
+      {sil('RU', 958, 575, 'worried', 560, 400, '#ff9f1c', true, [0.45, 0.42])}
+      {sil('KP', 1588, 478, 'sad', 430, 430, '#ee4646', false, [0.5, 0.52], 0.62)}
+      {pill(331, '#2fbf63', '✓', 'TIENE')}
+      {pill(958, '#ff9f1c', '↩', 'SE FUE')}
+      {pill(1590, '#ee4646', '✕', 'NUNCA LLEGÓ')}
+      <div style={{ position: 'absolute', left: 960, top: 982, transform: 'translate(-50%, -50%)' }}><Pill t="¿EN TU PAÍS?" bg="#ee4646" size={78} /></div>
     </AbsoluteFill>);
   }
   if (n === 1) return (<AbsoluteFill>
