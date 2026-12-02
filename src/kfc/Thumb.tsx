@@ -35,18 +35,19 @@ const Ball: React.FC<{ id: string; size: number; mood: Mood; ring: string }> = (
     <div style={{ position: 'absolute', left: size * 0.12, top: size * 0.16 }}><FaceSvg mood={mood} t={0.5} size={size * 0.76} /></div>
   </div>
 );
-const Shape: React.FC<{ id: string; h: number; mood: Mood; ring: string; faceAt?: [number, number]; face?: number; main?: boolean }> = ({ id, h, mood, ring, faceAt = [0.5, 0.5], face = 0.42, main }) => {
+const Shape: React.FC<{ id: string; h: number; mood: Mood; ring: string; faceAt?: [number, number]; face?: number; main?: boolean; maxW?: number }> = ({ id, h: h0, mood, ring, faceAt = [0.5, 0.5], face = 0.42, main, maxW }) => {
   const c = BY_ID[id]; const bb = num(c.bb) as number[][]; const fb = num(c.fb) as number[][];
   const box = !main && ((fb[1][0] - fb[0][0]) * (fb[1][1] - fb[0][1])) / ((bb[1][0] - bb[0][0]) * (bb[1][1] - bb[0][1])) <= 3 ? fb : bb;
-  const x = box[0][0], y = box[0][1], w = box[1][0] - x, hh = box[1][1] - y; const k = h / hh; const W = w * k;
+  const x = box[0][0], y = box[0][1], w = box[1][0] - x, hh = box[1][1] - y; const h = maxW ? Math.min(h0, (maxW * hh) / w) : h0; const k = h / hh; const W = w * k;
+  const wide = w / hh > 2.2;
   return (<div style={{ position: 'relative', width: W, height: h }}>
     <svg width={W} height={h} viewBox={`${x} ${y} ${w} ${hh}`} style={{ overflow: main ? 'hidden' : 'visible', filter: 'drop-shadow(0 18px 24px rgba(0,0,0,0.5))' }}>
       <defs><clipPath id={`tc-${id}`}><path d={c.d} /></clipPath></defs>
       <path d={c.d} fill="#fff" stroke={INK} strokeWidth={22 / k} strokeLinejoin="round" />
       <path d={c.d} fill="#fff" stroke={ring} strokeWidth={12 / k} strokeLinejoin="round" />
-      <g clipPath={`url(#tc-${id})`}><image href={flagUrl(id)} x={x} y={y} width={w} height={hh} preserveAspectRatio="xMidYMid slice" /></g>
+      <g clipPath={`url(#tc-${id})`}><image href={flagUrl(id)} x={x} y={y} width={w} height={hh} preserveAspectRatio={wide ? 'none' : 'xMidYMid slice'} /></g>
     </svg>
-    <div style={{ position: 'absolute', left: W * faceAt[0] - (h * face) / 2, top: h * faceAt[1] - (h * face) / 2 }}><FaceSvg mood={mood} t={0.5} size={h * face} /></div>
+    {(() => { const fz = Math.max(h * face, Math.min(200, W * 0.4)); return <div style={{ position: 'absolute', left: W * faceAt[0] - fz / 2, top: h * faceAt[1] - fz / 2 }}><FaceSvg mood={mood} t={0.5} size={fz} /></div>; })()}
   </div>);
 };
 const Pill: React.FC<{ t: string; bg: string; size: number; color?: string; rot?: number }> = ({ t, bg, size, color = '#fff', rot = 0 }) => (
@@ -54,8 +55,26 @@ const Pill: React.FC<{ t: string; bg: string; size: number; color?: string; rot?
 );
 
 export const KfcThumb: React.FC<{ n: number }> = ({ n }) => {
-  const ok = useFlags(['CN', 'ET', 'CU', 'NO', 'UY', 'US', 'KP']);
+  const ok = useFlags(['CN', 'ET', 'CU', 'NO', 'UY', 'US', 'KP', 'RU']);
   if (!ok) return null;
+  if (n === 5) {
+    const col = (id: string, mood: Mood, ring: string, label: string, icon: string, main?: boolean, fa: [number, number] = [0.5, 0.5]) => (
+      <div style={{ width: 600, height: 560, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'flex-end', gap: 34 }}>
+        <Shape id={id} h={400} maxW={540} mood={mood} ring={ring} main={main} faceAt={fa} face={0.62} />
+        <div style={{ display: 'flex', alignItems: 'center', gap: 14, background: ring, color: '#fff', fontFamily: DISPLAY, fontSize: 64, padding: '8px 34px', borderRadius: 50, border: `5px solid ${INK}`, boxShadow: `0 7px 0 ${INK}` }}>
+          <span style={{ fontSize: 58 }}>{icon}</span>{label}</div>
+      </div>);
+    return (<AbsoluteFill>
+      <MapBg cx={1920} cy={760} w={3500} blur={9} dim={0.38} />
+      <div style={{ position: 'absolute', top: 40, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 40 }}><Txt t="SIN" size={170} color="#fff" /><Txt t="KFC" size={170} color="#FFD23F" /></div>
+      <div style={{ position: 'absolute', top: 250, left: 30, right: 30, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+        {col('CN', 'wow', '#2fbf63', 'TIENE', '✓')}
+        {col('RU', 'worried', '#ff9f1c', 'SE FUE', '↩', true, [0.45, 0.42])}
+        {col('KP', 'sad', '#ee4646', 'NUNCA LLEGÓ', '✕')}
+      </div>
+      <div style={{ position: 'absolute', bottom: 34, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}><Pill t="¿EN TU PAÍS?" bg="#ee4646" size={84} /></div>
+    </AbsoluteFill>);
+  }
   if (n === 1) return (<AbsoluteFill>
     <MapBg cx={2300} cy={850} w={2600} />
     <AbsoluteFill style={{ background: 'linear-gradient(90deg, rgba(0,40,90,0.35) 50%, rgba(90,20,40,0.35) 50%)' }} />
