@@ -1,0 +1,2081 @@
+{
+ "cats": [
+  {
+   "k": "big",
+   "label": "MÁS DE 500 KFC",
+   "short": "+500",
+   "col": "#9b5de5",
+   "mood": "happy"
+  },
+  {
+   "k": "mid",
+   "label": "DE 100 A 500",
+   "short": "100-500",
+   "col": "#2fbf63",
+   "mood": "happy"
+  },
+  {
+   "k": "few",
+   "label": "MENOS DE 100",
+   "short": "<100",
+   "col": "#ffd23f",
+   "mood": "ok"
+  },
+  {
+   "k": "new",
+   "label": "LLEGÓ O VOLVIÓ HACE NADA",
+   "short": "NUEVO",
+   "col": "#ff8c2e",
+   "mood": "wow"
+  },
+  {
+   "k": "gone",
+   "label": "KFC SE FUE",
+   "short": "SE FUE",
+   "col": "#8f86a8",
+   "mood": "sad"
+  },
+  {
+   "k": "none",
+   "label": "NUNCA HA TENIDO",
+   "short": "NUNCA",
+   "col": "#ee4646",
+   "mood": "sad"
+  }
+ ],
+ "rows": [
+  {
+   "c": "US",
+   "name": "Estados Unidos",
+   "reg": "america",
+   "st": "big",
+   "val": 4213,
+   "v": "4.213 KFC",
+   "sub": "locales",
+   "say": "Estados Unidos: cuatro mil doscientos trece. Aquí nació todo, en Kentucky."
+  },
+  {
+   "c": "CA",
+   "name": "Canadá",
+   "reg": "america",
+   "st": "big",
+   "val": 639,
+   "v": "639 KFC",
+   "sub": "locales",
+   "say": "Canadá: seiscientos treinta y nueve."
+  },
+  {
+   "c": "MX",
+   "name": "México",
+   "reg": "america",
+   "st": "mid",
+   "val": 393,
+   "v": "393 KFC",
+   "sub": "locales",
+   "say": "México: trescientos noventa y tres. El primero que abrió en Latinoamérica, en mil novecientos sesenta y tres."
+  },
+  {
+   "c": "GT",
+   "name": "Guatemala",
+   "reg": "america",
+   "st": "few",
+   "val": 7,
+   "v": "7 KFC",
+   "sub": "locales",
+   "say": "Guatemala: siete."
+  },
+  {
+   "c": "BZ",
+   "name": "Belice",
+   "reg": "america",
+   "st": "gone",
+   "val": 0,
+   "v": "SE FUE",
+   "sub": "Se fue en los 80",
+   "say": "Belice: se fue. No podía competir con el pollo local, más barato."
+  },
+  {
+   "c": "SV",
+   "name": "El Salvador",
+   "reg": "america",
+   "st": "few",
+   "val": 7,
+   "v": "7 KFC",
+   "sub": "locales",
+   "say": "El Salvador: siete."
+  },
+  {
+   "c": "HN",
+   "name": "Honduras",
+   "reg": "america",
+   "st": "few",
+   "val": 15,
+   "v": "15 KFC",
+   "sub": "locales",
+   "say": "Honduras: quince."
+  },
+  {
+   "c": "NI",
+   "name": "Nicaragua",
+   "reg": "america",
+   "st": "new",
+   "val": 0,
+   "v": "LLEGÓ EN 2026",
+   "sub": "recién llegado",
+   "say": "Nicaragua: ¡recién llegado! Era el único país de Centroamérica sin KFC."
+  },
+  {
+   "c": "CR",
+   "name": "Costa Rica",
+   "reg": "america",
+   "st": "few",
+   "val": 70,
+   "v": "70 KFC",
+   "sub": "locales",
+   "say": "Costa Rica: setenta. Y no para de abrir."
+  },
+  {
+   "c": "PA",
+   "name": "Panamá",
+   "reg": "america",
+   "st": "few",
+   "val": 44,
+   "v": "44 KFC",
+   "sub": "locales",
+   "say": "Panamá: cuarenta y cuatro."
+  },
+  {
+   "c": "CU",
+   "name": "Cuba",
+   "reg": "america",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Cuba: nunca. Bueno... hay uno, pero dentro de la base de Guantánamo."
+  },
+  {
+   "c": "JM",
+   "name": "Jamaica",
+   "reg": "america",
+   "st": "few",
+   "val": 42,
+   "v": "42 KFC",
+   "sub": "locales",
+   "say": "Jamaica: cuarenta y dos."
+  },
+  {
+   "c": "HT",
+   "name": "Haití",
+   "reg": "america",
+   "st": "gone",
+   "val": 0,
+   "v": "SE FUE",
+   "sub": "Se fue en 1997",
+   "say": "Haití: se fue. En mil novecientos noventa y siete, en plena crisis."
+  },
+  {
+   "c": "DO",
+   "name": "República Dominicana",
+   "reg": "america",
+   "st": "few",
+   "val": 27,
+   "v": "27 KFC",
+   "sub": "locales",
+   "say": "República Dominicana: veintisiete."
+  },
+  {
+   "c": "BS",
+   "name": "Bahamas",
+   "reg": "america",
+   "st": "few",
+   "val": 13,
+   "v": "13 KFC",
+   "sub": "locales",
+   "say": "Bahamas: trece."
+  },
+  {
+   "c": "AG",
+   "name": "Antigua y Barbuda",
+   "reg": "america",
+   "st": "few",
+   "val": 3,
+   "v": "3 KFC",
+   "sub": "locales",
+   "say": "Antigua y Barbuda: tres."
+  },
+  {
+   "c": "KN",
+   "name": "San Cristóbal y Nieves",
+   "reg": "america",
+   "st": "few",
+   "val": 1,
+   "v": "1 KFC",
+   "sub": "locales",
+   "say": "San Cristóbal y Nieves: uno solo."
+  },
+  {
+   "c": "DM",
+   "name": "Dominica",
+   "reg": "america",
+   "st": "few",
+   "val": 1,
+   "v": "1 KFC",
+   "sub": "locales",
+   "say": "Dominica: uno solo."
+  },
+  {
+   "c": "LC",
+   "name": "Santa Lucía",
+   "reg": "america",
+   "st": "few",
+   "val": 4,
+   "v": "4 KFC",
+   "sub": "locales",
+   "say": "Santa Lucía: cuatro."
+  },
+  {
+   "c": "VC",
+   "name": "San Vicente y las Granadinas",
+   "reg": "america",
+   "st": "few",
+   "val": 2,
+   "v": "2 KFC",
+   "sub": "locales",
+   "say": "San Vicente y las Granadinas: dos."
+  },
+  {
+   "c": "BB",
+   "name": "Barbados",
+   "reg": "america",
+   "st": "few",
+   "val": 12,
+   "v": "12 KFC",
+   "sub": "locales",
+   "say": "Barbados: doce."
+  },
+  {
+   "c": "GD",
+   "name": "Granada",
+   "reg": "america",
+   "st": "few",
+   "val": 4,
+   "v": "4 KFC",
+   "sub": "locales",
+   "say": "Granada: cuatro."
+  },
+  {
+   "c": "TT",
+   "name": "Trinidad y Tobago",
+   "reg": "america",
+   "st": "few",
+   "val": 60,
+   "v": "60 KFC",
+   "sub": "locales",
+   "say": "Trinidad y Tobago: sesenta."
+  },
+  {
+   "c": "CO",
+   "name": "Colombia",
+   "reg": "america",
+   "st": "mid",
+   "val": 180,
+   "v": "180 KFC",
+   "sub": "locales",
+   "say": "Colombia: ciento ochenta."
+  },
+  {
+   "c": "VE",
+   "name": "Venezuela",
+   "reg": "america",
+   "st": "few",
+   "val": 25,
+   "v": "25 KFC",
+   "sub": "locales",
+   "say": "Venezuela: veinticinco."
+  },
+  {
+   "c": "GY",
+   "name": "Guyana",
+   "reg": "america",
+   "st": "few",
+   "val": 5,
+   "v": "5 KFC",
+   "sub": "locales",
+   "say": "Guyana: cinco."
+  },
+  {
+   "c": "SR",
+   "name": "Surinam",
+   "reg": "america",
+   "st": "few",
+   "val": 6,
+   "v": "6 KFC",
+   "sub": "locales",
+   "say": "Surinam: seis."
+  },
+  {
+   "c": "EC",
+   "name": "Ecuador",
+   "reg": "america",
+   "st": "mid",
+   "val": 180,
+   "v": "180 KFC",
+   "sub": "locales",
+   "say": "Ecuador: ciento ochenta. El mayor mercado de Sudamérica."
+  },
+  {
+   "c": "PE",
+   "name": "Perú",
+   "reg": "america",
+   "st": "mid",
+   "val": 140,
+   "v": "140 KFC",
+   "sub": "locales",
+   "say": "Perú: ciento cuarenta."
+  },
+  {
+   "c": "BR",
+   "name": "Brasil",
+   "reg": "america",
+   "st": "few",
+   "val": 60,
+   "v": "60 KFC",
+   "sub": "locales",
+   "say": "Brasil: sesenta."
+  },
+  {
+   "c": "BO",
+   "name": "Bolivia",
+   "reg": "america",
+   "st": "few",
+   "val": 3,
+   "v": "3 KFC",
+   "sub": "locales",
+   "say": "Bolivia: tres."
+  },
+  {
+   "c": "PY",
+   "name": "Paraguay",
+   "reg": "america",
+   "st": "few",
+   "val": 3,
+   "v": "3 KFC",
+   "sub": "locales",
+   "say": "Paraguay: tres."
+  },
+  {
+   "c": "CL",
+   "name": "Chile",
+   "reg": "america",
+   "st": "few",
+   "val": 97,
+   "v": "97 KFC",
+   "sub": "locales",
+   "say": "Chile: noventa y siete."
+  },
+  {
+   "c": "AR",
+   "name": "Argentina",
+   "reg": "america",
+   "st": "few",
+   "val": 45,
+   "v": "45 KFC",
+   "sub": "locales",
+   "say": "Argentina: cuarenta y cinco."
+  },
+  {
+   "c": "UY",
+   "name": "Uruguay",
+   "reg": "america",
+   "st": "new",
+   "val": 0,
+   "v": "LLEGÓ EN 2025",
+   "sub": "recién llegado",
+   "say": "Uruguay: ¡recién llegado! El último país de Latinoamérica en tenerlo."
+  },
+  {
+   "c": "IS",
+   "name": "Islandia",
+   "reg": "europa",
+   "st": "few",
+   "val": 8,
+   "v": "8 KFC",
+   "sub": "locales",
+   "say": "Islandia: ocho."
+  },
+  {
+   "c": "IE",
+   "name": "Irlanda",
+   "reg": "europa",
+   "st": "few",
+   "val": 35,
+   "v": "35 KFC",
+   "sub": "locales",
+   "say": "Irlanda: treinta y cinco."
+  },
+  {
+   "c": "GB",
+   "name": "Reino Unido",
+   "reg": "europa",
+   "st": "big",
+   "val": 994,
+   "v": "994 KFC",
+   "sub": "locales",
+   "say": "Reino Unido: novecientos noventa y cuatro. Casi mil. Los británicos lo adoran."
+  },
+  {
+   "c": "PT",
+   "name": "Portugal",
+   "reg": "europa",
+   "st": "few",
+   "val": 82,
+   "v": "82 KFC",
+   "sub": "locales",
+   "say": "Portugal: ochenta y dos."
+  },
+  {
+   "c": "ES",
+   "name": "España",
+   "reg": "europa",
+   "st": "mid",
+   "val": 307,
+   "v": "307 KFC",
+   "sub": "locales",
+   "say": "España: trescientos siete."
+  },
+  {
+   "c": "AD",
+   "name": "Andorra",
+   "reg": "europa",
+   "st": "gone",
+   "val": 0,
+   "v": "SE FUE",
+   "sub": "Se fue en 2014",
+   "say": "Andorra: se fue. En dos mil catorce: la gente se iba a Francia o a España a por pollo."
+  },
+  {
+   "c": "FR",
+   "name": "Francia",
+   "reg": "europa",
+   "st": "mid",
+   "val": 402,
+   "v": "402 KFC",
+   "sub": "locales",
+   "say": "Francia: cuatrocientos dos."
+  },
+  {
+   "c": "MC",
+   "name": "Mónaco",
+   "reg": "europa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Mónaco: nunca."
+  },
+  {
+   "c": "BE",
+   "name": "Bélgica",
+   "reg": "europa",
+   "st": "few",
+   "val": 21,
+   "v": "21 KFC",
+   "sub": "locales",
+   "say": "Bélgica: veintiuno."
+  },
+  {
+   "c": "NL",
+   "name": "Países Bajos",
+   "reg": "europa",
+   "st": "few",
+   "val": 96,
+   "v": "96 KFC",
+   "sub": "locales",
+   "say": "Países Bajos: noventa y seis."
+  },
+  {
+   "c": "LU",
+   "name": "Luxemburgo",
+   "reg": "europa",
+   "st": "new",
+   "val": 0,
+   "v": "LLEGÓ EN 2024",
+   "sub": "recién llegado",
+   "say": "Luxemburgo: ¡recién llegado! Llegó en dos mil veinticuatro."
+  },
+  {
+   "c": "DE",
+   "name": "Alemania",
+   "reg": "europa",
+   "st": "mid",
+   "val": 216,
+   "v": "216 KFC",
+   "sub": "locales",
+   "say": "Alemania: doscientos dieciséis."
+  },
+  {
+   "c": "CH",
+   "name": "Suiza",
+   "reg": "europa",
+   "st": "few",
+   "val": 17,
+   "v": "17 KFC",
+   "sub": "locales",
+   "say": "Suiza: diecisiete."
+  },
+  {
+   "c": "LI",
+   "name": "Liechtenstein",
+   "reg": "europa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Liechtenstein: nunca."
+  },
+  {
+   "c": "AT",
+   "name": "Austria",
+   "reg": "europa",
+   "st": "few",
+   "val": 24,
+   "v": "24 KFC",
+   "sub": "locales",
+   "say": "Austria: veinticuatro."
+  },
+  {
+   "c": "IT",
+   "name": "Italia",
+   "reg": "europa",
+   "st": "mid",
+   "val": 159,
+   "v": "159 KFC",
+   "sub": "locales",
+   "say": "Italia: ciento cincuenta y nueve."
+  },
+  {
+   "c": "SM",
+   "name": "San Marino",
+   "reg": "europa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "San Marino: nunca."
+  },
+  {
+   "c": "VA",
+   "name": "Vaticano",
+   "reg": "europa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Vaticano: nunca. El Papa, sin cubo."
+  },
+  {
+   "c": "MT",
+   "name": "Malta",
+   "reg": "europa",
+   "st": "few",
+   "val": 4,
+   "v": "4 KFC",
+   "sub": "locales",
+   "say": "Malta: cuatro."
+  },
+  {
+   "c": "DK",
+   "name": "Dinamarca",
+   "reg": "europa",
+   "st": "new",
+   "val": 0,
+   "v": "VOLVIÓ EN 2026",
+   "sub": "recién llegado",
+   "say": "Dinamarca: ¡ha vuelto! Cerró en dos mil veinticinco... y este año ha reabierto."
+  },
+  {
+   "c": "NO",
+   "name": "Noruega",
+   "reg": "europa",
+   "st": "new",
+   "val": 0,
+   "v": "LLEGÓ EL 23 NOV 2026",
+   "sub": "recién llegado",
+   "say": "Noruega: ¡recién llegado! El primero abrió el veintitrés de noviembre de dos mil veintiséis. Era de los pocos países de Europa sin KFC."
+  },
+  {
+   "c": "SE",
+   "name": "Suecia",
+   "reg": "europa",
+   "st": "few",
+   "val": 25,
+   "v": "25 KFC",
+   "sub": "locales",
+   "say": "Suecia: veinticinco."
+  },
+  {
+   "c": "FI",
+   "name": "Finlandia",
+   "reg": "europa",
+   "st": "few",
+   "val": 8,
+   "v": "8 KFC",
+   "sub": "locales",
+   "say": "Finlandia: ocho."
+  },
+  {
+   "c": "EE",
+   "name": "Estonia",
+   "reg": "europa",
+   "st": "few",
+   "val": 10,
+   "v": "10 KFC",
+   "sub": "locales",
+   "say": "Estonia: diez."
+  },
+  {
+   "c": "LV",
+   "name": "Letonia",
+   "reg": "europa",
+   "st": "few",
+   "val": 8,
+   "v": "8 KFC",
+   "sub": "locales",
+   "say": "Letonia: ocho."
+  },
+  {
+   "c": "LT",
+   "name": "Lituania",
+   "reg": "europa",
+   "st": "few",
+   "val": 12,
+   "v": "12 KFC",
+   "sub": "locales",
+   "say": "Lituania: doce."
+  },
+  {
+   "c": "PL",
+   "name": "Polonia",
+   "reg": "europa",
+   "st": "mid",
+   "val": 315,
+   "v": "315 KFC",
+   "sub": "locales",
+   "say": "Polonia: trescientos quince."
+  },
+  {
+   "c": "CZ",
+   "name": "Chequia",
+   "reg": "europa",
+   "st": "mid",
+   "val": 138,
+   "v": "138 KFC",
+   "sub": "locales",
+   "say": "Chequia: ciento treinta y ocho."
+  },
+  {
+   "c": "SK",
+   "name": "Eslovaquia",
+   "reg": "europa",
+   "st": "few",
+   "val": 17,
+   "v": "17 KFC",
+   "sub": "locales",
+   "say": "Eslovaquia: diecisiete."
+  },
+  {
+   "c": "HU",
+   "name": "Hungría",
+   "reg": "europa",
+   "st": "mid",
+   "val": 106,
+   "v": "106 KFC",
+   "sub": "locales",
+   "say": "Hungría: ciento seis."
+  },
+  {
+   "c": "SI",
+   "name": "Eslovenia",
+   "reg": "europa",
+   "st": "few",
+   "val": 5,
+   "v": "5 KFC",
+   "sub": "locales",
+   "say": "Eslovenia: cinco."
+  },
+  {
+   "c": "HR",
+   "name": "Croacia",
+   "reg": "europa",
+   "st": "few",
+   "val": 15,
+   "v": "15 KFC",
+   "sub": "locales",
+   "say": "Croacia: quince."
+  },
+  {
+   "c": "BA",
+   "name": "Bosnia y Herzegovina",
+   "reg": "europa",
+   "st": "few",
+   "val": 6,
+   "v": "6 KFC",
+   "sub": "locales",
+   "say": "Bosnia y Herzegovina: seis."
+  },
+  {
+   "c": "RS",
+   "name": "Serbia",
+   "reg": "europa",
+   "st": "few",
+   "val": 22,
+   "v": "22 KFC",
+   "sub": "locales",
+   "say": "Serbia: veintidós."
+  },
+  {
+   "c": "ME",
+   "name": "Montenegro",
+   "reg": "europa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Montenegro: todavía no. Lleva tiempo buscando personal... pero el pollo no ha llegado."
+  },
+  {
+   "c": "XK",
+   "name": "Kosovo",
+   "reg": "europa",
+   "st": "few",
+   "val": 13,
+   "v": "13 KFC",
+   "sub": "locales",
+   "say": "Kosovo: trece."
+  },
+  {
+   "c": "AL",
+   "name": "Albania",
+   "reg": "europa",
+   "st": "few",
+   "val": 11,
+   "v": "11 KFC",
+   "sub": "locales",
+   "say": "Albania: once."
+  },
+  {
+   "c": "MK",
+   "name": "Macedonia del Norte",
+   "reg": "europa",
+   "st": "few",
+   "val": 8,
+   "v": "8 KFC",
+   "sub": "locales",
+   "say": "Macedonia del Norte: ocho."
+  },
+  {
+   "c": "GR",
+   "name": "Grecia",
+   "reg": "europa",
+   "st": "few",
+   "val": 22,
+   "v": "22 KFC",
+   "sub": "locales",
+   "say": "Grecia: veintidós."
+  },
+  {
+   "c": "BG",
+   "name": "Bulgaria",
+   "reg": "europa",
+   "st": "few",
+   "val": 40,
+   "v": "40 KFC",
+   "sub": "locales",
+   "say": "Bulgaria: cuarenta."
+  },
+  {
+   "c": "RO",
+   "name": "Rumanía",
+   "reg": "europa",
+   "st": "mid",
+   "val": 112,
+   "v": "112 KFC",
+   "sub": "locales",
+   "say": "Rumanía: ciento doce."
+  },
+  {
+   "c": "MD",
+   "name": "Moldavia",
+   "reg": "europa",
+   "st": "few",
+   "val": 4,
+   "v": "4 KFC",
+   "sub": "locales",
+   "say": "Moldavia: cuatro."
+  },
+  {
+   "c": "UA",
+   "name": "Ucrania",
+   "reg": "europa",
+   "st": "few",
+   "val": 72,
+   "v": "72 KFC",
+   "sub": "locales",
+   "say": "Ucrania: setenta y dos."
+  },
+  {
+   "c": "BY",
+   "name": "Bielorrusia",
+   "reg": "europa",
+   "st": "few",
+   "val": 91,
+   "v": "91 KFC",
+   "sub": "locales",
+   "say": "Bielorrusia: noventa y uno."
+  },
+  {
+   "c": "RU",
+   "name": "Rusia",
+   "reg": "europa",
+   "st": "gone",
+   "val": 0,
+   "v": "SE FUE",
+   "sub": "Se fue en 2024",
+   "say": "Rusia: se fue en dos mil veinticuatro. Ahora se llama Rostic's."
+  },
+  {
+   "c": "CY",
+   "name": "Chipre",
+   "reg": "europa",
+   "st": "few",
+   "val": 26,
+   "v": "26 KFC",
+   "sub": "locales",
+   "say": "Chipre: veintiséis."
+  },
+  {
+   "c": "MA",
+   "name": "Marruecos",
+   "reg": "africa",
+   "st": "few",
+   "val": 39,
+   "v": "39 KFC",
+   "sub": "locales",
+   "say": "Marruecos: treinta y nueve."
+  },
+  {
+   "c": "DZ",
+   "name": "Argelia",
+   "reg": "africa",
+   "st": "few",
+   "val": 5,
+   "v": "5 KFC",
+   "sub": "locales",
+   "say": "Argelia: cinco."
+  },
+  {
+   "c": "TN",
+   "name": "Túnez",
+   "reg": "africa",
+   "st": "few",
+   "val": 11,
+   "v": "11 KFC",
+   "sub": "locales",
+   "say": "Túnez: once."
+  },
+  {
+   "c": "LY",
+   "name": "Libia",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Libia: nunca. En dos mil veintiuno abrió uno en Trípoli... sin licencia."
+  },
+  {
+   "c": "EG",
+   "name": "Egipto",
+   "reg": "africa",
+   "st": "mid",
+   "val": 164,
+   "v": "164 KFC",
+   "sub": "locales",
+   "say": "Egipto: ciento sesenta y cuatro."
+  },
+  {
+   "c": "MR",
+   "name": "Mauritania",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Mauritania: nunca."
+  },
+  {
+   "c": "ML",
+   "name": "Malí",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Malí: nunca."
+  },
+  {
+   "c": "NE",
+   "name": "Níger",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Níger: nunca."
+  },
+  {
+   "c": "TD",
+   "name": "Chad",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Chad: nunca."
+  },
+  {
+   "c": "SD",
+   "name": "Sudán",
+   "reg": "africa",
+   "st": "new",
+   "val": 0,
+   "v": "VOLVIÓ EN 2025",
+   "sub": "recién llegado",
+   "say": "Sudán: ¡ha vuelto! Desde dos mil veinticinco."
+  },
+  {
+   "c": "SS",
+   "name": "Sudán del Sur",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Sudán del Sur: nunca."
+  },
+  {
+   "c": "ER",
+   "name": "Eritrea",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Eritrea: nunca."
+  },
+  {
+   "c": "DJ",
+   "name": "Yibuti",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Yibuti: nunca."
+  },
+  {
+   "c": "ET",
+   "name": "Etiopía",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Etiopía: nunca. Ni uno oficial. Pero sí uno de imitación."
+  },
+  {
+   "c": "SO",
+   "name": "Somalia",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Somalia: nunca."
+  },
+  {
+   "c": "CV",
+   "name": "Cabo Verde",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Cabo Verde: nunca."
+  },
+  {
+   "c": "SN",
+   "name": "Senegal",
+   "reg": "africa",
+   "st": "few",
+   "val": 3,
+   "v": "3 KFC",
+   "sub": "locales",
+   "say": "Senegal: tres."
+  },
+  {
+   "c": "GM",
+   "name": "Gambia",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Gambia: nunca."
+  },
+  {
+   "c": "GW",
+   "name": "Guinea-Bisáu",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Guinea-Bisáu: nunca."
+  },
+  {
+   "c": "GN",
+   "name": "Guinea",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Guinea: nunca."
+  },
+  {
+   "c": "SL",
+   "name": "Sierra Leona",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Sierra Leona: nunca."
+  },
+  {
+   "c": "LR",
+   "name": "Liberia",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Liberia: nunca."
+  },
+  {
+   "c": "CI",
+   "name": "Costa de Marfil",
+   "reg": "africa",
+   "st": "few",
+   "val": 6,
+   "v": "6 KFC",
+   "sub": "locales",
+   "say": "Costa de Marfil: seis."
+  },
+  {
+   "c": "BF",
+   "name": "Burkina Faso",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Burkina Faso: nunca."
+  },
+  {
+   "c": "GH",
+   "name": "Ghana",
+   "reg": "africa",
+   "st": "few",
+   "val": 34,
+   "v": "34 KFC",
+   "sub": "locales",
+   "say": "Ghana: treinta y cuatro."
+  },
+  {
+   "c": "TG",
+   "name": "Togo",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Togo: nunca."
+  },
+  {
+   "c": "BJ",
+   "name": "Benín",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Benín: nunca."
+  },
+  {
+   "c": "NG",
+   "name": "Nigeria",
+   "reg": "africa",
+   "st": "few",
+   "val": 24,
+   "v": "24 KFC",
+   "sub": "locales",
+   "say": "Nigeria: veinticuatro."
+  },
+  {
+   "c": "CM",
+   "name": "Camerún",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Camerún: nunca."
+  },
+  {
+   "c": "CF",
+   "name": "República Centroafricana",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "República Centroafricana: nunca."
+  },
+  {
+   "c": "GQ",
+   "name": "Guinea Ecuatorial",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Guinea Ecuatorial: nunca."
+  },
+  {
+   "c": "ST",
+   "name": "Santo Tomé y Príncipe",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Santo Tomé y Príncipe: nunca."
+  },
+  {
+   "c": "GA",
+   "name": "Gabón",
+   "reg": "africa",
+   "st": "few",
+   "val": 5,
+   "v": "5 KFC",
+   "sub": "locales",
+   "say": "Gabón: cinco."
+  },
+  {
+   "c": "CG",
+   "name": "Congo",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Congo: nunca."
+  },
+  {
+   "c": "CD",
+   "name": "RD del Congo",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "RD del Congo: nunca."
+  },
+  {
+   "c": "UG",
+   "name": "Uganda",
+   "reg": "africa",
+   "st": "few",
+   "val": 23,
+   "v": "23 KFC",
+   "sub": "locales",
+   "say": "Uganda: veintitrés."
+  },
+  {
+   "c": "KE",
+   "name": "Kenia",
+   "reg": "africa",
+   "st": "few",
+   "val": 39,
+   "v": "39 KFC",
+   "sub": "locales",
+   "say": "Kenia: treinta y nueve."
+  },
+  {
+   "c": "RW",
+   "name": "Ruanda",
+   "reg": "africa",
+   "st": "new",
+   "val": 0,
+   "v": "VOLVIÓ EN 2026",
+   "sub": "recién llegado",
+   "say": "Ruanda: ¡ha vuelto! Se fue en dos mil veinticinco y volvió en dos mil veintiséis."
+  },
+  {
+   "c": "BI",
+   "name": "Burundi",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Burundi: nunca."
+  },
+  {
+   "c": "TZ",
+   "name": "Tanzania",
+   "reg": "africa",
+   "st": "few",
+   "val": 9,
+   "v": "9 KFC",
+   "sub": "locales",
+   "say": "Tanzania: nueve."
+  },
+  {
+   "c": "AO",
+   "name": "Angola",
+   "reg": "africa",
+   "st": "few",
+   "val": 9,
+   "v": "9 KFC",
+   "sub": "locales",
+   "say": "Angola: nueve."
+  },
+  {
+   "c": "ZM",
+   "name": "Zambia",
+   "reg": "africa",
+   "st": "few",
+   "val": 7,
+   "v": "7 KFC",
+   "sub": "locales",
+   "say": "Zambia: siete."
+  },
+  {
+   "c": "MW",
+   "name": "Malaui",
+   "reg": "africa",
+   "st": "few",
+   "val": 3,
+   "v": "3 KFC",
+   "sub": "locales",
+   "say": "Malaui: tres."
+  },
+  {
+   "c": "MZ",
+   "name": "Mozambique",
+   "reg": "africa",
+   "st": "few",
+   "val": 12,
+   "v": "12 KFC",
+   "sub": "locales",
+   "say": "Mozambique: doce."
+  },
+  {
+   "c": "ZW",
+   "name": "Zimbabue",
+   "reg": "africa",
+   "st": "few",
+   "val": 10,
+   "v": "10 KFC",
+   "sub": "locales",
+   "say": "Zimbabue: diez."
+  },
+  {
+   "c": "NA",
+   "name": "Namibia",
+   "reg": "africa",
+   "st": "few",
+   "val": 22,
+   "v": "22 KFC",
+   "sub": "locales",
+   "say": "Namibia: veintidós."
+  },
+  {
+   "c": "BW",
+   "name": "Botsuana",
+   "reg": "africa",
+   "st": "few",
+   "val": 16,
+   "v": "16 KFC",
+   "sub": "locales",
+   "say": "Botsuana: dieciséis."
+  },
+  {
+   "c": "ZA",
+   "name": "Sudáfrica",
+   "reg": "africa",
+   "st": "big",
+   "val": 1200,
+   "v": "1.200 KFC",
+   "sub": "locales",
+   "say": "Sudáfrica: mil doscientos. El rey de África, con diferencia."
+  },
+  {
+   "c": "LS",
+   "name": "Lesoto",
+   "reg": "africa",
+   "st": "few",
+   "val": 8,
+   "v": "8 KFC",
+   "sub": "locales",
+   "say": "Lesoto: ocho."
+  },
+  {
+   "c": "SZ",
+   "name": "Esuatini",
+   "reg": "africa",
+   "st": "few",
+   "val": 10,
+   "v": "10 KFC",
+   "sub": "locales",
+   "say": "Esuatini: diez."
+  },
+  {
+   "c": "MG",
+   "name": "Madagascar",
+   "reg": "africa",
+   "st": "few",
+   "val": 3,
+   "v": "3 KFC",
+   "sub": "locales",
+   "say": "Madagascar: tres."
+  },
+  {
+   "c": "KM",
+   "name": "Comoras",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Comoras: nunca."
+  },
+  {
+   "c": "MU",
+   "name": "Mauricio",
+   "reg": "africa",
+   "st": "few",
+   "val": 22,
+   "v": "22 KFC",
+   "sub": "locales",
+   "say": "Mauricio: veintidós."
+  },
+  {
+   "c": "SC",
+   "name": "Seychelles",
+   "reg": "africa",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Seychelles: nunca."
+  },
+  {
+   "c": "TR",
+   "name": "Turquía",
+   "reg": "asia",
+   "st": "new",
+   "val": 0,
+   "v": "HA VUELTO",
+   "sub": "recién llegado",
+   "say": "Turquía: ¡recién llegado! En enero de dos mil veinticinco cerró sus doscientos ochenta y tres locales de golpe... y ahora empieza a reabrir."
+  },
+  {
+   "c": "GE",
+   "name": "Georgia",
+   "reg": "asia",
+   "st": "few",
+   "val": 20,
+   "v": "20 KFC",
+   "sub": "locales",
+   "say": "Georgia: veinte."
+  },
+  {
+   "c": "AM",
+   "name": "Armenia",
+   "reg": "asia",
+   "st": "few",
+   "val": 14,
+   "v": "14 KFC",
+   "sub": "locales",
+   "say": "Armenia: catorce."
+  },
+  {
+   "c": "AZ",
+   "name": "Azerbaiyán",
+   "reg": "asia",
+   "st": "few",
+   "val": 31,
+   "v": "31 KFC",
+   "sub": "locales",
+   "say": "Azerbaiyán: treinta y uno."
+  },
+  {
+   "c": "SY",
+   "name": "Siria",
+   "reg": "asia",
+   "st": "gone",
+   "val": 0,
+   "v": "SE FUE",
+   "sub": "Se fue en 2013",
+   "say": "Siria: se fue. En plena guerra, en dos mil trece, y no ha vuelto."
+  },
+  {
+   "c": "LB",
+   "name": "Líbano",
+   "reg": "asia",
+   "st": "few",
+   "val": 23,
+   "v": "23 KFC",
+   "sub": "locales",
+   "say": "Líbano: veintitrés."
+  },
+  {
+   "c": "IL",
+   "name": "Israel",
+   "reg": "asia",
+   "st": "few",
+   "val": 19,
+   "v": "19 KFC",
+   "sub": "locales",
+   "say": "Israel: diecinueve."
+  },
+  {
+   "c": "PS",
+   "name": "Palestina",
+   "reg": "asia",
+   "st": "few",
+   "val": 15,
+   "v": "15 KFC",
+   "sub": "locales",
+   "say": "Palestina: quince."
+  },
+  {
+   "c": "JO",
+   "name": "Jordania",
+   "reg": "asia",
+   "st": "few",
+   "val": 27,
+   "v": "27 KFC",
+   "sub": "locales",
+   "say": "Jordania: veintisiete."
+  },
+  {
+   "c": "IQ",
+   "name": "Irak",
+   "reg": "asia",
+   "st": "few",
+   "val": 20,
+   "v": "20 KFC",
+   "sub": "locales",
+   "say": "Irak: veinte."
+  },
+  {
+   "c": "IR",
+   "name": "Irán",
+   "reg": "asia",
+   "st": "gone",
+   "val": 0,
+   "v": "SE FUE",
+   "sub": "Se fue en 1979",
+   "say": "Irán: se fue. Con la revolución de mil novecientos setenta y nueve."
+  },
+  {
+   "c": "KW",
+   "name": "Kuwait",
+   "reg": "asia",
+   "st": "few",
+   "val": 66,
+   "v": "66 KFC",
+   "sub": "locales",
+   "say": "Kuwait: sesenta y seis."
+  },
+  {
+   "c": "SA",
+   "name": "Arabia Saudí",
+   "reg": "asia",
+   "st": "mid",
+   "val": 220,
+   "v": "220 KFC",
+   "sub": "locales",
+   "say": "Arabia Saudí: doscientos veinte."
+  },
+  {
+   "c": "BH",
+   "name": "Baréin",
+   "reg": "asia",
+   "st": "few",
+   "val": 24,
+   "v": "24 KFC",
+   "sub": "locales",
+   "say": "Baréin: veinticuatro."
+  },
+  {
+   "c": "QA",
+   "name": "Catar",
+   "reg": "asia",
+   "st": "few",
+   "val": 39,
+   "v": "39 KFC",
+   "sub": "locales",
+   "say": "Catar: treinta y nueve."
+  },
+  {
+   "c": "AE",
+   "name": "Emiratos Árabes Unidos",
+   "reg": "asia",
+   "st": "mid",
+   "val": 151,
+   "v": "151 KFC",
+   "sub": "locales",
+   "say": "Emiratos Árabes Unidos: ciento cincuenta y uno."
+  },
+  {
+   "c": "OM",
+   "name": "Omán",
+   "reg": "asia",
+   "st": "few",
+   "val": 36,
+   "v": "36 KFC",
+   "sub": "locales",
+   "say": "Omán: treinta y seis."
+  },
+  {
+   "c": "YE",
+   "name": "Yemen",
+   "reg": "asia",
+   "st": "few",
+   "val": 1,
+   "v": "1 KFC",
+   "sub": "locales",
+   "say": "Yemen: uno solo."
+  },
+  {
+   "c": "KZ",
+   "name": "Kazajistán",
+   "reg": "asia",
+   "st": "few",
+   "val": 70,
+   "v": "70 KFC",
+   "sub": "locales",
+   "say": "Kazajistán: setenta."
+  },
+  {
+   "c": "UZ",
+   "name": "Uzbekistán",
+   "reg": "asia",
+   "st": "few",
+   "val": 27,
+   "v": "27 KFC",
+   "sub": "locales",
+   "say": "Uzbekistán: veintisiete."
+  },
+  {
+   "c": "TM",
+   "name": "Turkmenistán",
+   "reg": "asia",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Turkmenistán: nunca."
+  },
+  {
+   "c": "KG",
+   "name": "Kirguistán",
+   "reg": "asia",
+   "st": "few",
+   "val": 20,
+   "v": "20 KFC",
+   "sub": "locales",
+   "say": "Kirguistán: veinte."
+  },
+  {
+   "c": "TJ",
+   "name": "Tayikistán",
+   "reg": "asia",
+   "st": "few",
+   "val": 9,
+   "v": "9 KFC",
+   "sub": "locales",
+   "say": "Tayikistán: nueve."
+  },
+  {
+   "c": "AF",
+   "name": "Afganistán",
+   "reg": "asia",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Afganistán: nunca."
+  },
+  {
+   "c": "PK",
+   "name": "Pakistán",
+   "reg": "asia",
+   "st": "mid",
+   "val": 152,
+   "v": "152 KFC",
+   "sub": "locales",
+   "say": "Pakistán: ciento cincuenta y dos."
+  },
+  {
+   "c": "IN",
+   "name": "India",
+   "reg": "asia",
+   "st": "big",
+   "val": 1000,
+   "v": "1.000 KFC",
+   "sub": "locales",
+   "say": "India: mil."
+  },
+  {
+   "c": "NP",
+   "name": "Nepal",
+   "reg": "asia",
+   "st": "few",
+   "val": 32,
+   "v": "32 KFC",
+   "sub": "locales",
+   "say": "Nepal: treinta y dos."
+  },
+  {
+   "c": "BT",
+   "name": "Bután",
+   "reg": "asia",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Bután: nunca."
+  },
+  {
+   "c": "BD",
+   "name": "Bangladés",
+   "reg": "asia",
+   "st": "few",
+   "val": 47,
+   "v": "47 KFC",
+   "sub": "locales",
+   "say": "Bangladés: cuarenta y siete."
+  },
+  {
+   "c": "LK",
+   "name": "Sri Lanka",
+   "reg": "asia",
+   "st": "few",
+   "val": 62,
+   "v": "62 KFC",
+   "sub": "locales",
+   "say": "Sri Lanka: sesenta y dos."
+  },
+  {
+   "c": "MV",
+   "name": "Maldivas",
+   "reg": "asia",
+   "st": "few",
+   "val": 1,
+   "v": "1 KFC",
+   "sub": "locales",
+   "say": "Maldivas: uno solo."
+  },
+  {
+   "c": "MN",
+   "name": "Mongolia",
+   "reg": "asia",
+   "st": "few",
+   "val": 12,
+   "v": "12 KFC",
+   "sub": "locales",
+   "say": "Mongolia: doce. En dos mil diecinueve los cerraron todos por una intoxicación masiva."
+  },
+  {
+   "c": "CN",
+   "name": "China",
+   "reg": "asia",
+   "st": "big",
+   "val": 12600,
+   "v": "12.600 KFC",
+   "sub": "locales",
+   "say": "China: doce mil seiscientos. El triple que Estados Unidos."
+  },
+  {
+   "c": "KP",
+   "name": "Corea del Norte",
+   "reg": "asia",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Corea del Norte: nunca. Obviamente."
+  },
+  {
+   "c": "KR",
+   "name": "Corea del Sur",
+   "reg": "asia",
+   "st": "mid",
+   "val": 190,
+   "v": "190 KFC",
+   "sub": "locales",
+   "say": "Corea del Sur: ciento noventa."
+  },
+  {
+   "c": "JP",
+   "name": "Japón",
+   "reg": "asia",
+   "st": "big",
+   "val": 1131,
+   "v": "1.131 KFC",
+   "sub": "locales",
+   "say": "Japón: mil ciento treinta y uno."
+  },
+  {
+   "c": "TW",
+   "name": "Taiwán",
+   "reg": "asia",
+   "st": "mid",
+   "val": 153,
+   "v": "153 KFC",
+   "sub": "locales",
+   "say": "Taiwán: ciento cincuenta y tres."
+  },
+  {
+   "c": "MM",
+   "name": "Myanmar",
+   "reg": "asia",
+   "st": "few",
+   "val": 36,
+   "v": "36 KFC",
+   "sub": "locales",
+   "say": "Myanmar: treinta y seis."
+  },
+  {
+   "c": "TH",
+   "name": "Tailandia",
+   "reg": "asia",
+   "st": "big",
+   "val": 717,
+   "v": "717 KFC",
+   "sub": "locales",
+   "say": "Tailandia: setecientos diecisiete."
+  },
+  {
+   "c": "LA",
+   "name": "Laos",
+   "reg": "asia",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Laos: nunca."
+  },
+  {
+   "c": "KH",
+   "name": "Camboya",
+   "reg": "asia",
+   "st": "few",
+   "val": 13,
+   "v": "13 KFC",
+   "sub": "locales",
+   "say": "Camboya: trece."
+  },
+  {
+   "c": "VN",
+   "name": "Vietnam",
+   "reg": "asia",
+   "st": "mid",
+   "val": 136,
+   "v": "136 KFC",
+   "sub": "locales",
+   "say": "Vietnam: ciento treinta y seis."
+  },
+  {
+   "c": "MY",
+   "name": "Malasia",
+   "reg": "asia",
+   "st": "big",
+   "val": 770,
+   "v": "770 KFC",
+   "sub": "locales",
+   "say": "Malasia: setecientos setenta."
+  },
+  {
+   "c": "SG",
+   "name": "Singapur",
+   "reg": "asia",
+   "st": "few",
+   "val": 84,
+   "v": "84 KFC",
+   "sub": "locales",
+   "say": "Singapur: ochenta y cuatro."
+  },
+  {
+   "c": "BN",
+   "name": "Brunéi",
+   "reg": "asia",
+   "st": "few",
+   "val": 17,
+   "v": "17 KFC",
+   "sub": "locales",
+   "say": "Brunéi: diecisiete."
+  },
+  {
+   "c": "ID",
+   "name": "Indonesia",
+   "reg": "asia",
+   "st": "big",
+   "val": 690,
+   "v": "690 KFC",
+   "sub": "locales",
+   "say": "Indonesia: seiscientos noventa."
+  },
+  {
+   "c": "TL",
+   "name": "Timor Oriental",
+   "reg": "asia",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Timor Oriental: nunca."
+  },
+  {
+   "c": "PH",
+   "name": "Filipinas",
+   "reg": "asia",
+   "st": "mid",
+   "val": 332,
+   "v": "332 KFC",
+   "sub": "locales",
+   "say": "Filipinas: trescientos treinta y dos."
+  },
+  {
+   "c": "AU",
+   "name": "Australia",
+   "reg": "oceania",
+   "st": "big",
+   "val": 800,
+   "v": "800 KFC",
+   "sub": "locales",
+   "say": "Australia: ochocientos."
+  },
+  {
+   "c": "NZ",
+   "name": "Nueva Zelanda",
+   "reg": "oceania",
+   "st": "mid",
+   "val": 119,
+   "v": "119 KFC",
+   "sub": "locales",
+   "say": "Nueva Zelanda: ciento diecinueve."
+  },
+  {
+   "c": "PG",
+   "name": "Papúa Nueva Guinea",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Papúa Nueva Guinea: nunca."
+  },
+  {
+   "c": "SB",
+   "name": "Islas Salomón",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Islas Salomón: nunca."
+  },
+  {
+   "c": "VU",
+   "name": "Vanuatu",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Vanuatu: nunca."
+  },
+  {
+   "c": "FJ",
+   "name": "Fiyi",
+   "reg": "oceania",
+   "st": "gone",
+   "val": 0,
+   "v": "SE FUE",
+   "sub": "Se fue en 2011",
+   "say": "Fiyi: se fue. En dos mil once, por un lío con la importación del rebozado."
+  },
+  {
+   "c": "TO",
+   "name": "Tonga",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Tonga: nunca."
+  },
+  {
+   "c": "WS",
+   "name": "Samoa",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Samoa: nunca."
+  },
+  {
+   "c": "TV",
+   "name": "Tuvalu",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Tuvalu: nunca."
+  },
+  {
+   "c": "KI",
+   "name": "Kiribati",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Kiribati: nunca."
+  },
+  {
+   "c": "NR",
+   "name": "Nauru",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Nauru: nunca. Ni el país más pequeño de Oceanía ni sus vecinos."
+  },
+  {
+   "c": "MH",
+   "name": "Islas Marshall",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Islas Marshall: nunca."
+  },
+  {
+   "c": "FM",
+   "name": "Micronesia",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Micronesia: nunca."
+  },
+  {
+   "c": "PW",
+   "name": "Palaos",
+   "reg": "oceania",
+   "st": "none",
+   "val": 0,
+   "v": "NUNCA",
+   "sub": "ni un solo KFC",
+   "say": "Palaos: nunca."
+  }
+ ],
+ "intro": [
+  "KFC tiene más de treinta mil restaurantes en el mundo... pero hay más de cincuenta países donde jamás has podido pedir un cubo de pollo.",
+  "China tiene más de doce mil. Y uno de los países más ricos de Europa lo estrenó hace nada.",
+  "En morado, los gigantes: más de quinientos KFC.",
+  "En verde, entre cien y quinientos.",
+  "En amarillo, menos de cien.",
+  "En naranja, los que lo acaban de recibir... o lo han recuperado.",
+  "En gris, los países de donde KFC se fue.",
+  "Y en rojo, los que nunca lo han tenido. ¡Vamos!"
+ ],
+ "outro": [
+  "¿Y en tu ciudad hay KFC? Te leo en comentarios."
+ ],
+ "talk": {
+  "US": [
+   "PbdeBaBBJTgZkIRcTU1J",
+   "Nosotros inventamos el pollo frito... y China tiene el triple. No es justo."
+  ],
+  "MX": [
+   "qKiF0EEU7wtRm1G2mLMh",
+   "Casi cuatrocientos, güey. Pero el taco sigue mandando."
+  ],
+  "CU": [
+   "P5oKQC0uccAVbhCpX8GX",
+   "¿El de Guantánamo? Ese no cuenta, asere. Ese es de ellos."
+  ],
+  "AR": [
+   "D09EpJbk4um1HKSpeTSc",
+   "Se fue en los noventa y volvió en el dos mil trece. Como el ex, che."
+  ],
+  "UY": [
+   "D09EpJbk4um1HKSpeTSc",
+   "Los últimos de Latinoamérica... pero llegamos, ¿eh?"
+  ],
+  "ES": [
+   "d5UAjYhvzEX3wkRfxPTM",
+   "Trescientos siete. Y en Andorra, ninguno. Así que vienen aquí."
+  ],
+  "NO": [
+   "COD96vfwrPlMeaUXwauW",
+   "Décadas esperando... ¡por fin tenemos el cubo!"
+  ],
+  "RU": [
+   "mgZYFBDKPJGhiZEAcf4X",
+   "¿KFC? No, no. Aquí es Rostic's. Es... totalmente diferente."
+  ],
+  "ET": [
+   "3W7TIElBzp1JQ8BxQuXK",
+   "Aquí tuvimos KKFC. Con dos K. Casi igual."
+  ],
+  "IN": [
+   "pnoafjwb2T2zx4YYE60H",
+   "Mil KFC. Y con menú vegetariano, sí, en un KFC."
+  ],
+  "JP": [
+   "1naQcvaoaQTXNd36WqlD",
+   "En Navidad, aquí cenamos KFC. Hay que reservar."
+  ],
+  "AU": [
+   "dSX8MUEljgxrFygPwhF5",
+   "Ochocientos, mate. El pollo aquí es religión."
+  ]
+ }
+}
