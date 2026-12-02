@@ -17,7 +17,7 @@
 {
 "id": "intro2",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Pero en algunas ligas de primera división, un futbolista cobra menos que el salario mínimo español.",
+"text": "Pero en algunas ligas de primera división, un futbolista cobra menos que un trabajador medio en Argentina.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -65,7 +65,7 @@
 {
 "id": "how2",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Y lo comparamos con el sueldo medio en España: unos dos mil cuatrocientos sesenta euros al mes.",
+"text": "Y lo comparamos con el sueldo medio en Argentina: unos mil ochenta euros al mes.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -185,7 +185,7 @@
 {
 "id": "race1",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "¿Cuánto tarda cada uno en ganar lo que un español medio gana en un año? Un jugador normal de la Premier: menos de tres días. Uno de LaLiga: unos diez días.",
+"text": "¿Cuánto tarda cada uno en ganar lo que un argentino medio gana en un año? Un jugador normal de la Premier: poco más de un día. Uno de LaLiga: unos cuatro días.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -197,7 +197,7 @@
 {
 "id": "race2",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Uno de Argentina, algo más de tres meses... Y uno de Estonia, ¡más de tres años y medio!",
+"text": "Uno de la liga argentina, algo más de un mes... Y uno de Estonia, ¡más de un año y medio!",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -317,7 +317,7 @@
 {
 "id": "n_EST",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Empezamos por abajo. Estonia: unos seiscientos setenta euros al mes. ¡La mitad del salario mínimo español!",
+"text": "Empezamos por abajo. Estonia: unos seiscientos setenta euros al mes. ¡Menos que el sueldo medio en Argentina!",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -341,7 +341,7 @@
 {
 "id": "n_IND",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "India. Unos mil novecientos euros. Menos que el sueldo medio en España... en un país de más de mil cuatrocientos millones de personas.",
+"text": "India. Unos mil novecientos euros... en un país de más de mil cuatrocientos millones de personas.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -389,7 +389,7 @@
 {
 "id": "n_FIN",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Finlandia. Unos dos mil cuatrocientos euros. Casi igual que un trabajador medio en España.",
+"text": "Finlandia. Unos dos mil cuatrocientos euros. Algo más de dos sueldos argentinos.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -461,7 +461,7 @@
 {
 "id": "n_CZE",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "República Checa. Unos cinco mil setecientos euros. Más del doble del sueldo medio en España.",
+"text": "República Checa. Unos cinco mil setecientos euros. Más de cinco sueldos medios argentinos.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -497,7 +497,7 @@
 {
 "id": "n_ARG",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Argentina. Unos nueve mil cuatrocientos euros. Los campeones del mundo de 2022... por debajo de Polonia y Portugal.",
+"text": "Argentina. Unos nueve mil cuatrocientos euros: casi nueve veces el sueldo medio del país... pero por debajo de Polonia y de Portugal.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -569,7 +569,7 @@
 {
 "id": "n_AUT",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Austria. Unos doce mil quinientos euros. Unas cinco veces el sueldo medio en España.",
+"text": "Austria. Unos doce mil quinientos euros. Más de once sueldos argentinos.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -605,7 +605,7 @@
 {
 "id": "n_DNK",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Dinamarca. Unos diecisiete mil setecientos euros. Más de siete sueldos españoles.",
+"text": "Dinamarca. Unos diecisiete mil setecientos euros. Más de dieciséis sueldos argentinos.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -857,7 +857,7 @@
 {
 "id": "q4d",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Eso sí: Mbappé cobra en una semana lo que un español medio en más de veinte años.",
+"text": "Eso sí: Mbappé cobra en una semana lo que un argentino medio en más de cincuenta años.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -893,7 +893,7 @@
 {
 "id": "n_DEU",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Alemania. Unos ciento veinticinco mil euros. Más de cincuenta sueldos españoles. Y solo el Bayern se lleva una cuarta parte de todos los sueldos de la liga.",
+"text": "Alemania. Unos ciento veinticinco mil euros. Más de ciento diez sueldos argentinos. Y solo el Bayern se lleva una cuarta parte de todos los sueldos de la liga.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -941,7 +941,7 @@
 {
 "id": "n_ENG",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Y la número uno... Inglaterra. Unos trescientos cuarenta y seis mil euros al mes. ¡Ciento cuarenta sueldos españoles!",
+"text": "Y la número uno... Inglaterra. Unos trescientos cuarenta y seis mil euros al mes. ¡Más de trescientos sueldos argentinos!",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,

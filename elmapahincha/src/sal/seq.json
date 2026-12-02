@@ -15,9 +15,9 @@
 "eur": 671,
 "val": "670 €",
 "st": "r",
-"xs": 0.3,
-"n": "Empezamos por abajo. Estonia: unos seiscientos setenta euros al mes. ¡La mitad del salario mínimo español!",
-"fact": "Mitad del salario mínimo español",
+"xs": 0.6,
+"n": "Empezamos por abajo. Estonia: unos seiscientos setenta euros al mes. ¡Menos que el sueldo medio en Argentina!",
+"fact": "Menos que un sueldo medio argentino",
 "line": "¿Y la calefacción quién me la paga?",
 "mood": "sad"
 },
@@ -29,9 +29,9 @@
 "eur": 1934,
 "val": "1.900 €",
 "st": "r",
-"xs": 0.8,
-"n": "India. Unos mil novecientos euros. Menos que el sueldo medio en España... en un país de más de mil cuatrocientos millones de personas.",
-"fact": "Menos que el sueldo medio español",
+"xs": 1.8,
+"n": "India. Unos mil novecientos euros... en un país de más de mil cuatrocientos millones de personas.",
+"fact": "Casi 2 sueldos argentinos",
 "line": "¡Es que nosotros somos más de críquet!",
 "mood": "happy"
 },
@@ -47,9 +47,9 @@
 "eur": 2304,
 "val": "2.300 €",
 "st": "r",
-"xs": 0.9,
+"xs": 2.1,
 "n": "Canadá. Unos dos mil trescientos euros. Y eso que tiene al lado la MLS.",
-"fact": "Menos que el sueldo medio español",
+"fact": "2 sueldos argentinos",
 "line": "¡Por lo menos nos queda el hockey!",
 "mood": "happy"
 },
@@ -61,9 +61,9 @@
 "eur": 2413,
 "val": "2.400 €",
 "st": "r",
-"xs": 1.0,
-"n": "Finlandia. Unos dos mil cuatrocientos euros. Casi igual que un trabajador medio en España.",
-"fact": "Como un sueldo medio español",
+"xs": 2.2,
+"n": "Finlandia. Unos dos mil cuatrocientos euros. Algo más de dos sueldos argentinos.",
+"fact": "Más de 2 sueldos argentinos",
 "line": "Bueno... con una buena sauna ya somos felices.",
 "mood": "cool"
 },
@@ -77,7 +77,7 @@
 "eur": 3141,
 "val": "3.100 €",
 "st": "r",
-"xs": 1.3
+"xs": 2.9
 },
 "b": {
 "k": "AUS",
@@ -86,7 +86,7 @@
 "eur": 4378,
 "val": "4.400 €",
 "st": "r",
-"xs": 1.8
+"xs": 4.0
 },
 "line": "Pero la final del Mundial la jugamos nosotros.",
 "mood": "smug",
@@ -100,7 +100,7 @@
 "eur": 5200,
 "val": "5.200 €",
 "st": "y",
-"xs": 2.1,
+"xs": 4.8,
 "n": "Tailandia. Unos cinco mil doscientos euros. Más que Croacia y que Australia.",
 "fact": "Más que Croacia y Australia"
 },
@@ -112,9 +112,9 @@
 "eur": 5720,
 "val": "5.700 €",
 "st": "y",
-"xs": 2.3,
-"n": "República Checa. Unos cinco mil setecientos euros. Más del doble del sueldo medio en España.",
-"fact": "Más de 2 sueldos españoles"
+"xs": 5.3,
+"n": "República Checa. Unos cinco mil setecientos euros. Más de cinco sueldos medios argentinos.",
+"fact": "Más de 5 sueldos argentinos"
 },
 {
 "t": "c",
@@ -124,7 +124,7 @@
 "eur": 6760,
 "val": "6.800 €",
 "st": "y",
-"xs": 2.7,
+"xs": 6.3,
 "n": "Noruega. Unos seis mil ochocientos euros. El país de Haaland... pero Haaland cobra en Inglaterra.",
 "fact": "Haaland juega en la Premier",
 "line": "¡Haaland, manda algo para casa!",
@@ -138,8 +138,8 @@
 "eur": 9360,
 "val": "9.400 €",
 "st": "y",
-"xs": 3.8,
-"n": "Argentina. Unos nueve mil cuatrocientos euros. Los campeones del mundo de 2022... por debajo de Polonia y Portugal.",
+"xs": 8.7,
+"n": "Argentina. Unos nueve mil cuatrocientos euros: casi nueve veces el sueldo medio del país... pero por debajo de Polonia y de Portugal.",
 "fact": "Menos que Polonia y Portugal",
 "line": "¡Pero tenemos tres estrellas, che!",
 "mood": "smug"
@@ -152,7 +152,7 @@
 "eur": 11440,
 "val": "11.400 €",
 "st": "y",
-"xs": 4.6,
+"xs": 10.6,
 "n": "Polonia. Unos once mil cuatrocientos euros. Fíjate: más que Argentina, la campeona del mundo de 2022.",
 "fact": "Más que Argentina",
 "line": "¡Más que los campeones del mundo!",
@@ -166,7 +166,7 @@
 "eur": 11440,
 "val": "11.400 €",
 "st": "y",
-"xs": 4.6,
+"xs": 10.6,
 "n": "Portugal. Lo mismo que Polonia: unos once mil cuatrocientos euros.",
 "fact": "Igual que Polonia",
 "line": "¡Pero tenemos a Cristiano... aunque juegue fuera!",
@@ -180,9 +180,9 @@
 "eur": 12480,
 "val": "12.500 €",
 "st": "y",
-"xs": 5.1,
-"n": "Austria. Unos doce mil quinientos euros. Unas cinco veces el sueldo medio en España.",
-"fact": "Unos 5 sueldos españoles"
+"xs": 11.5,
+"n": "Austria. Unos doce mil quinientos euros. Más de once sueldos argentinos.",
+"fact": "Más de 11 sueldos argentinos"
 },
 {
 "t": "c",
@@ -192,7 +192,7 @@
 "eur": 13000,
 "val": "13.000 €",
 "st": "y",
-"xs": 5.3,
+"xs": 12.0,
 "n": "Escocia. Unos trece mil euros. Y eso que allí juegan el Celtic y el Rangers.",
 "fact": "Más que Austria"
 },
@@ -204,7 +204,7 @@
 "eur": 13520,
 "val": "13.500 €",
 "st": "y",
-"xs": 5.5,
+"xs": 12.5,
 "n": "Japón. Unos trece mil quinientos euros. Un poco más que Escocia y que Austria.",
 "fact": "Más de 5 sueldos españoles"
 },
@@ -216,8 +216,8 @@
 "eur": 17680,
 "val": "17.700 €",
 "st": "y",
-"xs": 7.2,
-"n": "Dinamarca. Unos diecisiete mil setecientos euros. Más de siete sueldos españoles.",
+"xs": 16.3,
+"n": "Dinamarca. Unos diecisiete mil setecientos euros. Más de dieciséis sueldos argentinos.",
 "fact": "Más que Japón"
 },
 {
@@ -230,7 +230,7 @@
 "eur": 15080,
 "val": "15.100 €",
 "st": "y",
-"xs": 6.1
+"xs": 13.9
 },
 "b": {
 "k": "BEL",
@@ -239,7 +239,7 @@
 "eur": 18200,
 "val": "18.200 €",
 "st": "y",
-"xs": 7.4
+"xs": 16.8
 },
 "line": "Bueno... pero los tulipanes son nuestros.",
 "mood": "sad",
@@ -257,7 +257,7 @@
 "eur": 21320,
 "val": "21.300 €",
 "st": "g",
-"xs": 8.7,
+"xs": 19.7,
 "n": "Colombia. Unos veintiún mil trescientos euros. ¡Más del doble que Argentina!",
 "fact": "Más del doble que Argentina",
 "line": "¡Y aquí juega James, parcero!",
@@ -277,7 +277,7 @@
 "eur": 21840,
 "val": "21.800 €",
 "st": "g",
-"xs": 8.9
+"xs": 20.2
 },
 "b": {
 "k": "GRC",
@@ -286,7 +286,7 @@
 "eur": 23400,
 "val": "23.400 €",
 "st": "g",
-"xs": 9.5
+"xs": 21.6
 },
 "line": "¡Por muy poquito!",
 "mood": "sad",
@@ -300,7 +300,7 @@
 "eur": 29944,
 "val": "29.900 €",
 "st": "g",
-"xs": 12.2,
+"xs": 27.7,
 "n": "México. Unos treinta mil euros. Tres veces lo que se cobra en Argentina.",
 "fact": "3 veces más que Argentina",
 "line": "¡Aquí se gana bien, compadre!",
@@ -316,7 +316,7 @@
 "eur": 37960,
 "val": "38.000 €",
 "st": "g",
-"xs": 15.4
+"xs": 35.1
 },
 "b": {
 "k": "USA",
@@ -325,7 +325,7 @@
 "eur": 37960,
 "val": "38.000 €",
 "st": "g",
-"xs": 15.4
+"xs": 35.1
 },
 "line": "¡Empate... pero las cinco estrellas son nuestras!",
 "mood": "smug",
@@ -343,7 +343,7 @@
 "eur": 43680,
 "val": "43.700 €",
 "st": "g",
-"xs": 17.7,
+"xs": 40.4,
 "n": "Turquía. Unos cuarenta y tres mil setecientos euros. Más que Brasil y que Estados Unidos... y aquí juega ahora Salah.",
 "fact": "Aquí juega Salah",
 "line": "¡Y encima tenemos a Salah!",
@@ -357,7 +357,7 @@
 "eur": 62400,
 "val": "62.400 €",
 "st": "g",
-"xs": 25.3,
+"xs": 57.7,
 "n": "Rusia. Unos sesenta y dos mil euros. Más que Turquía... y sin poder jugar en Europa.",
 "fact": "Vetada en Europa",
 "line": "Dinero, sí. Champions, no.",
@@ -377,7 +377,7 @@
 "eur": 88400,
 "val": "88.400 €",
 "st": "g",
-"xs": 35.9
+"xs": 81.7
 },
 "b": {
 "k": "FRA",
@@ -386,7 +386,7 @@
 "eur": 96200,
 "val": "96.200 €",
 "st": "g",
-"xs": 39.1
+"xs": 88.9
 },
 "line": "Ya, pero el Mundial lo tenemos nosotros.",
 "mood": "cool",
@@ -401,7 +401,7 @@
 "eur": 98800,
 "val": "98.800 €",
 "st": "g",
-"xs": 40.1,
+"xs": 91.4,
 "n": "Arabia Saudí. Unos noventa y nueve mil euros. Más que Francia y que España.",
 "fact": "Más que Francia y España",
 "line": "Lo de Cristiano... es otra liga.",
@@ -431,9 +431,9 @@
 "eur": 124800,
 "val": "125.000 €",
 "st": "o",
-"xs": 50.7,
-"n": "Alemania. Unos ciento veinticinco mil euros. Más de cincuenta sueldos españoles. Y solo el Bayern se lleva una cuarta parte de todos los sueldos de la liga.",
-"fact": "Más de 50 sueldos españoles",
+"xs": 115.4,
+"n": "Alemania. Unos ciento veinticinco mil euros. Más de ciento diez sueldos argentinos. Y solo el Bayern se lleva una cuarta parte de todos los sueldos de la liga.",
+"fact": "Más de 110 sueldos argentinos",
 "line": "¡Bayern, comparte un poco!",
 "mood": "angry"
 },
@@ -445,7 +445,7 @@
 "eur": 145600,
 "val": "146.000 €",
 "st": "o",
-"xs": 59.1,
+"xs": 134.6,
 "n": "Italia. Unos ciento cuarenta y seis mil euros. ¡Segunda del mundo!",
 "fact": "Segunda del mundo",
 "line": "Mamma mia... ¡qué bien se vive aquí!",
@@ -459,9 +459,9 @@
 "eur": 345800,
 "val": "346.000 €",
 "st": "o",
-"xs": 140.5,
-"n": "Y la número uno... Inglaterra. Unos trescientos cuarenta y seis mil euros al mes. ¡Ciento cuarenta sueldos españoles!",
-"fact": "140 sueldos españoles",
+"xs": 319.7,
+"n": "Y la número uno... Inglaterra. Unos trescientos cuarenta y seis mil euros al mes. ¡Más de trescientos sueldos argentinos!",
+"fact": "320 sueldos argentinos",
 "line": "¿Caro? No... exclusivo.",
 "mood": "cool"
 },
