@@ -193,6 +193,7 @@ for sp in SPS:
     if isos is None: v = (10250.0, 4500.0, 15200.0)
     elif sp['type'] == 'versus': v = view_box(isos, 2.6, up=40)
     elif sp['type'] == 'rum': v = view_box(isos, 1.25, up=120)
+    elif sp['type'] == 'redbull': v = view_box(isos, 1.55, up=-60)
     else: v = view_box(isos, 1.35, up=60)
     SEG.append((sp['t0'] - 0.45, 1.3, v, 0.004))
 T_END = next(sp for sp in SPS if sp['type'] == 'rank')['t0'] - 0.5
@@ -852,7 +853,7 @@ def special_hud(t, base, cam):
                 else: b = logo_card(k1, 70, k1.title())
                 l.alpha_composite(b, (ox + 430, oy + 13))
                 l.alpha_composite(flag_small(G[iso1]['iso2'], 64, 48, 5), (ox + 680, oy + 24))
-            panel(lay, (580, 620 + j * 112, 1340, 716 + j * 112), row, ap)
+            panel(lay, (580, 730 + j * 106, 1340, 826 + j * 106), row, ap)
     elif ty == 'redbull':
         tm = sp_times(sp)
         pa, pb = label_scr('THA', cam), label_scr('AUT', cam)

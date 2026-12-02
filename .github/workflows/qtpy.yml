@@ -1,6 +1,6 @@
 # Render en la nube del motor Python de ¿Qué Tiene? (vídeos largos país por país).
 # Se activa al subir qtpy/job.json a una rama gcd-*:
-#   {"proj": "mb", "script": "render_mb.py", "frames": 32580, "machines": 20, "audio": "mb/out/audio.m4a", "id": "único"}
+#   {"proj": "mb", "script": "render_mb.py", "frames": 32580, "machines": 20, "audio": "mb/run/audio.m4a", "id": "único"}
 # Resultado: rama out-qtpy-<proj> con el mp4 final en trozos de 90 MB + md5.
 name: qtpy
 on:
@@ -67,7 +67,7 @@ jobs:
           sudo mkdir -p /home/claude && sudo chown $USER /home/claude
           cp -r qtpy/qt qtpy/${{ needs.cfg.outputs.proj }} /home/claude/
           mv qtmap/map*.npy /home/claude/qt/data/
-          P=/home/claude/${{ needs.cfg.outputs.proj }}; mkdir -p $P/data
+          P=/home/claude/${{ needs.cfg.outputs.proj }}; mkdir -p $P/data $P/out && cp -r $P/run/. $P/out/
           for f in /home/claude/qt/data/*; do ln -sf $f $P/data/$(basename $f); done
           [ -f $P/out/voice.flac ] && ffmpeg -v error -y -i $P/out/voice.flac $P/out/voice.wav
           ls -la $P $P/out $P/data | head -40
@@ -90,7 +90,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: {sparse-checkout: "qtpy/${{ needs.cfg.outputs.proj }}/out"}
+        with: {sparse-checkout: "qtpy/${{ needs.cfg.outputs.proj }}/run"}
       - uses: actions/download-artifact@v4
         with: {path: parts, pattern: "part-*", merge-multiple: true}
       - run: |
