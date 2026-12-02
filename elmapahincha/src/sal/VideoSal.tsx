@@ -72,7 +72,7 @@ const REVS: {k: string; f: number}[] = [];
 			const rev = a + Math.min(c.k === 'EST' ? 2.4 : c.k === 'ENG' ? 2.2 : 1.0, vd('n_' + c.k) * nameFrac + 0.3);
 			a += vd('n_' + c.k) + 0.15;
 			if (c.line) { say.push({id: 'c_' + c.k, at: a + 0.05, who: 'c'}); a += vd('c_' + c.k) + 0.2; }
-			const len = Math.max(pad + 2.2, a + 0.2);
+			const len = Math.max(pad + 3.2, a + 0.9);
 			SEGS.push({t: 'c', it, st: T, len: F(len), say, rev, pad});
 			REVS.push({k: c.k, f: T + F(rev)});
 			T += F(len);
@@ -86,7 +86,7 @@ const REVS: {k: string; f: number}[] = [];
 			say.push({id: `q${i}a`, at: a, who: 'n'});
 			a += vd(`q${i}a`) + 0.15;
 			const tick = a; // 3-2-1
-			a += 2.4;
+			a += 3.0;
 			const rev = a;
 			say.push({id: `q${i}b`, at: a + 0.25, who: 'n'});
 			a += 0.25 + vd(`q${i}b`) + 0.2;
@@ -106,7 +106,7 @@ const REVS: {k: string; f: number}[] = [];
 			say.push({id, at: a, who: 'n'});
 			a += vd(id) + (it.t === 'intro' && j === 1 ? 0.5 : it.t === 'end' && j === 2 ? 3.6 : 0.35);
 		}
-		const tail = it.t === 'end' ? 4.2 : it.t === 'intro' ? 0.9 : 0.7;
+		const tail = it.t === 'end' ? 5.0 : it.t === 'intro' ? 0.9 : it.t.startsWith('cr') ? 0.5 : 1.0;
 		SEGS.push({t: it.t, it, st: T, len: F(a + tail), say});
 		T += F(a + tail);
 		prevWorld = true;
@@ -189,7 +189,7 @@ export const salCues = () => {
 		}
 		if (s.t === 'q') {
 			sfx.push([s.st, 'sfx3/whhigh', 0.35]);
-			for (let j = 0; j < 3; j++) sfx.push([s.st + F(s.tick! + j * 0.8), 'tick', 0.6]);
+			for (let j = 0; j < 3; j++) sfx.push([s.st + F(s.tick! + j * 1.0), 'tick', 0.6]);
 			const tie = s.it.a!.eur === s.it.b!.eur;
 			sfx.push([s.st + F(s.rev!), tie ? 'sfx3/boing' : 'sfx3/trumpet', 0.5]);
 			sfx.push([s.st + F(s.rev!) + 4, 'sfx3/cash', 0.35]);
@@ -451,7 +451,7 @@ const Intro: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			<div style={{position: 'absolute', top: 300, left: 0, right: 0, textAlign: 'center', transform: `scale(${backOut((u - a3) / 18)})`}}>
 				<div style={{fontFamily: LILITA, fontSize: 104, color: '#fff', ...Outline}}>¿CUÁNTO COBRA UN</div>
 				<div style={{fontFamily: LILITA, fontSize: 124, lineHeight: 1, color: '#7CFF7A', WebkitTextStroke: `5px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 9px 0 ${INK}`}}>FUTBOLISTA?</div>
-				<div style={{display: 'inline-flex', alignItems: 'center', gap: 12, marginTop: 22, padding: '8px 22px', borderRadius: 14, background: INK, border: '3px solid #fff', fontFamily: LILITA, fontSize: 36, color: '#fff'}}><Coin d={36} spin={f / 10} />31 PAÍSES · EUROS AL MES</div>
+				<div style={{display: 'inline-flex', alignItems: 'center', gap: 12, marginTop: 22, padding: '8px 22px', borderRadius: 14, background: INK, border: '3px solid #fff', fontFamily: LILITA, fontSize: 36, color: '#fff'}}><Coin d={36} spin={f / 10} />32 PAÍSES · EUROS AL MES</div>
 			</div>
 		</AbsoluteFill>
 	);
@@ -527,7 +527,7 @@ const Quiz: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const tk = F(s.tick!), rv = F(s.rev!);
 	const tie = a.eur === b.eur;
 	const win = tie ? '' : a.eur > b.eur ? a.k : b.k;
-	const cnt = u < tk ? -1 : u < rv ? 3 - Math.floor((u - tk) / F(0.8)) : 0;
+	const cnt = u < tk ? -1 : u < rv ? Math.max(1, 3 - Math.floor((u - tk) / F(1.0))) : 0;
 	const r = u - rv;
 	const cl = s.say.find((q) => q.id.endsWith('c'));
 	const ball = (c: CC, x: number) => {
@@ -555,7 +555,7 @@ const Quiz: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			{ball(b, 1360)}
 			<div style={{position: 'absolute', left: 960, top: 560, transform: `translate(-50%, -50%) scale(${pIn})`, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
 				{cnt > 0 ? (
-					<div style={{width: 170, height: 170, borderRadius: 85, background: CREAM, border: `8px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: LILITA, fontSize: 110, color: '#E2453C', transform: `scale(${1 + 0.25 * (1 - clamp01(((u - tk) % F(0.8)) / 12))})`, boxShadow: '0 8px 0 rgba(0,0,0,0.35)'}}>{cnt}</div>
+					<div style={{width: 170, height: 170, borderRadius: 85, background: CREAM, border: `8px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: LILITA, fontSize: 110, color: '#E2453C', transform: `scale(${1 + 0.25 * (1 - clamp01(((u - tk) % F(1.0)) / 12))})`, boxShadow: '0 8px 0 rgba(0,0,0,0.35)'}}>{cnt}</div>
 				) : r > 0 ? (
 					tie ? <Stamp text="¡EMPATE!" col="#2C7BE5" p={backOut(r / 12)} size={72} /> : <Stamp text="¡MÁS!" col="#1F9D45" p={backOut(r / 12)} rot={win === a.k ? -12 : 12} size={72} />
 				) : (
@@ -741,6 +741,63 @@ const Race: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		</AbsoluteFill>
 	);
 };
+// gap inside each league: best paid / typical player
+const GAPS: [string, string, number, string][] = [['SAU', 'CRISTIANO', 180, '#46B95E'], ['PRT', 'JHON DURÁN', 136, '#F2C230'], ['ESP', 'MBAPPÉ', 34, '#46B95E'], ['ENG', 'HAALAND', 7, '#F49A00']];
+const Gap: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const u = f - s.st;
+	const out = easeInOut((u - s.len + 18) / 18);
+	const a1 = sayAt(s, 'gap1'), a2 = sayAt(s, 'gap2');
+	const at = [a1 + F(vd('gap1') * 0.38), a1 + F(vd('gap1') * 0.78), a2 + F(0.2), a2 + F(vd('gap2') * 0.5)];
+	return (
+		<AbsoluteFill style={{opacity: 1 - out}}>
+			<div style={{position: 'absolute', top: 60, left: 0, right: 0, textAlign: 'center', transform: `scale(${backOut(u / 16)})`}}>
+				<div style={{fontFamily: LILITA, fontSize: 66, color: '#fff', ...Outline}}>EL MEJOR PAGADO COBRA...</div>
+				<div style={{fontFamily: LILITA, fontSize: 40, color: '#FFD23F', ...Outline}}>VECES LO DEL JUGADOR TÍPICO DE SU LIGA</div>
+			</div>
+			{GAPS.map(([k, who, x, col], j) => {
+				const p = backOut((u - at[j]) / 14);
+				const w = 1000 * (x / 180) * easeOut((u - at[j]) / 30);
+				const y = 330 + j * 165;
+				return (
+					<div key={k} style={{position: 'absolute', left: 120, top: y, display: 'flex', alignItems: 'center', gap: 20, transform: `scale(${p})`, transformOrigin: '0 50%'}}>
+						<BallI k={k} d={120} mood={j === 3 ? 'happy' : 'shock'} blink={blinkAt(f, j)} />
+						<div style={{width: 260}}>
+							<div style={{fontFamily: LILITA, fontSize: 36, color: '#fff', ...Outline}}>{who}</div>
+							<div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 20, color: '#fff', textShadow: `0 2px 0 ${INK}`}}>{ALL[k].es.toUpperCase()}</div>
+						</div>
+						<div style={{width: Math.max(30, w), height: 74, borderRadius: 16, background: col, border: `5px solid ${INK}`, boxShadow: '0 7px 0 rgba(0,0,0,0.35)'}} />
+						<div style={{fontFamily: LILITA, fontSize: 72, color: '#fff', ...Outline}}>×{Math.round(x * easeOut((u - at[j]) / 30))}</div>
+					</div>
+				);
+			})}
+		</AbsoluteFill>
+	);
+};
+// Cristiano checkpoint: the counter jumps to the centre with a piggy bank
+const Piggy: React.FC<{fill: number}> = ({fill}) => (
+	<svg width={260} height={200} viewBox="0 0 260 200">
+		<defs><clipPath id="pg"><ellipse cx={130} cy={110} rx={100} ry={74} /></clipPath></defs>
+		<ellipse cx={130} cy={110} rx={100} ry={74} fill="#FFB3C7" stroke={INK} strokeWidth={8} />
+		<g clipPath="url(#pg)"><rect x={20} y={184 - 150 * fill} width={220} height={160} fill="#FFC93C" opacity={0.85} /></g>
+		<ellipse cx={130} cy={110} rx={100} ry={74} fill="none" stroke={INK} strokeWidth={8} />
+		<rect x={100} y={34} width={60} height={12} rx={6} fill={INK} />
+		<ellipse cx={226} cy={110} rx={22} ry={26} fill="#FF9BB5" stroke={INK} strokeWidth={7} />
+		<circle cx={222} cy={104} r={4} fill={INK} /><circle cx={232} cy={116} r={4} fill={INK} />
+		<path d="M70 176 V196 M100 180 V198 M160 180 V198 M190 176 V196" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+		<circle cx={175} cy={86} r={8} fill={INK} />
+		<path d="M60 56 L74 30 L92 52Z" fill="#FF9BB5" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+	</svg>
+);
+const Cr: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const u = f - s.st;
+	const out = easeInOut((u - s.len + 14) / 14);
+	return (
+		<AbsoluteFill style={{opacity: 1 - out}}>
+			<MoneyRain f={f} f0={s.st + 4} n={22} dur={F(2.2)} seed={s.st} />
+			<div style={{position: 'absolute', left: 960, top: 700, transform: `translate(-50%, -50%) scale(${backOut((u - 10) / 16)}) rotate(${Math.sin(u / 6) * 4}deg)`}}><Piggy fill={clamp01(u / s.len) * 0.9 + 0.1} /></div>
+		</AbsoluteFill>
+	);
+};
 // recap: the map so far
 const Recap: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const u = f - s.st;
@@ -753,7 +810,7 @@ const Recap: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			<div style={{position: 'absolute', left: 960, bottom: 70, transform: 'translateX(-50%)', display: 'flex', gap: 16}}>
 				{TIERS.map((t, j) => <div key={t} style={{transform: `scale(${backOut((u - 10 - j * 6) / 12)})`, padding: '8px 18px', borderRadius: 12, background: COL[t], border: `4px solid ${INK}`, fontFamily: LILITA, fontSize: 32, color: t === 'y' ? INK : '#fff', textShadow: t === 'y' ? undefined : `0 2px 0 ${INK}`}}>{TLAB[t]}</div>)}
 			</div>
-			<div style={{position: 'absolute', right: 80, top: 360, transform: `scale(${backOut((u - F(vd('recap1') * 0.6)) / 14)}) rotate(6deg)`}}><Stamp text="LO MÁS CARO, AL FINAL" col="#F49A00" p={1} size={40} /></div>
+			<div style={{position: 'absolute', right: 80, top: 360, transform: `scale(${backOut((u - F(vd(s.say[0].id) * 0.6)) / 14)}) rotate(6deg)`}}><Stamp text={s.t === 'recap' ? 'LO MÁS CARO, AL FINAL' : 'FALTAN LOS GIGANTES'} col="#F49A00" p={1} size={40} /></div>
 		</AbsoluteFill>
 	);
 };
@@ -825,7 +882,7 @@ const Hourglass: React.FC<{f: number}> = ({f}) => {
 };
 
 // ------------------------------------------------------------------ main
-const SCENES: Record<string, React.FC<{f: number; s: Seg}>> = {intro: Intro, how: How, fifpro: Fifpro, q: Quiz, stairs: Stairs, scale: Scale, women: Women, end: End, race: Race, recap: Recap};
+const SCENES: Record<string, React.FC<{f: number; s: Seg}>> = {intro: Intro, how: How, fifpro: Fifpro, q: Quiz, stairs: Stairs, scale: Scale, women: Women, end: End, race: Race, recap: Recap, recapb: Recap, gap: Gap, cra: Cr, crb: Cr};
 export const VideoSal: React.FC = () => {
 	const f = useCurrentFrame();
 	const si = segAt(f);
@@ -893,7 +950,7 @@ export const VideoSal: React.FC = () => {
 	const overlay = s.t !== 'c';
 	const dimT = overlay && s.t !== 'recap' ? (s.t === 'intro' ? 0.3 : 0.32) * (1 - easeInOut((u - s.len + 22) / 22)) * easeOut(u / 14 + (si > 0 && SEGS[si - 1].t !== 'c' ? 1 : 0)) : 0;
 	const Scene = SCENES[s.t];
-	const introBig = s.t === 'intro' ? 1 - easeInOut((u - sayAt(s, 'intro2') + 10) / 26) : 0;
+	const introBig = s.t === 'intro' ? 1 - easeInOut((u - sayAt(s, 'intro2') + 10) / 26) : s.t.startsWith('cr') ? easeInOut(u / 18) * (1 - easeInOut((u - s.len + 20) / 18)) * 0.8 : 0;
 	return (
 		<AbsoluteFill style={{background: '#2A72BA'}}>
 			<Fonts />

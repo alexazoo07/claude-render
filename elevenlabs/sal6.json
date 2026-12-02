@@ -1,0 +1,174 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "intro4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y quédate hasta el final, porque la diferencia entre el primero y el último... es brutal.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "gap1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero ojo, que dentro de cada liga también hay mucha diferencia. En Arabia Saudí, Cristiano cobra unas ciento ochenta veces lo que el jugador típico. En Portugal, Jhon Durán, más de cien veces.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "gap2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En España, Mbappé, unas treinta y cuatro veces. Y en la Premier, Haaland... solo siete veces más.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "recapb1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Así va el mapa: el verde ya domina América... y todavía faltan los gigantes de Europa.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "cra1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Por cierto... desde que empezó el vídeo, Cristiano ya ha ganado más de mil setecientos euros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "crb1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el contador de Cristiano sigue: ya va por más de tres mil trescientos euros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_POL",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "¡Más que los campeones del mundo!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PRT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal. Lo mismo que Polonia: unos once mil cuatrocientos euros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_PRT",
+"voice": "6ZDFxWiAykFxCoe683WK",
+"text": "¡Pero tenemos a Cristiano... aunque juegue fuera!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q1c",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "Bueno... pero los tulipanes son nuestros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_COL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Colombia. Unos veintiún mil trescientos euros. ¡Más del doble que Argentina!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_COL",
+"voice": "xOIP6U1wFJZGZqtVhMKY",
+"text": "¡Y aquí juega James, parcero!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q3c",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "¡Empate... pero las cinco estrellas son nuestras!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SAU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí. Unos noventa y nueve mil euros. Más que Francia y que España.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}

@@ -39,6 +39,18 @@
 ]
 },
 {
+"id": "intro4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y quédate hasta el final, porque la diferencia entre el primero y el último... es brutal.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
 "id": "how1",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "Usamos el sueldo del jugador típico de primera división, en euros al mes.",
@@ -210,6 +222,42 @@
 "id": "gap2",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "En España, Mbappé, unas treinta y cuatro veces. Y en la Premier, Haaland... solo siete veces más.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "recapb1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Así va el mapa: el verde ya domina América... y todavía faltan los gigantes de Europa.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "cra1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Por cierto... desde que empezó el vídeo, Cristiano ya ha ganado más de mil setecientos euros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "crb1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el contador de Cristiano sigue: ya va por más de tres mil trescientos euros.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
