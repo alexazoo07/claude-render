@@ -30,7 +30,7 @@
 "val": "1.900 €",
 "st": "r",
 "xs": 0.8,
-"n": "India. Unos mil novecientos euros. Menos que el sueldo medio en España.",
+"n": "India. Unos mil novecientos euros. Menos que el sueldo medio en España... en un país de más de mil cuatrocientos millones de personas.",
 "fact": "Menos que el sueldo medio español"
 },
 {
@@ -109,7 +109,7 @@
 "val": "5.700 €",
 "st": "y",
 "xs": 2.3,
-"n": "República Checa. Unos cinco mil setecientos euros.",
+"n": "República Checa. Unos cinco mil setecientos euros. Más del doble del sueldo medio en España.",
 "fact": "Más de 2 sueldos españoles"
 },
 {
@@ -147,7 +147,7 @@
 "val": "11.400 €",
 "st": "y",
 "xs": 4.6,
-"n": "Polonia. Unos once mil cuatrocientos euros.",
+"n": "Polonia. Unos once mil cuatrocientos euros. Fíjate: más que Argentina, la campeona del mundo de 2022.",
 "fact": "Más que Argentina"
 },
 {
@@ -171,7 +171,7 @@
 "val": "12.500 €",
 "st": "y",
 "xs": 5.1,
-"n": "Austria. Unos doce mil quinientos euros.",
+"n": "Austria. Unos doce mil quinientos euros. Unas cinco veces el sueldo medio en España.",
 "fact": "Unos 5 sueldos españoles"
 },
 {
@@ -183,7 +183,7 @@
 "val": "13.000 €",
 "st": "y",
 "xs": 5.3,
-"n": "Escocia. Unos trece mil euros.",
+"n": "Escocia. Unos trece mil euros. Y eso que allí juegan el Celtic y el Rangers.",
 "fact": "Más que Austria"
 },
 {
@@ -195,7 +195,7 @@
 "val": "13.500 €",
 "st": "y",
 "xs": 5.5,
-"n": "Japón. Unos trece mil quinientos euros.",
+"n": "Japón. Unos trece mil quinientos euros. Un poco más que Escocia y que Austria.",
 "fact": "Más de 5 sueldos españoles"
 },
 {
@@ -207,7 +207,7 @@
 "val": "17.700 €",
 "st": "y",
 "xs": 7.2,
-"n": "Dinamarca. Unos diecisiete mil setecientos euros.",
+"n": "Dinamarca. Unos diecisiete mil setecientos euros. Más de siete sueldos españoles.",
 "fact": "Más que Japón"
 },
 {
@@ -233,28 +233,33 @@
 }
 },
 {
-"t": "c",
+"t": "recap",
+"n": 1
+},
+{
+"t": "q",
+"i": 2,
+"a": {
 "k": "CHN",
 "es": "China",
 "gbp": 4200,
 "eur": 21840,
 "val": "21.800 €",
 "st": "g",
-"xs": 8.9,
-"n": "China. Unos veintiún mil ochocientos euros. Casi nueve sueldos españoles.",
-"fact": "Casi 9 sueldos españoles"
+"xs": 8.9
 },
-{
-"t": "c",
+"b": {
 "k": "GRC",
 "es": "Grecia",
 "gbp": 4500,
 "eur": 23400,
 "val": "23.400 €",
 "st": "g",
-"xs": 9.5,
-"n": "Grecia. Unos veintitrés mil cuatrocientos euros. ¡Más que Bélgica y que China!",
-"fact": "Más que Bélgica y China"
+"xs": 9.5
+},
+"line": "¡Por muy poquito!",
+"mood": "sad",
+"who": "CHN"
 },
 {
 "t": "c",
@@ -272,7 +277,7 @@
 },
 {
 "t": "q",
-"i": 2,
+"i": 3,
 "a": {
 "k": "BRA",
 "es": "Brasil",
@@ -305,7 +310,7 @@
 "val": "43.700 €",
 "st": "g",
 "xs": 17.7,
-"n": "Turquía. Unos cuarenta y tres mil setecientos euros. Aquí juega ahora Salah.",
+"n": "Turquía. Unos cuarenta y tres mil setecientos euros. Más que Brasil y que Estados Unidos... y aquí juega ahora Salah.",
 "fact": "Aquí juega Salah"
 },
 {
@@ -324,7 +329,7 @@
 },
 {
 "t": "q",
-"i": 3,
+"i": 4,
 "a": {
 "k": "ESP",
 "es": "España",
@@ -365,7 +370,7 @@
 },
 {
 "t": "women",
-"n": 2
+"n": 3
 },
 {
 "t": "c",
@@ -376,7 +381,7 @@
 "val": "125.000 €",
 "st": "o",
 "xs": 50.7,
-"n": "Alemania. Unos ciento veinticinco mil euros. Más de cincuenta sueldos españoles.",
+"n": "Alemania. Unos ciento veinticinco mil euros. Más de cincuenta sueldos españoles. Y solo el Bayern se lleva una cuarta parte de todos los sueldos de la liga.",
 "fact": "Más de 50 sueldos españoles"
 },
 {

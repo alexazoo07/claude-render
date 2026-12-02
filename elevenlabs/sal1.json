@@ -149,7 +149,31 @@
 {
 "id": "women2",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Y casi la mitad piensa en dejarlo antes de tiempo.",
+"text": "En España, la Liga F tiene un sueldo mínimo de veintitrés mil quinientos euros al año: más de lo que cobra un futbolista típico en Estonia.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "women3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero casi la mitad de las jugadoras piensa en dejarlo antes de tiempo.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "recap1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Así va el mapa. Rojo y amarillo por todas partes... y lo más caro todavía está por llegar.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -221,7 +245,7 @@
 {
 "id": "n_IND",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "India. Unos mil novecientos euros. Menos que el sueldo medio en España.",
+"text": "India. Unos mil novecientos euros. Menos que el sueldo medio en España... en un país de más de mil cuatrocientos millones de personas.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -317,7 +341,7 @@
 {
 "id": "n_CZE",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "República Checa. Unos cinco mil setecientos euros.",
+"text": "República Checa. Unos cinco mil setecientos euros. Más del doble del sueldo medio en España.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -365,7 +389,7 @@
 {
 "id": "n_POL",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Polonia. Unos once mil cuatrocientos euros.",
+"text": "Polonia. Unos once mil cuatrocientos euros. Fíjate: más que Argentina, la campeona del mundo de 2022.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -389,7 +413,7 @@
 {
 "id": "n_AUT",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Austria. Unos doce mil quinientos euros.",
+"text": "Austria. Unos doce mil quinientos euros. Unas cinco veces el sueldo medio en España.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -401,7 +425,7 @@
 {
 "id": "n_SCT",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Escocia. Unos trece mil euros.",
+"text": "Escocia. Unos trece mil euros. Y eso que allí juegan el Celtic y el Rangers.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -413,7 +437,7 @@
 {
 "id": "n_JPN",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Japón. Unos trece mil quinientos euros.",
+"text": "Japón. Unos trece mil quinientos euros. Un poco más que Escocia y que Austria.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -425,7 +449,7 @@
 {
 "id": "n_DNK",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Dinamarca. Unos diecisiete mil setecientos euros.",
+"text": "Dinamarca. Unos diecisiete mil setecientos euros. Más de siete sueldos españoles.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -459,9 +483,9 @@
 ]
 },
 {
-"id": "n_CHN",
+"id": "q2a",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "China. Unos veintiún mil ochocientos euros. Casi nueve sueldos españoles.",
+"text": "¿Y ahora? ¿Quién paga más: China... o Grecia?",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -471,9 +495,21 @@
 ]
 },
 {
-"id": "n_GRC",
+"id": "q2b",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Grecia. Unos veintitrés mil cuatrocientos euros. ¡Más que Bélgica y que China!",
+"text": "¡Grecia! Unos veintitrés mil cuatrocientos euros. China, veintiún mil ochocientos.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q2c",
+"voice": "1hB7zCGWj11SeMuBseeI",
+"text": "¡Por muy poquito!",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -507,9 +543,9 @@
 ]
 },
 {
-"id": "q2a",
+"id": "q3a",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "¿Y ahora? ¿Brasil o Estados Unidos?",
+"text": "Siguiente: ¿quién paga más, Brasil o Estados Unidos?",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -519,7 +555,7 @@
 ]
 },
 {
-"id": "q2b",
+"id": "q3b",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "¡Empate! Los dos, unos treinta y ocho mil euros al mes.",
 "stability": 0.5,
@@ -533,7 +569,7 @@
 {
 "id": "n_TUR",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Turquía. Unos cuarenta y tres mil setecientos euros. Aquí juega ahora Salah.",
+"text": "Turquía. Unos cuarenta y tres mil setecientos euros. Más que Brasil y que Estados Unidos... y aquí juega ahora Salah.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -567,7 +603,7 @@
 ]
 },
 {
-"id": "q3a",
+"id": "q4a",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "La gran pregunta: ¿quién paga más, España o Francia?",
 "stability": 0.5,
@@ -579,7 +615,7 @@
 ]
 },
 {
-"id": "q3b",
+"id": "q4b",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "¡Francia! Unos noventa y seis mil euros. España, ochenta y ocho mil.",
 "stability": 0.5,
@@ -591,7 +627,7 @@
 ]
 },
 {
-"id": "q3c",
+"id": "q4c",
 "voice": "j1FA2WmkBpQd2hSw1caE",
 "text": "Ya, pero el Mundial lo tenemos nosotros.",
 "stability": 0.5,
@@ -617,7 +653,7 @@
 {
 "id": "n_DEU",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Alemania. Unos ciento veinticinco mil euros. Más de cincuenta sueldos españoles.",
+"text": "Alemania. Unos ciento veinticinco mil euros. Más de cincuenta sueldos españoles. Y solo el Bayern se lleva una cuarta parte de todos los sueldos de la liga.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
