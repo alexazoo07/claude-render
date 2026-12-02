@@ -81,6 +81,18 @@ def item_view(c, it):
     x, y = merc(it[3], it[4])
     return (x, y + 0.07 * h, w)
 
+# whip timing: normally leave 0.62 s before the next country and land 0.08 s before it;
+# when the voice pause is short, hold the last logo at least 0.75 s and land later (min whip 0.40 s)
+LEAVE, LAND = {}, {}
+for ci in range(1, len(COUNTRIES)):
+    st = CSTART[ci]
+    last_ap = max(APPEAR[(s['ci'], s['ii'])] for s in ITEMS if s['ci'] == ci - 1)
+    first_land = min(s['name_t'] for s in ITEMS if s['ci'] == ci) - 0.07
+    leave = max(st - 0.62, last_ap + 0.75)
+    land = max(st - 0.08, leave + 0.40)
+    land = min(land, first_land - 0.34)
+    leave = min(leave, land - 0.40)
+    LEAVE[ci], LAND[ci] = leave, land
 # camera keys: (t, cx, cy, w, kind) ; kind of the segment ending at this key
 KEYS = []
 for ci, c in enumerate(COUNTRIES):
@@ -89,7 +101,7 @@ for ci, c in enumerate(COUNTRIES):
     if ci == 0:
         KEYS.append((0.0, av[0], av[1], av[2] * 1.06, 'ease'))
     else:
-        KEYS.append((st - 0.08, *av, 'whip'))
+        KEYS.append((LAND[ci], *av, 'whip'))
     first = [s for s in ITEMS if s['ci'] == ci]
     for k, s in enumerate(first):
         it = c['items'][s['ii']]; iv = item_view(c, it)
@@ -103,7 +115,7 @@ for ci, c in enumerate(COUNTRIES):
             KEYS.append((tland, *iv, 'pan'))
         prev = iv
     nxt = CSTART.get(ci + 1, TOTAL + 1)
-    KEYS.append((nxt - 0.62 if ci + 1 < len(COUNTRIES) else TOTAL + 0.5, prev[0], prev[1], prev[2] * 0.95, 'lin'))
+    KEYS.append((LEAVE[ci + 1] if ci + 1 < len(COUNTRIES) else TOTAL + 0.5, prev[0], prev[1], prev[2] * 0.95, 'lin'))
 
 def ease_io(u):  # smooth, quick in/out
     return u * u * u * (u * (u * 6 - 15) + 10)
