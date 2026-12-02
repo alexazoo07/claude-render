@@ -30,9 +30,15 @@ const CHIP = (r: Row) => (r.st === 'none' ? 'NO' : r.st === 'gone' ? 'SE FUE' : 
 const TV: Country = (() => { const [x, y] = geo(179.2, -8.5); return { id: 'TV', name: 'Tuvalu', en: 'Tuvalu', d: '', dm: '', c: [x, y], bb: [[x - 2, y - 2], [x + 2, y + 2]], fb: [[x - 2, y - 2], [x + 2, y + 2]], area: 0 }; })();
 const CO = (id: string): Country => (id === 'TV' ? TV : (BY_ID[id] as Country));
 const num = (v: unknown) => (typeof v === 'string' ? JSON.parse(v) : v);
-const geoOf = (id: string) => { const c = CO(id); return { c: num(c.c) as [number, number], bb: num(c.bb) as number[][], fb: num(c.fb) as number[][], area: +num(c.area) }; };
-const flagBox = (id: string) => { const g = geoOf(id); const ar = (b: number[][]) => (b[1][0] - b[0][0]) * (b[1][1] - b[0][1]) + 1; return ar(g.fb) / ar(g.bb) <= 3 ? g.fb : g.bb; };
-const isSmall = (id: string) => { const g = geoOf(id); return g.area < 60 || g.bb[1][0] - g.bb[0][0] < 14; };
+const BOX = (DATA as unknown as { box: Record<string, number[][]> }).box;
+const MULTI = ['NZ', 'ID', 'PH', 'JP', 'MY', 'GR', 'DK', 'GB', 'PG'];
+const geoOf = (id: string) => { const c = CO(id); const bb = MULTI.includes(id) && BOX[id] ? BOX[id] : (num(c.bb) as number[][]); return { c: num(c.c) as [number, number], bb, fb: num(c.fb) as number[][], area: +num(c.area) }; };
+const flagBox = (id: string) => { const g = geoOf(id); const ar = (b: number[][]) => (b[1][0] - b[0][0]) * (b[1][1] - b[0][1]) + 1; return !MULTI.includes(id) && ar(g.fb) / ar(g.bb) <= 1.7 ? g.fb : g.bb; };
+// la bandera (4:3) cubre toda la caja, como "slice", pero calculado a mano
+const cover = (b: number[][]) => { const x = b[0][0], y = b[0][1], w = b[1][0] - x, h = b[1][1] - y; const A = 4 / 3;
+  if (w / h > 2.2 || w / h < 0.55) return { x, y, w, h }; // muy ancho o muy alto: se estira para que se vean todas las franjas
+  return w / h > A ? { x, y: y + h / 2 - w / A / 2, w, h: w / A } : { x: x + w / 2 - (h * A) / 2, y, w: h * A, h }; };
+const isSmall = (id: string) => { const g = geoOf(id); return g.area < 60 || g.bb[1][0] - g.bb[0][0] < 20; };
 
 // ---------- cámara ----------
 const camFor = (id: string): { x: number; y: number; w: number } => {
@@ -126,10 +132,10 @@ export const Kfc: React.FC<{ audioOnly?: boolean }> = ({ audioOnly }) => {
             <path key={c.id} d={c.d} fill={fillOf[c.id] ?? LAND} stroke={fillOf[c.id] ? 'rgba(20,26,46,0.35)' : BORDER} strokeWidth={sw} strokeLinejoin="round" />
           ))}
           {near.map((id) => { const o = flagOn(id); if (o <= 0) return null;
-            const b = flagBox(id); const x = b[0][0], y = b[0][1], w = b[1][0] - x, h = b[1][1] - y;
+            const { x, y, w, h } = cover(flagBox(id));
             return (<g key={'f' + id} opacity={o}>
               <path d={BY_ID[id].d} fill="#fff" stroke="#fff" strokeWidth={5 / s} filter="url(#shd)" />
-              <g clipPath={`url(#cp-${id})`}><image href={flags ? flagUrl(id) : ''} x={x} y={y} width={w} height={h} preserveAspectRatio="xMidYMid slice" /></g>
+              <g clipPath={`url(#cp-${id})`}><image href={flags ? flagUrl(id) : ''} x={x} y={y} width={w} height={h} preserveAspectRatio="none" /></g>
             </g>); })}
         </g>
       </svg>
@@ -214,7 +220,7 @@ export const Kfc: React.FC<{ audioOnly?: boolean }> = ({ audioOnly }) => {
         </div>)}
         {/* contadores */}
         <div style={{ position: 'absolute', left: 22, bottom: 22, display: 'flex', gap: 10 }}>
-          {CATS.map((c) => { const n = counts[c.k] || 0; const last = cur && ROW[cur.c].st === c.k && t >= cur.rev ? pop(t, cur.rev, 0.3) : 1;
+          {CATS.map((c) => { const n = counts[c.k] || 0; const last = cur && ROW[cur.c].st === c.k && t >= cur.rev ? 0.6 + 0.4 * pop(t, cur.rev, 0.3) : 1;
             return (<div key={c.k} style={{ width: 92, height: 108, background: NAVY, border: `4px solid ${c.col}`, borderRadius: 14, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', boxShadow: '0 5px 0 rgba(0,0,0,0.3)' }}>
               <div style={{ fontFamily: DISPLAY, fontSize: 50, color: c.col, lineHeight: 1, transform: `scale(${last})` }}>{n}</div>
               <div style={{ fontFamily: DISPLAY, fontSize: 17, color: '#fff', marginTop: 6 }}>{c.short}</div>
