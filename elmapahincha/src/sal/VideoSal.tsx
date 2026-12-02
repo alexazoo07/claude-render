@@ -440,13 +440,14 @@ const Intro: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		<AbsoluteFill style={{opacity: 1 - out}}>
 			<MoneyRain f={f} f0={s.st + F(0.5)} n={30} dur={F(3.2)} />
 			{/* the "minimum wage" chip during line 2 */}
-			<div style={{position: 'absolute', left: 960, top: 820, transform: `translate(-50%, 0) scale(${smi})`, display: 'flex', gap: 22, alignItems: 'center'}}>
+			<div style={{position: 'absolute', left: 960, top: 560, transform: `translate(-50%, -50%) scale(${smi * 1.35})`, display: 'flex', gap: 22, alignItems: 'center'}}>
 				<Panel style={{padding: '14px 26px', display: 'flex', alignItems: 'center', gap: 16}}>
 					<BallI k="EST" d={84} mood="sad" blink={blinkAt(f, 3)} />
 					<div><div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 20, color: '#5A5244'}}>FUTBOLISTA DE 1ª</div><div style={{fontFamily: LILITA, fontSize: 52, color: '#B3241B', lineHeight: 1}}>{ALL.EST.val}</div></div>
 				</Panel>
 				<div style={{fontFamily: LILITA, fontSize: 90, color: '#fff', ...Outline}}>{'<'}</div>
-				<Panel style={{padding: '14px 26px', display: 'flex', alignItems: 'center', gap: 16}}>
+				<Panel style={{padding: '14px 26px', display: 'flex', alignItems: 'center', gap: 16, position: 'relative'}}>
+					<div style={{position: 'absolute', right: -40, top: -50}}><Stamp text="¡LA MITAD!" col="#E2453C" p={backOut((u - a2 - F(3.0)) / 12)} rot={8} size={34} /></div>
 					<Worker d={70} />
 					<div><div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 20, color: '#5A5244'}}>SALARIO MÍNIMO ESPAÑA</div><div style={{fontFamily: LILITA, fontSize: 52, color: '#1F7A39', lineHeight: 1}}>1.323 €</div></div>
 				</Panel>
@@ -507,14 +508,14 @@ const Fifpro: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		<AbsoluteFill style={{opacity: 1 - out, transform: `scale(${0.9 + 0.1 * backOut(u / 16)})`}}>
 			<div style={{position: 'absolute', left: 960, top: 540, transform: 'translate(-50%, -50%)', display: 'flex', gap: 40, alignItems: 'center'}}>
 				<Panel style={{padding: 22}}>
-					<div style={{display: 'grid', gridTemplateColumns: 'repeat(10, 46px)', gap: 6}}>
+					<div style={{display: 'grid', gridTemplateColumns: 'repeat(10, 52px)', gridAutoRows: '62px', gap: 6}}>
 						{Array.from({length: 100}).map((_, j) => {
 							const col = j < dark ? '#7A0F0A' : j < red ? '#E2453C' : '#9BA3AD';
 							const pop = j < red ? 1 + 0.25 * Math.max(0, 1 - (red - j) / 4) : 1;
 							return (
-								<svg key={j} width={46} height={52} viewBox="0 0 50 56" style={{transform: `scale(${pop})`}}>
+								<svg key={j} width={52} height={62} viewBox="0 0 50 60" style={{display: 'block', transform: `scale(${pop})`}}>
 									<circle cx={25} cy={13} r={10} fill="#FFD9B0" stroke={INK} strokeWidth={4} />
-									<path d="M7 54 C7 30 43 30 43 54Z" fill={col} stroke={INK} strokeWidth={4} />
+									<path d="M7 57 C7 31 43 31 43 57Z" fill={col} stroke={INK} strokeWidth={4} />
 								</svg>
 							);
 						})}
