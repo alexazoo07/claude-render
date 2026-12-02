@@ -1,0 +1,42 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "n_NOR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Noruega. Unos seis mil ochocientos euros. El país de Jáaland... pero Jáaland cobra en Inglaterra.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_NOR",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "¡Jáaland, manda algo para casa!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_DEU",
+"voice": "ztwZnGFc2Casuvd49Dzj",
+"text": "¡Báyern, comparte un poco!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}
