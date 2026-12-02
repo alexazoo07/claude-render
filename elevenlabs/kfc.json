@@ -1,0 +1,132 @@
+{
+ "model": "eleven_v4",
+ "full_audio": false,
+ "lines": [
+  {
+   "id": "kfcN00",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "KFC tiene más de treinta mil restaurantes en el mundo... pero hay más de cincuenta países donde jamás has podido pedir un cubo de pollo.\nChina tiene más de doce mil. Y uno de los países más ricos de Europa lo estrenó hace nada.\nEn morado, los gigantes: más de quinientos KFC.\nEn verde, entre cien y quinientos.\nEn amarillo, menos de cien.\nEn naranja, los que lo acaban de recibir... o lo han recuperado.\nEn gris, los países de donde KFC se fue.\nY en rojo, los que nunca lo han tenido. ¡Vamos!\nEstados Unidos: cuatro mil doscientos trece. Aquí nació todo, en Kentucky.\nCanadá: seiscientos treinta y nueve.\nMéxico: trescientos noventa y tres. El primero que abrió en Latinoamérica, en mil novecientos sesenta y tres.\nGuatemala: siete.\nBelice: se fue. No podía competir con el pollo local, más barato.\nEl Salvador: siete.\nHonduras: quince.\nNicaragua: ¡recién llegado! Era el único país de Centroamérica sin KFC.\nCosta Rica: setenta. Y no para de abrir.\nPanamá: cuarenta y cuatro.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcN01",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Cuba: nunca. Bueno... hay uno, pero dentro de la base de Guantánamo.\nJamaica: cuarenta y dos.\nHaití: se fue. En mil novecientos noventa y siete, en plena crisis.\nRepública Dominicana: veintisiete.\nBahamas: trece.\nAntigua y Barbuda: tres.\nSan Cristóbal y Nieves: uno solo.\nDominica: uno solo.\nSanta Lucía: cuatro.\nSan Vicente y las Granadinas: dos.\nBarbados: doce.\nGranada: cuatro.\nTrinidad y Tobago: sesenta.\nColombia: ciento ochenta.\nVenezuela: veinticinco.\nGuyana: cinco.\nSurinam: seis.\nEcuador: ciento ochenta. El mayor mercado de Sudamérica.\nPerú: ciento cuarenta.\nBrasil: sesenta.\nBolivia: tres.\nParaguay: tres.\nChile: noventa y siete.\nArgentina: cuarenta y cinco.\nUruguay: ¡recién llegado! El último país de Latinoamérica en tenerlo.\nIslandia: ocho.\nIrlanda: treinta y cinco.\nReino Unido: novecientos noventa y cuatro. Casi mil. Los británicos lo adoran.\nPortugal: ochenta y dos.\nEspaña: trescientos siete.\nAndorra: se fue. En dos mil catorce: la gente se iba a Francia o a España a por pollo.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcN02",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Francia: cuatrocientos dos.\nMónaco: nunca.\nBélgica: veintiuno.\nPaíses Bajos: noventa y seis.\nLuxemburgo: ¡recién llegado! Llegó en dos mil veinticuatro.\nAlemania: doscientos dieciséis.\nSuiza: diecisiete.\nLiechtenstein: nunca.\nAustria: veinticuatro.\nItalia: ciento cincuenta y nueve.\nSan Marino: nunca.\nVaticano: nunca. El Papa, sin cubo.\nMalta: cuatro.\nDinamarca: ¡ha vuelto! Cerró en dos mil veinticinco... y este año ha reabierto.\nNoruega: ¡recién llegado! El primero abrió el veintitrés de noviembre de dos mil veintiséis. Era de los pocos países de Europa sin KFC.\nSuecia: veinticinco.\nFinlandia: ocho.\nEstonia: diez.\nLetonia: ocho.\nLituania: doce.\nPolonia: trescientos quince.\nChequia: ciento treinta y ocho.\nEslovaquia: diecisiete.\nHungría: ciento seis.\nEslovenia: cinco.\nCroacia: quince.\nBosnia y Herzegovina: seis.\nSerbia: veintidós.\nMontenegro: todavía no. Lleva tiempo buscando personal... pero el pollo no ha llegado.\nKosovo: trece.\nAlbania: once.\nMacedonia del Norte: ocho.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcN03",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Grecia: veintidós.\nBulgaria: cuarenta.\nRumanía: ciento doce.\nMoldavia: cuatro.\nUcrania: setenta y dos.\nBielorrusia: noventa y uno.\nRusia: se fue en dos mil veinticuatro. Ahora se llama Rostic's.\nChipre: veintiséis.\nMarruecos: treinta y nueve.\nArgelia: cinco.\nTúnez: once.\nLibia: nunca. En dos mil veintiuno abrió uno en Trípoli... sin licencia.\nEgipto: ciento sesenta y cuatro.\nMauritania: nunca.\nMalí: nunca.\nNíger: nunca.\nChad: nunca.\nSudán: ¡ha vuelto! Desde dos mil veinticinco.\nSudán del Sur: nunca.\nEritrea: nunca.\nYibuti: nunca.\nEtiopía: nunca. Ni uno oficial. Pero sí uno de imitación.\nSomalia: nunca.\nCabo Verde: nunca.\nSenegal: tres.\nGambia: nunca.\nGuinea-Bisáu: nunca.\nGuinea: nunca.\nSierra Leona: nunca.\nLiberia: nunca.\nCosta de Marfil: seis.\nBurkina Faso: nunca.\nGhana: treinta y cuatro.\nTogo: nunca.\nBenín: nunca.\nNigeria: veinticuatro.\nCamerún: nunca.\nRepública Centroafricana: nunca.\nGuinea Ecuatorial: nunca.\nSanto Tomé y Príncipe: nunca.\nGabón: cinco.\nCongo: nunca.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcN04",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "RD del Congo: nunca.\nUganda: veintitrés.\nKenia: treinta y nueve.\nRuanda: ¡ha vuelto! Se fue en dos mil veinticinco y volvió en dos mil veintiséis.\nBurundi: nunca.\nTanzania: nueve.\nAngola: nueve.\nZambia: siete.\nMalaui: tres.\nMozambique: doce.\nZimbabue: diez.\nNamibia: veintidós.\nBotsuana: dieciséis.\nSudáfrica: mil doscientos. El rey de África, con diferencia.\nLesoto: ocho.\nEsuatini: diez.\nMadagascar: tres.\nComoras: nunca.\nMauricio: veintidós.\nSeychelles: nunca.\nTurquía: ¡recién llegado! En enero de dos mil veinticinco cerró sus doscientos ochenta y tres locales de golpe... y ahora empieza a reabrir.\nGeorgia: veinte.\nArmenia: catorce.\nAzerbaiyán: treinta y uno.\nSiria: se fue. En plena guerra, en dos mil trece, y no ha vuelto.\nLíbano: veintitrés.\nIsrael: diecinueve.\nPalestina: quince.\nJordania: veintisiete.\nIrak: veinte.\nIrán: se fue. Con la revolución de mil novecientos setenta y nueve.\nKuwait: sesenta y seis.\nArabia Saudí: doscientos veinte.\nBaréin: veinticuatro.\nCatar: treinta y nueve.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcN05",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Emiratos Árabes Unidos: ciento cincuenta y uno.\nOmán: treinta y seis.\nYemen: uno solo.\nKazajistán: setenta.\nUzbekistán: veintisiete.\nTurkmenistán: nunca.\nKirguistán: veinte.\nTayikistán: nueve.\nAfganistán: nunca.\nPakistán: ciento cincuenta y dos.\nIndia: mil.\nNepal: treinta y dos.\nBután: nunca.\nBangladés: cuarenta y siete.\nSri Lanka: sesenta y dos.\nMaldivas: uno solo.\nMongolia: doce. En dos mil diecinueve los cerraron todos por una intoxicación masiva.\nChina: doce mil seiscientos. El triple que Estados Unidos.\nCorea del Norte: nunca. Obviamente.\nCorea del Sur: ciento noventa.\nJapón: mil ciento treinta y uno.\nTaiwán: ciento cincuenta y tres.\nMyanmar: treinta y seis.\nTailandia: setecientos diecisiete.\nLaos: nunca.\nCamboya: trece.\nVietnam: ciento treinta y seis.\nMalasia: setecientos setenta.\nSingapur: ochenta y cuatro.\nBrunéi: diecisiete.\nIndonesia: seiscientos noventa.\nTimor Oriental: nunca.\nFilipinas: trescientos treinta y dos.\nAustralia: ochocientos.\nNueva Zelanda: ciento diecinueve.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcN06",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Papúa Nueva Guinea: nunca.\nIslas Salomón: nunca.\nVanuatu: nunca.\nFiyi: se fue. En dos mil once, por un lío con la importación del rebozado.\nTonga: nunca.\nSamoa: nunca.\nTuvalu: nunca.\nKiribati: nunca.\nNauru: nunca. Ni el país más pequeño de Oceanía ni sus vecinos.\nIslas Marshall: nunca.\nMicronesia: nunca.\nPalaos: nunca.\n¿Y en tu ciudad hay KFC? Te leo en comentarios.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS00",
+   "voice": "PbdeBaBBJTgZkIRcTU1J",
+   "text": "Nosotros inventamos el pollo frito... y China tiene el triple. No es justo.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS01",
+   "voice": "qKiF0EEU7wtRm1G2mLMh",
+   "text": "Casi cuatrocientos, güey. Pero el taco sigue mandando.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS02",
+   "voice": "P5oKQC0uccAVbhCpX8GX",
+   "text": "¿El de Guantánamo? Ese no cuenta, asere. Ese es de ellos.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS03",
+   "voice": "D09EpJbk4um1HKSpeTSc",
+   "text": "Se fue en los noventa y volvió en el dos mil trece. Como el ex, che.\nLos últimos de Latinoamérica... pero llegamos, ¿eh?",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS04",
+   "voice": "d5UAjYhvzEX3wkRfxPTM",
+   "text": "Trescientos siete. Y en Andorra, ninguno. Así que vienen aquí.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS05",
+   "voice": "COD96vfwrPlMeaUXwauW",
+   "text": "Décadas esperando... ¡por fin tenemos el cubo!",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS06",
+   "voice": "mgZYFBDKPJGhiZEAcf4X",
+   "text": "¿KFC? No, no. Aquí es Rostic's. Es... totalmente diferente.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS07",
+   "voice": "3W7TIElBzp1JQ8BxQuXK",
+   "text": "Aquí tuvimos KKFC. Con dos K. Casi igual.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS08",
+   "voice": "pnoafjwb2T2zx4YYE60H",
+   "text": "Mil KFC. Y con menú vegetariano, sí, en un KFC.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS09",
+   "voice": "1naQcvaoaQTXNd36WqlD",
+   "text": "En Navidad, aquí cenamos KFC. Hay que reservar.",
+   "stability": 0.5,
+   "language": "es"
+  },
+  {
+   "id": "kfcS10",
+   "voice": "dSX8MUEljgxrFygPwhF5",
+   "text": "Ochocientos, mate. El pollo aquí es religión.",
+   "stability": 0.5,
+   "language": "es"
+  }
+ ]
+}
