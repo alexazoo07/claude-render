@@ -1,0 +1,678 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "intro1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mientras ves este vídeo, Cristiano Ronaldo va a ganar unos ocho euros y medio... cada segundo.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "intro2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero en algunas ligas de primera división, un futbolista cobra menos que el salario mínimo español.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "intro3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy vemos cuánto cobra un futbolista normal en treinta y un países. ¿Dónde se cobra más?",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "how1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Usamos el sueldo del jugador típico de primera división, en euros al mes.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "how2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y lo comparamos con el sueldo medio en España: unos dos mil cuatrocientos sesenta euros al mes.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "fifpro1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ojo, que hay algo peor. Según FIFPRO, el sindicato mundial de futbolistas, casi la mitad de los profesionales cobra menos de mil dólares al mes.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "fifpro2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y uno de cada cinco, menos de trescientos.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "stairs1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, Inglaterra... pero de segunda. Su segunda división paga unos sesenta y cinco mil euros: más que la primera de Turquía, Brasil o Estados Unidos.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "stairs2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "La tercera, más que la primera de Bélgica o Japón. ¡Y la cuarta, más que la primera de Argentina!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "scale1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Con lo que cobra Cristiano en una semana se podría pagar a más de veintiséis mil futbolistas de Estonia.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "scale2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "O a cincuenta y un jugadores normales de la Premier. ¡Dos plantillas enteras!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "women1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y en el fútbol femenino? Según FIFPRO, la jugadora típica cobra unos mil quinientos euros al mes.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "women2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y casi la mitad piensa en dejarlo antes de tiempo.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "end1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero ni la Premier alcanza a Cristiano. Un jugador normal de la Premier tardaría casi sesenta y cinco años en ganar lo que él gana en uno.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "end2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y uno de Estonia... más de treinta y tres mil años.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "end3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Cuánto crees que cobra un futbolista en tu país? Déjalo en los comentarios.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_EST",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Empezamos por abajo. Estonia: unos seiscientos setenta euros al mes. ¡La mitad del salario mínimo español!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_EST",
+"voice": "1hB7zCGWj11SeMuBseeI",
+"text": "¿Y la calefacción quién me la paga?",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IND",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India. Unos mil novecientos euros. Menos que el sueldo medio en España.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CAN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá. Unos dos mil trescientos euros. Y eso que tiene al lado la MLS.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_CAN",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "¡Por lo menos nos queda el hockey!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_FIN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Finlandia. Unos dos mil cuatrocientos euros. Casi igual que un trabajador medio en España.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q0a",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pregunta: ¿quién cobra más, Croacia, subcampeona del mundo en 2018... o Australia?",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q0b",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Australia! Unos cuatro mil cuatrocientos euros. Croacia se queda en tres mil cien.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q0c",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "Pero la final del Mundial la jugamos nosotros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_THA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tailandia. Unos cinco mil doscientos euros. Más que Croacia y que Australia.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CZE",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Checa. Unos cinco mil setecientos euros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_NOR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Noruega. Unos seis mil ochocientos euros. El país de Haaland... pero Haaland cobra en Inglaterra.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ARG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina. Unos nueve mil cuatrocientos euros. Los campeones del mundo de 2022... por debajo de Polonia y Portugal.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_ARG",
+"voice": "N6aRe3hk1YqaHDtQpTAH",
+"text": "¡Pero tenemos tres estrellas, che!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_POL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia. Unos once mil cuatrocientos euros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PRT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal. Lo mismo: once mil cuatrocientos. Y su mejor pagado, Jhon Durán, cobra más de cien veces eso.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_AUT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria. Unos doce mil quinientos euros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SCT",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Escocia. Unos trece mil euros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_JPN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Japón. Unos trece mil quinientos euros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DNK",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dinamarca. Unos diecisiete mil setecientos euros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q1a",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Otra: ¿quién paga más, Países Bajos o Bélgica?",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q1b",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Bélgica! Unos dieciocho mil doscientos euros. Países Bajos, quince mil.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CHN",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China. Unos veintiún mil ochocientos euros. Casi nueve sueldos españoles.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_GRC",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grecia. Unos veintitrés mil cuatrocientos euros. ¡Más que Bélgica y que China!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_MEX",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México. Unos treinta mil euros. Tres veces lo que se cobra en Argentina.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_MEX",
+"voice": "9ZVfdvBemUaGEWZgCiv0",
+"text": "¡Aquí se gana bien, compadre!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q2a",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y ahora? ¿Brasil o Estados Unidos?",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q2b",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Empate! Los dos, unos treinta y ocho mil euros al mes.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_TUR",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía. Unos cuarenta y tres mil setecientos euros. Aquí juega ahora Salah.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_RUS",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia. Unos sesenta y dos mil euros. Más que Turquía... y sin poder jugar en Europa.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_RUS",
+"voice": "6ZDFxWiAykFxCoe683WK",
+"text": "Dinero, sí. Champions, no.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q3a",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "La gran pregunta: ¿quién paga más, España o Francia?",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q3b",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Francia! Unos noventa y seis mil euros. España, ochenta y ocho mil.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q3c",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "Ya, pero el Mundial lo tenemos nosotros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_SAU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí. Unos noventa y nueve mil euros. Y Cristiano cobra casi ciento ochenta veces eso.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_DEU",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania. Unos ciento veinticinco mil euros. Más de cincuenta sueldos españoles.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ITA",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia. Unos ciento cuarenta y seis mil euros. ¡Segunda del mundo!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_ITA",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "Mamma mia... ¡qué bien se vive aquí!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_ENG",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y la número uno... Inglaterra. Unos trescientos cuarenta y seis mil euros al mes. ¡Ciento cuarenta sueldos españoles!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_ENG",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "¿Caro? No... exclusivo.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}
