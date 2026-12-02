@@ -1,0 +1,1335 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "h1__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cada país del mundo tiene una marca de la que presume.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h1__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cada país del mundo tiene una marca de la que presume.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h2__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Algunas las conoces de toda la vida... y otras te van a sorprender.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h2__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Algunas las conoces de toda la vida... y otras te van a sorprender.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h3__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy vamos país por país a ver cuál es la marca más famosa de cada uno: comida y bebida, tecnología, motor y viajes... o moda y otras cosas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h3__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy vamos país por país a ver cuál es la marca más famosa de cada uno: comida y bebida, tecnología, motor y viajes... o moda y otras cosas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h4__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ojo, que por el camino hay historias muy locas. ¡Empezamos!",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h4__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ojo, que por el camino hay historias muy locas. ¡Empezamos!",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MEX__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México: Corona.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MEX__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México: Corona.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_MEX__A",
+"voice": "9ZVfdvBemUaGEWZgCiv0",
+"text": "¡La cerveza mexicana más vendida del mundo, güey!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_MEX__B",
+"voice": "9ZVfdvBemUaGEWZgCiv0",
+"text": "¡La cerveza mexicana más vendida del mundo, güey!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_USA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estados Unidos: Coca-Cola. Inventada en mil ochocientos ochenta y seis por un farmacéutico.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_USA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estados Unidos: Coca-Cola. Inventada en mil ochocientos ochenta y seis por un farmacéutico.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_USA__A",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "Apple, Google, Amazon... ¡pero la Coca-Cola es la Coca-Cola!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_USA__B",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "Apple, Google, Amazon... ¡pero la Coca-Cola es la Coca-Cola!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "spAa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Por cierto: Coca-Cola se vende en más de doscientos países y territorios.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spAa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Por cierto: Coca-Cola se vende en más de doscientos países y territorios.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spAb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero hay dos países donde, oficialmente, no se puede comprar: Cuba... y Corea del Norte.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spAb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero hay dos países donde, oficialmente, no se puede comprar: Cuba... y Corea del Norte.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_spA__A",
+"voice": "6ZDFxWiAykFxCoe683WK",
+"text": "¿Coca-Cola? Nosotros tenemos la nuestra.",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_spA__B",
+"voice": "6ZDFxWiAykFxCoe683WK",
+"text": "¿Coca-Cola? Nosotros tenemos la nuestra.",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CAN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá: Tim Hórtons. Fundada por un jugador de hockey.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CAN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá: Tim Hórtons. Fundada por un jugador de hockey.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GTM__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guatemala: Pollo Campero. Los guatemaltecos lo llevan en el avión como regalo.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GTM__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guatemala: Pollo Campero. Los guatemaltecos lo llevan en el avión como regalo.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BLZ__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Belice: Belikin.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BLZ__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Belice: Belikin.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SLV__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Salvador: Boquitas Diana.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SLV__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Salvador: Boquitas Diana.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HND__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Honduras: Salva Vida.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HND__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Honduras: Salva Vida.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NIC__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nicaragua: Flor de Caña. Desde mil ochocientos noventa.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NIC__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nicaragua: Flor de Caña. Desde mil ochocientos noventa.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CRI__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Costa Rica: Imperial.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CRI__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Costa Rica: Imperial.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PAN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Panamá: Copa Airlines.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PAN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Panamá: Copa Airlines.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CUB__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuba: Havana Club.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CUB__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuba: Havana Club.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_JAM__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Jamaica: Red Stripe.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_JAM__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Jamaica: Red Stripe.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HTI__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Haití: Barbancourt.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HTI__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Haití: Barbancourt.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DOM__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Dominicana: Presidente.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DOM__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Dominicana: Presidente.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BHS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bahamas: Kálik.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BHS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bahamas: Kálik.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BRB__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Barbados: Mount Gay. El ron más antiguo del mundo: desde mil setecientos tres.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BRB__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Barbados: Mount Gay. El ron más antiguo del mundo: desde mil setecientos tres.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TTO__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Trinidad y Tobago: Angostura.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TTO__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Trinidad y Tobago: Angostura.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_CAR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y el resto del Caribe? San Cristóbal y Nieves, Antigua y Barbuda, Dominica... sus marcas casi no salen de las islas. Lo más famoso que tienen... son sus playas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_CAR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y el resto del Caribe? San Cristóbal y Nieves, Antigua y Barbuda, Dominica... sus marcas casi no salen de las islas. Lo más famoso que tienen... son sus playas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spBa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Te has fijado? En el Caribe casi todo es ron.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spBa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Te has fijado? En el Caribe casi todo es ron.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spBb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el ron más famoso del mundo, Bacardí, nació en Cuba en mil ochocientos sesenta y dos... aunque hoy su sede está en las Bermudas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spBb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el ron más famoso del mundo, Bacardí, nació en Cuba en mil ochocientos sesenta y dos... aunque hoy su sede está en las Bermudas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_COL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Colombia: Juan Valdez.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_COL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Colombia: Juan Valdez.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VEN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Venezuela: Harina Pan. La de las arepas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VEN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Venezuela: Harina Pan. La de las arepas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GUY__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guyana: El Dorado.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GUY__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guyana: El Dorado.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SUR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Surinam: Parbo.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SUR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Surinam: Parbo.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ECU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ecuador: Pílsener.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ECU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ecuador: Pílsener.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PER__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Perú: Inca Kola. Uno de los pocos países donde Coca-Cola no es el refresco número uno.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PER__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Perú: Inca Kola. Uno de los pocos países donde Coca-Cola no es el refresco número uno.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BRA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil: Havaianas. Inspiradas en unas sandalias japonesas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BRA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil: Havaianas. Inspiradas en unas sandalias japonesas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_BRA__A",
+"voice": "ZuuXsIgssLuaZ8Slz3yX",
+"text": "¡Para la playa, para la ciudad... y hasta para una boda!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_BRA__B",
+"voice": "ZuuXsIgssLuaZ8Slz3yX",
+"text": "¡Para la playa, para la ciudad... y hasta para una boda!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_BOL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bolivia: Paceña.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BOL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bolivia: Paceña.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PRY__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Paraguay: Pilsen.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PRY__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Paraguay: Pilsen.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_URY__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uruguay: Conaprole.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_URY__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uruguay: Conaprole.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARG__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina: Mercado Libre. Nació en un garaje de Buenos Aires en mil novecientos noventa y nueve.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARG__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina: Mercado Libre. Nació en un garaje de Buenos Aires en mil novecientos noventa y nueve.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_ARG__A",
+"voice": "N6aRe3hk1YqaHDtQpTAH",
+"text": "¡Che, y el dulce de leche también es nuestro!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_ARG__B",
+"voice": "N6aRe3hk1YqaHDtQpTAH",
+"text": "¡Che, y el dulce de leche también es nuestro!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_CHL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chile: Casillero del Diablo. El dueño decía que el diablo vivía en su bodega, para asustar a los ladrones.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chile: Casillero del Diablo. El dueño decía que el diablo vivía en su bodega, para asustar a los ladrones.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spCa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vamos con un juego. ¿De dónde crees que es Jáguen Dazs?",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spCa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vamos con un juego. ¿De dónde crees que es Jáguen Dazs?",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spCb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡De Estados Unidos! El nombre se lo inventaron para que sonara a danés.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spCb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡De Estados Unidos! El nombre se lo inventaron para que sonara a danés.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spCc__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y Pandora? Esa sí es danesa. Y Fila nació en Italia... pero hoy es de una empresa de Corea del Sur.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spCc__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y Pandora? Esa sí es danesa. Y Fila nació en Italia... pero hoy es de una empresa de Corea del Sur.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: Zara. Empezó en una pequeña tienda de La Coruña.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: Zara. Empezó en una pequeña tienda de La Coruña.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_ESP__A",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Y Zara está en todo el mundo, tío!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_ESP__B",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Y Zara está en todo el mundo, tío!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_PRT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: Super Bock.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PRT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: Super Bock.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: Luí Vuitón. Empezó fabricando baúles de viaje.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: Luí Vuitón. Empezó fabricando baúles de viaje.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: Rolls Royce.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: Rolls Royce.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_GBR__A",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "Very elegant... ¡y carísimo!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_GBR__B",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "Very elegant... ¡y carísimo!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_IRL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irlanda: Guinness. Su fábrica de Dublín se alquiló en mil setecientos cincuenta y nueve... ¡por nueve mil años!",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IRL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irlanda: Guinness. Su fábrica de Dublín se alquiló en mil setecientos cincuenta y nueve... ¡por nueve mil años!",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islandia: Icelandair.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islandia: Icelandair.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NOR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Noruega: Jéli Jánsen.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NOR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Noruega: Jéli Jánsen.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SWE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suecia: IKEA. Su nombre son las iniciales del fundador, su granja y su pueblo.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SWE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suecia: IKEA. Su nombre son las iniciales del fundador, su granja y su pueblo.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FIN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Finlandia: Nokia.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FIN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Finlandia: Nokia.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DNK__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dinamarca: LEGO. Viene de \"leg godt\": \"juega bien\" en danés.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DNK__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dinamarca: LEGO. Viene de \"leg godt\": \"juega bien\" en danés.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NLD__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Países Bajos: Heineken.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NLD__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Países Bajos: Heineken.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BEL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bélgica: Stella Artois.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BEL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bélgica: Stella Artois.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LUX__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Luxemburgo: erre te ele.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LUX__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Luxemburgo: erre te ele.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DEU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania: Mercedes Benz. Karl Benz construyó el primer coche de la historia en mil ochocientos ochenta y seis.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DEU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania: Mercedes Benz. Karl Benz construyó el primer coche de la historia en mil ochocientos ochenta y seis.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spDa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En Alemania hay una historia increíble: dos hermanos, Adi y Rúdolf Dásler, fabricaban zapatillas juntos.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spDa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En Alemania hay una historia increíble: dos hermanos, Adi y Rúdolf Dásler, fabricaban zapatillas juntos.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spDb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Se pelearon, cada uno montó su propia marca en el mismo pueblo... y así nacieron Adidas y Puma.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spDb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Se pelearon, cada uno montó su propia marca en el mismo pueblo... y así nacieron Adidas y Puma.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suiza: Rólex.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suiza: Rólex.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LIE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Liechtenstein: Hilti. Un país diminuto con un gigante de las herramientas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LIE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Liechtenstein: Hilti. Un país diminuto con un gigante de las herramientas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria: Red Bull.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria: Red Bull.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ITA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: Ferrari.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ITA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: Ferrari.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SVN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovenia: Elan.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SVN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovenia: Elan.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HRV__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Croacia: Vegeta.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HRV__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Croacia: Vegeta.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GRC__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grecia: Fáye. El famoso yogur griego.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GRC__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grecia: Fáye. El famoso yogur griego.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ROU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rumanía: Dacia.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+}
+]
+}
