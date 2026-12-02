@@ -95,4 +95,9 @@ def tts(job_path):
 if __name__ == '__main__':
     if not KEY: sys.exit('ELEVENLABS_API_KEY secret missing')
     print('key length', len(KEY))
-    list_voices() if sys.argv[1] == 'list' else tts(sys.argv[2])
+    if sys.argv[1] == 'usage':
+        sub = req('GET', '/v1/user/subscription')
+        u = {k: sub.get(k) for k in ('tier', 'character_count', 'character_limit', 'next_character_count_reset_unix', 'status')}
+        print('USAGE', json.dumps(u)); json.dump(u, open(f'{OUT}/usage.json', 'w'))
+    else:
+        list_voices() if sys.argv[1] == 'list' else tts(sys.argv[2])
