@@ -244,12 +244,13 @@ const Coin: React.FC<{d: number; spin?: number}> = ({d, spin = 0}) => (
 		</g>
 	</svg>
 );
-// worker icon = one Spanish average salary
+// worker icon = one Argentine average salary (RIPTE)
 const Worker: React.FC<{d: number; on?: number}> = ({d, on = 1}) => (
 	<svg width={d} height={d * 1.2} viewBox="0 0 50 60" style={{display: 'block', opacity: 0.25 + 0.75 * on}}>
 		<circle cx={25} cy={15} r={11} fill="#FFD9B0" stroke={INK} strokeWidth={4} />
-		<path d="M6 58 C6 36 44 36 44 58Z" fill="#C8102E" stroke={INK} strokeWidth={4} />
-		<rect x={18} y={36} width={14} height={8} fill="#FFC400" stroke={INK} strokeWidth={2.5} />
+		<path d="M6 58 C6 36 44 36 44 58Z" fill="#fff" stroke={INK} strokeWidth={4} />
+		<path d="M13 41 L13 58 M22 38 L22 58 M31 38 L31 58 M38 42 L38 58" stroke="#75AADB" strokeWidth={5} />
+		<path d="M6 58 C6 36 44 36 44 58Z" fill="none" stroke={INK} strokeWidth={4} />
 	</svg>
 );
 // falling money particles
@@ -391,7 +392,7 @@ const MoneyStack: React.FC<{f: number; c: CC; u: number; rv: number}> = ({f, c, 
 				<div style={{position: 'absolute', bottom: -8, width: 220, height: 18, borderRadius: '50%', background: 'rgba(0,0,0,0.3)', zIndex: -1}} />
 			</div>
 			<div style={{marginTop: 22, background: CREAM, border: `4px solid ${INK}`, borderRadius: 16, padding: '8px 10px 10px', boxShadow: '0 6px 0 rgba(0,0,0,0.3)', opacity: clamp01((rv - 6) / 10)}}>
-				<div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 14, color: '#5A5244', textAlign: 'center'}}>= SUELDOS MEDIOS EN ESPAÑA</div>
+				<div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 14, color: '#5A5244', textAlign: 'center'}}>= SUELDOS MEDIOS EN ARGENTINA</div>
 				<div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 2, marginTop: 4, minHeight: 34}}>
 					{xs < 1 ? <Worker d={30} on={0.2} /> : Array.from({length: icons}).map((_, j) => <Worker key={j} d={22} on={clamp01(meter * icons - j)} />)}
 				</div>
@@ -447,9 +448,9 @@ const Intro: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 				</Panel>
 				<div style={{fontFamily: LILITA, fontSize: 90, color: '#fff', ...Outline}}>{'<'}</div>
 				<Panel style={{padding: '14px 26px', display: 'flex', alignItems: 'center', gap: 16, position: 'relative'}}>
-					<div style={{position: 'absolute', right: -40, top: -50}}><Stamp text="¡LA MITAD!" col="#E2453C" p={backOut((u - a2 - F(3.0)) / 12)} rot={8} size={34} /></div>
+					<div style={{position: 'absolute', right: -40, top: -50}}><Stamp text="¡MENOS!" col="#E2453C" p={backOut((u - a2 - F(3.0)) / 12)} rot={8} size={34} /></div>
 					<Worker d={70} />
-					<div><div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 20, color: '#5A5244'}}>SALARIO MÍNIMO ESPAÑA</div><div style={{fontFamily: LILITA, fontSize: 52, color: '#1F7A39', lineHeight: 1}}>1.323 €</div></div>
+					<div><div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 20, color: '#5A5244'}}>SUELDO MEDIO ARGENTINA</div><div style={{fontFamily: LILITA, fontSize: 52, color: '#1F7A39', lineHeight: 1}}>1.080 €</div></div>
 				</Panel>
 			</div>
 			<div style={{position: 'absolute', left: 960, top: 560, transform: `translate(-50%, 0) scale(${ps})`}}><Stamp text="+8,5 € CADA SEGUNDO" col="#1F9D45" p={1} rot={-3} size={48} /></div>
@@ -488,8 +489,8 @@ const How: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 					<div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 18, marginTop: 20, transform: `scale(${p2})`}}>
 						<Worker d={64} />
 						<div style={{textAlign: 'left'}}>
-							<div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 22, color: '#5A5244'}}>1 SUELDO MEDIO EN ESPAÑA</div>
-							<div style={{fontFamily: LILITA, fontSize: 56, color: '#C8102E', lineHeight: 1}}>{countUp(2462, u - a2, '2.460 €', 30)} <span style={{fontSize: 26, color: '#5A5244'}}>/ MES</span></div>
+							<div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 22, color: '#5A5244'}}>1 SUELDO MEDIO EN ARGENTINA</div>
+							<div style={{fontFamily: LILITA, fontSize: 56, color: '#C8102E', lineHeight: 1}}>{countUp(1081, u - a2, '1.080 €', 30)} <span style={{fontSize: 26, color: '#5A5244'}}>/ MES</span></div>
 						</div>
 					</div>
 				</Panel>
@@ -714,7 +715,7 @@ const Women: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	);
 };
 // race: time needed to earn one Spanish average yearly salary
-const RUN: [string, string, string][] = [['ENG', 'MENOS DE 3 DÍAS', '#F49A00'], ['ESP', 'UNOS 10 DÍAS', '#46B95E'], ['ARG', 'MÁS DE 3 MESES', '#F2C230'], ['EST', 'MÁS DE 3,5 AÑOS', '#E2453C']];
+const RUN: [string, string, string][] = [['ENG', 'POCO MÁS DE 1 DÍA', '#F49A00'], ['ESP', 'UNOS 4 DÍAS', '#46B95E'], ['ARG', 'ALGO MÁS DE 1 MES', '#F2C230'], ['EST', 'MÁS DE 1,5 AÑOS', '#E2453C']];
 const Race: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const u = f - s.st;
 	const out = easeInOut((u - s.len + 18) / 18);
@@ -726,11 +727,11 @@ const Race: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		<AbsoluteFill style={{opacity: 1 - out}}>
 			<div style={{position: 'absolute', top: 60, left: 0, right: 0, textAlign: 'center', transform: `scale(${backOut(u / 16)})`}}>
 				<div style={{fontFamily: LILITA, fontSize: 62, color: '#fff', ...Outline}}>¿CUÁNTO TARDAN EN GANAR</div>
-				<div style={{fontFamily: LILITA, fontSize: 62, color: '#FFD23F', ...Outline}}>1 AÑO DE SUELDO ESPAÑOL?</div>
+				<div style={{fontFamily: LILITA, fontSize: 62, color: '#FFD23F', ...Outline}}>1 AÑO DE SUELDO ARGENTINO?</div>
 			</div>
 			{/* finish line */}
 			<div style={{position: 'absolute', left: X1 + 60, top: 300, width: 26, height: 640, background: `repeating-linear-gradient(0deg, ${INK} 0 26px, #fff 26px 52px)`, border: `4px solid ${INK}`, opacity: easeOut(u / 14)}} />
-			<div style={{position: 'absolute', left: X1 + 110, top: 560, transform: `scale(${backOut((u - 10) / 14)})`}}><Worker d={110} /><div style={{fontFamily: LILITA, fontSize: 30, color: '#fff', textAlign: 'center', ...Outline}}>29.540 €</div></div>
+			<div style={{position: 'absolute', left: X1 + 110, top: 560, transform: `scale(${backOut((u - 10) / 14)})`}}><Worker d={110} /><div style={{fontFamily: LILITA, fontSize: 30, color: '#fff', textAlign: 'center', ...Outline}}>12.970 €</div></div>
 			{RUN.map(([k, lab, col], j) => {
 				const y = 330 + j * 155;
 				const pIn = backOut((u - 6 - j * 5) / 14);
