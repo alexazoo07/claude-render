@@ -1,0 +1,18 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "intro3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy vemos cuánto cobra un futbolista normal en treinta y dos países. ¿Dónde se cobra más?",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}
