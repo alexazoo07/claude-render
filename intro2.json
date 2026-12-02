@@ -1,0 +1,94 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.78,
+  "text": " Pero en algunas ligas de primera división, un futbolista cobra menos que un trabajador medio en Argentina.",
+  "words": [
+   {
+    "w": " Pero",
+    "s": 0.0,
+    "e": 0.22
+   },
+   {
+    "w": " en",
+    "s": 0.22,
+    "e": 0.5
+   },
+   {
+    "w": " algunas",
+    "s": 0.5,
+    "e": 0.74
+   },
+   {
+    "w": " ligas",
+    "s": 0.74,
+    "e": 1.12
+   },
+   {
+    "w": " de",
+    "s": 1.12,
+    "e": 1.36
+   },
+   {
+    "w": " primera",
+    "s": 1.36,
+    "e": 1.58
+   },
+   {
+    "w": " división,",
+    "s": 1.58,
+    "e": 2.2
+   },
+   {
+    "w": " un",
+    "s": 2.46,
+    "e": 2.54
+   },
+   {
+    "w": " futbolista",
+    "s": 2.54,
+    "e": 3.18
+   },
+   {
+    "w": " cobra",
+    "s": 3.18,
+    "e": 3.46
+   },
+   {
+    "w": " menos",
+    "s": 3.46,
+    "e": 3.84
+   },
+   {
+    "w": " que",
+    "s": 3.84,
+    "e": 4.06
+   },
+   {
+    "w": " un",
+    "s": 4.06,
+    "e": 4.3
+   },
+   {
+    "w": " trabajador",
+    "s": 4.3,
+    "e": 4.82
+   },
+   {
+    "w": " medio",
+    "s": 4.82,
+    "e": 5.12
+   },
+   {
+    "w": " en",
+    "s": 5.12,
+    "e": 5.36
+   },
+   {
+    "w": " Argentina.",
+    "s": 5.36,
+    "e": 5.78
+   }
+  ]
+ }
+]

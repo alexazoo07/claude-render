@@ -1,0 +1,69 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.02,
+  "text": " Finlandia unos dos mil cuatrocientos euros algo más de dos sueldos argentinos",
+  "words": [
+   {
+    "w": " Finlandia",
+    "s": 0.0,
+    "e": 0.86
+   },
+   {
+    "w": " unos",
+    "s": 0.86,
+    "e": 1.26
+   },
+   {
+    "w": " dos",
+    "s": 1.26,
+    "e": 1.46
+   },
+   {
+    "w": " mil",
+    "s": 1.46,
+    "e": 1.72
+   },
+   {
+    "w": " cuatrocientos",
+    "s": 1.72,
+    "e": 2.5
+   },
+   {
+    "w": " euros",
+    "s": 2.5,
+    "e": 2.84
+   },
+   {
+    "w": " algo",
+    "s": 2.84,
+    "e": 3.4
+   },
+   {
+    "w": " más",
+    "s": 3.4,
+    "e": 3.68
+   },
+   {
+    "w": " de",
+    "s": 3.68,
+    "e": 3.84
+   },
+   {
+    "w": " dos",
+    "s": 3.84,
+    "e": 4.02
+   },
+   {
+    "w": " sueldos",
+    "s": 4.02,
+    "e": 4.48
+   },
+   {
+    "w": " argentinos",
+    "s": 4.48,
+    "e": 5.02
+   }
+  ]
+ }
+]

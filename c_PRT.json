@@ -1,0 +1,44 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.46,
+  "text": " pero tenemos a Cristiano, aunque juegue fuera.",
+  "words": [
+   {
+    "w": " pero",
+    "s": 0.0,
+    "e": 0.22
+   },
+   {
+    "w": " tenemos",
+    "s": 0.22,
+    "e": 0.52
+   },
+   {
+    "w": " a",
+    "s": 0.52,
+    "e": 0.72
+   },
+   {
+    "w": " Cristiano,",
+    "s": 0.72,
+    "e": 1.36
+   },
+   {
+    "w": " aunque",
+    "s": 1.62,
+    "e": 1.8
+   },
+   {
+    "w": " juegue",
+    "s": 1.8,
+    "e": 2.22
+   },
+   {
+    "w": " fuera.",
+    "s": 2.22,
+    "e": 2.46
+   }
+  ]
+ }
+]

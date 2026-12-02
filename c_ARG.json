@@ -1,0 +1,34 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.76,
+  "text": " Pero tenemos tres estrellas, che.",
+  "words": [
+   {
+    "w": " Pero",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": " tenemos",
+    "s": 0.26,
+    "e": 0.68
+   },
+   {
+    "w": " tres",
+    "s": 0.68,
+    "e": 0.98
+   },
+   {
+    "w": " estrellas,",
+    "s": 0.98,
+    "e": 1.58
+   },
+   {
+    "w": " che.",
+    "s": 1.72,
+    "e": 1.76
+   }
+  ]
+ }
+]
