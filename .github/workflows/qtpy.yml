@@ -1,0 +1,105 @@
+# Render en la nube del motor Python de ¿Qué Tiene? (vídeos largos país por país).
+# Se activa al subir qtpy/job.json a una rama gcd-*:
+#   {"proj": "mb", "script": "render_mb.py", "frames": 32580, "machines": 20, "audio": "mb/out/audio.m4a", "id": "único"}
+# Resultado: rama out-qtpy-<proj> con el mp4 final en trozos de 90 MB + md5.
+name: qtpy
+on:
+  push:
+    branches: ["gcd-*"]
+    paths: ["qtpy/job.json"]
+permissions: {contents: write}
+jobs:
+  cfg:
+    runs-on: ubuntu-latest
+    outputs:
+      proj: ${{ steps.j.outputs.proj }}
+      script: ${{ steps.j.outputs.script }}
+      frames: ${{ steps.j.outputs.frames }}
+      machines: ${{ steps.j.outputs.machines }}
+      audio: ${{ steps.j.outputs.audio }}
+      list: ${{ steps.j.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: qtpy/job.json}
+      - id: j
+        run: |
+          python3 - <<'P' >> $GITHUB_OUTPUT
+          import json; j = json.load(open("qtpy/job.json")); n = int(j.get("machines", 20))
+          print(f"proj={j['proj']}"); print(f"script={j['script']}"); print(f"frames={j['frames']}")
+          print(f"machines={n}"); print(f"audio={j['audio']}"); print(f"list={json.dumps(list(range(n)))}")
+          P
+  map:
+    needs: cfg
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "qtpy/qt/tools\ngeodoc/public/tex/earth_8k.jpg\ngeodoc/data/ne/ne_10m_land.geojson\ngeodoc/data/ne/ne_10m_lakes.geojson"}
+      - id: c
+        uses: actions/cache/restore@v4
+        with: {path: qtmap, key: "qtmap-${{ hashFiles('qtpy/qt/tools/build_map.py') }}", lookup-only: true}
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          pip install -q numpy opencv-python-headless tifffile imagecodecs
+          sudo mkdir -p /home/claude && sudo chown $USER /home/claude
+          mkdir -p /home/claude/qt/data /home/claude/gcd/public/tex /home/claude/gcd/data/ne
+          cp -r qtpy/qt/tools /home/claude/qt/
+          cp geodoc/public/tex/earth_8k.jpg /home/claude/gcd/public/tex/; cp geodoc/data/ne/*.geojson /home/claude/gcd/data/ne/
+          curl -sL -o /home/claude/qt/data/ne1.tif https://raw.githubusercontent.com/nvkelso/natural-earth-raster/master/10m_rasters/NE1_HR_LC_SR_W/NE1_HR_LC_SR_W.tif
+          ls -la /home/claude/qt/data
+          python3 /home/claude/qt/tools/build_map.py
+          mkdir -p qtmap && mv /home/claude/qt/data/map*.npy qtmap/ && ls -la qtmap
+      - if: steps.c.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with: {path: qtmap, key: "qtmap-${{ hashFiles('qtpy/qt/tools/build_map.py') }}"}
+  render:
+    needs: [cfg, map]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: {fail-fast: false, matrix: {i: "${{ fromJson(needs.cfg.outputs.list) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: qtpy}
+      - uses: actions/cache/restore@v4
+        with: {path: qtmap, key: "qtmap-${{ hashFiles('qtpy/qt/tools/build_map.py') }}", fail-on-cache-miss: true}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy opencv-python-headless pillow
+      - name: preparar rutas
+        run: |
+          sudo mkdir -p /home/claude && sudo chown $USER /home/claude
+          cp -r qtpy/qt qtpy/${{ needs.cfg.outputs.proj }} /home/claude/
+          mv qtmap/map*.npy /home/claude/qt/data/
+          P=/home/claude/${{ needs.cfg.outputs.proj }}; mkdir -p $P/data
+          for f in /home/claude/qt/data/*; do ln -sf $f $P/data/$(basename $f); done
+          [ -f $P/out/voice.flac ] && ffmpeg -v error -y -i $P/out/voice.flac $P/out/voice.wav
+          ls -la $P $P/out $P/data | head -40
+      - name: render
+        run: |
+          P=/home/claude/${{ needs.cfg.outputs.proj }}; N=${{ needs.cfg.outputs.frames }}; M=${{ needs.cfg.outputs.machines }}; i=${{ matrix.i }}
+          A=$(( N * i / M )); B=$(( N * (i + 1) / M )); K=4; mkdir -p sub
+          for k in $(seq 0 $((K-1))); do
+            a=$(( A + (B - A) * k / K )); b=$(( A + (B - A) * (k + 1) / K ))
+            python3 $P/tools/${{ needs.cfg.outputs.script }} video sub/s_$k.mp4 $a $b > sub/log_$k.txt 2>&1 &
+          done
+          wait; tail -n 3 sub/log_*.txt
+          for k in $(seq 0 $((K-1))); do echo "file 'sub/s_$k.mp4'" >> l.txt; done
+          ffmpeg -v error -f concat -safe 0 -i l.txt -c copy part_$(printf %03d $i).mp4
+          ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 part_*.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: "part-${{ matrix.i }}", path: "part_*.mp4", retention-days: 2}
+  merge:
+    needs: [cfg, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "qtpy/${{ needs.cfg.outputs.proj }}/out"}
+      - uses: actions/download-artifact@v4
+        with: {path: parts, pattern: "part-*", merge-multiple: true}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ls parts | sort | sed "s|^|file 'parts/|; s|$|'|" > list.txt; cat list.txt | wc -l
+          ffmpeg -v error -f concat -safe 0 -i list.txt -c copy video.mp4
+          ffmpeg -v error -i video.mp4 -i qtpy/${{ needs.cfg.outputs.audio }} -map 0:v -map 1:a -c:v copy -c:a copy -shortest -movflags +faststart final.mp4
+          ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets,r_frame_rate -show_entries format=duration -of compact final.mp4
+          B=out-qtpy-${{ needs.cfg.outputs.proj }}
+          mkdir -p /tmp/o && md5sum final.mp4 | cut -d' ' -f1 > /tmp/o/md5 && split -b 90M -d -a 3 final.mp4 /tmp/o/part_
+          cd /tmp/o && git init -q && git checkout -q -b $B && git add . && git -c user.name=qtpy-bot -c user.email=qtpy-bot@users.noreply.github.com commit -qm render
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" $B
