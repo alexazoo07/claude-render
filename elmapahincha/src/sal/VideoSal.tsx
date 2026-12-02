@@ -19,7 +19,7 @@ const fmt = (n: number) => Math.round(n).toLocaleString('de-DE');
 
 type St = 'r' | 'y' | 'g' | 'o';
 type CC = {k: string; es: string; gbp: number; eur: number; val: string; st: St; xs: number; n?: string; fact?: string; line?: string; mood?: FaceMood};
-type Item = {t: string; i?: number; a?: CC; b?: CC; line?: string; mood?: FaceMood; who?: string; n?: number} & Partial<CC>;
+type Item = {t: string; i?: number; a?: CC; b?: CC; line?: string; mood?: FaceMood; who?: string; n?: number; extra?: number} & Partial<CC>;
 const SEQ = SEQJ as unknown as Item[];
 const flagOf = (k: string) => (ISO as Record<string, string>)[k];
 export const COL: Record<St, string> = {r: '#E2453C', y: '#F2C230', g: '#46B95E', o: '#F49A00'};
@@ -91,6 +91,7 @@ const REVS: {k: string; f: number}[] = [];
 			say.push({id: `q${i}b`, at: a + 0.25, who: 'n'});
 			a += 0.25 + vd(`q${i}b`) + 0.2;
 			if (it.line) { say.push({id: `q${i}c`, at: a, who: 'c'}); a += vd(`q${i}c`) + 0.25; }
+			if (it.extra) { say.push({id: `q${i}d`, at: a, who: 'n'}); a += vd(`q${i}d`) + 0.25; }
 			const len = a + 0.6;
 			SEGS.push({t: 'q', it, st: T, len: F(len), say, rev, tick});
 			REVS.push({k: it.a!.k, f: T + F(rev)}, {k: it.b!.k, f: T + F(rev)});
@@ -697,6 +698,65 @@ const Women: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		</AbsoluteFill>
 	);
 };
+// race: time needed to earn one Spanish average yearly salary
+const RUN: [string, string, string][] = [['ENG', 'MENOS DE 3 DÍAS', '#F49A00'], ['ESP', 'UNOS 10 DÍAS', '#46B95E'], ['ARG', 'MÁS DE 3 MESES', '#F2C230'], ['EST', 'MÁS DE 3,5 AÑOS', '#E2453C']];
+const Race: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const u = f - s.st;
+	const out = easeInOut((u - s.len + 18) / 18);
+	const a1 = sayAt(s, 'race1'), a2 = sayAt(s, 'race2');
+	const fin = [a1 + F(vd('race1') * 0.5), a1 + F(vd('race1') * 0.85), a2 + F(vd('race2') * 0.32), 1e9];
+	const st0 = F(0.8);
+	const X0 = 330, X1 = 1500;
+	return (
+		<AbsoluteFill style={{opacity: 1 - out}}>
+			<div style={{position: 'absolute', top: 60, left: 0, right: 0, textAlign: 'center', transform: `scale(${backOut(u / 16)})`}}>
+				<div style={{fontFamily: LILITA, fontSize: 62, color: '#fff', ...Outline}}>¿CUÁNTO TARDAN EN GANAR</div>
+				<div style={{fontFamily: LILITA, fontSize: 62, color: '#FFD23F', ...Outline}}>1 AÑO DE SUELDO ESPAÑOL?</div>
+			</div>
+			{/* finish line */}
+			<div style={{position: 'absolute', left: X1 + 60, top: 300, width: 26, height: 640, background: `repeating-linear-gradient(0deg, ${INK} 0 26px, #fff 26px 52px)`, border: `4px solid ${INK}`, opacity: easeOut(u / 14)}} />
+			<div style={{position: 'absolute', left: X1 + 110, top: 560, transform: `scale(${backOut((u - 10) / 14)})`}}><Worker d={110} /><div style={{fontFamily: LILITA, fontSize: 30, color: '#fff', textAlign: 'center', ...Outline}}>29.540 €</div></div>
+			{RUN.map(([k, lab, col], j) => {
+				const y = 330 + j * 155;
+				const pIn = backOut((u - 6 - j * 5) / 14);
+				const d = fin[j] - st0;
+				const prog = j === 3 ? 0.42 * easeOut((u - st0) / F(14)) : easeInOut((u - st0) / Math.max(10, d));
+				const done = u >= fin[j];
+				const x = X0 + (X1 - X0) * prog;
+				const bob = done ? 0 : Math.abs(Math.sin(u / (j === 3 ? 9 : 4))) * 14;
+				return (
+					<div key={k} style={{position: 'absolute', left: 0, top: y, width: 1920, height: 140, transform: `scale(${pIn})`, transformOrigin: '50% 50%'}}>
+						<div style={{position: 'absolute', left: X0 - 60, top: 70, width: X1 - X0 + 140, height: 16, borderRadius: 8, background: 'rgba(255,255,255,0.35)', border: `3px solid ${INK}`}} />
+						<div style={{position: 'absolute', left: X0 - 60, top: 70, width: (X1 - X0) * prog + 60, height: 16, borderRadius: 8, background: col, border: `3px solid ${INK}`}} />
+						<div style={{position: 'absolute', left: 40, top: 46, width: 230, textAlign: 'right', fontFamily: LILITA, fontSize: 34, color: '#fff', ...Outline}}>{ALL[k].es.toUpperCase()}</div>
+						<div style={{position: 'absolute', left: x - 55, top: 22 - bob}}><BallI k={k} d={110} mood={done ? 'cool' : j === 3 ? 'panic' : 'happy'} blink={blinkAt(f, j)} /></div>
+						{(done || (j === 3 && u >= a2 + F(vd('race2') * 0.6))) && (
+							<div style={{position: 'absolute', left: j === 3 ? x + 80 : X1 - 380, top: 40, transform: `scale(${backOut((u - (j === 3 ? a2 + F(vd('race2') * 0.6) : fin[j])) / 12)})`}}>
+								<Stamp text={lab} col={col} p={1} rot={-3} size={36} />
+							</div>
+						)}
+					</div>
+				);
+			})}
+		</AbsoluteFill>
+	);
+};
+// recap: the map so far
+const Recap: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const u = f - s.st;
+	const out = easeInOut((u - s.len + 18) / 18);
+	return (
+		<AbsoluteFill style={{opacity: 1 - out}}>
+			<div style={{position: 'absolute', top: 70, left: 0, right: 0, textAlign: 'center', transform: `scale(${backOut(u / 16)})`}}>
+				<div style={{fontFamily: LILITA, fontSize: 80, color: '#fff', ...Outline}}>ASÍ VA EL MAPA</div>
+			</div>
+			<div style={{position: 'absolute', left: 960, bottom: 70, transform: 'translateX(-50%)', display: 'flex', gap: 16}}>
+				{TIERS.map((t, j) => <div key={t} style={{transform: `scale(${backOut((u - 10 - j * 6) / 12)})`, padding: '8px 18px', borderRadius: 12, background: COL[t], border: `4px solid ${INK}`, fontFamily: LILITA, fontSize: 32, color: t === 'y' ? INK : '#fff', textShadow: t === 'y' ? undefined : `0 2px 0 ${INK}`}}>{TLAB[t]}</div>)}
+			</div>
+			<div style={{position: 'absolute', right: 80, top: 360, transform: `scale(${backOut((u - F(vd('recap1') * 0.6)) / 14)}) rotate(6deg)`}}><Stamp text="LO MÁS CARO, AL FINAL" col="#F49A00" p={1} size={40} /></div>
+		</AbsoluteFill>
+	);
+};
 const PODIUM = ['ITA', 'ENG', 'DEU'];
 const End: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const u = f - s.st;
@@ -765,7 +825,7 @@ const Hourglass: React.FC<{f: number}> = ({f}) => {
 };
 
 // ------------------------------------------------------------------ main
-const SCENES: Record<string, React.FC<{f: number; s: Seg}>> = {intro: Intro, how: How, fifpro: Fifpro, q: Quiz, stairs: Stairs, scale: Scale, women: Women, end: End};
+const SCENES: Record<string, React.FC<{f: number; s: Seg}>> = {intro: Intro, how: How, fifpro: Fifpro, q: Quiz, stairs: Stairs, scale: Scale, women: Women, end: End, race: Race, recap: Recap};
 export const VideoSal: React.FC = () => {
 	const f = useCurrentFrame();
 	const si = segAt(f);
@@ -831,7 +891,7 @@ export const VideoSal: React.FC = () => {
 	const hudF = f - SEGS[firstC].st;
 	const hud = si >= firstC && s.t !== 'end';
 	const overlay = s.t !== 'c';
-	const dimT = overlay ? (s.t === 'intro' ? 0.3 : 0.32) * (1 - easeInOut((u - s.len + 22) / 22)) * easeOut(u / 14 + (si > 0 && SEGS[si - 1].t !== 'c' ? 1 : 0)) : 0;
+	const dimT = overlay && s.t !== 'recap' ? (s.t === 'intro' ? 0.3 : 0.32) * (1 - easeInOut((u - s.len + 22) / 22)) * easeOut(u / 14 + (si > 0 && SEGS[si - 1].t !== 'c' ? 1 : 0)) : 0;
 	const Scene = SCENES[s.t];
 	const introBig = s.t === 'intro' ? 1 - easeInOut((u - sayAt(s, 'intro2') + 10) / 26) : 0;
 	return (

@@ -167,10 +167,10 @@
 "val": "11.400 €",
 "st": "y",
 "xs": 4.6,
-"n": "Portugal. Lo mismo: once mil cuatrocientos. Y su mejor pagado, Jhon Durán, cobra más de cien veces eso.",
-"fact": "Durán cobra 136 veces más",
-"line": "¡Durán, por lo menos invita a algo!",
-"mood": "worried"
+"n": "Portugal. Lo mismo que Polonia: unos once mil cuatrocientos euros.",
+"fact": "Igual que Polonia",
+"line": "¡Pero tenemos a Cristiano... aunque juegue fuera!",
+"mood": "smug"
 },
 {
 "t": "c",
@@ -240,7 +240,24 @@
 "val": "18.200 €",
 "st": "y",
 "xs": 7.4
-}
+},
+"line": "Bueno... pero los tulipanes son nuestros.",
+"mood": "sad",
+"who": "NLD"
+},
+{
+"t": "c",
+"k": "COL",
+"es": "Colombia",
+"gbp": 4100,
+"eur": 21320,
+"val": "21.300 €",
+"st": "g",
+"xs": 8.7,
+"n": "Colombia. Unos veintiún mil trescientos euros. ¡Más del doble que Argentina!",
+"fact": "Más del doble que Argentina",
+"line": "¡Y aquí juega James, parcero!",
+"mood": "happy"
 },
 {
 "t": "recap",
@@ -305,7 +322,10 @@
 "val": "38.000 €",
 "st": "g",
 "xs": 15.4
-}
+},
+"line": "¡Empate... pero las cinco estrellas son nuestras!",
+"mood": "smug",
+"who": "BRA"
 },
 {
 "t": "stairs",
@@ -374,10 +394,14 @@
 "val": "98.800 €",
 "st": "g",
 "xs": 40.1,
-"n": "Arabia Saudí. Unos noventa y nueve mil euros. Y Cristiano cobra casi ciento ochenta veces eso.",
-"fact": "Cristiano cobra 180 veces más",
+"n": "Arabia Saudí. Unos noventa y nueve mil euros. Más que Francia y que España.",
+"fact": "Más que Francia y España",
 "line": "Lo de Cristiano... es otra liga.",
 "mood": "smug"
+},
+{
+"t": "gap",
+"n": 2
 },
 {
 "t": "scale",

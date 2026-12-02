@@ -195,6 +195,30 @@
 ]
 },
 {
+"id": "gap1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero ojo, que dentro de cada liga también hay mucha diferencia. En Arabia Saudí, Cristiano cobra unas ciento ochenta veces lo que el jugador típico. En Portugal, Jhon Durán, más de cien veces.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "gap2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En España, Mbappé, unas treinta y cuatro veces. Y en la Premier, Haaland... solo siete veces más.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
 "id": "recap1",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "Así va el mapa. Rojo y amarillo por todas partes... y lo más caro todavía está por llegar.",
@@ -460,7 +484,7 @@
 },
 {
 "id": "c_POL",
-"voice": "xOIP6U1wFJZGZqtVhMKY",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
 "text": "¡Más que los campeones del mundo!",
 "stability": 0.5,
 "similarity": 0.8,
@@ -473,7 +497,7 @@
 {
 "id": "n_PRT",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Portugal. Lo mismo: once mil cuatrocientos. Y su mejor pagado, Jhon Durán, cobra más de cien veces eso.",
+"text": "Portugal. Lo mismo que Polonia: unos once mil cuatrocientos euros.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -485,7 +509,7 @@
 {
 "id": "c_PRT",
 "voice": "6ZDFxWiAykFxCoe683WK",
-"text": "¡Durán, por lo menos invita a algo!",
+"text": "¡Pero tenemos a Cristiano... aunque juegue fuera!",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -558,6 +582,42 @@
 "id": "q1b",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "¡Bélgica! Unos dieciocho mil doscientos euros. Países Bajos, quince mil.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q1c",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "Bueno... pero los tulipanes son nuestros.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n_COL",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Colombia. Unos veintiún mil trescientos euros. ¡Más del doble que Argentina!",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c_COL",
+"voice": "xOIP6U1wFJZGZqtVhMKY",
+"text": "¡Y aquí juega James, parcero!",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -642,6 +702,18 @@
 "id": "q3b",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
 "text": "¡Empate! Los dos, unos treinta y ocho mil euros al mes.",
+"stability": 0.5,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q3c",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "¡Empate... pero las cinco estrellas son nuestras!",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
@@ -749,7 +821,7 @@
 {
 "id": "n_SAU",
 "voice": "gpMzl7dbkfC9dIxAqQZT",
-"text": "Arabia Saudí. Unos noventa y nueve mil euros. Y Cristiano cobra casi ciento ochenta veces eso.",
+"text": "Arabia Saudí. Unos noventa y nueve mil euros. Más que Francia y que España.",
 "stability": 0.5,
 "similarity": 0.8,
 "style": 0.3,
