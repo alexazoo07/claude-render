@@ -560,7 +560,7 @@ const Quiz: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			</div>
 		);
 	};
-	const bub = cl && it.line ? <Bubble x={it.who === a.k ? 640 : 1280} y={370} text={it.line} u={u - F(cl.at)} dur={vd(cl.id)} /> : null;
+	const bub = cl && it.line ? <Bubble x={it.who === a.k ? 700 : 1220} y={500} text={it.line} u={u - F(cl.at)} dur={vd(cl.id)} /> : null;
 	return (
 		<AbsoluteFill style={{opacity: 1 - out}}>
 			<div style={{position: 'absolute', top: 118, left: 0, right: 0, textAlign: 'center', transform: `scale(${pIn})`}}>
