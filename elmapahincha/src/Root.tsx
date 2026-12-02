@@ -22,6 +22,7 @@ import './fonts';
 import {Video198, TOTAL as V198_TOTAL} from './w198/Video198';
 import {VideoBan, TOTAL as VBAN_TOTAL} from './ban/VideoBan';
 import {VideoSel, TOTAL as VSEL_TOTAL} from './sel/VideoSel';
+import {VideoSal, TOTAL as VSAL_TOTAL} from './sal/VideoSal';
 import {ArtTest} from './v9/ArtTest';
 import {T9a, T9b, T9c, T9d, T9e} from './v9/Thumbs9';
 import {Video9, V9_TOTAL} from './v9/Video9';
@@ -294,6 +295,7 @@ t	<Composition id="V23" component={Video23} durationInFrames={V23_TOTAL} fps={60
 		<Composition id="V198" component={Video198} durationInFrames={V198_TOTAL} fps={60} width={1920} height={1080} />
 		<Composition id="VBAN" component={VideoBan} durationInFrames={VBAN_TOTAL} fps={60} width={1920} height={1080} />
 		<Composition id="VSEL" component={VideoSel} durationInFrames={VSEL_TOTAL} fps={60} width={1920} height={1080} />
+		<Composition id="VSAL" component={VideoSal} durationInFrames={VSAL_TOTAL} fps={60} width={1920} height={1080} />
 		<Still id="ArtTest" component={ArtTest} width={1920} height={1080} />
 	</>
 );

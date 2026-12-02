@@ -72,7 +72,7 @@ const REVS: {k: string; f: number}[] = [];
 			const rev = a + Math.min(c.k === 'EST' ? 2.4 : c.k === 'ENG' ? 2.2 : 1.0, vd('n_' + c.k) * nameFrac + 0.3);
 			a += vd('n_' + c.k) + 0.15;
 			if (c.line) { say.push({id: 'c_' + c.k, at: a + 0.05, who: 'c'}); a += vd('c_' + c.k) + 0.2; }
-			const len = Math.max(pad + 3.2, a + 0.9);
+			const len = Math.max(pad + 3.4, a + 1.1);
 			SEGS.push({t: 'c', it, st: T, len: F(len), say, rev, pad});
 			REVS.push({k: c.k, f: T + F(rev)});
 			T += F(len);
@@ -106,7 +106,7 @@ const REVS: {k: string; f: number}[] = [];
 			say.push({id, at: a, who: 'n'});
 			a += vd(id) + (it.t === 'intro' && j === 1 ? 0.5 : it.t === 'end' && j === 2 ? 3.6 : 0.35);
 		}
-		const tail = it.t === 'end' ? 5.0 : it.t === 'intro' ? 0.9 : it.t.startsWith('cr') ? 0.5 : 1.0;
+		const tail = it.t === 'end' ? 5.0 : it.t === 'intro' ? 0.9 : it.t.startsWith('cr') ? 0.6 : 1.3;
 		SEGS.push({t: it.t, it, st: T, len: F(a + tail), say});
 		T += F(a + tail);
 		prevWorld = true;
@@ -386,7 +386,7 @@ const MoneyStack: React.FC<{f: number; c: CC; u: number; rv: number}> = ({f, c, 
 					const age = rv - j * 2.2;
 					const drop = 1 - easeOut(age / 8);
 					const off = Math.sin(j * 2.1) * 12;
-					return <div key={j} style={{marginTop: -42, transform: `translate(${off}px, ${-drop * 240}px) rotate(${Math.sin(j * 1.7) * 6}deg)`, opacity: clamp01(age / 3)}}><Bill w={170} /></div>;
+					return <div key={j} style={{marginTop: -50, transform: `translate(${off}px, ${-drop * 240}px) rotate(${Math.sin(j * 1.7) * 6}deg)`, opacity: clamp01(age / 3)}}><Bill w={170} /></div>;
 				})}
 				<div style={{position: 'absolute', bottom: -8, width: 220, height: 18, borderRadius: '50%', background: 'rgba(0,0,0,0.3)', zIndex: -1}} />
 			</div>
@@ -432,6 +432,10 @@ const Intro: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const out = easeInOut((u - s.len + 24) / 24);
 	const a2 = sayAt(s, 'intro2'), a3 = sayAt(s, 'intro3');
 	const smi = backOut((u - a2 - F(1.6)) / 14) * (1 - easeInOut((u - a3) / 14));
+	const a4 = sayAt(s, 'intro4');
+	const ps = backOut((u - F(2.2)) / 14) * (1 - easeInOut((u - a2 + 10) / 14));
+	const tz = backOut((u - a4 - F(1.2)) / 14);
+	const titleUp = easeInOut((u - a4) / 20);
 	return (
 		<AbsoluteFill style={{opacity: 1 - out}}>
 			<MoneyRain f={f} f0={s.st + F(0.5)} n={30} dur={F(3.2)} />
@@ -447,8 +451,18 @@ const Intro: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 					<div><div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 20, color: '#5A5244'}}>SALARIO MÍNIMO ESPAÑA</div><div style={{fontFamily: LILITA, fontSize: 52, color: '#1F7A39', lineHeight: 1}}>1.323 €</div></div>
 				</Panel>
 			</div>
+			<div style={{position: 'absolute', left: 960, top: 560, transform: `translate(-50%, 0) scale(${ps})`}}><Stamp text="+8,5 € CADA SEGUNDO" col="#1F9D45" p={1} rot={-3} size={48} /></div>
+			{/* teaser on line 4: first vs last */}
+			<div style={{position: 'absolute', left: 960, top: 700, transform: `translate(-50%, 0) scale(${tz})`, display: 'flex', alignItems: 'center', gap: 40}}>
+				{['1º', '32º'].map((t, j) => (
+					<div key={t} style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+						<div style={{width: 170, height: 170, borderRadius: 85, background: j === 0 ? '#F49A00' : '#E2453C', border: `7px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: LILITA, fontSize: 110, color: '#fff', textShadow: `0 5px 0 ${INK}`, boxShadow: '0 8px 0 rgba(0,0,0,0.35)', transform: `rotate(${Math.sin(f / 10 + j * 2) * 8}deg)`}}>?</div>
+						<div style={{marginTop: 10, fontFamily: LILITA, fontSize: 46, color: '#fff', ...Outline}}>{t}</div>
+					</div>
+				)).reduce((acc: React.ReactNode[], el, j) => (j ? [...acc, <div key="vs" style={{fontFamily: LILITA, fontSize: 90, color: '#FFD23F', ...Outline}}>VS</div>, el] : [el]), [])}
+			</div>
 			{/* title on line 3 */}
-			<div style={{position: 'absolute', top: 300, left: 0, right: 0, textAlign: 'center', transform: `scale(${backOut((u - a3) / 18)})`}}>
+			<div style={{position: 'absolute', top: 300 - 200 * titleUp, left: 0, right: 0, textAlign: 'center', transform: `scale(${backOut((u - a3) / 18) * (1 - 0.25 * titleUp)})`}}>
 				<div style={{fontFamily: LILITA, fontSize: 104, color: '#fff', ...Outline}}>¿CUÁNTO COBRA UN</div>
 				<div style={{fontFamily: LILITA, fontSize: 124, lineHeight: 1, color: '#7CFF7A', WebkitTextStroke: `5px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 9px 0 ${INK}`}}>FUTBOLISTA?</div>
 				<div style={{display: 'inline-flex', alignItems: 'center', gap: 12, marginTop: 22, padding: '8px 22px', borderRadius: 14, background: INK, border: '3px solid #fff', fontFamily: LILITA, fontSize: 36, color: '#fff'}}><Coin d={36} spin={f / 10} />32 PAÍSES · EUROS AL MES</div>
@@ -536,8 +550,8 @@ const Quiz: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		const tlk = cl && it.who === c.k ? talkAt(f, s.st + F(cl.at), vd(cl.id)) : 0;
 		const mood: FaceMood = tlk > 0 ? (it.mood ?? 'smug') : isW ? 'happy' : isL ? 'sad' : cnt > 0 ? 'worried' : 'neutral';
 		return (
-			<div style={{position: 'absolute', left: x, top: 560, transform: `translate(-50%, -50%) scale(${pIn * sc})`, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-				{isW && <div style={{position: 'absolute', top: -96, transform: `scale(${backOut(r / 12)})`}}><Crown /></div>}
+			<div style={{position: 'absolute', left: x, top: 640, transform: `translate(-50%, -50%) scale(${pIn * sc})`, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+				{isW && <div style={{position: 'absolute', top: -84, transform: `scale(${backOut(r / 12)})`}}><Crown /></div>}
 				<BallI k={c.k} d={300} mood={mood} talk={tlk} blink={blinkAt(f, x)} look={[x < 960 ? 0.4 : -0.4, 0]} ring={isW ? '#FFD23F' : undefined} />
 				<div style={{marginTop: 18, padding: '6px 22px', borderRadius: 14, background: INK, border: '3px solid #fff', fontFamily: LILITA, fontSize: 42, color: '#fff'}}>{c.es.toUpperCase()}</div>
 				<div style={{marginTop: 14, transform: `scale(${backOut(r / 12)})`, padding: '6px 22px', borderRadius: 14, background: COL[c.st], border: `5px solid ${INK}`, fontFamily: LILITA, fontSize: 52, color: c.st === 'y' ? INK : '#fff', textShadow: c.st === 'y' ? undefined : `0 3px 0 ${INK}`}}>{r > 0 ? countUp(c.eur, r, c.val, 30) : ''}</div>
