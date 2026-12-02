@@ -1,0 +1,1293 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "n_ROU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rumanía: Dacia.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HUN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hungría: el cubo de Rubik. Lo inventó un profesor húngaro en mil novecientos setenta y cuatro.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HUN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hungría: el cubo de Rubik. Lo inventó un profesor húngaro en mil novecientos setenta y cuatro.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SVK__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovaquia: Éset.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SVK__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovaquia: Éset.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CZE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chequia: Skoda.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CZE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chequia: Skoda.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_POL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia: CD Projekt. Los creadores de The Witcher y Cyberpunk.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_POL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia: CD Projekt. Los creadores de The Witcher y Cyberpunk.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LTU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Lituania: Vinted.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LTU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Lituania: Vinted.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LVA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Letonia: Air Báltic.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LVA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Letonia: Air Báltic.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_EST__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estonia: Bolt.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_EST__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estonia: Bolt.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BLR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bielorrusia: BelAZ. Fabrica el camión volquete más grande del mundo.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BLR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bielorrusia: BelAZ. Fabrica el camión volquete más grande del mundo.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_UKR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ucrania: Grammarly. Creada por tres programadores en Kiev.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_UKR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ucrania: Grammarly. Creada por tres programadores en Kiev.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_RUS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia: Kaspersky.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_RUS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia: Kaspersky.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_EUR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En Europa quedan catorce países, como Andorra, Mónaco, Serbia o el Vaticano, sin ninguna marca que se conozca fuera de casa. ¿Se te ocurre alguna? Déjala en los comentarios.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_EUR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En Europa quedan catorce países, como Andorra, Mónaco, Serbia o el Vaticano, sin ninguna marca que se conozca fuera de casa. ¿Se te ocurre alguna? Déjala en los comentarios.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spEa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ojo, porque algunas marcas europeas ya no son de su país.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spEa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ojo, porque algunas marcas europeas ya no son de su país.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spEb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rolls Royce es de la alemana Be Eme Uve. Volvo, de la china Yíli. Y Yáguar y Land Róver, de la india Tata.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spEb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rolls Royce es de la alemana Be Eme Uve. Volvo, de la china Yíli. Y Yáguar y Land Róver, de la india Tata.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TUR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía: Turkish Airlines. La aerolínea que vuela a más países del mundo.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TUR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía: Turkish Airlines. La aerolínea que vuela a más países del mundo.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GEO__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Georgia: Borjomi.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GEO__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Georgia: Borjomi.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARM__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Armenia: Ararat.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARM__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Armenia: Ararat.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AZE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Azerbaiyán: Sócar.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AZE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Azerbaiyán: Sócar.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KAZ__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kazajistán: Air Astana.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KAZ__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kazajistán: Air Astana.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LBN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Líbano: Patchi.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LBN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Líbano: Patchi.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Israel: Waze. Google la compró por más de mil millones de dólares.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Israel: Waze. Google la compró por más de mil millones de dólares.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SAU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí: Aramco. Una de las empresas que más dinero gana del planeta.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SAU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí: Aramco. Una de las empresas que más dinero gana del planeta.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_QAT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Catar: Qatar Airways.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_QAT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Catar: Qatar Airways.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Emiratos Árabes Unidos: Emirates.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Emiratos Árabes Unidos: Emirates.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_OMN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Omán: Amuásh.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_OMN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Omán: Amuásh.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IND__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India: Tata. Y es la dueña de Jaguar y Land Rover.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IND__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India: Tata. Y es la dueña de Jaguar y Land Rover.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LKA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sri Lanka: Dilmah.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LKA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sri Lanka: Dilmah.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China: TikTok. Creada por la empresa china ByteDance.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China: TikTok. Creada por la empresa china ByteDance.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KOR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Corea del Sur: Samsung.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KOR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Corea del Sur: Samsung.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_JPN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Japón: Toyota.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_JPN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Japón: Toyota.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TWN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Taiwán: Asus.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TWN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Taiwán: Asus.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_THA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tailandia: Kráting Dang.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_THA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tailandia: Kráting Dang.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spFa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y aquí viene lo curioso: Kráting Dang es el Red Bull original.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spFa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y aquí viene lo curioso: Kráting Dang es el Red Bull original.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spFb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Un austriaco lo probó en un viaje a Asia, se asoció con su creador... y en mil novecientos ochenta y siete lanzó Red Bull en Austria.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spFb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Un austriaco lo probó en un viaje a Asia, se asoció con su creador... y en mil novecientos ochenta y siete lanzó Red Bull en Austria.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LAO__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Laos: Beerlao.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LAO__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Laos: Beerlao.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KHM__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Camboya: Angkor.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KHM__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Camboya: Angkor.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VNM__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vietnam: VinFast.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VNM__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vietnam: VinFast.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MYS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malasia: Petronas. La de las famosas torres de Kuala Lumpur.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MYS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malasia: Petronas. La de las famosas torres de Kuala Lumpur.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SGP__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Singapur: Singapore Airlines.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SGP__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Singapur: Singapore Airlines.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IDN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Indonesia: Indomie.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IDN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Indonesia: Indomie.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PHL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Filipinas: Yólibi. En Filipinas tiene más restaurantes que McDonald's.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PHL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Filipinas: Yólibi. En Filipinas tiene más restaurantes que McDonald's.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_ASI__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en el resto de Asia, desde Mongolia hasta Nepal, sus marcas casi no se conocen fuera. ¿Y Corea del Norte? Mejor no preguntar.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_ASI__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en el resto de Asia, desde Mongolia hasta Nepal, sus marcas casi no se conocen fuera. ¿Y Corea del Norte? Mejor no preguntar.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spGa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Muchas de estas marcas empezaron haciendo cosas muy distintas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spGa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Muchas de estas marcas empezaron haciendo cosas muy distintas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spGb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nokia fabricaba papel y botas de goma. Samsung vendía pescado seco. Toyota hacía telares. Y Nintendo... cartas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spGb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nokia fabricaba papel y botas de goma. Samsung vendía pescado seco. Toyota hacía telares. Y Nintendo... cartas.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Australia: UGG.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Australia: UGG.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PNG__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Papúa Nueva Guinea: ese pe láguer.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PNG__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Papúa Nueva Guinea: ese pe láguer.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NZL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nueva Zelanda: Zespri.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NZL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nueva Zelanda: Zespri.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FJI__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Fiyi: Fiji Water.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FJI__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Fiyi: Fiji Water.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_OCE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En las islas del Pacífico pasa algo curioso: lo más famoso de Tuvalu es su dominio de internet, punto te uve, que le deja millones de dólares al año.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_OCE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En las islas del Pacífico pasa algo curioso: lo más famoso de Tuvalu es su dominio de internet, punto te uve, que le deja millones de dólares al año.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_EGY__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Egipto: EgyptAir.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_EGY__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Egipto: EgyptAir.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DZA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argelia: Hamud Bualem. Uno de los refrescos más antiguos del mundo: desde mil ochocientos setenta y ocho.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DZA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argelia: Hamud Bualem. Uno de los refrescos más antiguos del mundo: desde mil ochocientos setenta y ocho.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MAR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Marruecos: Royal Air Maroc.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MAR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Marruecos: Royal Air Maroc.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ETH__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Etiopía: Ethiopian Airlines. La aerolínea más grande de África.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ETH__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Etiopía: Ethiopian Airlines. La aerolínea más grande de África.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KEN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kenia: Tusker. Se llama así porque un elefante mató a su fundador.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KEN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kenia: Tusker. Se llama así porque un elefante mató a su fundador.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_UGA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uganda: Nail Special.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_UGA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uganda: Nail Special.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TZA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tanzania: Kilimanjaro.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TZA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tanzania: Kilimanjaro.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_COD__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "R. D. del Congo: Primus.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_COD__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "R. D. del Congo: Primus.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NGA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nigeria: Dangote. Su dueño es el hombre más rico de África.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NGA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nigeria: Dangote. Su dueño es el hombre más rico de África.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GHA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ghana: Golden Tree.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GHA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ghana: Golden Tree.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AGO__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Angola: Cuca.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AGO__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Angola: Cuca.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZMB__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zambia: Mosi.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZMB__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zambia: Mosi.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MOZ__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mozambique: dos eme.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MOZ__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mozambique: dos eme.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZWE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zimbabue: Mazoe.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZWE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zimbabue: Mazoe.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NAM__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Namibia: Windhoek.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NAM__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Namibia: Windhoek.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZAF__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudáfrica: Nando's. Nació en Johannesburgo y hoy está en más de veinte países.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZAF__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudáfrica: Nando's. Nació en Johannesburgo y hoy está en más de veinte países.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_AFR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en el resto de África, las marcas más queridas son locales: cervezas, refrescos y compañías de móvil que casi no salen de sus fronteras.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_AFR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en el resto de África, las marcas más queridas son locales: cervezas, refrescos y compañías de móvil que casi no salen de sus fronteras.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spHa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y para terminar: estas son las diez marcas más valiosas del mundo en dos mil veintiséis, según Interbrand.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spHa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y para terminar: estas son las diez marcas más valiosas del mundo en dos mil veintiséis, según Interbrand.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spHb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Apple, Maicrosoft, Gugel, Ámazon, Samsung, Envidia, Instagram, Coca-Cola, Toyota y YouTube.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spHb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Apple, Maicrosoft, Gugel, Ámazon, Samsung, Envidia, Instagram, Coca-Cola, Toyota y YouTube.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spHc__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ocho de las diez son de Estados Unidos.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "spHc__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ocho de las diez son de Estados Unidos.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e1__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y este es el resultado final.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e1__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y este es el resultado final.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e2__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Comida y bebida: cincuenta y siete países. Tecnología: doce. Motor y viajes: veinte. Y moda y otras cosas: diecisiete.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e2__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Comida y bebida: cincuenta y siete países. Tecnología: doce. Motor y viajes: veinte. Y moda y otras cosas: diecisiete.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e3__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Cuál es la marca más famosa de tu país? Te leo en los comentarios.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e3__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Cuál es la marca más famosa de tu país? Te leo en los comentarios.",
+"language": "es",
+"stability": 0.85,
+"similarity": 0.85,
+"style": 0.0
+}
+]
+}
