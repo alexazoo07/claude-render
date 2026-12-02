@@ -35,7 +35,7 @@ const Ball: React.FC<{ id: string; size: number; mood: Mood; ring: string }> = (
     <div style={{ position: 'absolute', left: size * 0.12, top: size * 0.16 }}><FaceSvg mood={mood} t={0.5} size={size * 0.76} /></div>
   </div>
 );
-const Shape: React.FC<{ id: string; h: number; mood: Mood; ring: string; faceAt?: [number, number]; face?: number; main?: boolean; maxW?: number }> = ({ id, h: h0, mood, ring, faceAt = [0.5, 0.5], face = 0.42, main, maxW }) => {
+const Shape: React.FC<{ id: string; h: number; mood: Mood; ring: string; faceAt?: [number, number]; face?: number; main?: boolean; maxW?: number; white?: boolean }> = ({ id, h: h0, mood, ring, faceAt = [0.5, 0.5], face = 0.42, main, maxW, white }) => {
   const c = BY_ID[id]; const bb = num(c.bb) as number[][]; const fb = num(c.fb) as number[][];
   const box = !main && ((fb[1][0] - fb[0][0]) * (fb[1][1] - fb[0][1])) / ((bb[1][0] - bb[0][0]) * (bb[1][1] - bb[0][1])) <= 3 ? fb : bb;
   const x = box[0][0], y = box[0][1], w = box[1][0] - x, hh = box[1][1] - y; const h = maxW ? Math.min(h0, (maxW * hh) / w) : h0; const k = h / hh; const W = w * k;
@@ -43,9 +43,11 @@ const Shape: React.FC<{ id: string; h: number; mood: Mood; ring: string; faceAt?
   return (<div style={{ position: 'relative', width: W, height: h }}>
     <svg width={W} height={h} viewBox={`${x} ${y} ${w} ${hh}`} style={{ overflow: main ? 'hidden' : 'visible', filter: 'drop-shadow(0 18px 24px rgba(0,0,0,0.5))' }}>
       <defs><clipPath id={`tc-${id}`}><path d={c.d} /></clipPath></defs>
+      {white ? <><path d={c.d} fill="#fff" stroke={ring} strokeWidth={20 / k} strokeLinejoin="round" /><path d={c.d} fill="#fff" stroke="#fff" strokeWidth={9 / k} strokeLinejoin="round" /></> : <>
       <path d={c.d} fill="#fff" stroke={INK} strokeWidth={22 / k} strokeLinejoin="round" />
-      <path d={c.d} fill="#fff" stroke={ring} strokeWidth={12 / k} strokeLinejoin="round" />
-      <g clipPath={`url(#tc-${id})`}><image href={flagUrl(id)} x={x} y={y} width={w} height={hh} preserveAspectRatio={wide ? 'none' : 'xMidYMid slice'} /></g>
+      <path d={c.d} fill="#fff" stroke={ring} strokeWidth={12 / k} strokeLinejoin="round" /></>}
+      <g clipPath={`url(#tc-${id})`}>{(() => { const A = 4 / 3; const r = wide ? { x, y, w, h: hh } : w / hh > A ? { x, y: y + hh / 2 - w / A / 2, w, h: w / A } : { x: x + w / 2 - (hh * A) / 2, y, w: hh * A, h: hh };
+        return <image href={flagUrl(id)} x={r.x} y={r.y} width={r.w} height={r.h} preserveAspectRatio="none" />; })()}</g>
     </svg>
     {(() => { const fz = Math.max(h * face, Math.min(200, W * 0.4)); return <div style={{ position: 'absolute', left: W * faceAt[0] - fz / 2, top: h * faceAt[1] - fz / 2 }}><FaceSvg mood={mood} t={0.5} size={fz} /></div>; })()}
   </div>);
@@ -58,21 +60,27 @@ export const KfcThumb: React.FC<{ n: number }> = ({ n }) => {
   const ok = useFlags(['CN', 'ET', 'CU', 'NO', 'UY', 'US', 'KP', 'RU']);
   if (!ok) return null;
   if (n === 5) {
-    const col = (id: string, mood: Mood, ring: string, label: string, icon: string, main?: boolean, fa: [number, number] = [0.5, 0.5]) => (
-      <div style={{ width: 600, height: 560, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'flex-end', gap: 34 }}>
-        <Shape id={id} h={400} maxW={540} mood={mood} ring={ring} main={main} faceAt={fa} face={0.62} />
-        <div style={{ display: 'flex', alignItems: 'center', gap: 14, background: ring, color: '#fff', fontFamily: DISPLAY, fontSize: 64, padding: '8px 34px', borderRadius: 50, border: `5px solid ${INK}`, boxShadow: `0 7px 0 ${INK}` }}>
-          <span style={{ fontSize: 58 }}>{icon}</span>{label}</div>
+    // Copia exacta del formato "SIN McDONALD'S": título arriba, 3 siluetas con contorno blanco, pastilla bajo cada una y "¿EN TU PAÍS?" pegado abajo
+    const sil = (id: string, cx: number, mood: Mood, w: number, h: number, ring: string, main?: boolean, fa: [number, number] = [0.5, 0.5]) => (
+      <div style={{ position: 'absolute', left: cx, top: 615, transform: 'translate(-50%, -50%)', filter: 'drop-shadow(0 10px 14px rgba(0,0,0,0.45))' }}>
+        <Shape id={id} h={h} maxW={w} mood={mood} ring={ring} white main={main} faceAt={fa} face={0.5} />
       </div>);
+    const pill = (cx: number, bg: string, icon: string, label: string) => (
+      <div style={{ position: 'absolute', left: cx, top: 888, transform: 'translate(-50%, -50%)', display: 'flex', alignItems: 'center', gap: 14, background: bg, color: '#fff', fontFamily: DISPLAY, fontSize: 56, lineHeight: 1, padding: '14px 36px 14px 28px', borderRadius: 40, border: '4px solid #fff', boxShadow: '0 5px 0 rgba(10,15,35,0.55)', whiteSpace: 'nowrap', WebkitTextStroke: '1.5px ' + INK, paintOrder: 'stroke fill' }}>
+        <svg width={42} height={42} viewBox="0 0 24 24" style={{ filter: `drop-shadow(0 0 1.5px ${INK})` }}>{icon === '✓' ? <path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" strokeWidth={4.2} strokeLinecap="round" strokeLinejoin="round" />
+          : icon === '✕' ? <path d="M5.5 5.5l13 13M18.5 5.5l-13 13" fill="none" stroke="#fff" strokeWidth={4.2} strokeLinecap="round" />
+          : <><path d="M9 5L4 10l5 5" fill="none" stroke="#fff" strokeWidth={3.8} strokeLinecap="round" strokeLinejoin="round" /><path d="M4.5 10H14a6 6 0 0 1 0 12h-3" fill="none" stroke="#fff" strokeWidth={3.8} strokeLinecap="round" /></>}</svg>{label}</div>);
     return (<AbsoluteFill>
-      <MapBg cx={1920} cy={760} w={3500} blur={9} dim={0.38} />
-      <div style={{ position: 'absolute', top: 40, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 40 }}><Txt t="SIN" size={170} color="#fff" /><Txt t="KFC" size={170} color="#FFD23F" /></div>
-      <div style={{ position: 'absolute', top: 250, left: 30, right: 30, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end' }}>
-        {col('CN', 'wow', '#2fbf63', 'TIENE', '✓')}
-        {col('RU', 'worried', '#ff9f1c', 'SE FUE', '↩', true, [0.45, 0.42])}
-        {col('KP', 'sad', '#ee4646', 'NUNCA LLEGÓ', '✕')}
-      </div>
-      <div style={{ position: 'absolute', bottom: 34, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}><Pill t="¿EN TU PAÍS?" bg="#ee4646" size={84} /></div>
+      <MapBg cx={1900} cy={640} w={2700} blur={9} dim={0.34} />
+      <div style={{ position: 'absolute', top: 90, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 40 }}>
+        <Txt t="SIN" size={170} color="#fff" stroke={11} /><Txt t="KFC" size={170} color="#FFD23F" stroke={11} /></div>
+      {sil('US', 375, 'wow', 560, 330, '#7BE38F', true, [0.5, 0.48])}
+      {sil('RU', 975, 'worried', 660, 290, '#FFD23F', true, [0.42, 0.45])}
+      {sil('KP', 1560, 'wow', 500, 420, '#FF8A8A', false, [0.5, 0.52])}
+      {pill(336, '#2fbf63', '✓', 'TIENE')}
+      {pill(984, '#F5A623', '↩', 'SE FUE')}
+      {pill(1584, '#EE4646', '✕', 'NUNCA LLEGÓ')}
+      <div style={{ position: 'absolute', left: 960, top: 1050, transform: 'translate(-50%, -50%)', background: '#EE4646', color: '#fff', fontFamily: DISPLAY, fontSize: 88, lineHeight: 1, padding: '18px 60px 34px', borderRadius: 46, border: '5px solid #fff', boxShadow: '0 6px 0 rgba(10,15,35,0.55)', whiteSpace: 'nowrap', WebkitTextStroke: '2px ' + INK, paintOrder: 'stroke fill' }}>¿EN TU PAÍS?</div>
     </AbsoluteFill>);
   }
   if (n === 1) return (<AbsoluteFill>
