@@ -108,17 +108,26 @@ export const ThumbSal: React.FC<{v: number}> = ({v}) => {
 			</AbsoluteFill>
 		);
 	}
+	const fills: Record<string, Fill> = {};
+	for (const c of CS) fills[c.k] = {color: COL[c.st]};
+	delete fills.ARG;
+	const zl = 2.04, zr = 2.6;
+	const POLY = 'polygon(1010px 0, 905px 470px, 1010px 470px, 890px 1080px, 1920px 1080px, 1920px 0)';
 	return (
 		<AbsoluteFill>
 			<Fonts />
-			<Split left="poor" right="gold">
+			<AbsoluteFill><Atlas cam={{x: 1281.3 + 480 / zl, y: 1456 - 80 / zl, z: zl}} fills={fills} /></AbsoluteFill>
+			<AbsoluteFill style={{clipPath: POLY}}><Atlas cam={{x: 1896 - 490 / zr, y: 350 - 40 / zr, z: zr}} fills={fills} /></AbsoluteFill>
+			<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
 				<Country k="ARG" x={120} y={240} w={720} h={760} flag="ar" stroke="#fff" sw={7} id="arg">
 					<g transform="translate(470 520) scale(1.3) translate(-100 -100)"><Face12 mood="shock" noBlush /></g>
 				</Country>
 				<Country k="ENG" x={1130} y={260} w={640} h={640} flag="gb-eng" stroke="#fff" sw={7} id="eng5">
 					<g transform="translate(1400 600) scale(1.4) translate(-100 -100)"><Face12 mood="smug" noBlush /></g>
 				</Country>
-			</Split>
+				<path d={EDGE} fill="none" stroke={INK} strokeWidth={34} />
+				<path d={EDGE} fill="none" stroke="#fff" strokeWidth={18} />
+			</svg>
 			<T t="9.400 €" x={470} y={40} size={150} color="#FF6B5E" />
 			<T t="346.000 €" x={1450} y={40} size={150} color="#7CFF8A" />
 			<T t="AL MES" x={1450} y={920} size={110} color="#fff" />
