@@ -844,7 +844,7 @@ def draw_wheel(base, c, cx, cy, R, theta, alpha=1.0, mini=False, glow=0.0):
         lx, ly = o + pr * math.cos(a), o + pr * math.sin(a)
         card = brand_card(c, lh * S2, which)
         mw = Rs * (0.8 if mini else 0.72)
-        if card.width > mw: card = card.resize((int(mw), max(1, int(card.height * mw / card.width))), Image.LANCZOS)
+        if card.width > mw: card = card.resize((max(1, int(mw)), max(1, int(card.height * mw / card.width))), Image.LANCZOS)
         im.alpha_composite(card, (int(lx - card.width / 2), int(ly - card.height / 2)))
         if not mini:
             f = font(int(13 * S2 * R / 120 + 8)); txt(d, (lx, ly + card.height / 2 + 14 * S2), lab, f, (30, 32, 40), 'mm', 2, (255, 255, 255))
@@ -904,7 +904,7 @@ def burst_hud(t, base, cam):
         while fs > 12 and font(fs).getlength(nm) > 200: fs -= 1
         txt(d0, (cx - 78, cy - 103), nm, font(fs), (255, 255, 255), 'lm')
         if t < c['pill']:
-            if c['vbrand']: draw_wheel(lay, c, cx, cy + 6, 74 * max(0.01, ap), spin_angle(c, t), 1.0, mini=True)
+            if c['vbrand']: draw_wheel(lay, c, cx, cy + 6, max(8, 74 * ap), spin_angle(c, t), 1.0, mini=True)
             else:
                 im = brand_card(c, 60); paste_c(lay, im, cx, cy + 6)
                 txt(d0, (cx, cy + 58), 'SIN RULETA', font(18), YEL, 'mm')
