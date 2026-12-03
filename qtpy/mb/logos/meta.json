@@ -1,0 +1,512 @@
+{
+"LTU": {
+"dark": false,
+"w": 774,
+"h": 300
+},
+"DEU": {
+"dark": false,
+"w": 960,
+"h": 243
+},
+"VOLVO": {
+"dark": false,
+"w": 960,
+"h": 132
+},
+"SVK": {
+"dark": false,
+"w": 757,
+"h": 300
+},
+"PRT": {
+"dark": false,
+"w": 300,
+"h": 300
+},
+"DNK": {
+"dark": false,
+"w": 300,
+"h": 300
+},
+"LBN": {
+"dark": false,
+"w": 300,
+"h": 300
+},
+"LKA": {
+"dark": false,
+"w": 302,
+"h": 300
+},
+"SAU": {
+"dark": false,
+"w": 954,
+"h": 276
+},
+"CHL": {
+"dark": false,
+"w": 896,
+"h": 120
+},
+"BOL": {
+"dark": false,
+"w": 533,
+"h": 300
+},
+"NIC": {
+"dark": false,
+"w": 323,
+"h": 125
+},
+"CZE": {
+"dark": false,
+"w": 437,
+"h": 300
+},
+"HAAGEN": {
+"dark": false,
+"w": 633,
+"h": 300
+},
+"MICROSOFT": {
+"dark": false,
+"w": 960,
+"h": 205
+},
+"JAM": {
+"dark": false,
+"w": 332,
+"h": 276
+},
+"NZL": {
+"dark": false,
+"w": 282,
+"h": 201
+},
+"ESP": {
+"dark": false,
+"w": 712,
+"h": 300
+},
+"PER": {
+"dark": false,
+"w": 393,
+"h": 300
+},
+"ECU": {
+"dark": false,
+"w": 384,
+"h": 300
+},
+"YOUTUBE": {
+"dark": false,
+"w": 960,
+"h": 215
+},
+"CHN": {
+"dark": false,
+"w": 953,
+"h": 216
+},
+"ARG": {
+"dark": false,
+"w": 331,
+"h": 300
+},
+"PHL": {
+"dark": false,
+"w": 306,
+"h": 300
+},
+"LIE": {
+"dark": false,
+"w": 960,
+"h": 227
+},
+"GHA": {
+"dark": true,
+"w": 254,
+"h": 127
+},
+"GBR": {
+"dark": false,
+"w": 228,
+"h": 300
+},
+"JAGUAR": {
+"dark": false,
+"w": 960,
+"h": 228
+},
+"PANDORA": {
+"dark": false,
+"w": 960,
+"h": 200
+},
+"TWN": {
+"dark": false,
+"w": 960,
+"h": 203
+},
+"KOR": {
+"dark": false,
+"w": 960,
+"h": 147
+},
+"BRB": {
+"dark": false,
+"w": 296,
+"h": 300
+},
+"DZA": {
+"dark": false,
+"w": 554,
+"h": 300
+},
+"FIN": {
+"dark": false,
+"w": 960,
+"h": 162
+},
+"ROU": {
+"dark": false,
+"w": 679,
+"h": 300
+},
+"BACARDI": {
+"dark": false,
+"w": 960,
+"h": 72
+},
+"QAT": {
+"dark": false,
+"w": 883,
+"h": 300
+},
+"GEO": {
+"dark": false,
+"w": 960,
+"h": 178
+},
+"NINTENDO": {
+"dark": false,
+"w": 960,
+"h": 237
+},
+"BMW": {
+"dark": false,
+"w": 300,
+"h": 300
+},
+"KAZ": {
+"dark": false,
+"w": 955,
+"h": 239
+},
+"COL": {
+"dark": false,
+"w": 300,
+"h": 300
+},
+"FILA": {
+"dark": false,
+"w": 886,
+"h": 300
+},
+"MEX": {
+"dark": false,
+"w": 742,
+"h": 300
+},
+"POL": {
+"dark": false,
+"w": 928,
+"h": 101
+},
+"KHM": {
+"dark": false,
+"w": 232,
+"h": 300
+},
+"AZE": {
+"dark": false,
+"w": 959,
+"h": 226
+},
+"URY": {
+"dark": false,
+"w": 590,
+"h": 300
+},
+"VEN": {
+"dark": false,
+"w": 275,
+"h": 274
+},
+"CUB": {
+"dark": false,
+"w": 227,
+"h": 235
+},
+"LVA": {
+"dark": false,
+"w": 960,
+"h": 220
+},
+"FJI": {
+"dark": false,
+"w": 289,
+"h": 300
+},
+"ISR": {
+"dark": false,
+"w": 960,
+"h": 276
+},
+"RUS": {
+"dark": false,
+"w": 938,
+"h": 179
+},
+"SVN": {
+"dark": false,
+"w": 459,
+"h": 107
+},
+"IDN": {
+"dark": false,
+"w": 370,
+"h": 244
+},
+"NLD": {
+"dark": false,
+"w": 954,
+"h": 166
+},
+"OMN": {
+"dark": false,
+"w": 436,
+"h": 284
+},
+"PUMA": {
+"dark": false,
+"w": 920,
+"h": 287
+},
+"BLR": {
+"dark": false,
+"w": 750,
+"h": 75
+},
+"EGY": {
+"dark": false,
+"w": 950,
+"h": 140
+},
+"SWE": {
+"dark": false,
+"w": 750,
+"h": 300
+},
+"TUR": {
+"dark": false,
+"w": 948,
+"h": 255
+},
+"DOM": {
+"dark": false,
+"w": 375,
+"h": 300
+},
+"EST": {
+"dark": false,
+"w": 516,
+"h": 300
+},
+"GRC": {
+"dark": false,
+"w": 579,
+"h": 300
+},
+"ETH": {
+"dark": false,
+"w": 718,
+"h": 300
+},
+"MAR": {
+"dark": false,
+"w": 437,
+"h": 300
+},
+"IND": {
+"dark": false,
+"w": 342,
+"h": 300
+},
+"CHE": {
+"dark": false,
+"w": 538,
+"h": 300
+},
+"AMAZON": {
+"dark": false,
+"w": 960,
+"h": 290
+},
+"AUS": {
+"dark": false,
+"w": 651,
+"h": 300
+},
+"USA": {
+"dark": false,
+"w": 956,
+"h": 300
+},
+"NOR": {
+"dark": false,
+"w": 381,
+"h": 300
+},
+"FRA": {
+"dark": false,
+"w": 248,
+"h": 300
+},
+"CAN": {
+"dark": false,
+"w": 960,
+"h": 183
+},
+"ISL": {
+"dark": false,
+"w": 857,
+"h": 168
+},
+"AUT": {
+"dark": false,
+"w": 951,
+"h": 226
+},
+"LANDROVER": {
+"dark": false,
+"w": 571,
+"h": 300
+},
+"JPN": {
+"dark": false,
+"w": 953,
+"h": 170
+},
+"ADIDAS": {
+"dark": false,
+"w": 505,
+"h": 300
+},
+"VNM": {
+"dark": false,
+"w": 299,
+"h": 300
+},
+"BEL": {
+"dark": false,
+"w": 381,
+"h": 300
+},
+"GEELY": {
+"dark": false,
+"w": 960,
+"h": 147
+},
+"BRA": {
+"dark": false,
+"w": 960,
+"h": 198
+},
+"ITA": {
+"dark": false,
+"w": 960,
+"h": 212
+},
+"APPLE": {
+"dark": false,
+"w": 244,
+"h": 300
+},
+"INSTAGRAM": {
+"dark": false,
+"w": 300,
+"h": 300
+},
+"NVIDIA": {
+"dark": false,
+"w": 951,
+"h": 176
+},
+"ARE": {
+"dark": false,
+"w": 434,
+"h": 300
+},
+"GTM": {
+"dark": false,
+"w": 780,
+"h": 300
+},
+"UKR": {
+"dark": false,
+"w": 960,
+"h": 207
+},
+"PAN": {
+"dark": false,
+"w": 956,
+"h": 167
+},
+"MYS": {
+"dark": false,
+"w": 292,
+"h": 300
+},
+"ZAF": {
+"dark": false,
+"w": 926,
+"h": 300
+},
+"IRL": {
+"dark": false,
+"w": 902,
+"h": 300
+},
+"SGP": {
+"dark": false,
+"w": 815,
+"h": 300
+},
+"LUX": {
+"dark": false,
+"w": 960,
+"h": 169
+},
+"NGA": {
+"dark": false,
+"w": 557,
+"h": 300
+},
+"ARM": {
+"dark": false,
+"w": 134,
+"h": 134
+},
+"COD": {
+"dark": false,
+"w": 315,
+"h": 300
+},
+"GOOGLE": {
+"dark": false,
+"w": 909,
+"h": 300
+}
+}

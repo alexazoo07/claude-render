@@ -50,7 +50,8 @@ ITEMS = []
 CT = []
 for i, c in enumerate(CO):
     n = L['n_' + c['iso']]; ws = n['words']
-    pill = next((w['e'] for w in ws[1:] if w['w'].endswith('.')), ws[-1]['e'])
+    k_ = len(c['name'].split()) + len(brands.B[c['iso']][1].split()) - 1
+    pill = ws[min(k_, len(ws) - 1)]['e']
     ct = dict(c, t0=n['t0'], pill=pill, talk=L.get('c_' + c['iso']), iso2=G[c['iso']]['iso2'], kind_='c',
               newreg=i == 0 or c['region'] != CO[i - 1]['region'], idx=i)
     CT.append(ct); ITEMS.append(ct)
@@ -173,7 +174,7 @@ def view_box(isos, k=1.35, up=0.0, minw=900.0):
     bw, bh = b[2] - b[0], b[3] - b[1]
     w = max(bw * k, bh * k * 16 / 9, minw); s = w / W
     return ((b[0] + b[2]) / 2 + 60 * s, (b[1] + b[3]) / 2 + up * s, w)
-SEG = [(0.0, None, WORLD, 0.005)]
+SEG = [(0.0, None, (10550.0, 4380.0, 15800.0), 0.0015)]
 for i, c in enumerate(CT):
     if i == 0: st, du = T_VAMOS - 0.05, c['t0'] + 0.55 - (T_VAMOS - 0.05)
     elif c['newreg']: st, du = c['t0'] - 1.05, 1.6
@@ -365,6 +366,18 @@ def badge(lay, t, t0, label):
     panel(lay, (460, 104, 1460, 170), b, ap)
 
 INTRO_LOGOS = ['USA', 'KOR', 'JPN', 'DNK', 'ESP', 'ITA']
+T_FLY = wt('h2', 'sorprend') - 0.6
+HOOK_OFF = {'USA': (40, 10), 'KOR': (-130, -30), 'JPN': (-20, 85), 'DNK': (-150, -25), 'ESP': (-120, 35), 'ITA': (115, 45)}
+T_TEASE = wt('h4', 'histor') - 0.1
+TEASE = [('AUT', 'Red Bull', '¿DE TAILANDIA?'), ('KOR', 'Samsung', '¿VENDÍA PESCADO?'), ('HAAGEN', 'Häagen-Dazs', '¿DANESA?')]
+def intro_pos(i, t, cam, x_row):
+    """posición del logo i del gancho: fila arriba -> vuela a su país"""
+    u = ease((t - T_FLY - 0.18 * i) / 0.9)
+    x0, y0 = x_row, 200
+    x1, y1 = label_scr(INTRO_LOGOS[i], cam)
+    ox_, oy_ = HOOK_OFF[INTRO_LOGOS[i]]; x1, y1 = x1 + ox_, y1 + oy_
+    x = x0 + (x1 - x0) * u; y = y0 + (y1 - y0) * u - math.sin(math.pi * u) * 140
+    return x, y, u
 COBY = {c['iso']: c for c in CT}
 def hud(t, base, cam, cur):
     # ---------- introducción
@@ -382,18 +395,36 @@ def hud(t, base, cam, cur):
         for i, im in enumerate(cards):
             ap = back((t - 0.15 - 0.1 * i) / 0.4)
             if ap > 0:
-                bob = math.sin(t * 2.2 + i * 1.1) * 5
-                rot = math.sin(t * 1.3 + i) * 3
-                im2 = im.rotate(rot, Image.BICUBIC, expand=True)
-                sc = max(0.01, ap); im2 = im2.resize((max(1, int(im2.width * sc)), max(1, int(im2.height * sc))), Image.LANCZOS)
-                paste_c(lay, im2, x + im.width / 2, 250 + bob)
+                px, py, u = intro_pos(i, t, cam, x + im.width / 2)
+                bob = math.sin(t * 2.2 + i * 1.1) * 5 * (1 - u)
+                rot = math.sin(t * 1.3 + i) * 3 * (1 - u)
+                h2 = hh + (70 - hh) * u
+                im1 = brand_card(COBY[INTRO_LOGOS[i]], h2) if u > 0 else im
+                im2 = im1.rotate(rot, Image.BICUBIC, expand=True) if abs(rot) > 0.05 else im1
+                land = math.sin(math.pi * min(1, max(0, (t - T_FLY - 0.18 * i - 0.9) / 0.3))) * 0.18
+                sc = max(0.01, ap) * (1 + land); im2 = im2.resize((max(1, int(im2.width * sc)), max(1, int(im2.height * sc))), Image.LANCZOS)
+                if u > 0.85 and INTRO_LOGOS[i] != 'USA':
+                    cx_, cy_ = label_scr(INTRO_LOGOS[i], cam)
+                    dl.line((cx_, cy_, px, py), fill=(255, 255, 255, 230), width=3)
+                    dl.ellipse((cx_ - 6, cy_ - 6, cx_ + 6, cy_ + 6), fill=SEC[COBY[INTRO_LOGOS[i]]['sec']][1] + (255,), outline=(255, 255, 255, 255), width=2)
+                paste_c(lay, im2, px, py + bob)
             x += im.width + 26
-        y1 = 430
-        txt(dl, (960, y1), '¿CUÁL ES LA MARCA', font(92), (255, 255, 255), 'mm', 8, (14, 18, 26))
-        txt(dl, (960, y1 + 128), 'MÁS FAMOSA DE CADA PAÍS?', font(112), YEL, 'mm', 10, (14, 18, 26))
-        for i, k in enumerate(SEC_ORDER):
-            ap = back((t - T_LEG[i]) / 0.38)
+        y1 = 610
+        txt(dl, (960, y1), '¿CUÁL ES LA MARCA', font(88), (255, 255, 255), 'mm', 8, (14, 18, 26))
+        txt(dl, (960, y1 + 120), 'MÁS FAMOSA DE CADA PAÍS?', font(108), YEL, 'mm', 10, (14, 18, 26))
+        for j, (key, nm, q) in enumerate(TEASE):
+            ap = back((t - T_TEASE - 0.35 * j) / 0.4)
             if ap <= 0: continue
+            def tz(l, ox, oy, key=key, nm=nm, q=q):
+                dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 520, 96, DARK, YEL, 4, 20)
+                im = logo_card(key, 70, nm)
+                if im.width > 180: im = logo_card(key, int(70 * 180 / im.width), nm)
+                l.alpha_composite(im, (ox + 14, oy + 48 - im.height // 2))
+                txt(dd, (ox + 500, oy + 48), q, font(30 if len(q) < 14 else 27), (255, 255, 255), 'rm')
+            panel(lay, (960 + (j - 1) * 560 - 260, 840, 960 + (j - 1) * 560 + 260, 936), tz, ap)
+        for i, k in enumerate(SEC_ORDER):
+            ap = back((t - T_LEG[i]) / 0.38) * (1 - ease((t - T_TEASE + 0.4) / 0.35))
+            if ap <= 0.01: continue
             name, col = SEC[k]; x = 960 + (i - 1.5) * 345
             def lg(l, ox, oy, name=name, col=col, ex=SEC_EX[k]):
                 dd = ImageDraw.Draw(l)
@@ -401,7 +432,7 @@ def hud(t, base, cam, cur):
                 dd.rounded_rectangle((ox, oy, ox + 320, oy + 80), 16, fill=col + (255,), outline=(255, 255, 255), width=3)
                 txt(dd, (ox + 160, oy + 30), name, font(30), (255, 255, 255), 'mm', 3, tuple(int(c * 0.45) for c in col))
                 txt(dd, (ox + 160, oy + 61), ex, font(19, 'SemiBold'), (255, 255, 255), 'mm', 2, tuple(int(c * 0.45) for c in col))
-            scaled_layer(lay, lg, (x - 160, 768, x + 160, 848), max(0.01, ap) * 1.05)
+            scaled_layer(lay, lg, (x - 160, 850, x + 160, 930), max(0.01, ap) * 1.05)
         if a_in < 1: lay.putalpha(lay.getchannel('A').point(lambda v: int(v * a_in)))
         base.alpha_composite(lay)
     # ---------- HUD de países
@@ -579,6 +610,11 @@ def frame(t):
         M = mask_of(P); m = M.astype(np.float32)[..., None] / 255 * 0.58 * a_cat
         img = img * (1 - m) + np.array(SEC[c['sec']][1], np.float32) * m
         stroke(img, P, (255, 255, 255), 1.6, 0.85 * a_cat, 0.25 * a_cat)
+    if t < T_VAMOS + 0.6:   # gancho: los países de los logos se pintan al aterrizar
+        a_out = 1 - ease((t - T_VAMOS + 0.1) / 0.5)
+        for i, iso in enumerate(INTRO_LOGOS):
+            a = ease((t - T_FLY - 0.18 * i - 0.75) / 0.35) * a_out
+            if a > 0.01: fill_many(img, [iso], cam, SEC[COBY[iso]['sec']][1], 0.6 * a, edge=a)
     sp_faces = []
     if gr:   # grupo actual: resaltado
         fade = ease((t - gr['t0'] + 0.3) / 0.4) * (1 - ease((t - gr['t1']) / 0.4))
@@ -847,7 +883,7 @@ def special_hud(t, base, cam):
             arrow(dl, p0, p1, YEL, 5, 0.18 if j != 1 else -0.18, ease((t - tt) / 0.7))
             def row(l, ox, oy, k0=k0, n0=n0, k1=k1, iso1=iso1, j=j):
                 dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 760, 96, CREAM, (255, 255, 255), 3, 18)
-                a = logo_card(k0 if k0 != 'GBR' else 'GBR', 70, n0); l.alpha_composite(a, (ox + 20, oy + 13))
+                a = logo_card(k0 if k0 != 'GBR' else 'GBR_TXT', 70, n0); l.alpha_composite(a, (ox + 20, oy + 13))
                 dd.polygon([(ox + 350, oy + 38), (ox + 385, oy + 38), (ox + 385, oy + 26), (ox + 410, oy + 48), (ox + 385, oy + 70), (ox + 385, oy + 58), (ox + 350, oy + 58)], fill=INK + (255,))
                 if k1 == 'IND': b = logo_card('IND', 70, 'Tata')
                 else: b = logo_card(k1, 70, k1.title())
