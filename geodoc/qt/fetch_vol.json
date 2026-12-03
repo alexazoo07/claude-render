@@ -1,0 +1,3 @@
+[{"url":"https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Holocene_Volcanoes&outputFormat=application%2Fjson","path":"public/voices/vol/holocene.json"},
+{"url":"https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=2.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Pleistocene_Volcanoes&outputFormat=application%2Fjson","path":"public/voices/vol/pleistocene.json"},
+{"url":"https://volcano.si.edu/volcanolist_countries.cfm","path":"public/voices/vol/countries.html"}]
