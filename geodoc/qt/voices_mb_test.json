@@ -1,0 +1,166 @@
+{
+"model": "eleven_turbo_v2_5",
+"plain": true,
+"lines": [
+{
+"id": "n_GHA__T",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ghana: Golden Tree.",
+"language": "es",
+"model": "eleven_turbo_v2_5",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GHA__V",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ghana: Golden Tree.",
+"language": "es",
+"model": "eleven_v3",
+"strict": true,
+"stability": 0.5
+},
+{
+"id": "n_AGO__T",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Angola: Cuca.",
+"language": "es",
+"model": "eleven_turbo_v2_5",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AGO__V",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Angola: Cuca.",
+"language": "es",
+"model": "eleven_v3",
+"strict": true,
+"stability": 0.5
+},
+{
+"id": "n_ZMB__T",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zambia: Mosi.",
+"language": "es",
+"model": "eleven_turbo_v2_5",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZMB__V",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zambia: Mosi.",
+"language": "es",
+"model": "eleven_v3",
+"strict": true,
+"stability": 0.5
+},
+{
+"id": "n_MOZ__T",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mozambique: dos eme.",
+"language": "es",
+"model": "eleven_turbo_v2_5",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MOZ__V",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mozambique: dos eme.",
+"language": "es",
+"model": "eleven_v3",
+"strict": true,
+"stability": 0.5
+},
+{
+"id": "n_ZWE__T",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zimbabue: Mazoe.",
+"language": "es",
+"model": "eleven_turbo_v2_5",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZWE__V",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Zimbabue: Mazoe.",
+"language": "es",
+"model": "eleven_v3",
+"strict": true,
+"stability": 0.5
+},
+{
+"id": "n_CAN__T",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá: Tim Hórtons. Fundada por un jugador de hockey.",
+"language": "es",
+"model": "eleven_turbo_v2_5",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CAN__V",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá: Tim Hórtons. Fundada por un jugador de hockey.",
+"language": "es",
+"model": "eleven_v3",
+"strict": true,
+"stability": 0.5
+},
+{
+"id": "n_TUR__T",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía: Turkish Airlines. La aerolínea que vuela a más países del mundo.",
+"language": "es",
+"model": "eleven_turbo_v2_5",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TUR__V",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía: Turkish Airlines. La aerolínea que vuela a más países del mundo.",
+"language": "es",
+"model": "eleven_v3",
+"strict": true,
+"stability": 0.5
+},
+{
+"id": "n_GBR__T",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: Rolls Royce.",
+"language": "es",
+"model": "eleven_turbo_v2_5",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__V",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: Rolls Royce.",
+"language": "es",
+"model": "eleven_v3",
+"strict": true,
+"stability": 0.5
+}
+]
+}

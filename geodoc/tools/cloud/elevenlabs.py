@@ -55,7 +55,7 @@ def tts(job_path):
         if job.get('plain'):
             audio = None
             for vid in [ln['voice']] + ln.get('fallback', []):
-                for b3 in (dict(body), {k: v for k, v in body.items() if k != 'language_code'}):
+                for b3 in ((dict(body),) if ln.get('strict') else (dict(body), {k: v for k, v in body.items() if k != 'language_code'})):
                     try: audio = raw(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_192", b3); break
                     except Exception as e: print('plain failed', ln['id'], vid, e)
                 if audio: break
@@ -65,7 +65,7 @@ def tts(job_path):
                 try: audio = isolate(audio); print(ln['id'], 'isolated')
                 except Exception as e: print('isolate failed', ln['id'], e)
             open(f"{OUT}/{ln['id']}.mp3", 'wb').write(audio)
-            json.dump({'id': ln['id'], 'text': ln['text']}, open(f"{OUT}/{ln['id']}.json", 'w'), ensure_ascii=False)
+            json.dump({'id': ln['id'], 'text': ln['text'], 'model': body['model_id'], 'lang': body.get('language_code')}, open(f"{OUT}/{ln['id']}.json", 'w'), ensure_ascii=False)
             print(ln['id'], 'ok'); continue
         d = None
         for m in [body['model_id'], 'eleven_v3', 'eleven_multilingual_v2']:
