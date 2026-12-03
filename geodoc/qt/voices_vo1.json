@@ -1,0 +1,326 @@
+{
+"model": "eleven_turbo_v2_5",
+"plain": true,
+"lines": [
+{
+"id": "h1__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Cuántos volcanes tiene cada país?",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h1__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Cuántos volcanes tiene cada país?",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h1__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Cuántos volcanes tiene cada país?",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h2__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En la Tierra hay más de mil doscientos volcanes que han entrado en erupción en los últimos doce mil años... y están repartidos en solo setenta y seis países.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h2__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En la Tierra hay más de mil doscientos volcanes que han entrado en erupción en los últimos doce mil años... y están repartidos en solo setenta y seis países.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h2__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En la Tierra hay más de mil doscientos volcanes que han entrado en erupción en los últimos doce mil años... y están repartidos en solo setenta y seis países.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h3__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy los contamos país por país. Y ojo, porque el país con más volcanes del mundo no es Indonesia... ni Japón.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h3__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy los contamos país por país. Y ojo, porque el país con más volcanes del mundo no es Indonesia... ni Japón.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h3__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy los contamos país por país. Y ojo, porque el país con más volcanes del mundo no es Indonesia... ni Japón.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h4__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hay países con volcanes en la otra punta del planeta... y otros que no tienen ni uno. ¡Empezamos!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h4__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hay países con volcanes en la otra punta del planeta... y otros que no tienen ni uno. ¡Empezamos!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h4__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hay países con volcanes en la otra punta del planeta... y otros que no tienen ni uno. ¡Empezamos!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islandia: treinta y cinco volcanes. En dos mil diez, uno con un nombre imposible, el Eiafiatlaiókutl, dejó sin aviones a media Europa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islandia: treinta y cinco volcanes. En dos mil diez, uno con un nombre imposible, el Eiafiatlaiókutl, dejó sin aviones a media Europa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islandia: treinta y cinco volcanes. En dos mil diez, uno con un nombre imposible, el Eiafiatlaiókutl, dejó sin aviones a media Europa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: catorce... y ninguno en Gran Bretaña. Todos están en islas lejanas, como Montserrat, en el Caribe, o las Sandwich del Sur, cerca de la Antártida.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: catorce... y ninguno en Gran Bretaña. Todos están en islas lejanas, como Montserrat, en el Caribe, o las Sandwich del Sur, cerca de la Antártida.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: catorce... y ninguno en Gran Bretaña. Todos están en islas lejanas, como Montserrat, en el Caribe, o las Sandwich del Sur, cerca de la Antártida.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: veinte. Pero solo uno en la Francia continental. El más activo está en la isla de la Reunión, en mitad del océano Índico.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: veinte. Pero solo uno en la Francia continental. El más activo está en la isla de la Reunión, en mitad del océano Índico.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: veinte. Pero solo uno en la Francia continental. El más activo está en la isla de la Reunión, en mitad del océano Índico.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: ocho, y seis de ellos en Canarias. En dos mil veintiuno, el volcán de La Palma estuvo ochenta y cinco días en erupción.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: ocho, y seis de ellos en Canarias. En dos mil veintiuno, el volcán de La Palma estuvo ochenta y cinco días en erupción.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: ocho, y seis de ellos en Canarias. En dos mil veintiuno, el volcán de La Palma estuvo ochenta y cinco días en erupción.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_ESP__A",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"model": "eleven_multilingual_v2",
+"text": "¡Y el Teide es el pico más alto de España, tío!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15
+},
+{
+"id": "c_ESP__B",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"model": "eleven_multilingual_v2",
+"text": "¡Y el Teide es el pico más alto de España, tío!",
+"language": "es",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15
+},
+{
+"id": "n_PRT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: trece, y todos en mitad del Atlántico: doce en las Azores y uno en Madeira.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PRT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: trece, y todos en mitad del Atlántico: doce en las Azores y uno en Madeira.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PRT__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: trece, y todos en mitad del Atlántico: doce en las Azores y uno en Madeira.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ITA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: trece. El Vesubio sepultó Pompeya en el año setenta y nueve... y el Estrómboli lleva más de dos mil años en erupción casi sin parar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ITA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: trece. El Vesubio sepultó Pompeya en el año setenta y nueve... y el Estrómboli lleva más de dos mil años en erupción casi sin parar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ITA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: trece. El Vesubio sepultó Pompeya en el año setenta y nueve... y el Estrómboli lleva más de dos mil años en erupción casi sin parar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+}
+]
+}

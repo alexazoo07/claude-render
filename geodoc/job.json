@@ -1,1 +1,1 @@
-{"project": "mexico", "mode": "script", "args": "fetch_urls.py qt/fetch_vol.json", "id": "vol-1796340007"}
+{"project": "mexico", "mode": "script", "args": "voices.py qt/voices_vo1.json vo1", "id": "vo1-1796340234"}
