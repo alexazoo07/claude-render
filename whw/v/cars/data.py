@@ -15,7 +15,7 @@ COUNTRIES = [
  dict(iso='GBR', name='The United Kingdom', say='The United Kingdom has', col=(205,40,38), bbox=(-9,2.5,49.8,59), iw=7.5,
       items=it([('Rolls-Royce','rollsroyce',-0.6,51.7),('Aston Martin','astonmartin',-1.7,53.7),('McLaren','mclaren',-3.9,56.5),('Mini','mini',-4.4,52.4)])),
  dict(iso='FRA', name='France', say='France has', col=(40,120,230), bbox=(-5.2,8.3,42.3,51.1), iw=9,
-      items=it([('Peugeot','peugeot',5.6,46.0),('Renault','renault',2.0,49.0),('Citroën','citroen',0.4,44.2),('Bugatti','bugatti',1.6,46.7)])),
+      items=it([('Peugeot','peugeot',6.0,45.9),('Renault','renault',2.0,49.0),('Citroën','citroen',0.4,44.2),('Bugatti','bugatti',0.9,46.9)])),
  dict(iso='ESP', name='Spain', say='Spain has', col=(235,120,40), bbox=(-9.6,3.6,35.8,44), iw=8.5,
       items=it([('SEAT','seat',-1.2,41.8),('Cupra','cupra',-4.3,38.5)])),
  dict(iso='ITA', name='Italy', say='Italy has', col=(60,195,90), bbox=(6.5,18.6,36.6,47.1), iw=9,
@@ -43,5 +43,5 @@ COUNTRIES = [
  dict(iso='KOR', name='South Korea', say='South Korea has', col=(0,170,200), bbox=(125.8,129.7,33.9,38.7), iw=4.6,
       items=it([('Hyundai','hyundai',127.4,37.3),('Kia','kia',128.3,35.7)])),
  dict(iso='JPN', name='Japan', say='And Japan has', col=(214,40,160), bbox=(128,146,30.5,45.6), iw=9,
-      items=it([('Toyota','toyota',136.4,35.3),('Honda','honda',139.9,36.6),('Nissan','nissan',141.0,39.9),('Mazda','mazda',131.2,32.9)])),
+      items=it([('Toyota','toyota',135.5,35.0),('Honda','honda',140.1,36.4),('Nissan','nissan',141.0,39.9),('Mazda','mazda',131.2,32.9)])),
 ]
