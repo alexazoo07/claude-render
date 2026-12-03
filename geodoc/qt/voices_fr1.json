@@ -1,0 +1,266 @@
+{
+"model": "eleven_turbo_v2_5",
+"plain": true,
+"lines": [
+{
+"id": "h1__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Cuántas fronteras tiene cada país?",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h1__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Cuántas fronteras tiene cada país?",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h1__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Cuántas fronteras tiene cada país?",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h2__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hay países que no tienen ni un solo vecino... y otros que tienen catorce.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h2__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hay países que no tienen ni un solo vecino... y otros que tienen catorce.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h2__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hay países que no tienen ni un solo vecino... y otros que tienen catorce.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h3__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y te adelanto algo: la frontera más larga de Francia... no está en Europa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h3__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y te adelanto algo: la frontera más larga de Francia... no está en Europa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h3__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y te adelanto algo: la frontera más larga de Francia... no está en Europa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h4__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy vamos país por país contando todos sus vecinos. ¡Empezamos!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h4__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy vamos país por país contando todos sus vecinos. ¡Empezamos!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h4__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy vamos país por país contando todos sus vecinos. ¡Empezamos!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: cinco fronteras. Portugal, Francia, Andorra, Gibraltar... y Marruecos, por Ceuta y Melilla. Y con Marruecos tiene una de las fronteras más cortas del mundo: menos de cien metros, en el Peñón de Vélez de la Gomera.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: cinco fronteras. Portugal, Francia, Andorra, Gibraltar... y Marruecos, por Ceuta y Melilla. Y con Marruecos tiene una de las fronteras más cortas del mundo: menos de cien metros, en el Peñón de Vélez de la Gomera.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: cinco fronteras. Portugal, Francia, Andorra, Gibraltar... y Marruecos, por Ceuta y Melilla. Y con Marruecos tiene una de las fronteras más cortas del mundo: menos de cien metros, en el Peñón de Vélez de la Gomera.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PRT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: solo una, España. Pero es una de las fronteras más antiguas de Europa: casi no ha cambiado desde mil doscientos noventa y siete.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PRT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: solo una, España. Pero es una de las fronteras más antiguas de Europa: casi no ha cambiado desde mil doscientos noventa y siete.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PRT__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: solo una, España. Pero es una de las fronteras más antiguas de Europa: casi no ha cambiado desde mil doscientos noventa y siete.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AND__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Andorra: dos, Francia y España. Y es tan pequeña que cabría más de mil veces dentro de España.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AND__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Andorra: dos, Francia y España. Y es tan pequeña que cabría más de mil veces dentro de España.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AND__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Andorra: dos, Francia y España. Y es tan pequeña que cabría más de mil veces dentro de España.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: once fronteras. España, Andorra, Italia, Mónaco, Suiza, Alemania, Luxemburgo, Bélgica... y fuera de Europa, Brasil, Surinam y Países Bajos, en la isla de San Martín. Y su frontera más larga es... ¡con Brasil!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: once fronteras. España, Andorra, Italia, Mónaco, Suiza, Alemania, Luxemburgo, Bélgica... y fuera de Europa, Brasil, Surinam y Países Bajos, en la isla de San Martín. Y su frontera más larga es... ¡con Brasil!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: once fronteras. España, Andorra, Italia, Mónaco, Suiza, Alemania, Luxemburgo, Bélgica... y fuera de Europa, Brasil, Surinam y Países Bajos, en la isla de San Martín. Y su frontera más larga es... ¡con Brasil!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_FRA__A",
+"voice": "ZuuXsIgssLuaZ8Slz3yX",
+"model": "eleven_multilingual_v2",
+"text": "¡Oi! ¡Hola, vecino francés!",
+"language": "es",
+"stability": 0.6,
+"similarity": 0.8,
+"style": 0.2
+},
+{
+"id": "c_FRA__B",
+"voice": "ZuuXsIgssLuaZ8Slz3yX",
+"model": "eleven_multilingual_v2",
+"text": "¡Oi! ¡Hola, vecino francés!",
+"language": "es",
+"stability": 0.6,
+"similarity": 0.8,
+"style": 0.2
+}
+]
+}
