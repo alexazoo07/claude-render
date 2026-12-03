@@ -16,7 +16,8 @@ const Glow: React.FC<{c: string; children: React.ReactNode}> = ({c, children}) =
 );
 export const ThumbSal6: React.FC = () => (
 	<AbsoluteFill><Fonts />
-		<Bg cam={camAt('ARG', 470, 620, 1.25)} dark={0.25} mood="panic" />
+		<div style={{position: 'absolute', inset: 0, filter: 'brightness(1.12)'}}><Bg cam={camAt('ARG', 470, 620, 1.25)} dark={0} mood="panic" /></div>
+		<div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 25% 50%, rgba(255,250,225,0.22), rgba(255,250,225,0) 60%)'}} />
 		<RightClip><Storm /></RightClip>
 		<SplitBolt x={960} />
 		<StickerX k="ARG" w={420} x={420} y={620} m="terror" look={[0.6, 0]} rot={-5} face={0.95} fdy={-0.2} />
