@@ -1,0 +1,44 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.28,
+  "text": " Brasil, ¿Aceptas Argentina con sus tres estrellas?",
+  "words": [
+   {
+    "w": " Brasil,",
+    "s": 0.0,
+    "e": 0.76
+   },
+   {
+    "w": " ¿Aceptas",
+    "s": 1.08,
+    "e": 1.58
+   },
+   {
+    "w": " Argentina",
+    "s": 1.58,
+    "e": 2.16
+   },
+   {
+    "w": " con",
+    "s": 2.16,
+    "e": 2.38
+   },
+   {
+    "w": " sus",
+    "s": 2.38,
+    "e": 2.58
+   },
+   {
+    "w": " tres",
+    "s": 2.58,
+    "e": 2.76
+   },
+   {
+    "w": " estrellas?",
+    "s": 2.76,
+    "e": 3.28
+   }
+  ]
+ }
+]

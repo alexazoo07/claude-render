@@ -1,0 +1,64 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.9,
+  "text": " Argentina, ¿aceptás a Brasil, aunque ahora tenga más libertadores que vos?",
+  "words": [
+   {
+    "w": " Argentina,",
+    "s": 0.0,
+    "e": 0.7
+   },
+   {
+    "w": " ¿aceptás",
+    "s": 1.28,
+    "e": 1.74
+   },
+   {
+    "w": " a",
+    "s": 1.74,
+    "e": 1.92
+   },
+   {
+    "w": " Brasil,",
+    "s": 1.92,
+    "e": 2.28
+   },
+   {
+    "w": " aunque",
+    "s": 2.9,
+    "e": 3.14
+   },
+   {
+    "w": " ahora",
+    "s": 3.14,
+    "e": 3.38
+   },
+   {
+    "w": " tenga",
+    "s": 3.38,
+    "e": 3.58
+   },
+   {
+    "w": " más",
+    "s": 3.58,
+    "e": 3.78
+   },
+   {
+    "w": " libertadores",
+    "s": 3.78,
+    "e": 4.38
+   },
+   {
+    "w": " que",
+    "s": 4.38,
+    "e": 4.62
+   },
+   {
+    "w": " vos?",
+    "s": 4.62,
+    "e": 4.9
+   }
+  ]
+ }
+]

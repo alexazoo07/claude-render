@@ -1,0 +1,44 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.28,
+  "text": " En el medio, Mascherano, Ronaldinho y Maradona.",
+  "words": [
+   {
+    "w": " En",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": " el",
+    "s": 0.26,
+    "e": 0.42
+   },
+   {
+    "w": " medio,",
+    "s": 0.42,
+    "e": 0.74
+   },
+   {
+    "w": " Mascherano,",
+    "s": 1.02,
+    "e": 1.64
+   },
+   {
+    "w": " Ronaldinho",
+    "s": 1.92,
+    "e": 2.42
+   },
+   {
+    "w": " y",
+    "s": 2.42,
+    "e": 2.86
+   },
+   {
+    "w": " Maradona.",
+    "s": 2.86,
+    "e": 3.28
+   }
+  ]
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.08,
+  "text": " Pelega no tres mundiales, hermano.",
+  "words": [
+   {
+    "w": " Pelega",
+    "s": 0.0,
+    "e": 0.62
+   },
+   {
+    "w": " no",
+    "s": 0.62,
+    "e": 0.82
+   },
+   {
+    "w": " tres",
+    "s": 0.82,
+    "e": 1.04
+   },
+   {
+    "w": " mundiales,",
+    "s": 1.04,
+    "e": 1.66
+   },
+   {
+    "w": " hermano.",
+    "s": 1.82,
+    "e": 2.08
+   }
+  ]
+ }
+]

@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.88,
+  "text": " Tranquilos, el primero sigo siendo yo.",
+  "words": [
+   {
+    "w": " Tranquilos,",
+    "s": 0.0,
+    "e": 0.64
+   },
+   {
+    "w": " el",
+    "s": 0.82,
+    "e": 0.9
+   },
+   {
+    "w": " primero",
+    "s": 0.9,
+    "e": 1.16
+   },
+   {
+    "w": " sigo",
+    "s": 1.16,
+    "e": 1.5
+   },
+   {
+    "w": " siendo",
+    "s": 1.5,
+    "e": 1.66
+   },
+   {
+    "w": " yo.",
+    "s": 1.66,
+    "e": 1.88
+   }
+  ]
+ }
+]

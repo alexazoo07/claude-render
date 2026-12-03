@@ -1,0 +1,29 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.66,
+  "text": " ¡Pelege hermano! ¡Tres mundiales!",
+  "words": [
+   {
+    "w": " ¡Pelege",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": " hermano!",
+    "s": 0.44,
+    "e": 0.9
+   },
+   {
+    "w": " ¡Tres",
+    "s": 0.9,
+    "e": 1.08
+   },
+   {
+    "w": " mundiales!",
+    "s": 1.08,
+    "e": 1.66
+   }
+  ]
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.28,
+  "text": " Con ese tamaño, Brasentina tendría diez vecinos.",
+  "words": [
+   {
+    "w": " Con",
+    "s": 0.0,
+    "e": 0.28
+   },
+   {
+    "w": " ese",
+    "s": 0.28,
+    "e": 0.48
+   },
+   {
+    "w": " tamaño,",
+    "s": 0.48,
+    "e": 0.94
+   },
+   {
+    "w": " Brasentina",
+    "s": 1.14,
+    "e": 1.66
+   },
+   {
+    "w": " tendría",
+    "s": 1.66,
+    "e": 2.2
+   },
+   {
+    "w": " diez",
+    "s": 2.2,
+    "e": 2.54
+   },
+   {
+    "w": " vecinos.",
+    "s": 2.54,
+    "e": 3.28
+   }
+  ]
+ },
+ {
+  "start": 3.68,
+  "end": 9.78,
+  "text": " Uruguay, Paraguay, Bolivia, Chile, Perú, Colombia, Venezuela, Guyana, Surinam.",
+  "words": [
+   {
+    "w": " Uruguay,",
+    "s": 3.68,
+    "e": 4.16
+   },
+   {
+    "w": " Paraguay,",
+    "s": 4.44,
+    "e": 4.94
+   },
+   {
+    "w": " Bolivia,",
+    "s": 5.24,
+    "e": 5.7
+   },
+   {
+    "w": " Chile,",
+    "s": 5.94,
+    "e": 6.18
+   },
+   {
+    "w": " Perú,",
+    "s": 6.54,
+    "e": 6.84
+   },
+   {
+    "w": " Colombia,",
+    "s": 7.12,
+    "e": 7.44
+   },
+   {
+    "w": " Venezuela,",
+    "s": 7.9,
+    "e": 8.18
+   },
+   {
+    "w": " Guyana,",
+    "s": 8.56,
+    "e": 9.04
+   },
+   {
+    "w": " Surinam.",
+    "s": 9.3,
+    "e": 9.78
+   }
+  ]
+ }
+]
