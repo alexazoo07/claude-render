@@ -373,3 +373,5 @@ export const T29g: React.FC = () => <NuncaV k="COL" up="COLOMBIA" w={620} m="rag
 export const T29h: React.FC = () => <NuncaV k="COL" up="COLOMBIA" w={560} m="evil" glow="#FFD23F" />;
 export const T29i: React.FC = () => <NuncaV k="COL" up="COLOMBIA" w={580} m="rage" glow="#FF3B3B" alt cy={555} />;
 export const T29j: React.FC = () => <NuncaV k="COL" up="COLOMBIA" w={560} m="terror" glow="#FF3B3B" mood="panic" />;
+// Ecuador (serie "¿A quién nunca ha ganado X?")
+export const TECUa: React.FC = () => <NuncaV k="ECU" up="ECUADOR" w={600} m="rage" glow="#FF3B3B" />;
