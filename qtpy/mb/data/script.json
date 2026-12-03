@@ -849,8 +849,8 @@
   },
   "r_CAMa": {
    "id": "r_CAMa",
-   "text": "Y Centroamérica, ¡en ráfaga! Todas las ruletas a la vez.",
-   "say": "Y Centroamérica, ¡en ráfaga! Todas las ruletas a la vez.",
+   "text": "Y Centroamérica, ¡en ráfaga! Aquí la más famosa es también la más valiosa.",
+   "say": "Y Centroamérica, ¡en ráfaga! Aquí la más famosa es también la más valiosa.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -863,8 +863,8 @@
   },
   "r_CARa": {
    "id": "r_CARa",
-   "text": "El Caribe, ¡en ráfaga! Siete ruletas de golpe.",
-   "say": "El Caribe, ¡en ráfaga! Siete ruletas de golpe.",
+   "text": "El Caribe, ¡en ráfaga! Todos a la vez.",
+   "say": "El Caribe, ¡en ráfaga! Todos a la vez.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -1010,8 +1010,8 @@
   },
   "r_SUDa": {
    "id": "r_SUDa",
-   "text": "Ráfaga sudamericana: ¡seis ruletas a la vez!",
-   "say": "Ráfaga sudamericana: ¡seis ruletas a la vez!",
+   "text": "Ráfaga sudamericana: ¡seis países a la vez!",
+   "say": "Ráfaga sudamericana: ¡seis países a la vez!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -1157,8 +1157,8 @@
   },
   "r_AFRa": {
    "id": "r_AFRa",
-   "text": "Y ahora, ¡la ráfaga más grande! Nueve ruletas africanas a la vez.",
-   "say": "Y ahora, ¡la ráfaga más grande! Nueve ruletas africanas a la vez.",
+   "text": "Y ahora, ¡la ráfaga más grande! Nueve países africanos a la vez.",
+   "say": "Y ahora, ¡la ráfaga más grande! Nueve países africanos a la vez.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
