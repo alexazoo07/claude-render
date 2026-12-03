@@ -1,0 +1,126 @@
+{
+"model": "eleven_turbo_v2_5",
+"plain": true,
+"lines": [
+{
+"id": "r_CAMa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y Centroamérica, ¡en ráfaga! Aquí la más famosa es también la más valiosa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAMa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y Centroamérica, ¡en ráfaga! Aquí la más famosa es también la más valiosa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAMa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y Centroamérica, ¡en ráfaga! Aquí la más famosa es también la más valiosa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CARa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Caribe, ¡en ráfaga! Todos a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CARa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Caribe, ¡en ráfaga! Todos a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CARa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Caribe, ¡en ráfaga! Todos a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUDa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga sudamericana: ¡seis países a la vez!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUDa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga sudamericana: ¡seis países a la vez!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUDa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga sudamericana: ¡seis países a la vez!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AFRa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, ¡la ráfaga más grande! Nueve países africanos a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AFRa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, ¡la ráfaga más grande! Nueve países africanos a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AFRa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, ¡la ráfaga más grande! Nueve países africanos a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+}
+]
+}
