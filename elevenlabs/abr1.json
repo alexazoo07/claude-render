@@ -1,0 +1,1134 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "h1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina y Brasil llevan más de cien años peleándose por todo.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h2",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡Messi es el mejor de la historia, che!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h3",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "¡Pelé ganó tres Mundiales, hermano!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero... ¿y si un día dejaran de pelear... y se convirtieran en un solo país?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sería el segundo país más grande del planeta. Tendría ocho estrellas en la camiseta...",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "...y un problema enorme: ¿quién lleva el brazalete de capitán?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "b1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Primero, hay que hacerlo oficial. Y como Uruguay está justo en medio de los dos... le toca hacer de cura.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "b2",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Argentina... ¿aceptás a Brasil, aunque ahora tenga más Libertadores que vos?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "b3",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "...Sí, acepto. Pero que no se repita.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "b4",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Brasil... ¿aceptás a Argentina, con sus tres estrellas?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "b5",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "¡Aceito! Igual las mías son cinco.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "b6",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Entonces los declaro... ¡un solo país!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nuevo país, nuevo nombre. Y aquí empezó la primera pelea.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n2",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "Argenbrasil. Suena bien, ¿no?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n3",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "¡Nada disso! ¡Brasentina!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Así que lo votaron sus vecinos.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ganó... ¡Brasentina!",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n6",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡Pero si la A va antes que la B!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n7",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "Detalles, hermano.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "La bandera: el verde y el amarillo de Brasil...",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "...las franjas celestes de Argentina... y en el centro, el Sol de Mayo.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f3",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "Bueno... la verdad, quedó linda.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ahora, el tamaño. Brasil tiene ocho millones y medio de kilómetros cuadrados. Argentina, casi dos millones ochocientos mil.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Juntos: más de once millones. El segundo país más grande del mundo.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s3",
+"voice": "AQkGeuTY47dqKKfZBMOO",
+"text": "Eh... perdón, ¿qué? ¡Ese puesto era mío!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s4",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "Tranquilos. El primero sigo siendo yo.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia sigue muy lejos, con más de diecisiete millones. Pero Canadá baja al tercer puesto.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "v1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Con ese tamaño, Brasentina tendría diez vecinos. Uruguay, Paraguay, Bolivia, Chile, Perú, Colombia, Venezuela, Guyana, Surinam...",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "v2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "...y Francia, por la Guayana Francesa.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "v3",
+"voice": "wF7p6L9pwDvZVDoqbRiE",
+"text": "Bonjour, vecinos.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "v4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "De toda Sudamérica, solo un país se libraría de tenerla al lado: Ecuador.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "v5",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "¡Uf! Por poquito.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "v6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y peor lo tendría Uruguay: todas sus fronteras por tierra serían con Brasentina.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "v7",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Esperen... ¿estoy rodeado?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "p1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y cuánta gente viviría ahí? Brasil tiene unos doscientos trece millones de habitantes. Argentina, unos cuarenta y seis.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "p2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Juntos, casi doscientos sesenta millones. Y aquí viene una carrera muy apretada... contra Pakistán.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "p3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasentina sería el quinto país más poblado del mundo... ¡por solo unas doscientas sesenta mil personas!",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "p4",
+"voice": "xOIP6U1wFJZGZqtVhMKY",
+"text": "¿Por tan poco? ¡Eso es un barrio!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Luego, la capital. Y esto ya fue una guerra.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c2",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "Buenos Aires, obvio. Tango, asado y el Obelisco.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c3",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "Brasília fue construida para ser capital, hermano. ¡Y Río tiene el Cristo!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Al menos, en algo están de acuerdo: Buenos Aires y Brasília tienen exactamente la misma hora.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "La solución diplomática: poner la capital justo en la frontera... en las Cataratas del Iguazú.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c6",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "Bueno... con esas vistas, acepto.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y en qué idioma hablarían? Uno habla español, el otro portugués...",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Así que el idioma oficial sería... el portuñol.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i3",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡Obrigado, che! ¡Qué legal!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i4",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "¡Bárbaro, mano! ¡Tá bom!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En la cocina, otra batalla: asado contra churrasco.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k2",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "El asado se hace a la leña, despacito.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k3",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "Churrasco con espeto, ¡y que no pare de venir carne!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil es el mayor productor de café del mundo... y en Argentina el mate es casi una religión.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Así que en Brasentina, el desayuno sería con café... y la tarde, con mate.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k6",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "Y el dulce de leche lo inventamos nosotros.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k7",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "Doce de leite, hermano. ¡Es nuestro!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k8",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Perdón... ¿alguien me preguntó a mí?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y el dinero? Según el FMI, juntas sumarían unos tres coma cuatro billones de dólares al año.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sería la octava economía del mundo... por delante de Rusia y de Italia.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e3",
+"voice": "rkete3wyUhPTNZKpj30r",
+"text": "Mamma mia... ¿y estos de dónde salieron?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Por cierto: si te está gustando el vídeo, dale a suscribirte. Es gratis, y a Brasentina le haría ilusión.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, lo que de verdad importa: el fútbol. Abramos la vitrina.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mundiales: cinco de Brasil y tres de Argentina. Ocho estrellas. El doble que Alemania o Italia.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Copas América: veinticinco. Más de la mitad de todas las que se han jugado.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Copas Libertadores: cincuenta y una de sesenta y siete.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y Balones de Oro: los ocho de Messi, más los cinco de Ronaldo, Rivaldo, Ronaldinho y Kaká. Trece.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t6",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "Sí, sí, muchas estrellas... pero el último Mundial lo gané yo.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t7",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "Ni me lo recuerdes.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "x1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eso sí, se acabaría uno de los mejores clásicos del mundo: Argentina contra Brasil.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "x2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Más de cien partidos jugados... y casi empatados: cuarenta y uno a cuarenta para Brasil, con veinticinco empates.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "x3",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡Eso está mal contado!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "x4",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "Está perfecto.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "x5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y es que cada federación cuenta los partidos a su manera.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero lo mejor sería el once. Hicimos un draft con lo mejor de la historia de los dos países.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portero.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d3",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "Alisson.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d4",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡El Dibu atajó un Mundial!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Se queda el Dibu. Defensa: Cafú, Passarella, Thiago Silva y Roberto Carlos.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En el medio: Mascherano, Ronaldinho... y Maradona.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d7",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y arriba: Messi, Ronaldo Nazário... y Pelé.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d8",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Seis brasileños y cinco argentinos. Para nosotros, el mejor equipo de la historia.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d9",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El problema llegó al elegir al capitán.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d10",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "El capitán es Messi. Fin.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d11",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "¡Pelé, hermano! ¡Tres Mundiales!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d12",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Lo decidieron con una moneda... y cayó de canto.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "w1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y si Brasentina hubiera jugado el Mundial 2026?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "w2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En la realidad, España le ganó la final a Argentina uno a cero, con gol de Ferran Torres en la prórroga.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "w3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Habría cambiado algo con los cracks brasileños en el campo? Nunca lo sabremos.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "w4",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "Ni lo vais a saber.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Así que... ¿funcionaría Brasentina?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pues duró hasta el primer partido de su nueva liga. Boca contra Flamengo, minuto noventa... penal dudoso.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z3",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡No fue nada! ¡Se tiró!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z4",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "¡Penal clarísimo!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y así, Brasentina se separó... después de un solo partido.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Qué dos países juntamos en el próximo vídeo? Déjalo en los comentarios... y suscríbete para no perdértelo.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}

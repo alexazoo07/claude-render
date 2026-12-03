@@ -1,0 +1,552 @@
+[
+[
+"hook",
+[
+[
+"h1",
+"N",
+"Argentina y Brasil llevan más de cien años peleándose por todo."
+],
+[
+"h2",
+"ARG",
+"¡Messi es el mejor de la historia, che!"
+],
+[
+"h3",
+"BRA",
+"¡Pelé ganó tres Mundiales, hermano!"
+],
+[
+"h4",
+"N",
+"Pero... ¿y si un día dejaran de pelear... y se convirtieran en un solo país?"
+],
+[
+"h5",
+"N",
+"Sería el segundo país más grande del planeta. Tendría ocho estrellas en la camiseta..."
+],
+[
+"h6",
+"N",
+"...y un problema enorme: ¿quién lleva el brazalete de capitán?"
+]
+]
+],
+[
+"boda",
+[
+[
+"b1",
+"N",
+"Primero, hay que hacerlo oficial. Y como Uruguay está justo en medio de los dos... le toca hacer de cura."
+],
+[
+"b2",
+"URY",
+"Argentina... ¿aceptás a Brasil, aunque ahora tenga más Libertadores que vos?"
+],
+[
+"b3",
+"ARG",
+"...Sí, acepto. Pero que no se repita."
+],
+[
+"b4",
+"URY",
+"Brasil... ¿aceptás a Argentina, con sus tres estrellas?"
+],
+[
+"b5",
+"BRA",
+"¡Aceito! Igual las mías son cinco."
+],
+[
+"b6",
+"URY",
+"Entonces los declaro... ¡un solo país!"
+]
+]
+],
+[
+"nombre",
+[
+[
+"n1",
+"N",
+"Nuevo país, nuevo nombre. Y aquí empezó la primera pelea."
+],
+[
+"n2",
+"ARG",
+"Argenbrasil. Suena bien, ¿no?"
+],
+[
+"n3",
+"BRA",
+"¡Nada disso! ¡Brasentina!"
+],
+[
+"n4",
+"N",
+"Así que lo votaron sus vecinos."
+],
+[
+"n5",
+"N",
+"Y ganó... ¡Brasentina!"
+],
+[
+"n6",
+"ARG",
+"¡Pero si la A va antes que la B!"
+],
+[
+"n7",
+"BRA",
+"Detalles, hermano."
+]
+]
+],
+[
+"bandera",
+[
+[
+"f1",
+"N",
+"La bandera: el verde y el amarillo de Brasil..."
+],
+[
+"f2",
+"N",
+"...las franjas celestes de Argentina... y en el centro, el Sol de Mayo."
+],
+[
+"f3",
+"ARG",
+"Bueno... la verdad, quedó linda."
+]
+]
+],
+[
+"tamano",
+[
+[
+"s1",
+"N",
+"Ahora, el tamaño. Brasil tiene ocho millones y medio de kilómetros cuadrados. Argentina, casi dos millones ochocientos mil."
+],
+[
+"s2",
+"N",
+"Juntos: más de once millones. El segundo país más grande del mundo."
+],
+[
+"s3",
+"CAN",
+"Eh... perdón, ¿qué? ¡Ese puesto era mío!"
+],
+[
+"s4",
+"RUS",
+"Tranquilos. El primero sigo siendo yo."
+],
+[
+"s5",
+"N",
+"Rusia sigue muy lejos, con más de diecisiete millones. Pero Canadá baja al tercer puesto."
+]
+]
+],
+[
+"vecinos",
+[
+[
+"v1",
+"N",
+"Con ese tamaño, Brasentina tendría diez vecinos. Uruguay, Paraguay, Bolivia, Chile, Perú, Colombia, Venezuela, Guyana, Surinam..."
+],
+[
+"v2",
+"N",
+"...y Francia, por la Guayana Francesa."
+],
+[
+"v3",
+"FRA",
+"Bonjour, vecinos."
+],
+[
+"v4",
+"N",
+"De toda Sudamérica, solo un país se libraría de tenerla al lado: Ecuador."
+],
+[
+"v5",
+"ECU",
+"¡Uf! Por poquito."
+],
+[
+"v6",
+"N",
+"Y peor lo tendría Uruguay: todas sus fronteras por tierra serían con Brasentina."
+],
+[
+"v7",
+"URY",
+"Esperen... ¿estoy rodeado?"
+]
+]
+],
+[
+"poblacion",
+[
+[
+"p1",
+"N",
+"¿Y cuánta gente viviría ahí? Brasil tiene unos doscientos trece millones de habitantes. Argentina, unos cuarenta y seis."
+],
+[
+"p2",
+"N",
+"Juntos, casi doscientos sesenta millones. Y aquí viene una carrera muy apretada... contra Pakistán."
+],
+[
+"p3",
+"N",
+"Brasentina sería el quinto país más poblado del mundo... ¡por solo unas doscientas sesenta mil personas!"
+],
+[
+"p4",
+"PAK",
+"¿Por tan poco? ¡Eso es un barrio!"
+]
+]
+],
+[
+"capital",
+[
+[
+"c1",
+"N",
+"Luego, la capital. Y esto ya fue una guerra."
+],
+[
+"c2",
+"ARG",
+"Buenos Aires, obvio. Tango, asado y el Obelisco."
+],
+[
+"c3",
+"BRA",
+"Brasília fue construida para ser capital, hermano. ¡Y Río tiene el Cristo!"
+],
+[
+"c4",
+"N",
+"Al menos, en algo están de acuerdo: Buenos Aires y Brasília tienen exactamente la misma hora."
+],
+[
+"c5",
+"N",
+"La solución diplomática: poner la capital justo en la frontera... en las Cataratas del Iguazú."
+],
+[
+"c6",
+"BRA",
+"Bueno... con esas vistas, acepto."
+]
+]
+],
+[
+"idioma",
+[
+[
+"i1",
+"N",
+"¿Y en qué idioma hablarían? Uno habla español, el otro portugués..."
+],
+[
+"i2",
+"N",
+"Así que el idioma oficial sería... el portuñol."
+],
+[
+"i3",
+"ARG",
+"¡Obrigado, che! ¡Qué legal!"
+],
+[
+"i4",
+"BRA",
+"¡Bárbaro, mano! ¡Tá bom!"
+]
+]
+],
+[
+"comida",
+[
+[
+"k1",
+"N",
+"En la cocina, otra batalla: asado contra churrasco."
+],
+[
+"k2",
+"ARG",
+"El asado se hace a la leña, despacito."
+],
+[
+"k3",
+"BRA",
+"Churrasco con espeto, ¡y que no pare de venir carne!"
+],
+[
+"k4",
+"N",
+"Brasil es el mayor productor de café del mundo... y en Argentina el mate es casi una religión."
+],
+[
+"k5",
+"N",
+"Así que en Brasentina, el desayuno sería con café... y la tarde, con mate."
+],
+[
+"k6",
+"ARG",
+"Y el dulce de leche lo inventamos nosotros."
+],
+[
+"k7",
+"BRA",
+"Doce de leite, hermano. ¡Es nuestro!"
+],
+[
+"k8",
+"URY",
+"Perdón... ¿alguien me preguntó a mí?"
+]
+]
+],
+[
+"economia",
+[
+[
+"e1",
+"N",
+"¿Y el dinero? Según el FMI, juntas sumarían unos tres coma cuatro billones de dólares al año."
+],
+[
+"e2",
+"N",
+"Sería la octava economía del mundo... por delante de Rusia y de Italia."
+],
+[
+"e3",
+"ITA",
+"Mamma mia... ¿y estos de dónde salieron?"
+],
+[
+"e4",
+"N",
+"Por cierto: si te está gustando el vídeo, dale a suscribirte. Es gratis, y a Brasentina le haría ilusión."
+]
+]
+],
+[
+"vitrina",
+[
+[
+"t1",
+"N",
+"Y ahora, lo que de verdad importa: el fútbol. Abramos la vitrina."
+],
+[
+"t2",
+"N",
+"Mundiales: cinco de Brasil y tres de Argentina. Ocho estrellas. El doble que Alemania o Italia."
+],
+[
+"t3",
+"N",
+"Copas América: veinticinco. Más de la mitad de todas las que se han jugado."
+],
+[
+"t4",
+"N",
+"Copas Libertadores: cincuenta y una de sesenta y siete."
+],
+[
+"t5",
+"N",
+"Y Balones de Oro: los ocho de Messi, más los cinco de Ronaldo, Rivaldo, Ronaldinho y Kaká. Trece."
+],
+[
+"t6",
+"ESP",
+"Sí, sí, muchas estrellas... pero el último Mundial lo gané yo."
+],
+[
+"t7",
+"ARG",
+"Ni me lo recuerdes."
+]
+]
+],
+[
+"clasico",
+[
+[
+"x1",
+"N",
+"Eso sí, se acabaría uno de los mejores clásicos del mundo: Argentina contra Brasil."
+],
+[
+"x2",
+"N",
+"Más de cien partidos jugados... y casi empatados: cuarenta y uno a cuarenta para Brasil, con veinticinco empates."
+],
+[
+"x3",
+"ARG",
+"¡Eso está mal contado!"
+],
+[
+"x4",
+"BRA",
+"Está perfecto."
+],
+[
+"x5",
+"N",
+"Y es que cada federación cuenta los partidos a su manera."
+]
+]
+],
+[
+"draft",
+[
+[
+"d1",
+"N",
+"Pero lo mejor sería el once. Hicimos un draft con lo mejor de la historia de los dos países."
+],
+[
+"d2",
+"N",
+"Portero."
+],
+[
+"d3",
+"BRA",
+"Alisson."
+],
+[
+"d4",
+"ARG",
+"¡El Dibu atajó un Mundial!"
+],
+[
+"d5",
+"N",
+"Se queda el Dibu. Defensa: Cafú, Passarella, Thiago Silva y Roberto Carlos."
+],
+[
+"d6",
+"N",
+"En el medio: Mascherano, Ronaldinho... y Maradona."
+],
+[
+"d7",
+"N",
+"Y arriba: Messi, Ronaldo Nazário... y Pelé."
+],
+[
+"d8",
+"N",
+"Seis brasileños y cinco argentinos. Para nosotros, el mejor equipo de la historia."
+],
+[
+"d9",
+"N",
+"El problema llegó al elegir al capitán."
+],
+[
+"d10",
+"ARG",
+"El capitán es Messi. Fin."
+],
+[
+"d11",
+"BRA",
+"¡Pelé, hermano! ¡Tres Mundiales!"
+],
+[
+"d12",
+"N",
+"Lo decidieron con una moneda... y cayó de canto."
+]
+]
+],
+[
+"final",
+[
+[
+"w1",
+"N",
+"¿Y si Brasentina hubiera jugado el Mundial 2026?"
+],
+[
+"w2",
+"N",
+"En la realidad, España le ganó la final a Argentina uno a cero, con gol de Ferran Torres en la prórroga."
+],
+[
+"w3",
+"N",
+"¿Habría cambiado algo con los cracks brasileños en el campo? Nunca lo sabremos."
+],
+[
+"w4",
+"ESP",
+"Ni lo vais a saber."
+]
+]
+],
+[
+"divorcio",
+[
+[
+"z1",
+"N",
+"Así que... ¿funcionaría Brasentina?"
+],
+[
+"z2",
+"N",
+"Pues duró hasta el primer partido de su nueva liga. Boca contra Flamengo, minuto noventa... penal dudoso."
+],
+[
+"z3",
+"ARG",
+"¡No fue nada! ¡Se tiró!"
+],
+[
+"z4",
+"BRA",
+"¡Penal clarísimo!"
+],
+[
+"z5",
+"N",
+"Y así, Brasentina se separó... después de un solo partido."
+],
+[
+"z6",
+"N",
+"¿Qué dos países juntamos en el próximo vídeo? Déjalo en los comentarios... y suscríbete para no perdértelo."
+]
+]
+]
+]
