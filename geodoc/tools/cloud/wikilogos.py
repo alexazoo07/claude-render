@@ -13,8 +13,22 @@ def get(u):
         except Exception as e:
             print("  reintento", k, e); time.sleep(2 + 3 * k)
     raise RuntimeError(u)
+def p154(title):
+    q = "https://en.wikipedia.org/w/api.php?format=json&action=query&redirects=1&prop=pageprops&titles=" + urllib.parse.quote(title)
+    pg = list(json.loads(get(q))["query"]["pages"].values())[0]
+    qid = pg.get("pageprops", {}).get("wikibase_item")
+    if not qid: return None
+    e = json.loads(get(f"https://www.wikidata.org/w/api.php?format=json&action=wbgetentities&props=claims&ids={qid}"))["entities"][qid]
+    vals = [c["mainsnak"].get("datavalue", {}).get("value") for c in e.get("claims", {}).get("P154", [])]
+    vals = [v for v in vals if v]
+    svg = [v for v in vals if v.lower().endswith(".svg")]
+    return (svg or vals or [None])[-1] if len(vals) > 1 and svg else (vals[0] if vals else None)
 bad = []
 for key, fn in files.items():
+    if fn.startswith("wiki:"):
+        fn = p154(fn[5:])
+        if not fn: bad.append(key); print("SIN P154", key); continue
+        print(key, "->", fn)
     url = None
     for host in ["en.wikipedia.org", "commons.wikimedia.org", "nl.wikipedia.org", "fr.wikipedia.org"]:
         q = f"https://{host}/w/api.php?format=json&action=query&prop=imageinfo&iiprop=url&iiurlwidth=900&titles=" + urllib.parse.quote("File:" + fn)
