@@ -165,7 +165,7 @@ def paste_c(base, im, x, y, alpha=1.0):
 WORLD = (10250.0, 4650.0, 15800.0)
 def view_for(iso):
     b = mbox(iso); bw, bh = b[2] - b[0], b[3] - b[1]
-    w = max(bw * 2.0, bh * 2.0 * 16 / 9, 700.0)
+    w = max(bw * (1.45 if iso == 'RUS' else 2.0), bh * 2.0 * 16 / 9, 700.0)
     cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
     s = w / W
     return (cx + 70 * s, cy + 40 * s, w)
@@ -193,7 +193,11 @@ for sp in SPS:
     isos = SPV[sp['type']]
     if isos is None: v = (10250.0, 4500.0, 15200.0)
     elif sp['type'] == 'versus': v = view_box(isos, 2.6, up=40)
-    elif sp['type'] == 'rum': v = view_box(isos, 1.25, up=120)
+    elif sp['type'] == 'rum':
+        bs = np.array([mbox(i) for i in isos]); bm = ee.to_px(-64.75, 32.3)
+        b = (bs[:, 0].min(), min(bs[:, 1].min(), bm[1] - 150), max(bs[:, 2].max(), bm[0] + 150), bs[:, 3].max())
+        w_ = max((b[2] - b[0]) * 1.2, (b[3] - b[1]) * 1.3 * 16 / 9); s_ = w_ / W
+        v = ((b[0] + b[2]) / 2 + 40 * s_, (b[1] + b[3]) / 2 - 140 * s_, w_)
     elif sp['type'] == 'redbull': v = view_box(isos, 1.55, up=-60)
     else: v = view_box(isos, 1.35, up=60)
     SEG.append((sp['t0'] - 0.45, 1.3, v, 0.004))
@@ -824,13 +828,13 @@ def special_hud(t, base, cam):
                 dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 520, 150, DARK, YEL, 4)
                 im = logo_card('BACARDI', 70, 'Bacardí'); l.alpha_composite(im, (ox + 260 - im.width // 2, oy + 14))
                 txt(dd, (ox + 260, oy + 118), 'NACIÓ EN CUBA EN 1862', font(30), (255, 255, 255), 'mm')
-            panel(lay, (1080, 240, 1600, 390), bc, back((t - tb) / 0.4))
+            panel(lay, (1250, 520, 1770, 670), bc, back((t - tb) / 0.4))
             if t >= ta:
                 def bm(l, ox, oy):
                     dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 300, 56, CREAM, INK, 3, 14)
                     txt(dd, (ox + 150, oy + 28), 'SEDE: BERMUDAS', font(26), INK, 'mm')
                 q = to_scr(*BERMUDA, cam)
-                panel(lay, (q[0] - 150, q[1] - 90, q[0] + 150, q[1] - 34), bm, back((t - ta) / 0.4))
+                panel(lay, (q[0] - 150, q[1] + 30, q[0] + 150, q[1] + 86), bm, back((t - ta) / 0.4))
                 dl.ellipse((q[0] - 8, q[1] - 8, q[0] + 8, q[1] + 8), fill=YEL + (255,), outline=INK + (255,), width=3)
     elif ty == 'quiz':
         tm = sp_times(sp)
@@ -930,9 +934,15 @@ def special_hud(t, base, cam):
             for j, (key, nm, f2, val) in enumerate(RANK):
                 tt = wt(ids[1], names[j]) if j else t_a
                 ap = back((t - tt + 0.1) / 0.35)
-                if ap <= 0: continue
                 col = j // 5; row = j % 5
                 x = ox + 30 + col * 600; y = oy + 84 + row * 92
+                if ap <= 0:
+                    a0 = min(1, max(0, (t - L[ids[0]]['t0'] - 0.5 - 0.12 * j) / 0.3))
+                    if a0 > 0:
+                        dd.rounded_rectangle((x, y, x + 580, y + 80), 16, fill=(238, 232, 215, int(255 * a0)), outline=(225, 218, 200, 255), width=2)
+                        txt(dd, (x + 36, y + 40), str(j + 1), font(36), (200, 140, 20, int(255 * a0)), 'mm')
+                        txt(dd, (x + 290, y + 40), '?', font(44), (175, 168, 150, int(255 * a0)), 'mm')
+                    continue
                 dd.rounded_rectangle((x, y, x + 580, y + 80), 16, fill=(255, 255, 255, int(255 * min(1, ap))), outline=(225, 218, 200, 255), width=2)
                 txt(dd, (x + 36, y + 40), str(j + 1), font(36), (200, 140, 20), 'mm')
                 im = logo_card(key, 60, nm)
