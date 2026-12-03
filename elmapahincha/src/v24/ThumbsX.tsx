@@ -375,3 +375,87 @@ export const T29i: React.FC = () => <NuncaV k="COL" up="COLOMBIA" w={580} m="rag
 export const T29j: React.FC = () => <NuncaV k="COL" up="COLOMBIA" w={560} m="terror" glow="#FF3B3B" mood="panic" />;
 // Ecuador (serie "¿A quién nunca ha ganado X?")
 export const TECUa: React.FC = () => <NuncaV k="ECU" up="ECUADOR" w={600} m="rage" glow="#FF3B3B" />;
+
+// ================================================================ Sueldos (¿Cuánto cobra un futbolista en cada país?) · formatos antiguos
+const GRN = '#7CFF8A';
+const Bag: React.FC<{x: number; y: number; s: number; rot?: number}> = ({x, y, s, rot = 0}) => (
+	<svg width={s} height={s * 1.1} viewBox="0 0 100 110" style={{position: 'absolute', left: x - s / 2, top: y - s / 2, transform: `rotate(${rot}deg)`, overflow: 'visible', filter: 'drop-shadow(0 8px 0 rgba(0,0,0,0.45))'}}>
+		<path d="M36 22 Q30 8 40 6 L60 6 Q70 8 64 22 Z" fill="#C99A3A" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+		<path d="M34 24 H66" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+		<path d="M36 26 Q6 46 10 78 Q14 104 50 104 Q86 104 90 78 Q94 46 64 26 Z" fill="#E8B84B" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+		<path d="M22 48 Q18 66 24 82" stroke="#FFE7A3" strokeWidth={6} fill="none" strokeLinecap="round" />
+		<text x={52} y={86} textAnchor="middle" fontFamily={LILITA} fontSize={46} fill="#2E7D32" stroke={INK} strokeWidth={4} paintOrder="stroke">€</text>
+	</svg>
+);
+const Bills: React.FC<{x: number; y: number; w: number; rot?: number; n?: number}> = ({x, y, w, rot = 0, n = 5}) => (
+	<div style={{position: 'absolute', left: x - w / 2, top: y, transform: `rotate(${rot}deg)`}}>
+		{Array.from({length: n}).map((_, i) => (
+			<div key={i} style={{position: 'absolute', left: (i % 2) * 10, top: -i * (w * 0.11), width: w, height: w * 0.46, borderRadius: w * 0.04, background: '#6BCB77', border: `${w * 0.025}px solid ${INK}`, boxShadow: '0 6px 0 rgba(0,0,0,0.35)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+				<div style={{width: w * 0.3, height: w * 0.3, borderRadius: '50%', background: '#A8E6A1', border: `${w * 0.02}px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: LILITA, fontSize: w * 0.2, color: '#1E5E2A'}}>€</div>
+			</div>
+		))}
+	</div>
+);
+// 1: big England in the centre, world of flags (layout of the "nunca ha ganado" series)
+export const TSX1: React.FC = () => (
+	<Base>
+		<Bg cam={WORLD_CAM} mood="shock" />
+		<Vig />
+		<div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080}}><Glow c={GOLD}><StickerX k="ENG" w={560} x={960} y={560} m="evil" look={[0, 0.1]} /></Glow></div>
+		<Bag x={470} y={600} s={210} rot={-10} /><Bag x={1460} y={600} s={230} rot={9} />
+		<Bills x={1520} y={820} w={200} rot={-8} n={4} /><Bills x={420} y={830} w={180} rot={7} n={3} />
+		<TT parts={[['¿CUÁNTO COBRA UN']]} size={112} sw={0.1} style={{top: 20}} />
+		<TT parts={[['FUTBOLISTA?', YEL]]} size={150} sw={0.1} style={{top: 900}} />
+	</Base>
+);
+// 2: Argentina vs England with the monthly salaries
+export const TSX2: React.FC = () => (
+	<Base>
+		<Bg cam={{x: 1500, y: 800, z: 0.9}} blur={5} dark={0.35} />
+		<Vig o={0.6} />
+		<div style={{position: 'absolute', left: 0, top: 140, width: 960, height: 940}}><Glow c={RED}><StickerX k="ARG" w={330} x={440} y={470} m="cry" look={[0.6, 0]} /></Glow></div>
+		<div style={{position: 'absolute', left: 960, top: 140, width: 960, height: 940}}><Glow c={GOLD}><StickerX k="ENG" w={600} x={500} y={470} m="evil" look={[-0.6, 0]} /></Glow></div>
+		<VsX x={960} y={560} d={210} />
+		<TT parts={[['9.400 €', RED]]} size={120} sw={0.1} style={{top: 30, left: 0, width: 960, right: 'auto'}} />
+		<TT parts={[['346.000 €', GRN]]} size={120} sw={0.1} style={{top: 30, left: 960, width: 960, right: 'auto'}} />
+		<TT parts={[['AL MES', '#fff']]} size={120} sw={0.1} style={{top: 920}} />
+	</Base>
+);
+// 3: the big number
+export const TSX3: React.FC = () => (
+	<Base>
+		<Bg cam={EU_CAM} mood="shock" dark={0.3} />
+		<Vig />
+		<div style={{position: 'absolute', left: 0, top: 150, width: 900, height: 930}}><Glow c={GOLD}><StickerX k="ENG" w={520} x={430} y={480} m="evil" look={[0.6, 0]} /></Glow></div>
+		<Big n="×320" x={1390} y={500} size={330} c={GRN} />
+		<TT parts={[['SUELDOS', '#fff']]} size={92} sw={0.1} style={{top: 700, left: 930, right: 0}} />
+		<TT parts={[['ARGENTINOS', '#6CB4EE']]} size={92} sw={0.1} style={{top: 800, left: 930, right: 0}} />
+		<TT parts={[['UN FUTBOLISTA'], ['INGLÉS COBRA', YEL]]} size={100} sw={0.1} style={{top: 26}} />
+	</Base>
+);
+// 4: split · poor side vs rich storm
+export const TSX4: React.FC = () => (
+	<Base>
+		<Bg cam={{x: 1764, y: 1250, z: 1.1}} dark={0.15} mood="panic" />
+		<RightClip><Storm /></RightClip>
+		<SplitBolt x={960} />
+		<div style={{position: 'absolute', left: 0, top: 140, width: 960, height: 940}}><Glow c={RED}><StickerX k="ARG" w={360} x={450} y={500} m="terror" look={[0.6, 0]} /></Glow></div>
+		<Ball k="ENG" d={290} x={1430} y={430} m="evil" look={[-0.5, 0]} /><Ball k="DEU" d={230} x={1730} y={640} m="evil" /><Ball k="ITA" d={230} x={1190} y={720} m="evil" /><Ball k="SAU" d={220} x={1560} y={850} m="evil" />
+		<Bag x={1790} y={330} s={150} rot={10} />
+		<Zap x={1100} y={330} s={140} rot={12} />
+		<TT parts={[['¿QUIÉN PAGA'], ['MÁS?', YEL]]} size={118} sw={0.1} style={{top: 20}} />
+	</Base>
+);
+// 5: richest vs poorest
+export const TSX5: React.FC = () => (
+	<Base>
+		<Bg cam={WORLD_CAM} mood="scared" dark={0.3} />
+		<Vig />
+		<div style={{position: 'absolute', left: 0, top: 170, width: 900, height: 910}}><Glow c={GOLD}><StickerX k="ENG" w={480} x={430} y={460} m="evil" look={[0.6, 0]} /></Glow></div>
+		<Crown x={430} y={250} w={230} rot={-8} />
+		<Ball k="EST" d={260} x={1120} y={480} m="cry" /><Ball k="IND" d={220} x={1440} y={560} m="terror" /><Ball k="CAN" d={210} x={1720} y={440} m="shock" />
+		<Stamp t="670 €/MES" x={1120} y={700} c={RED} size={58} rot={-6} />
+		<TT parts={[['Y EL QUE MENOS', RED]]} size={100} sw={0.1} style={{top: 900, left: 900, right: 0}} />
+		<TT parts={[['EL PAÍS QUE MÁS'], ['PAGA', YEL]]} size={104} sw={0.1} style={{top: 20}} />
+	</Base>
+);
