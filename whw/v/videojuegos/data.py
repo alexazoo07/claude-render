@@ -33,7 +33,7 @@ COUNTRIES = [
  dict(iso='KOR', name='Corea del Sur', say='Corea del Sur tiene', col=(0, 170, 200), bbox=(125.8, 129.7, 33.9, 38.7), iw=4.6,
       items=it([('PUBG', 'pubg', 127.8, 36.5)])),
  dict(iso='JPN', name='Japón', say='Japón tiene', col=(214, 40, 160), bbox=(128, 146, 30.5, 45.6), iw=9,
-      items=it([('Mario', 'mario', 135.5, 35.0), ('Pokémon', 'pokemon', 140.1, 36.4), ('Zelda', 'zelda', 141.0, 39.9), ('Sonic', 'sonic', 131.2, 32.9)])),
+      items=it([('Mario', 'mario', 135.8, 35.0), ('Pokémon', 'pokemon', 139.9, 36.3), ('Zelda', 'zelda', 139.8, 38.9), ('Sonic', 'sonic', 132.6, 33.5)])),
  dict(iso='AUS', name='Australia', say='Australia tiene', col=(160, 200, 80), bbox=(112.5, 154, -39.5, -10.5), iw=26,
       items=it([('Hollow Knight', 'hollowknight', 129, -24), ('Fruit Ninja', 'fruitninja', 143, -29.5)])),
 ]
