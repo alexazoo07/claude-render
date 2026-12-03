@@ -1,0 +1,1776 @@
+{
+"model": "eleven_turbo_v2_5",
+"plain": true,
+"lines": [
+{
+"id": "n_JPN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Japón: Toyota. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_JPN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Japón: Toyota. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_JPN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Japón: Toyota. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TWN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Taiwán: Asus contra te ese eme ce.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TWN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Taiwán: Asus contra te ese eme ce.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TWN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Taiwán: Asus contra te ese eme ce.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_TWN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto te ese eme ce!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_TWN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto te ese eme ce!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_TWN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto te ese eme ce!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_THA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tailandia: Kráting Dang contra pe te te.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_THA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tailandia: Kráting Dang contra pe te te.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_THA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Tailandia: Kráting Dang contra pe te te.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_THA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Kráting Dang!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_THA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Kráting Dang!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_THA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Kráting Dang!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VNM__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vietnam: VinFast contra Viettel.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VNM__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vietnam: VinFast contra Viettel.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VNM__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Vietnam: VinFast contra Viettel.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_VNM__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale VinFast!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_VNM__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale VinFast!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_VNM__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale VinFast!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MYS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malasia: Petronas. La más famosa y también la más valiosa: ¡sin ruleta! La de las famosas torres de Kuala Lumpur.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MYS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malasia: Petronas. La más famosa y también la más valiosa: ¡sin ruleta! La de las famosas torres de Kuala Lumpur.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MYS__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malasia: Petronas. La más famosa y también la más valiosa: ¡sin ruleta! La de las famosas torres de Kuala Lumpur.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SGP__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Singapur: Singapore Airlines contra de be ese.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SGP__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Singapur: Singapore Airlines contra de be ese.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SGP__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Singapur: Singapore Airlines contra de be ese.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_SGP__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana de be ese!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_SGP__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana de be ese!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_SGP__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana de be ese!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IDN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Indonesia: Indomie contra be ce a.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IDN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Indonesia: Indomie contra be ce a.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IDN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Indonesia: Indomie contra be ce a.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_IDN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Indomie!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_IDN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Indomie!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_IDN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Indomie!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PHL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Filipinas: Yólibi contra ese eme.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PHL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Filipinas: Yólibi contra ese eme.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PHL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Filipinas: Yólibi contra ese eme.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_PHL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Yólibi! En Filipinas tiene más restaurantes que McDonald's.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_PHL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Yólibi! En Filipinas tiene más restaurantes que McDonald's.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_PHL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Yólibi! En Filipinas tiene más restaurantes que McDonald's.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ASIa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga asiática: ¡todas las ruletas a la vez!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ASIa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga asiática: ¡todas las ruletas a la vez!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ASIa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga asiática: ¡todas las ruletas a la vez!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ASIb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Georgia, Borjomi. Armenia, Ararat. Azerbaiyán, Sócar. Líbano, Patchi. Omán, Amuásh. Sri Lanka, Dilmah. Laos, Beerlao. Camboya, Angkor.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ASIb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Georgia, Borjomi. Armenia, Ararat. Azerbaiyán, Sócar. Líbano, Patchi. Omán, Amuásh. Sri Lanka, Dilmah. Laos, Beerlao. Camboya, Angkor.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ASIb__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Georgia, Borjomi. Armenia, Ararat. Azerbaiyán, Sócar. Líbano, Patchi. Omán, Amuásh. Sri Lanka, Dilmah. Laos, Beerlao. Camboya, Angkor.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MEX__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México: Corona. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MEX__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México: Corona. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MEX__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México: Corona. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_USA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estados Unidos: Coca-Cola contra Ápol.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_USA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estados Unidos: Coca-Cola contra Ápol.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_USA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estados Unidos: Coca-Cola contra Ápol.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_USA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Ápol!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_USA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Ápol!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_USA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Ápol!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CAN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá: Tim Hórtons contra te de.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CAN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá: Tim Hórtons contra te de.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CAN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá: Tim Hórtons contra te de.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CAN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale te de!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CAN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale te de!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CAN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale te de!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAMa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y Centroamérica, ¡en ráfaga! Todas las ruletas a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAMa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y Centroamérica, ¡en ráfaga! Todas las ruletas a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAMa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y Centroamérica, ¡en ráfaga! Todas las ruletas a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAMb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guatemala, Pollo Campero. Belice, Belikin. El Salvador, Boquitas Diana. Honduras, Salva Vida. Nicaragua, Flor de Caña. Costa Rica, Imperial. Panamá, Copa Airlines.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAMb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guatemala, Pollo Campero. Belice, Belikin. El Salvador, Boquitas Diana. Honduras, Salva Vida. Nicaragua, Flor de Caña. Costa Rica, Imperial. Panamá, Copa Airlines.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAMb__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guatemala, Pollo Campero. Belice, Belikin. El Salvador, Boquitas Diana. Honduras, Salva Vida. Nicaragua, Flor de Caña. Costa Rica, Imperial. Panamá, Copa Airlines.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CARa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Caribe, ¡en ráfaga! Siete ruletas de golpe.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CARa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Caribe, ¡en ráfaga! Siete ruletas de golpe.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CARa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Caribe, ¡en ráfaga! Siete ruletas de golpe.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CARb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuba, Havana Club. Jamaica, Red Stripe. Haití, Barbancourt. República Dominicana, Presidente. Bahamas, Kálik. Barbados, Mount Gay. Trinidad y Tobago, Ripáblic Banc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CARb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuba, Havana Club. Jamaica, Red Stripe. Haití, Barbancourt. República Dominicana, Presidente. Bahamas, Kálik. Barbados, Mount Gay. Trinidad y Tobago, Ripáblic Banc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CARb__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuba, Havana Club. Jamaica, Red Stripe. Haití, Barbancourt. República Dominicana, Presidente. Bahamas, Kálik. Barbados, Mount Gay. Trinidad y Tobago, Ripáblic Banc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_COL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Colombia: Juan Valdez contra Ecopetrol.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_COL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Colombia: Juan Valdez contra Ecopetrol.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_COL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Colombia: Juan Valdez contra Ecopetrol.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_COL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Ecopetrol!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_COL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Ecopetrol!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_COL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Ecopetrol!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VEN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Venezuela: Harina Pan contra pe de uve ese a.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VEN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Venezuela: Harina Pan contra pe de uve ese a.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VEN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Venezuela: Harina Pan contra pe de uve ese a.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_VEN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Harina Pan! La de las arepas.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_VEN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Harina Pan! La de las arepas.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_VEN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Harina Pan! La de las arepas.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PER__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Perú: Inca Kola contra be ce pe.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PER__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Perú: Inca Kola contra be ce pe.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PER__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Perú: Inca Kola contra be ce pe.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_PER__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto be ce pe!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_PER__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto be ce pe!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_PER__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto be ce pe!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BRA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil: Havaianas contra Itaú.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BRA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil: Havaianas contra Itaú.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BRA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil: Havaianas contra Itaú.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_BRA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Itaú!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_BRA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Itaú!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_BRA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Itaú!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARG__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina: Mercado Libre. La más famosa y también la más valiosa: ¡sin ruleta! Nació en un garaje de Buenos Aires en mil novecientos noventa y nueve.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARG__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina: Mercado Libre. La más famosa y también la más valiosa: ¡sin ruleta! Nació en un garaje de Buenos Aires en mil novecientos noventa y nueve.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARG__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina: Mercado Libre. La más famosa y también la más valiosa: ¡sin ruleta! Nació en un garaje de Buenos Aires en mil novecientos noventa y nueve.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chile: Casillero del Diablo contra Banco de Chile.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chile: Casillero del Diablo contra Banco de Chile.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chile: Casillero del Diablo contra Banco de Chile.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CHL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Casillero del Diablo! El dueño decía que el diablo vivía en su bodega, para asustar a los ladrones.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CHL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Casillero del Diablo! El dueño decía que el diablo vivía en su bodega, para asustar a los ladrones.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CHL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Casillero del Diablo! El dueño decía que el diablo vivía en su bodega, para asustar a los ladrones.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUDa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga sudamericana: ¡seis ruletas a la vez!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUDa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga sudamericana: ¡seis ruletas a la vez!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUDa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga sudamericana: ¡seis ruletas a la vez!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUDb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guyana, El Dorado. Surinam, Parbo. Ecuador, Pílsener. Bolivia, Paceña. Paraguay, Pilsen. Uruguay, Conaprole.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUDb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guyana, El Dorado. Surinam, Parbo. Ecuador, Pílsener. Bolivia, Paceña. Paraguay, Pilsen. Uruguay, Conaprole.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUDb__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Guyana, El Dorado. Surinam, Parbo. Ecuador, Pílsener. Bolivia, Paceña. Paraguay, Pilsen. Uruguay, Conaprole.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Australia: UGG contra Comonuelz Banc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Australia: UGG contra Comonuelz Banc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUS__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Australia: UGG contra Comonuelz Banc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_AUS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Comonuelz Banc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_AUS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Comonuelz Banc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_AUS__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Comonuelz Banc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NZL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nueva Zelanda: Zespri contra Fonterra.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NZL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nueva Zelanda: Zespri contra Fonterra.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NZL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nueva Zelanda: Zespri contra Fonterra.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_NZL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Zespri!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_NZL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Zespri!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_NZL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Zespri!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_OCEa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en el Pacífico, ráfaga doble.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_OCEa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en el Pacífico, ráfaga doble.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_OCEa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en el Pacífico, ráfaga doble.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_OCEb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Fiyi, Fiji Water. Papúa Nueva Guinea, ese pe láguer.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_OCEb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Fiyi, Fiji Water. Papúa Nueva Guinea, ese pe láguer.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_OCEb__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Fiyi, Fiji Water. Papúa Nueva Guinea, ese pe láguer.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_EGY__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Egipto: EgyptAir contra ce i be.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_EGY__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Egipto: EgyptAir contra ce i be.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_EGY__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Egipto: EgyptAir contra ce i be.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_EGY__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto EgyptAir!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_EGY__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto EgyptAir!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_EGY__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto EgyptAir!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DZA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argelia: Hamud Bualem contra Sónatrach.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DZA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argelia: Hamud Bualem contra Sónatrach.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DZA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argelia: Hamud Bualem contra Sónatrach.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_DZA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Sónatrach!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_DZA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Sónatrach!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_DZA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Sónatrach!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MAR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Marruecos: Royal Air Maroc contra Atiyariwafa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MAR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Marruecos: Royal Air Maroc contra Atiyariwafa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MAR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Marruecos: Royal Air Maroc contra Atiyariwafa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_MAR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Royal Air Maroc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_MAR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Royal Air Maroc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_MAR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Royal Air Maroc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ETH__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Etiopía: Ethiopian Airlines. La más famosa y también la más valiosa: ¡sin ruleta! La aerolínea más grande de África.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ETH__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Etiopía: Ethiopian Airlines. La más famosa y también la más valiosa: ¡sin ruleta! La aerolínea más grande de África.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ETH__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Etiopía: Ethiopian Airlines. La más famosa y también la más valiosa: ¡sin ruleta! La aerolínea más grande de África.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KEN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kenia: Tusker contra Safaricom.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KEN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kenia: Tusker contra Safaricom.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KEN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kenia: Tusker contra Safaricom.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_KEN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Safaricom!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_KEN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Safaricom!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_KEN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Safaricom!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NGA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nigeria: Dangote. La más famosa y también la más valiosa: ¡sin ruleta! Su dueño es el hombre más rico de África.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NGA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nigeria: Dangote. La más famosa y también la más valiosa: ¡sin ruleta! Su dueño es el hombre más rico de África.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NGA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nigeria: Dangote. La más famosa y también la más valiosa: ¡sin ruleta! Su dueño es el hombre más rico de África.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZAF__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudáfrica: Nando's contra eme te ene.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZAF__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudáfrica: Nando's contra eme te ene.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZAF__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudáfrica: Nando's contra eme te ene.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ZAF__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... eme te ene!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ZAF__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... eme te ene!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ZAF__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... eme te ene!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AFRa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, ¡la ráfaga más grande! Nueve ruletas africanas a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AFRa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, ¡la ráfaga más grande! Nueve ruletas africanas a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AFRa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, ¡la ráfaga más grande! Nueve ruletas africanas a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AFRb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uganda, eme te ene. Tanzania, Kilimanjaro. R. D. del Congo, Primus. Ghana, Golden Tree. Angola, Cuca. Zambia, Mosi. Mozambique, dos eme. Zimbabue, Mazoe. Namibia, Windhoek.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AFRb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uganda, eme te ene. Tanzania, Kilimanjaro. R. D. del Congo, Primus. Ghana, Golden Tree. Angola, Cuca. Zambia, Mosi. Mozambique, dos eme. Zimbabue, Mazoe. Namibia, Windhoek.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AFRb__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uganda, eme te ene. Tanzania, Kilimanjaro. R. D. del Congo, Primus. Ghana, Golden Tree. Angola, Cuca. Zambia, Mosi. Mozambique, dos eme. Zimbabue, Mazoe. Namibia, Windhoek.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e2__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Comida y bebida: cuarenta y ocho países. Tecnología: quince. Motor y viajes: trece. Moda y otras cosas: doce. Y bancos y energía: dieciocho.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e2__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Comida y bebida: cuarenta y ocho países. Tecnología: quince. Motor y viajes: trece. Moda y otras cosas: doce. Y bancos y energía: dieciocho.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e2__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Comida y bebida: cuarenta y ocho países. Tecnología: quince. Motor y viajes: trece. Moda y otras cosas: doce. Y bancos y energía: dieciocho.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+}
+]
+}

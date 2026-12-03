@@ -1,0 +1,1766 @@
+{
+"model": "eleven_turbo_v2_5",
+"plain": true,
+"lines": [
+{
+"id": "h3__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy vamos país por país, y en cada uno la marca más famosa se enfrenta a la más valiosa... y decide la ruleta.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h3__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy vamos país por país, y en cada uno la marca más famosa se enfrenta a la más valiosa... y decide la ruleta.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "h3__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hoy vamos país por país, y en cada uno la marca más famosa se enfrenta a la más valiosa... y decide la ruleta.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: Zara contra Santander.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: Zara contra Santander.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ESP__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "España: Zara contra Santander.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ESP__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Santander!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ESP__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Santander!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ESP__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Santander!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_ESP__A",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Pero si Zara está en todo el mundo, tío!",
+"language": "es",
+"model": "eleven_multilingual_v2",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15
+},
+{
+"id": "c_ESP__B",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Pero si Zara está en todo el mundo, tío!",
+"language": "es",
+"model": "eleven_multilingual_v2",
+"stability": 0.65,
+"similarity": 0.8,
+"style": 0.15
+},
+{
+"id": "n_PRT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: Super Bock contra Caixa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PRT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: Super Bock contra Caixa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PRT__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Portugal: Super Bock contra Caixa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_PRT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Super Bock!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_PRT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Super Bock!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_PRT__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Super Bock!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: Luí Vuitón contra Chanel.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: Luí Vuitón contra Chanel.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FRA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Francia: Luí Vuitón contra Chanel.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_FRA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Luí Vuitón! Empezó fabricando baúles de viaje.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_FRA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Luí Vuitón! Empezó fabricando baúles de viaje.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_FRA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Luí Vuitón! Empezó fabricando baúles de viaje.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: Rolls Royce contra Shell.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: Rolls Royce contra Shell.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: Rolls Royce contra Shell.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_GBR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Shell!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_GBR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Shell!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_GBR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Shell!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IRL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irlanda: Guinness contra Accénchur.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IRL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irlanda: Guinness contra Accénchur.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IRL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irlanda: Guinness contra Accénchur.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_IRL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Guinness! Su fábrica de Dublín se alquiló en mil setecientos cincuenta y nueve... ¡por nueve mil años!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_IRL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Guinness! Su fábrica de Dublín se alquiló en mil setecientos cincuenta y nueve... ¡por nueve mil años!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_IRL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Guinness! Su fábrica de Dublín se alquiló en mil setecientos cincuenta y nueve... ¡por nueve mil años!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islandia: Icelandair. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islandia: Icelandair. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Islandia: Icelandair. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NOR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Noruega: Jéli Jánsen contra Équinor.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NOR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Noruega: Jéli Jánsen contra Équinor.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NOR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Noruega: Jéli Jánsen contra Équinor.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_NOR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Équinor!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_NOR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Équinor!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_NOR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Équinor!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SWE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suecia: IKEA. La más famosa y también la más valiosa: ¡sin ruleta! Su nombre son las iniciales del fundador, su granja y su pueblo.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SWE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suecia: IKEA. La más famosa y también la más valiosa: ¡sin ruleta! Su nombre son las iniciales del fundador, su granja y su pueblo.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SWE__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suecia: IKEA. La más famosa y también la más valiosa: ¡sin ruleta! Su nombre son las iniciales del fundador, su granja y su pueblo.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FIN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Finlandia: Nokia. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FIN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Finlandia: Nokia. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_FIN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Finlandia: Nokia. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DNK__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dinamarca: LEGO. La más famosa y también la más valiosa: ¡sin ruleta! Viene de \"leg godt\": \"juega bien\" en danés.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DNK__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dinamarca: LEGO. La más famosa y también la más valiosa: ¡sin ruleta! Viene de \"leg godt\": \"juega bien\" en danés.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DNK__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dinamarca: LEGO. La más famosa y también la más valiosa: ¡sin ruleta! Viene de \"leg godt\": \"juega bien\" en danés.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NLD__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Países Bajos: Heineken contra Shell.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NLD__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Países Bajos: Heineken contra Shell.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_NLD__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Países Bajos: Heineken contra Shell.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_NLD__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Heineken!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_NLD__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Heineken!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_NLD__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Heineken!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BEL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bélgica: Stella Artois contra a be in bev.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BEL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bélgica: Stella Artois contra a be in bev.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BEL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bélgica: Stella Artois contra a be in bev.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_BEL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Stella Artois!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_BEL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Stella Artois!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_BEL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Stella Artois!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DEU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania: Mercedes Benz contra Dóiche Telecom.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DEU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania: Mercedes Benz contra Dóiche Telecom.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DEU__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania: Mercedes Benz contra Dóiche Telecom.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_DEU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Dóiche Telecom!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_DEU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Dóiche Telecom!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_DEU__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Dóiche Telecom!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suiza: Rólex contra Nestlé.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suiza: Rólex contra Nestlé.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHE__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suiza: Rólex contra Nestlé.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CHE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Rólex!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CHE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Rólex!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CHE__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Rólex!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria: Red Bull. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria: Red Bull. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUT__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria: Red Bull. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ITA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: Ferrari contra Generali.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ITA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: Ferrari contra Generali.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ITA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: Ferrari contra Generali.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ITA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Generali!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ITA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Generali!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ITA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Generali!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GRC__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grecia: Fáye contra Cósmote.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GRC__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grecia: Fáye contra Cósmote.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GRC__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grecia: Fáye contra Cósmote.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_GRC__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Fáye! El famoso yogur griego.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_GRC__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Fáye! El famoso yogur griego.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_GRC__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Fáye! El famoso yogur griego.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ROU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rumanía: Dacia contra Petrom.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ROU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rumanía: Dacia contra Petrom.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ROU__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rumanía: Dacia contra Petrom.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ROU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Dacia!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ROU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Dacia!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ROU__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Dacia!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HUN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hungría: el cubo de Rubik contra o te pe banc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HUN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hungría: el cubo de Rubik contra o te pe banc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HUN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hungría: el cubo de Rubik contra o te pe banc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_HUN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana o te pe banc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_HUN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana o te pe banc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_HUN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana o te pe banc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SVK__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovaquia: Éset. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SVK__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovaquia: Éset. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SVK__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Eslovaquia: Éset. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CZE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chequia: Skoda. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CZE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chequia: Skoda. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CZE__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Chequia: Skoda. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_POL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia: CD Projekt contra Órlen.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_POL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia: CD Projekt contra Órlen.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_POL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia: CD Projekt contra Órlen.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_POL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Órlen!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_POL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Órlen!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_POL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Órlen!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_UKR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ucrania: Grammarly contra Kíivstar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_UKR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ucrania: Grammarly contra Kíivstar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_UKR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ucrania: Grammarly contra Kíivstar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_UKR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Grammarly! Creada por tres programadores en Kiev.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_UKR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Grammarly! Creada por tres programadores en Kiev.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_UKR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Grammarly! Creada por tres programadores en Kiev.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_RUS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia: Kaspersky contra Sber.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_RUS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia: Kaspersky contra Sber.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_RUS__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia: Kaspersky contra Sber.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_RUS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Sber!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_RUS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Sber!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_RUS__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... Sber!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EURa__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, ¡ráfaga! Todas las ruletas de los países pequeños de Europa a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EURa__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, ¡ráfaga! Todas las ruletas de los países pequeños de Europa a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EURa__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora, ¡ráfaga! Todas las ruletas de los países pequeños de Europa a la vez.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EURb__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Luxemburgo, erre te ele. Liechtenstein, Hilti. Eslovenia, Elan. Croacia, Vegeta. Lituania, Vinted. Letonia, Latvenergo. Estonia, Bolt. Bielorrusia, BelAZ.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EURb__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Luxemburgo, erre te ele. Liechtenstein, Hilti. Eslovenia, Elan. Croacia, Vegeta. Lituania, Vinted. Letonia, Latvenergo. Estonia, Bolt. Bielorrusia, BelAZ.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EURb__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Luxemburgo, erre te ele. Liechtenstein, Hilti. Eslovenia, Elan. Croacia, Vegeta. Lituania, Vinted. Letonia, Latvenergo. Estonia, Bolt. Bielorrusia, BelAZ.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TUR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía: Turkish Airlines. La más famosa y también la más valiosa: ¡sin ruleta! La aerolínea que vuela a más países del mundo.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TUR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía: Turkish Airlines. La más famosa y también la más valiosa: ¡sin ruleta! La aerolínea que vuela a más países del mundo.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TUR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía: Turkish Airlines. La más famosa y también la más valiosa: ¡sin ruleta! La aerolínea que vuela a más países del mundo.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KAZ__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kazajistán: Air Astana contra Kaspi.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KAZ__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kazajistán: Air Astana contra Kaspi.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KAZ__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kazajistán: Air Astana contra Kaspi.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_KAZ__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Kaspi!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_KAZ__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Kaspi!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_KAZ__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Y se lleva el punto Kaspi!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Israel: Waze contra Teva.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Israel: Waze contra Teva.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ISR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Israel: Waze contra Teva.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ISR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Waze! Google la compró por más de mil millones de dólares.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ISR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Waze! Google la compró por más de mil millones de dólares.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ISR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Waze! Google la compró por más de mil millones de dólares.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SAU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí: Aramco. La más famosa y también la más valiosa: ¡sin ruleta! Una de las empresas que más dinero gana del planeta.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SAU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí: Aramco. La más famosa y también la más valiosa: ¡sin ruleta! Una de las empresas que más dinero gana del planeta.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SAU__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí: Aramco. La más famosa y también la más valiosa: ¡sin ruleta! Una de las empresas que más dinero gana del planeta.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_QAT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Catar: Qatar Airways contra cu ene be.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_QAT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Catar: Qatar Airways contra cu ene be.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_QAT__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Catar: Qatar Airways contra cu ene be.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_QAT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Qatar Airways!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_QAT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Qatar Airways!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_QAT__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Sale Qatar Airways!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Emiratos Árabes Unidos: Emirates contra Adnoc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Emiratos Árabes Unidos: Emirates contra Adnoc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARE__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Emiratos Árabes Unidos: Emirates contra Adnoc.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ARE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Adnoc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ARE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Adnoc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_ARE__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡Gana Adnoc!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IND__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India: Tata. La más famosa y también la más valiosa: ¡sin ruleta! Y es la dueña de Jaguar y Land Rover.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IND__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India: Tata. La más famosa y también la más valiosa: ¡sin ruleta! Y es la dueña de Jaguar y Land Rover.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IND__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India: Tata. La más famosa y también la más valiosa: ¡sin ruleta! Y es la dueña de Jaguar y Land Rover.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China: TikTok contra State Grid.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China: TikTok contra State Grid.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China: TikTok contra State Grid.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CHN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... State Grid!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CHN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... State Grid!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "w_CHN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¡La ruleta dice... State Grid!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KOR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Corea del Sur: Samsung. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KOR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Corea del Sur: Samsung. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KOR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Corea del Sur: Samsung. La más famosa y también la más valiosa: ¡sin ruleta!",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+}
+]
+}
