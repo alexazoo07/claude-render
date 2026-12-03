@@ -369,11 +369,11 @@ const HookUI: React.FC<{f: number; cam: WCam}> = ({f, cam}) => {
 		if (l2 > 0) out.push(<div key="jer" style={{position: 'absolute', left: ax - 300, top: ay - 60, transform: `translate(-50%,-50%) scale(${backOut(l2 / 12)}) rotate(${-8 + Math.sin(f / 20) * 4}deg)`}}><Jersey d={170} /></div>);
 		if (l2 > 0) out.push(<Bubble key="b2" x={ax - 60} y={ay - 110} text="¡Messi es el mejor de la historia, che!" u={l2} dur={vd('h2')} side="l" />);
 		if (l3 > 0) out.push(
-			<div key="tro" style={{position: 'absolute', left: bx + 330, top: by + 40, transform: `translate(-50%,-50%) scale(${backOut(l3 / 12)})`, display: 'flex', gap: 6}}>
+			<div key="tro" style={{position: 'absolute', left: bx + 330, top: by + 110, transform: `translate(-50%,-50%) scale(${backOut(l3 / 12)})`, display: 'flex', gap: 6}}>
 				{[0, 1, 2].map((j) => <div key={j} style={{transform: `translateY(${Math.sin(f / 9 + j) * 6}px) scale(${backOut((l3 - j * 6) / 10)})`}}><Trophy d={80} /></div>)}
 			</div>,
 		);
-		if (l3 > 0) out.push(<Bubble key="b3" x={bx + 60} y={by - 150} text="¡Pelé ganó tres Mundiales, hermano!" u={l3} dur={vd('h3')} side="r" />);
+		if (l3 > 0) out.push(<Bubble key="b3" x={bx + 140} y={by - 40} text="¡Pelé ganó tres Mundiales, hermano!" u={l3} dur={vd('h3')} side="r" />);
 		const l4 = at(f, 'h4');
 		if (l4 > F(0.4)) {
 			[[ax - 120, ay - 200, -12], [bx + 160, by - 230, 10], [(ax + bx) / 2 + 220, (ay + by) / 2 - 40, 4]].forEach(([x, y, r], j) => {
@@ -573,7 +573,7 @@ const NombreUI: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 						{Array.from({length: counts[j]}).map((_, q) => <div key={q} style={{width: 64, borderRadius: 8, background: o.c, border: `4px solid ${INK}`}} />)}
 					</div>
 				</div>
-				{isWin && <div style={{position: 'absolute', right: -40, top: -40}}><Stamp text="¡GANA!" col="#E2453C" p={backOut((f - LS('n5') - F(vd('n5') * 0.7) - 6) / 12)} rot={10} size={50} /></div>}
+				{isWin && <div style={{position: 'absolute', right: -30, bottom: -50}}><Stamp text="¡GANA!" col="#E2453C" p={backOut((f - LS('n5') - F(vd('n5') * 0.7) - 6) / 12)} rot={10} size={50} /></div>}
 			</div>,
 		);
 	});
