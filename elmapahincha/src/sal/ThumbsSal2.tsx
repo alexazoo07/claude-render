@@ -283,3 +283,23 @@ export const SA5: React.FC = () => (
 		<TT parts={[['LAS LIGAS QUE'], ['MÁS PAGAN', YEL]]} size={104} sw={0.1} style={{top: 20}} />
 	</Base>
 );
+
+// ================================================================ no money, bigger England, basic variations
+const Eng: React.FC<{w?: number; m?: XM; glow?: string; y?: number; s?: number}> = ({w = 660, m = 'evil', glow = GOLD, y = 535, s = 1}) => (
+	<div style={{position: 'absolute', inset: 0}}><Glow c={glow} s={s}><StickerX k="ENG" w={w} x={960} y={y} m={m} look={[0, 0.1]} /></Glow></div>
+);
+const TitleA: React.FC = () => (<>
+	<TT parts={[['¿CUÁNTO COBRA UN']]} size={112} sw={0.1} style={{top: 20}} />
+	<TT parts={[['FUTBOLISTA?', YEL]]} size={150} sw={0.1} style={{top: 900}} />
+</>);
+export const SB1: React.FC = () => (<Base><Bg cam={WORLD_CAM} mood="shock" /><Vig /><Eng /><TitleA /></Base>);
+export const SB2: React.FC = () => (<Base><Bg cam={WORLD_CAM} mood="scared" /><Vig /><Eng w={700} m="rage" glow={RED} y={540} /><TitleA /></Base>);
+export const SB3: React.FC = () => (<Base><Bg cam={WORLD_CAM} mood="shock" dark={0.3} /><Vig /><div style={{position: "absolute", inset: 0, opacity: 0.35}}><Rays c1="rgba(255,214,74,0.5)" c2="rgba(255,214,74,0)" cy="50%" n={22} /></div><Eng w={680} glow="#FFFFFF" /><TitleA /></Base>);
+export const SB4: React.FC = () => (<Base><Bg cam={WORLD_CAM} mood="shock" /><Vig /><Eng w={680} glow={GRN} s={1.5} /><TitleA /></Base>);
+export const SB5: React.FC = () => (
+	<Base><Bg cam={WORLD_CAM} mood="shock" /><Vig /><Eng w={640} y={560} />
+		<TT parts={[['¿CUÁNTO COBRA UN'], ['FUTBOLISTA', YEL]]} size={100} sw={0.1} style={{top: 20}} />
+		<TT parts={[['EN CADA PAÍS?', '#fff']]} size={130} sw={0.1} style={{top: 910}} />
+	</Base>
+);
+export const SB6: React.FC = () => (<Base><Bg cam={WORLD_CAM} mood="shock" /><Vig /><Eng w={640} y={575} /><Crown x={960} y={285} w={230} rot={-6} /><TitleA /></Base>);

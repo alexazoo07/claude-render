@@ -1,7 +1,7 @@
 import React from 'react';
 import {registerRoot, Still} from 'remotion';
-import {SA1, SA2, SA3, SA4, SA5} from '../sal/ThumbsSal2';
+import {SB1, SB2, SB3, SB4, SB5, SB6} from '../sal/ThumbsSal2';
 const R: React.FC = () => (<>
-	{[SA1, SA2, SA3, SA4, SA5].map((C, i) => <Still key={i} id={`SA-${i + 1}`} component={C} width={1920} height={1080} />)}
+	{[SB1, SB2, SB3, SB4, SB5, SB6].map((C, i) => <Still key={i} id={`SB-${i + 1}`} component={C} width={1920} height={1080} />)}
 </>);
 registerRoot(R);
