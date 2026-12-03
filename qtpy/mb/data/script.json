@@ -4,138 +4,147 @@
   "h2",
   "h3",
   "h4",
+  "n_ESP",
+  "w_ESP",
+  "c_ESP",
+  "n_PRT",
+  "w_PRT",
+  "n_FRA",
+  "w_FRA",
+  "n_GBR",
+  "w_GBR",
+  "c_GBR",
+  "n_IRL",
+  "w_IRL",
+  "n_ISL",
+  "n_NOR",
+  "w_NOR",
+  "n_SWE",
+  "n_FIN",
+  "n_DNK",
+  "n_NLD",
+  "w_NLD",
+  "n_BEL",
+  "w_BEL",
+  "n_DEU",
+  "w_DEU",
+  "spDa",
+  "spDb",
+  "n_CHE",
+  "w_CHE",
+  "n_AUT",
+  "n_ITA",
+  "w_ITA",
+  "n_GRC",
+  "w_GRC",
+  "n_ROU",
+  "w_ROU",
+  "n_HUN",
+  "w_HUN",
+  "n_SVK",
+  "n_CZE",
+  "n_POL",
+  "w_POL",
+  "n_UKR",
+  "w_UKR",
+  "n_RUS",
+  "w_RUS",
+  "r_EURa",
+  "r_EURb",
+  "g_EUR",
+  "spEa",
+  "spEb",
+  "n_TUR",
+  "n_KAZ",
+  "w_KAZ",
+  "n_ISR",
+  "w_ISR",
+  "n_SAU",
+  "n_QAT",
+  "w_QAT",
+  "n_ARE",
+  "w_ARE",
+  "n_IND",
+  "n_CHN",
+  "w_CHN",
+  "n_KOR",
+  "n_JPN",
+  "n_TWN",
+  "w_TWN",
+  "n_THA",
+  "w_THA",
+  "spFa",
+  "spFb",
+  "n_VNM",
+  "w_VNM",
+  "n_MYS",
+  "n_SGP",
+  "w_SGP",
+  "n_IDN",
+  "w_IDN",
+  "n_PHL",
+  "w_PHL",
+  "r_ASIa",
+  "r_ASIb",
+  "g_ASI",
+  "spGa",
+  "spGb",
   "n_MEX",
   "c_MEX",
   "n_USA",
+  "w_USA",
   "c_USA",
   "spAa",
   "spAb",
   "c_spA",
   "n_CAN",
-  "n_GTM",
-  "n_BLZ",
-  "n_SLV",
-  "n_HND",
-  "n_NIC",
-  "n_CRI",
-  "n_PAN",
-  "n_CUB",
-  "n_JAM",
-  "n_HTI",
-  "n_DOM",
-  "n_BHS",
-  "n_BRB",
-  "n_TTO",
+  "w_CAN",
+  "r_CAMa",
+  "r_CAMb",
+  "r_CARa",
+  "r_CARb",
   "g_CAR",
   "spBa",
   "spBb",
   "n_COL",
+  "w_COL",
   "n_VEN",
-  "n_GUY",
-  "n_SUR",
-  "n_ECU",
+  "w_VEN",
   "n_PER",
+  "w_PER",
   "n_BRA",
+  "w_BRA",
   "c_BRA",
-  "n_BOL",
-  "n_PRY",
-  "n_URY",
   "n_ARG",
   "c_ARG",
   "n_CHL",
+  "w_CHL",
   "spCa",
   "spCb",
   "spCc",
-  "n_ESP",
-  "c_ESP",
-  "n_PRT",
-  "n_FRA",
-  "n_GBR",
-  "c_GBR",
-  "n_IRL",
-  "n_ISL",
-  "n_NOR",
-  "n_SWE",
-  "n_FIN",
-  "n_DNK",
-  "n_NLD",
-  "n_BEL",
-  "n_LUX",
-  "n_DEU",
-  "spDa",
-  "spDb",
-  "n_CHE",
-  "n_LIE",
-  "n_AUT",
-  "n_ITA",
-  "n_SVN",
-  "n_HRV",
-  "n_GRC",
-  "n_ROU",
-  "n_HUN",
-  "n_SVK",
-  "n_CZE",
-  "n_POL",
-  "n_LTU",
-  "n_LVA",
-  "n_EST",
-  "n_BLR",
-  "n_UKR",
-  "n_RUS",
-  "g_EUR",
-  "spEa",
-  "spEb",
-  "n_TUR",
-  "n_GEO",
-  "n_ARM",
-  "n_AZE",
-  "n_KAZ",
-  "n_LBN",
-  "n_ISR",
-  "n_SAU",
-  "n_QAT",
-  "n_ARE",
-  "n_OMN",
-  "n_IND",
-  "n_LKA",
-  "n_CHN",
-  "n_KOR",
-  "n_JPN",
-  "n_TWN",
-  "n_THA",
-  "spFa",
-  "spFb",
-  "n_LAO",
-  "n_KHM",
-  "n_VNM",
-  "n_MYS",
-  "n_SGP",
-  "n_IDN",
-  "n_PHL",
-  "g_ASI",
-  "spGa",
-  "spGb",
+  "r_SUDa",
+  "r_SUDb",
   "n_AUS",
-  "n_PNG",
+  "w_AUS",
   "n_NZL",
-  "n_FJI",
+  "w_NZL",
+  "r_OCEa",
+  "r_OCEb",
   "g_OCE",
   "n_EGY",
+  "w_EGY",
   "n_DZA",
+  "w_DZA",
   "n_MAR",
+  "w_MAR",
   "n_ETH",
   "n_KEN",
-  "n_UGA",
-  "n_TZA",
-  "n_COD",
+  "w_KEN",
   "n_NGA",
-  "n_GHA",
-  "n_AGO",
-  "n_ZMB",
-  "n_MOZ",
-  "n_ZWE",
-  "n_NAM",
   "n_ZAF",
+  "w_ZAF",
+  "r_AFRa",
+  "r_AFRb",
   "g_AFR",
   "spHa",
   "spHb",
@@ -161,8 +170,8 @@
   },
   "h3": {
    "id": "h3",
-   "text": "Hoy vamos país por país a ver cuál es la marca más famosa de cada uno: comida y bebida, tecnología, motor y viajes... o moda y otras cosas.",
-   "say": "Hoy vamos país por país a ver cuál es la marca más famosa de cada uno: comida y bebida, tecnología, motor y viajes... o moda y otras cosas.",
+   "text": "Hoy vamos país por país, y en cada uno la marca más famosa se enfrenta a la más valiosa... y decide la ruleta.",
+   "say": "Hoy vamos país por país, y en cada uno la marca más famosa se enfrenta a la más valiosa... y decide la ruleta.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -173,10 +182,605 @@
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
+  "n_ESP": {
+   "id": "n_ESP",
+   "text": "España: Zara contra Santander.",
+   "say": "España: Zara contra Santander.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_ESP": {
+   "id": "w_ESP",
+   "text": "¡Gana Santander!",
+   "say": "¡Gana Santander!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "c_ESP": {
+   "id": "c_ESP",
+   "text": "¡Pero si Zara está en todo el mundo, tío!",
+   "say": "¡Pero si Zara está en todo el mundo, tío!",
+   "voice": "j1FA2WmkBpQd2hSw1caE",
+   "who": "ESP"
+  },
+  "n_PRT": {
+   "id": "n_PRT",
+   "text": "Portugal: Super Bock contra Caixa.",
+   "say": "Portugal: Super Bock contra Caixa.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_PRT": {
+   "id": "w_PRT",
+   "text": "¡La ruleta dice... Super Bock!",
+   "say": "¡La ruleta dice... Super Bock!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_FRA": {
+   "id": "n_FRA",
+   "text": "Francia: Louis Vuitton contra Chanel.",
+   "say": "Francia: Luí Vuitón contra Chanel.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_FRA": {
+   "id": "w_FRA",
+   "text": "¡Y se lleva el punto Louis Vuitton! Empezó fabricando baúles de viaje.",
+   "say": "¡Y se lleva el punto Luí Vuitón! Empezó fabricando baúles de viaje.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_GBR": {
+   "id": "n_GBR",
+   "text": "Reino Unido: Rolls-Royce contra Shell.",
+   "say": "Reino Unido: Rolls Royce contra Shell.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_GBR": {
+   "id": "w_GBR",
+   "text": "¡Gana Shell!",
+   "say": "¡Gana Shell!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "c_GBR": {
+   "id": "c_GBR",
+   "text": "Very elegant... ¡y carísimo!",
+   "say": "Very elegant... ¡y carísimo!",
+   "voice": "xuWkhjhJVDpt7iU0oRDd",
+   "who": "GBR"
+  },
+  "n_IRL": {
+   "id": "n_IRL",
+   "text": "Irlanda: Guinness contra Accenture.",
+   "say": "Irlanda: Guinness contra Accénchur.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_IRL": {
+   "id": "w_IRL",
+   "text": "¡Sale Guinness! Su fábrica de Dublín se alquiló en 1759... ¡por nueve mil años!",
+   "say": "¡Sale Guinness! Su fábrica de Dublín se alquiló en mil setecientos cincuenta y nueve... ¡por nueve mil años!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_ISL": {
+   "id": "n_ISL",
+   "text": "Islandia: Icelandair. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "say": "Islandia: Icelandair. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_NOR": {
+   "id": "n_NOR",
+   "text": "Noruega: Helly Hansen contra Equinor.",
+   "say": "Noruega: Jéli Jánsen contra Équinor.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_NOR": {
+   "id": "w_NOR",
+   "text": "¡Gana Equinor!",
+   "say": "¡Gana Équinor!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_SWE": {
+   "id": "n_SWE",
+   "text": "Suecia: IKEA. La más famosa y también la más valiosa: ¡sin ruleta! Su nombre son las iniciales del fundador, su granja y su pueblo.",
+   "say": "Suecia: IKEA. La más famosa y también la más valiosa: ¡sin ruleta! Su nombre son las iniciales del fundador, su granja y su pueblo.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_FIN": {
+   "id": "n_FIN",
+   "text": "Finlandia: Nokia. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "say": "Finlandia: Nokia. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_DNK": {
+   "id": "n_DNK",
+   "text": "Dinamarca: LEGO. La más famosa y también la más valiosa: ¡sin ruleta! Viene de \"leg godt\": \"juega bien\" en danés.",
+   "say": "Dinamarca: LEGO. La más famosa y también la más valiosa: ¡sin ruleta! Viene de \"leg godt\": \"juega bien\" en danés.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_NLD": {
+   "id": "n_NLD",
+   "text": "Países Bajos: Heineken contra Shell.",
+   "say": "Países Bajos: Heineken contra Shell.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_NLD": {
+   "id": "w_NLD",
+   "text": "¡La ruleta dice... Heineken!",
+   "say": "¡La ruleta dice... Heineken!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_BEL": {
+   "id": "n_BEL",
+   "text": "Bélgica: Stella Artois contra AB InBev.",
+   "say": "Bélgica: Stella Artois contra a be in bev.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_BEL": {
+   "id": "w_BEL",
+   "text": "¡Y se lleva el punto Stella Artois!",
+   "say": "¡Y se lleva el punto Stella Artois!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_DEU": {
+   "id": "n_DEU",
+   "text": "Alemania: Mercedes-Benz contra Deutsche Telekom.",
+   "say": "Alemania: Mercedes Benz contra Dóiche Telecom.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_DEU": {
+   "id": "w_DEU",
+   "text": "¡Gana Deutsche Telekom!",
+   "say": "¡Gana Dóiche Telecom!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "spDa": {
+   "id": "spDa",
+   "text": "En Alemania hay una historia increíble: dos hermanos, Adi y Rudolf Dassler, fabricaban zapatillas juntos.",
+   "say": "En Alemania hay una historia increíble: dos hermanos, Adi y Rúdolf Dásler, fabricaban zapatillas juntos.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "spDb": {
+   "id": "spDb",
+   "text": "Se pelearon, cada uno montó su propia marca en el mismo pueblo... y así nacieron Adidas y Puma.",
+   "say": "Se pelearon, cada uno montó su propia marca en el mismo pueblo... y así nacieron Adidas y Puma.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_CHE": {
+   "id": "n_CHE",
+   "text": "Suiza: Rolex contra Nestlé.",
+   "say": "Suiza: Rólex contra Nestlé.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_CHE": {
+   "id": "w_CHE",
+   "text": "¡Sale Rolex!",
+   "say": "¡Sale Rólex!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_AUT": {
+   "id": "n_AUT",
+   "text": "Austria: Red Bull. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "say": "Austria: Red Bull. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_ITA": {
+   "id": "n_ITA",
+   "text": "Italia: Ferrari contra Generali.",
+   "say": "Italia: Ferrari contra Generali.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_ITA": {
+   "id": "w_ITA",
+   "text": "¡Gana Generali!",
+   "say": "¡Gana Generali!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_GRC": {
+   "id": "n_GRC",
+   "text": "Grecia: FAGE contra Cosmote.",
+   "say": "Grecia: Fáye contra Cósmote.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_GRC": {
+   "id": "w_GRC",
+   "text": "¡La ruleta dice... FAGE! El famoso yogur griego.",
+   "say": "¡La ruleta dice... Fáye! El famoso yogur griego.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_ROU": {
+   "id": "n_ROU",
+   "text": "Rumanía: Dacia contra Petrom.",
+   "say": "Rumanía: Dacia contra Petrom.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_ROU": {
+   "id": "w_ROU",
+   "text": "¡Y se lleva el punto Dacia!",
+   "say": "¡Y se lleva el punto Dacia!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_HUN": {
+   "id": "n_HUN",
+   "text": "Hungría: Rubik's contra OTP Bank.",
+   "say": "Hungría: el cubo de Rubik contra o te pe banc.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_HUN": {
+   "id": "w_HUN",
+   "text": "¡Gana OTP Bank!",
+   "say": "¡Gana o te pe banc!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_SVK": {
+   "id": "n_SVK",
+   "text": "Eslovaquia: ESET. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "say": "Eslovaquia: Éset. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_CZE": {
+   "id": "n_CZE",
+   "text": "Chequia: Škoda. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "say": "Chequia: Skoda. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_POL": {
+   "id": "n_POL",
+   "text": "Polonia: CD Projekt contra Orlen.",
+   "say": "Polonia: CD Projekt contra Órlen.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_POL": {
+   "id": "w_POL",
+   "text": "¡Sale Orlen!",
+   "say": "¡Sale Órlen!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_UKR": {
+   "id": "n_UKR",
+   "text": "Ucrania: Grammarly contra Kyivstar.",
+   "say": "Ucrania: Grammarly contra Kíivstar.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_UKR": {
+   "id": "w_UKR",
+   "text": "¡Gana Grammarly! Creada por tres programadores en Kiev.",
+   "say": "¡Gana Grammarly! Creada por tres programadores en Kiev.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_RUS": {
+   "id": "n_RUS",
+   "text": "Rusia: Kaspersky contra Sber.",
+   "say": "Rusia: Kaspersky contra Sber.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_RUS": {
+   "id": "w_RUS",
+   "text": "¡La ruleta dice... Sber!",
+   "say": "¡La ruleta dice... Sber!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_EURa": {
+   "id": "r_EURa",
+   "text": "Y ahora, ¡ráfaga! Todas las ruletas de los países pequeños de Europa a la vez.",
+   "say": "Y ahora, ¡ráfaga! Todas las ruletas de los países pequeños de Europa a la vez.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_EURb": {
+   "id": "r_EURb",
+   "text": "Luxemburgo, RTL. Liechtenstein, Hilti. Eslovenia, Elan. Croacia, Vegeta. Lituania, Vinted. Letonia, Latvenergo. Estonia, Bolt. Bielorrusia, BelAZ.",
+   "say": "Luxemburgo, erre te ele. Liechtenstein, Hilti. Eslovenia, Elan. Croacia, Vegeta. Lituania, Vinted. Letonia, Latvenergo. Estonia, Bolt. Bielorrusia, BelAZ.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "g_EUR": {
+   "id": "g_EUR",
+   "text": "En Europa quedan catorce países, como Andorra, Mónaco, Serbia o el Vaticano, sin ninguna marca que se conozca fuera de casa. ¿Se te ocurre alguna? Déjala en los comentarios.",
+   "say": "En Europa quedan catorce países, como Andorra, Mónaco, Serbia o el Vaticano, sin ninguna marca que se conozca fuera de casa. ¿Se te ocurre alguna? Déjala en los comentarios.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "spEa": {
+   "id": "spEa",
+   "text": "Ojo, porque algunas marcas europeas ya no son de su país.",
+   "say": "Ojo, porque algunas marcas europeas ya no son de su país.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "spEb": {
+   "id": "spEb",
+   "text": "Rolls-Royce es de la alemana BMW. Volvo, de la china Geely. Y Jaguar y Land Rover, de la india Tata.",
+   "say": "Rolls Royce es de la alemana Be Eme Uve. Volvo, de la china Yíli. Y Yáguar y Land Róver, de la india Tata.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_TUR": {
+   "id": "n_TUR",
+   "text": "Turquía: Turkish Airlines. La más famosa y también la más valiosa: ¡sin ruleta! La aerolínea que vuela a más países del mundo.",
+   "say": "Turquía: Turkish Airlines. La más famosa y también la más valiosa: ¡sin ruleta! La aerolínea que vuela a más países del mundo.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_KAZ": {
+   "id": "n_KAZ",
+   "text": "Kazajistán: Air Astana contra Kaspi.kz.",
+   "say": "Kazajistán: Air Astana contra Kaspi.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_KAZ": {
+   "id": "w_KAZ",
+   "text": "¡Y se lleva el punto Kaspi.kz!",
+   "say": "¡Y se lleva el punto Kaspi!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_ISR": {
+   "id": "n_ISR",
+   "text": "Israel: Waze contra Teva.",
+   "say": "Israel: Waze contra Teva.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_ISR": {
+   "id": "w_ISR",
+   "text": "¡Gana Waze! Google la compró por más de mil millones de dólares.",
+   "say": "¡Gana Waze! Google la compró por más de mil millones de dólares.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_SAU": {
+   "id": "n_SAU",
+   "text": "Arabia Saudí: Aramco. La más famosa y también la más valiosa: ¡sin ruleta! Una de las empresas que más dinero gana del planeta.",
+   "say": "Arabia Saudí: Aramco. La más famosa y también la más valiosa: ¡sin ruleta! Una de las empresas que más dinero gana del planeta.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_QAT": {
+   "id": "n_QAT",
+   "text": "Catar: Qatar Airways contra QNB.",
+   "say": "Catar: Qatar Airways contra cu ene be.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_QAT": {
+   "id": "w_QAT",
+   "text": "¡Sale Qatar Airways!",
+   "say": "¡Sale Qatar Airways!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_ARE": {
+   "id": "n_ARE",
+   "text": "Emiratos Árabes Unidos: Emirates contra ADNOC.",
+   "say": "Emiratos Árabes Unidos: Emirates contra Adnoc.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_ARE": {
+   "id": "w_ARE",
+   "text": "¡Gana ADNOC!",
+   "say": "¡Gana Adnoc!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_IND": {
+   "id": "n_IND",
+   "text": "India: Tata. La más famosa y también la más valiosa: ¡sin ruleta! Y es la dueña de Jaguar y Land Rover.",
+   "say": "India: Tata. La más famosa y también la más valiosa: ¡sin ruleta! Y es la dueña de Jaguar y Land Rover.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_CHN": {
+   "id": "n_CHN",
+   "text": "China: TikTok contra State Grid.",
+   "say": "China: TikTok contra State Grid.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_CHN": {
+   "id": "w_CHN",
+   "text": "¡La ruleta dice... State Grid!",
+   "say": "¡La ruleta dice... State Grid!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_KOR": {
+   "id": "n_KOR",
+   "text": "Corea del Sur: Samsung. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "say": "Corea del Sur: Samsung. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_JPN": {
+   "id": "n_JPN",
+   "text": "Japón: Toyota. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "say": "Japón: Toyota. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_TWN": {
+   "id": "n_TWN",
+   "text": "Taiwán: ASUS contra TSMC.",
+   "say": "Taiwán: Asus contra te ese eme ce.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_TWN": {
+   "id": "w_TWN",
+   "text": "¡Y se lleva el punto TSMC!",
+   "say": "¡Y se lleva el punto te ese eme ce!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_THA": {
+   "id": "n_THA",
+   "text": "Tailandia: Krating Daeng contra PTT.",
+   "say": "Tailandia: Kráting Dang contra pe te te.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_THA": {
+   "id": "w_THA",
+   "text": "¡Gana Krating Daeng!",
+   "say": "¡Gana Kráting Dang!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "spFa": {
+   "id": "spFa",
+   "text": "Y aquí viene lo curioso: Krating Daeng es el Red Bull original.",
+   "say": "Y aquí viene lo curioso: Kráting Dang es el Red Bull original.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "spFb": {
+   "id": "spFb",
+   "text": "Un austriaco lo probó en un viaje a Asia, se asoció con su creador... y en mil novecientos ochenta y siete lanzó Red Bull en Austria.",
+   "say": "Un austriaco lo probó en un viaje a Asia, se asoció con su creador... y en mil novecientos ochenta y siete lanzó Red Bull en Austria.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_VNM": {
+   "id": "n_VNM",
+   "text": "Vietnam: VinFast contra Viettel.",
+   "say": "Vietnam: VinFast contra Viettel.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_VNM": {
+   "id": "w_VNM",
+   "text": "¡Sale VinFast!",
+   "say": "¡Sale VinFast!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_MYS": {
+   "id": "n_MYS",
+   "text": "Malasia: Petronas. La más famosa y también la más valiosa: ¡sin ruleta! La de las famosas torres de Kuala Lumpur.",
+   "say": "Malasia: Petronas. La más famosa y también la más valiosa: ¡sin ruleta! La de las famosas torres de Kuala Lumpur.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_SGP": {
+   "id": "n_SGP",
+   "text": "Singapur: Singapore Airlines contra DBS.",
+   "say": "Singapur: Singapore Airlines contra de be ese.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_SGP": {
+   "id": "w_SGP",
+   "text": "¡Gana DBS!",
+   "say": "¡Gana de be ese!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_IDN": {
+   "id": "n_IDN",
+   "text": "Indonesia: Indomie contra BCA.",
+   "say": "Indonesia: Indomie contra be ce a.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_IDN": {
+   "id": "w_IDN",
+   "text": "¡La ruleta dice... Indomie!",
+   "say": "¡La ruleta dice... Indomie!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_PHL": {
+   "id": "n_PHL",
+   "text": "Filipinas: Jollibee contra SM.",
+   "say": "Filipinas: Yólibi contra ese eme.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_PHL": {
+   "id": "w_PHL",
+   "text": "¡Y se lleva el punto Jollibee! En Filipinas tiene más restaurantes que McDonald's.",
+   "say": "¡Y se lleva el punto Yólibi! En Filipinas tiene más restaurantes que McDonald's.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_ASIa": {
+   "id": "r_ASIa",
+   "text": "Ráfaga asiática: ¡todas las ruletas a la vez!",
+   "say": "Ráfaga asiática: ¡todas las ruletas a la vez!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_ASIb": {
+   "id": "r_ASIb",
+   "text": "Georgia, Borjomi. Armenia, Ararat. Azerbaiyán, SOCAR. Líbano, Patchi. Omán, Amouage. Sri Lanka, Dilmah. Laos, Beerlao. Camboya, Angkor.",
+   "say": "Georgia, Borjomi. Armenia, Ararat. Azerbaiyán, Sócar. Líbano, Patchi. Omán, Amuásh. Sri Lanka, Dilmah. Laos, Beerlao. Camboya, Angkor.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "g_ASI": {
+   "id": "g_ASI",
+   "text": "Y en el resto de Asia, desde Mongolia hasta Nepal, sus marcas casi no se conocen fuera. ¿Y Corea del Norte? Mejor no preguntar.",
+   "say": "Y en el resto de Asia, desde Mongolia hasta Nepal, sus marcas casi no se conocen fuera. ¿Y Corea del Norte? Mejor no preguntar.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "spGa": {
+   "id": "spGa",
+   "text": "Muchas de estas marcas empezaron haciendo cosas muy distintas.",
+   "say": "Muchas de estas marcas empezaron haciendo cosas muy distintas.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "spGb": {
+   "id": "spGb",
+   "text": "Nokia fabricaba papel y botas de goma. Samsung vendía pescado seco. Toyota hacía telares. Y Nintendo... cartas.",
+   "say": "Nokia fabricaba papel y botas de goma. Samsung vendía pescado seco. Toyota hacía telares. Y Nintendo... cartas.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
   "n_MEX": {
    "id": "n_MEX",
-   "text": "México: Corona.",
-   "say": "México: Corona.",
+   "text": "México: Corona. La más famosa y también la más valiosa: ¡sin ruleta!",
+   "say": "México: Corona. La más famosa y también la más valiosa: ¡sin ruleta!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -189,8 +793,15 @@
   },
   "n_USA": {
    "id": "n_USA",
-   "text": "Estados Unidos: Coca-Cola. Inventada en 1886 por un farmacéutico.",
-   "say": "Estados Unidos: Coca-Cola. Inventada en mil ochocientos ochenta y seis por un farmacéutico.",
+   "text": "Estados Unidos: Coca-Cola contra Apple.",
+   "say": "Estados Unidos: Coca-Cola contra Ápol.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_USA": {
+   "id": "w_USA",
+   "text": "¡Gana Apple!",
+   "say": "¡Gana Ápol!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -224,106 +835,43 @@
   },
   "n_CAN": {
    "id": "n_CAN",
-   "text": "Canadá: Tim Hortons. Fundada por un jugador de hockey.",
-   "say": "Canadá: Tim Hórtons. Fundada por un jugador de hockey.",
+   "text": "Canadá: Tim Hortons contra TD.",
+   "say": "Canadá: Tim Hórtons contra te de.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "n_GTM": {
-   "id": "n_GTM",
-   "text": "Guatemala: Pollo Campero. Los guatemaltecos lo llevan en el avión como regalo.",
-   "say": "Guatemala: Pollo Campero. Los guatemaltecos lo llevan en el avión como regalo.",
+  "w_CAN": {
+   "id": "w_CAN",
+   "text": "¡Sale TD!",
+   "say": "¡Sale te de!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "n_BLZ": {
-   "id": "n_BLZ",
-   "text": "Belice: Belikin.",
-   "say": "Belice: Belikin.",
+  "r_CAMa": {
+   "id": "r_CAMa",
+   "text": "Y Centroamérica, ¡en ráfaga! Todas las ruletas a la vez.",
+   "say": "Y Centroamérica, ¡en ráfaga! Todas las ruletas a la vez.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "n_SLV": {
-   "id": "n_SLV",
-   "text": "El Salvador: Diana.",
-   "say": "El Salvador: Boquitas Diana.",
+  "r_CAMb": {
+   "id": "r_CAMb",
+   "text": "Guatemala, Pollo Campero. Belice, Belikin. El Salvador, Diana. Honduras, Salva Vida. Nicaragua, Flor de Caña. Costa Rica, Imperial. Panamá, Copa Airlines.",
+   "say": "Guatemala, Pollo Campero. Belice, Belikin. El Salvador, Boquitas Diana. Honduras, Salva Vida. Nicaragua, Flor de Caña. Costa Rica, Imperial. Panamá, Copa Airlines.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "n_HND": {
-   "id": "n_HND",
-   "text": "Honduras: Salva Vida.",
-   "say": "Honduras: Salva Vida.",
+  "r_CARa": {
+   "id": "r_CARa",
+   "text": "El Caribe, ¡en ráfaga! Siete ruletas de golpe.",
+   "say": "El Caribe, ¡en ráfaga! Siete ruletas de golpe.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "n_NIC": {
-   "id": "n_NIC",
-   "text": "Nicaragua: Flor de Caña. Desde 1890.",
-   "say": "Nicaragua: Flor de Caña. Desde mil ochocientos noventa.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_CRI": {
-   "id": "n_CRI",
-   "text": "Costa Rica: Imperial.",
-   "say": "Costa Rica: Imperial.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_PAN": {
-   "id": "n_PAN",
-   "text": "Panamá: Copa Airlines.",
-   "say": "Panamá: Copa Airlines.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_CUB": {
-   "id": "n_CUB",
-   "text": "Cuba: Havana Club.",
-   "say": "Cuba: Havana Club.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_JAM": {
-   "id": "n_JAM",
-   "text": "Jamaica: Red Stripe.",
-   "say": "Jamaica: Red Stripe.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_HTI": {
-   "id": "n_HTI",
-   "text": "Haití: Barbancourt.",
-   "say": "Haití: Barbancourt.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_DOM": {
-   "id": "n_DOM",
-   "text": "República Dominicana: Presidente.",
-   "say": "República Dominicana: Presidente.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_BHS": {
-   "id": "n_BHS",
-   "text": "Bahamas: Kalik.",
-   "say": "Bahamas: Kálik.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_BRB": {
-   "id": "n_BRB",
-   "text": "Barbados: Mount Gay. El ron más antiguo del mundo: desde 1703.",
-   "say": "Barbados: Mount Gay. El ron más antiguo del mundo: desde mil setecientos tres.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_TTO": {
-   "id": "n_TTO",
-   "text": "Trinidad y Tobago: Angostura.",
-   "say": "Trinidad y Tobago: Angostura.",
+  "r_CARb": {
+   "id": "r_CARb",
+   "text": "Cuba, Havana Club. Jamaica, Red Stripe. Haití, Barbancourt. República Dominicana, Presidente. Bahamas, Kalik. Barbados, Mount Gay. Trinidad y Tobago, Republic Bank.",
+   "say": "Cuba, Havana Club. Jamaica, Red Stripe. Haití, Barbancourt. República Dominicana, Presidente. Bahamas, Kálik. Barbados, Mount Gay. Trinidad y Tobago, Ripáblic Banc.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -350,50 +898,57 @@
   },
   "n_COL": {
    "id": "n_COL",
-   "text": "Colombia: Juan Valdez.",
-   "say": "Colombia: Juan Valdez.",
+   "text": "Colombia: Juan Valdez contra Ecopetrol.",
+   "say": "Colombia: Juan Valdez contra Ecopetrol.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_COL": {
+   "id": "w_COL",
+   "text": "¡Gana Ecopetrol!",
+   "say": "¡Gana Ecopetrol!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_VEN": {
    "id": "n_VEN",
-   "text": "Venezuela: Harina P.A.N.. La de las arepas.",
-   "say": "Venezuela: Harina Pan. La de las arepas.",
+   "text": "Venezuela: Harina P.A.N. contra PDVSA.",
+   "say": "Venezuela: Harina Pan contra pe de uve ese a.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "n_GUY": {
-   "id": "n_GUY",
-   "text": "Guyana: El Dorado.",
-   "say": "Guyana: El Dorado.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_SUR": {
-   "id": "n_SUR",
-   "text": "Surinam: Parbo.",
-   "say": "Surinam: Parbo.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_ECU": {
-   "id": "n_ECU",
-   "text": "Ecuador: Pilsener.",
-   "say": "Ecuador: Pílsener.",
+  "w_VEN": {
+   "id": "w_VEN",
+   "text": "¡La ruleta dice... Harina P.A.N.! La de las arepas.",
+   "say": "¡La ruleta dice... Harina Pan! La de las arepas.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_PER": {
    "id": "n_PER",
-   "text": "Perú: Inca Kola. Uno de los pocos países donde Coca-Cola no es el refresco número uno.",
-   "say": "Perú: Inca Kola. Uno de los pocos países donde Coca-Cola no es el refresco número uno.",
+   "text": "Perú: Inca Kola contra BCP.",
+   "say": "Perú: Inca Kola contra be ce pe.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_PER": {
+   "id": "w_PER",
+   "text": "¡Y se lleva el punto BCP!",
+   "say": "¡Y se lleva el punto be ce pe!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_BRA": {
    "id": "n_BRA",
-   "text": "Brasil: Havaianas. Inspiradas en unas sandalias japonesas.",
-   "say": "Brasil: Havaianas. Inspiradas en unas sandalias japonesas.",
+   "text": "Brasil: Havaianas contra Itaú.",
+   "say": "Brasil: Havaianas contra Itaú.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_BRA": {
+   "id": "w_BRA",
+   "text": "¡Gana Itaú!",
+   "say": "¡Gana Itaú!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -404,31 +959,10 @@
    "voice": "ZuuXsIgssLuaZ8Slz3yX",
    "who": "BRA"
   },
-  "n_BOL": {
-   "id": "n_BOL",
-   "text": "Bolivia: Paceña.",
-   "say": "Bolivia: Paceña.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_PRY": {
-   "id": "n_PRY",
-   "text": "Paraguay: Pilsen.",
-   "say": "Paraguay: Pilsen.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_URY": {
-   "id": "n_URY",
-   "text": "Uruguay: Conaprole.",
-   "say": "Uruguay: Conaprole.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
   "n_ARG": {
    "id": "n_ARG",
-   "text": "Argentina: Mercado Libre. Nació en un garaje de Buenos Aires en 1999.",
-   "say": "Argentina: Mercado Libre. Nació en un garaje de Buenos Aires en mil novecientos noventa y nueve.",
+   "text": "Argentina: Mercado Libre. La más famosa y también la más valiosa: ¡sin ruleta! Nació en un garaje de Buenos Aires en 1999.",
+   "say": "Argentina: Mercado Libre. La más famosa y también la más valiosa: ¡sin ruleta! Nació en un garaje de Buenos Aires en mil novecientos noventa y nueve.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -441,8 +975,15 @@
   },
   "n_CHL": {
    "id": "n_CHL",
-   "text": "Chile: Casillero del Diablo. El dueño decía que el diablo vivía en su bodega, para asustar a los ladrones.",
-   "say": "Chile: Casillero del Diablo. El dueño decía que el diablo vivía en su bodega, para asustar a los ladrones.",
+   "text": "Chile: Casillero del Diablo contra Banco de Chile.",
+   "say": "Chile: Casillero del Diablo contra Banco de Chile.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_CHL": {
+   "id": "w_CHL",
+   "text": "¡Sale Casillero del Diablo! El dueño decía que el diablo vivía en su bodega, para asustar a los ladrones.",
+   "say": "¡Sale Casillero del Diablo! El dueño decía que el diablo vivía en su bodega, para asustar a los ladrones.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -467,514 +1008,59 @@
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "n_ESP": {
-   "id": "n_ESP",
-   "text": "España: Zara. Empezó en una pequeña tienda de La Coruña.",
-   "say": "España: Zara. Empezó en una pequeña tienda de La Coruña.",
+  "r_SUDa": {
+   "id": "r_SUDa",
+   "text": "Ráfaga sudamericana: ¡seis ruletas a la vez!",
+   "say": "Ráfaga sudamericana: ¡seis ruletas a la vez!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "c_ESP": {
-   "id": "c_ESP",
-   "text": "¡Y Zara está en todo el mundo, tío!",
-   "say": "¡Y Zara está en todo el mundo, tío!",
-   "voice": "j1FA2WmkBpQd2hSw1caE",
-   "who": "ESP"
-  },
-  "n_PRT": {
-   "id": "n_PRT",
-   "text": "Portugal: Super Bock.",
-   "say": "Portugal: Super Bock.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_FRA": {
-   "id": "n_FRA",
-   "text": "Francia: Louis Vuitton. Empezó fabricando baúles de viaje.",
-   "say": "Francia: Luí Vuitón. Empezó fabricando baúles de viaje.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_GBR": {
-   "id": "n_GBR",
-   "text": "Reino Unido: Rolls-Royce.",
-   "say": "Reino Unido: Rolls Royce.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "c_GBR": {
-   "id": "c_GBR",
-   "text": "Very elegant... ¡y carísimo!",
-   "say": "Very elegant... ¡y carísimo!",
-   "voice": "xuWkhjhJVDpt7iU0oRDd",
-   "who": "GBR"
-  },
-  "n_IRL": {
-   "id": "n_IRL",
-   "text": "Irlanda: Guinness. Su fábrica de Dublín se alquiló en 1759... ¡por nueve mil años!",
-   "say": "Irlanda: Guinness. Su fábrica de Dublín se alquiló en mil setecientos cincuenta y nueve... ¡por nueve mil años!",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_ISL": {
-   "id": "n_ISL",
-   "text": "Islandia: Icelandair.",
-   "say": "Islandia: Icelandair.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_NOR": {
-   "id": "n_NOR",
-   "text": "Noruega: Helly Hansen.",
-   "say": "Noruega: Jéli Jánsen.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_SWE": {
-   "id": "n_SWE",
-   "text": "Suecia: IKEA. Su nombre son las iniciales del fundador, su granja y su pueblo.",
-   "say": "Suecia: IKEA. Su nombre son las iniciales del fundador, su granja y su pueblo.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_FIN": {
-   "id": "n_FIN",
-   "text": "Finlandia: Nokia.",
-   "say": "Finlandia: Nokia.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_DNK": {
-   "id": "n_DNK",
-   "text": "Dinamarca: LEGO. Viene de \"leg godt\": \"juega bien\" en danés.",
-   "say": "Dinamarca: LEGO. Viene de \"leg godt\": \"juega bien\" en danés.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_NLD": {
-   "id": "n_NLD",
-   "text": "Países Bajos: Heineken.",
-   "say": "Países Bajos: Heineken.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_BEL": {
-   "id": "n_BEL",
-   "text": "Bélgica: Stella Artois.",
-   "say": "Bélgica: Stella Artois.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_LUX": {
-   "id": "n_LUX",
-   "text": "Luxemburgo: RTL.",
-   "say": "Luxemburgo: erre te ele.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_DEU": {
-   "id": "n_DEU",
-   "text": "Alemania: Mercedes-Benz. Karl Benz construyó el primer coche de la historia en 1886.",
-   "say": "Alemania: Mercedes Benz. Karl Benz construyó el primer coche de la historia en mil ochocientos ochenta y seis.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "spDa": {
-   "id": "spDa",
-   "text": "En Alemania hay una historia increíble: dos hermanos, Adi y Rudolf Dassler, fabricaban zapatillas juntos.",
-   "say": "En Alemania hay una historia increíble: dos hermanos, Adi y Rúdolf Dásler, fabricaban zapatillas juntos.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "spDb": {
-   "id": "spDb",
-   "text": "Se pelearon, cada uno montó su propia marca en el mismo pueblo... y así nacieron Adidas y Puma.",
-   "say": "Se pelearon, cada uno montó su propia marca en el mismo pueblo... y así nacieron Adidas y Puma.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_CHE": {
-   "id": "n_CHE",
-   "text": "Suiza: Rolex.",
-   "say": "Suiza: Rólex.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_LIE": {
-   "id": "n_LIE",
-   "text": "Liechtenstein: Hilti. Un país diminuto con un gigante de las herramientas.",
-   "say": "Liechtenstein: Hilti. Un país diminuto con un gigante de las herramientas.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_AUT": {
-   "id": "n_AUT",
-   "text": "Austria: Red Bull.",
-   "say": "Austria: Red Bull.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_ITA": {
-   "id": "n_ITA",
-   "text": "Italia: Ferrari.",
-   "say": "Italia: Ferrari.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_SVN": {
-   "id": "n_SVN",
-   "text": "Eslovenia: Elan.",
-   "say": "Eslovenia: Elan.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_HRV": {
-   "id": "n_HRV",
-   "text": "Croacia: Vegeta.",
-   "say": "Croacia: Vegeta.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_GRC": {
-   "id": "n_GRC",
-   "text": "Grecia: FAGE. El famoso yogur griego.",
-   "say": "Grecia: Fáye. El famoso yogur griego.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_ROU": {
-   "id": "n_ROU",
-   "text": "Rumanía: Dacia.",
-   "say": "Rumanía: Dacia.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_HUN": {
-   "id": "n_HUN",
-   "text": "Hungría: Rubik's. Lo inventó un profesor húngaro en 1974.",
-   "say": "Hungría: el cubo de Rubik. Lo inventó un profesor húngaro en mil novecientos setenta y cuatro.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_SVK": {
-   "id": "n_SVK",
-   "text": "Eslovaquia: ESET.",
-   "say": "Eslovaquia: Éset.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_CZE": {
-   "id": "n_CZE",
-   "text": "Chequia: Škoda.",
-   "say": "Chequia: Skoda.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_POL": {
-   "id": "n_POL",
-   "text": "Polonia: CD Projekt. Los creadores de The Witcher y Cyberpunk.",
-   "say": "Polonia: CD Projekt. Los creadores de The Witcher y Cyberpunk.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_LTU": {
-   "id": "n_LTU",
-   "text": "Lituania: Vinted.",
-   "say": "Lituania: Vinted.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_LVA": {
-   "id": "n_LVA",
-   "text": "Letonia: airBaltic.",
-   "say": "Letonia: Air Báltic.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_EST": {
-   "id": "n_EST",
-   "text": "Estonia: Bolt.",
-   "say": "Estonia: Bolt.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_BLR": {
-   "id": "n_BLR",
-   "text": "Bielorrusia: BelAZ. Fabrica el camión volquete más grande del mundo.",
-   "say": "Bielorrusia: BelAZ. Fabrica el camión volquete más grande del mundo.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_UKR": {
-   "id": "n_UKR",
-   "text": "Ucrania: Grammarly. Creada por tres programadores en Kiev.",
-   "say": "Ucrania: Grammarly. Creada por tres programadores en Kiev.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_RUS": {
-   "id": "n_RUS",
-   "text": "Rusia: Kaspersky.",
-   "say": "Rusia: Kaspersky.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "g_EUR": {
-   "id": "g_EUR",
-   "text": "En Europa quedan catorce países, como Andorra, Mónaco, Serbia o el Vaticano, sin ninguna marca que se conozca fuera de casa. ¿Se te ocurre alguna? Déjala en los comentarios.",
-   "say": "En Europa quedan catorce países, como Andorra, Mónaco, Serbia o el Vaticano, sin ninguna marca que se conozca fuera de casa. ¿Se te ocurre alguna? Déjala en los comentarios.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "spEa": {
-   "id": "spEa",
-   "text": "Ojo, porque algunas marcas europeas ya no son de su país.",
-   "say": "Ojo, porque algunas marcas europeas ya no son de su país.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "spEb": {
-   "id": "spEb",
-   "text": "Rolls-Royce es de la alemana BMW. Volvo, de la china Geely. Y Jaguar y Land Rover, de la india Tata.",
-   "say": "Rolls Royce es de la alemana Be Eme Uve. Volvo, de la china Yíli. Y Yáguar y Land Róver, de la india Tata.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_TUR": {
-   "id": "n_TUR",
-   "text": "Turquía: Turkish Airlines. La aerolínea que vuela a más países del mundo.",
-   "say": "Turquía: Turkish Airlines. La aerolínea que vuela a más países del mundo.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_GEO": {
-   "id": "n_GEO",
-   "text": "Georgia: Borjomi.",
-   "say": "Georgia: Borjomi.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_ARM": {
-   "id": "n_ARM",
-   "text": "Armenia: Ararat.",
-   "say": "Armenia: Ararat.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_AZE": {
-   "id": "n_AZE",
-   "text": "Azerbaiyán: SOCAR.",
-   "say": "Azerbaiyán: Sócar.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_KAZ": {
-   "id": "n_KAZ",
-   "text": "Kazajistán: Air Astana.",
-   "say": "Kazajistán: Air Astana.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_LBN": {
-   "id": "n_LBN",
-   "text": "Líbano: Patchi.",
-   "say": "Líbano: Patchi.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_ISR": {
-   "id": "n_ISR",
-   "text": "Israel: Waze. Google la compró por más de mil millones de dólares.",
-   "say": "Israel: Waze. Google la compró por más de mil millones de dólares.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_SAU": {
-   "id": "n_SAU",
-   "text": "Arabia Saudí: Aramco. Una de las empresas que más dinero gana del planeta.",
-   "say": "Arabia Saudí: Aramco. Una de las empresas que más dinero gana del planeta.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_QAT": {
-   "id": "n_QAT",
-   "text": "Catar: Qatar Airways.",
-   "say": "Catar: Qatar Airways.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_ARE": {
-   "id": "n_ARE",
-   "text": "Emiratos Árabes Unidos: Emirates.",
-   "say": "Emiratos Árabes Unidos: Emirates.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_OMN": {
-   "id": "n_OMN",
-   "text": "Omán: Amouage.",
-   "say": "Omán: Amuásh.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_IND": {
-   "id": "n_IND",
-   "text": "India: Tata. Y es la dueña de Jaguar y Land Rover.",
-   "say": "India: Tata. Y es la dueña de Jaguar y Land Rover.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_LKA": {
-   "id": "n_LKA",
-   "text": "Sri Lanka: Dilmah.",
-   "say": "Sri Lanka: Dilmah.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_CHN": {
-   "id": "n_CHN",
-   "text": "China: TikTok. Creada por la empresa china ByteDance.",
-   "say": "China: TikTok. Creada por la empresa china ByteDance.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_KOR": {
-   "id": "n_KOR",
-   "text": "Corea del Sur: Samsung.",
-   "say": "Corea del Sur: Samsung.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_JPN": {
-   "id": "n_JPN",
-   "text": "Japón: Toyota.",
-   "say": "Japón: Toyota.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_TWN": {
-   "id": "n_TWN",
-   "text": "Taiwán: ASUS.",
-   "say": "Taiwán: Asus.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_THA": {
-   "id": "n_THA",
-   "text": "Tailandia: Krating Daeng.",
-   "say": "Tailandia: Kráting Dang.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "spFa": {
-   "id": "spFa",
-   "text": "Y aquí viene lo curioso: Krating Daeng es el Red Bull original.",
-   "say": "Y aquí viene lo curioso: Kráting Dang es el Red Bull original.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "spFb": {
-   "id": "spFb",
-   "text": "Un austriaco lo probó en un viaje a Asia, se asoció con su creador... y en mil novecientos ochenta y siete lanzó Red Bull en Austria.",
-   "say": "Un austriaco lo probó en un viaje a Asia, se asoció con su creador... y en mil novecientos ochenta y siete lanzó Red Bull en Austria.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_LAO": {
-   "id": "n_LAO",
-   "text": "Laos: Beerlao.",
-   "say": "Laos: Beerlao.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_KHM": {
-   "id": "n_KHM",
-   "text": "Camboya: Angkor.",
-   "say": "Camboya: Angkor.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_VNM": {
-   "id": "n_VNM",
-   "text": "Vietnam: VinFast.",
-   "say": "Vietnam: VinFast.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_MYS": {
-   "id": "n_MYS",
-   "text": "Malasia: Petronas. La de las famosas torres de Kuala Lumpur.",
-   "say": "Malasia: Petronas. La de las famosas torres de Kuala Lumpur.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_SGP": {
-   "id": "n_SGP",
-   "text": "Singapur: Singapore Airlines.",
-   "say": "Singapur: Singapore Airlines.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_IDN": {
-   "id": "n_IDN",
-   "text": "Indonesia: Indomie.",
-   "say": "Indonesia: Indomie.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_PHL": {
-   "id": "n_PHL",
-   "text": "Filipinas: Jollibee. En Filipinas tiene más restaurantes que McDonald's.",
-   "say": "Filipinas: Yólibi. En Filipinas tiene más restaurantes que McDonald's.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "g_ASI": {
-   "id": "g_ASI",
-   "text": "Y en el resto de Asia, desde Mongolia hasta Nepal, sus marcas casi no se conocen fuera. ¿Y Corea del Norte? Mejor no preguntar.",
-   "say": "Y en el resto de Asia, desde Mongolia hasta Nepal, sus marcas casi no se conocen fuera. ¿Y Corea del Norte? Mejor no preguntar.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "spGa": {
-   "id": "spGa",
-   "text": "Muchas de estas marcas empezaron haciendo cosas muy distintas.",
-   "say": "Muchas de estas marcas empezaron haciendo cosas muy distintas.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "spGb": {
-   "id": "spGb",
-   "text": "Nokia fabricaba papel y botas de goma. Samsung vendía pescado seco. Toyota hacía telares. Y Nintendo... cartas.",
-   "say": "Nokia fabricaba papel y botas de goma. Samsung vendía pescado seco. Toyota hacía telares. Y Nintendo... cartas.",
+  "r_SUDb": {
+   "id": "r_SUDb",
+   "text": "Guyana, El Dorado. Surinam, Parbo. Ecuador, Pilsener. Bolivia, Paceña. Paraguay, Pilsen. Uruguay, Conaprole.",
+   "say": "Guyana, El Dorado. Surinam, Parbo. Ecuador, Pílsener. Bolivia, Paceña. Paraguay, Pilsen. Uruguay, Conaprole.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_AUS": {
    "id": "n_AUS",
-   "text": "Australia: UGG.",
-   "say": "Australia: UGG.",
+   "text": "Australia: UGG contra CommBank.",
+   "say": "Australia: UGG contra Comonuelz Banc.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "n_PNG": {
-   "id": "n_PNG",
-   "text": "Papúa Nueva Guinea: SP Lager.",
-   "say": "Papúa Nueva Guinea: ese pe láguer.",
+  "w_AUS": {
+   "id": "w_AUS",
+   "text": "¡Gana CommBank!",
+   "say": "¡Gana Comonuelz Banc!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_NZL": {
    "id": "n_NZL",
-   "text": "Nueva Zelanda: Zespri.",
-   "say": "Nueva Zelanda: Zespri.",
+   "text": "Nueva Zelanda: Zespri contra Fonterra.",
+   "say": "Nueva Zelanda: Zespri contra Fonterra.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "n_FJI": {
-   "id": "n_FJI",
-   "text": "Fiyi: Fiji Water.",
-   "say": "Fiyi: Fiji Water.",
+  "w_NZL": {
+   "id": "w_NZL",
+   "text": "¡La ruleta dice... Zespri!",
+   "say": "¡La ruleta dice... Zespri!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_OCEa": {
+   "id": "r_OCEa",
+   "text": "Y en el Pacífico, ráfaga doble.",
+   "say": "Y en el Pacífico, ráfaga doble.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_OCEb": {
+   "id": "r_OCEb",
+   "text": "Fiyi, Fiji Water. Papúa Nueva Guinea, SP Lager.",
+   "say": "Fiyi, Fiji Water. Papúa Nueva Guinea, ese pe láguer.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -987,113 +1073,99 @@
   },
   "n_EGY": {
    "id": "n_EGY",
-   "text": "Egipto: EgyptAir.",
-   "say": "Egipto: EgyptAir.",
+   "text": "Egipto: EgyptAir contra CIB.",
+   "say": "Egipto: EgyptAir contra ce i be.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_EGY": {
+   "id": "w_EGY",
+   "text": "¡Y se lleva el punto EgyptAir!",
+   "say": "¡Y se lleva el punto EgyptAir!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_DZA": {
    "id": "n_DZA",
-   "text": "Argelia: Hamoud Boualem. Uno de los refrescos más antiguos del mundo: desde 1878.",
-   "say": "Argelia: Hamud Bualem. Uno de los refrescos más antiguos del mundo: desde mil ochocientos setenta y ocho.",
+   "text": "Argelia: Hamoud Boualem contra Sonatrach.",
+   "say": "Argelia: Hamud Bualem contra Sónatrach.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_DZA": {
+   "id": "w_DZA",
+   "text": "¡Gana Sonatrach!",
+   "say": "¡Gana Sónatrach!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_MAR": {
    "id": "n_MAR",
-   "text": "Marruecos: Royal Air Maroc.",
-   "say": "Marruecos: Royal Air Maroc.",
+   "text": "Marruecos: Royal Air Maroc contra Attijariwafa.",
+   "say": "Marruecos: Royal Air Maroc contra Atiyariwafa.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_MAR": {
+   "id": "w_MAR",
+   "text": "¡Sale Royal Air Maroc!",
+   "say": "¡Sale Royal Air Maroc!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_ETH": {
    "id": "n_ETH",
-   "text": "Etiopía: Ethiopian Airlines. La aerolínea más grande de África.",
-   "say": "Etiopía: Ethiopian Airlines. La aerolínea más grande de África.",
+   "text": "Etiopía: Ethiopian Airlines. La más famosa y también la más valiosa: ¡sin ruleta! La aerolínea más grande de África.",
+   "say": "Etiopía: Ethiopian Airlines. La más famosa y también la más valiosa: ¡sin ruleta! La aerolínea más grande de África.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_KEN": {
    "id": "n_KEN",
-   "text": "Kenia: Tusker. Se llama así porque un elefante mató a su fundador.",
-   "say": "Kenia: Tusker. Se llama así porque un elefante mató a su fundador.",
+   "text": "Kenia: Tusker contra Safaricom.",
+   "say": "Kenia: Tusker contra Safaricom.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
-  "n_UGA": {
-   "id": "n_UGA",
-   "text": "Uganda: Nile Special.",
-   "say": "Uganda: Nail Special.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_TZA": {
-   "id": "n_TZA",
-   "text": "Tanzania: Kilimanjaro.",
-   "say": "Tanzania: Kilimanjaro.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_COD": {
-   "id": "n_COD",
-   "text": "R. D. del Congo: Primus.",
-   "say": "R. D. del Congo: Primus.",
+  "w_KEN": {
+   "id": "w_KEN",
+   "text": "¡Gana Safaricom!",
+   "say": "¡Gana Safaricom!",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_NGA": {
    "id": "n_NGA",
-   "text": "Nigeria: Dangote. Su dueño es el hombre más rico de África.",
-   "say": "Nigeria: Dangote. Su dueño es el hombre más rico de África.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_GHA": {
-   "id": "n_GHA",
-   "text": "Ghana: Golden Tree.",
-   "say": "Ghana: Golden Tree.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_AGO": {
-   "id": "n_AGO",
-   "text": "Angola: Cuca.",
-   "say": "Angola: Cuca.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_ZMB": {
-   "id": "n_ZMB",
-   "text": "Zambia: Mosi.",
-   "say": "Zambia: Mosi.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_MOZ": {
-   "id": "n_MOZ",
-   "text": "Mozambique: 2M.",
-   "say": "Mozambique: dos eme.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_ZWE": {
-   "id": "n_ZWE",
-   "text": "Zimbabue: Mazoe.",
-   "say": "Zimbabue: Mazoe.",
-   "voice": "gpMzl7dbkfC9dIxAqQZT",
-   "who": null
-  },
-  "n_NAM": {
-   "id": "n_NAM",
-   "text": "Namibia: Windhoek.",
-   "say": "Namibia: Windhoek.",
+   "text": "Nigeria: Dangote. La más famosa y también la más valiosa: ¡sin ruleta! Su dueño es el hombre más rico de África.",
+   "say": "Nigeria: Dangote. La más famosa y también la más valiosa: ¡sin ruleta! Su dueño es el hombre más rico de África.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
   "n_ZAF": {
    "id": "n_ZAF",
-   "text": "Sudáfrica: Nando's. Nació en Johannesburgo y hoy está en más de veinte países.",
-   "say": "Sudáfrica: Nando's. Nació en Johannesburgo y hoy está en más de veinte países.",
+   "text": "Sudáfrica: Nando's contra MTN.",
+   "say": "Sudáfrica: Nando's contra eme te ene.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "w_ZAF": {
+   "id": "w_ZAF",
+   "text": "¡La ruleta dice... MTN!",
+   "say": "¡La ruleta dice... eme te ene!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_AFRa": {
+   "id": "r_AFRa",
+   "text": "Y ahora, ¡la ráfaga más grande! Nueve ruletas africanas a la vez.",
+   "say": "Y ahora, ¡la ráfaga más grande! Nueve ruletas africanas a la vez.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_AFRb": {
+   "id": "r_AFRb",
+   "text": "Uganda, MTN. Tanzania, Kilimanjaro. R. D. del Congo, Primus. Ghana, Golden Tree. Angola, Cuca. Zambia, Mosi. Mozambique, 2M. Zimbabue, Mazoe. Namibia, Windhoek.",
+   "say": "Uganda, eme te ene. Tanzania, Kilimanjaro. R. D. del Congo, Primus. Ghana, Golden Tree. Angola, Cuca. Zambia, Mosi. Mozambique, dos eme. Zimbabue, Mazoe. Namibia, Windhoek.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -1134,8 +1206,8 @@
   },
   "e2": {
    "id": "e2",
-   "text": "Comida y bebida: cincuenta y siete países. Tecnología: doce. Motor y viajes: veinte. Y moda y otras cosas: diecisiete.",
-   "say": "Comida y bebida: cincuenta y siete países. Tecnología: doce. Motor y viajes: veinte. Y moda y otras cosas: diecisiete.",
+   "text": "Comida y bebida: cuarenta y ocho países. Tecnología: quince. Motor y viajes: trece. Moda y otras cosas: doce. Y bancos y energía: dieciocho.",
+   "say": "Comida y bebida: cuarenta y ocho países. Tecnología: quince. Motor y viajes: trece. Moda y otras cosas: doce. Y bancos y energía: dieciocho.",
    "voice": "gpMzl7dbkfC9dIxAqQZT",
    "who": null
   },
@@ -1148,18 +1220,6 @@
   }
  },
  "groups": [
-  {
-   "id": "g_CAR",
-   "region": "EL CARIBE",
-   "isos": [
-    "KNA",
-    "ATG",
-    "DMA",
-    "LCA",
-    "VCT",
-    "GRD"
-   ]
-  },
   {
    "id": "g_EUR",
    "region": "EUROPA",
@@ -1207,6 +1267,18 @@
     "MMR",
     "BRN",
     "TLS"
+   ]
+  },
+  {
+   "id": "g_CAR",
+   "region": "EL CARIBE",
+   "isos": [
+    "KNA",
+    "ATG",
+    "DMA",
+    "LCA",
+    "VCT",
+    "GRD"
    ]
   },
   {
@@ -1267,6 +1339,97 @@
     "COM",
     "MUS",
     "SYC"
+   ]
+  }
+ ],
+ "bursts": [
+  {
+   "id": "r_EUR",
+   "region": "EUROPA",
+   "isos": [
+    "LUX",
+    "LIE",
+    "SVN",
+    "HRV",
+    "LTU",
+    "LVA",
+    "EST",
+    "BLR"
+   ]
+  },
+  {
+   "id": "r_ASI",
+   "region": "ASIA",
+   "isos": [
+    "GEO",
+    "ARM",
+    "AZE",
+    "LBN",
+    "OMN",
+    "LKA",
+    "LAO",
+    "KHM"
+   ]
+  },
+  {
+   "id": "r_CAM",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "isos": [
+    "GTM",
+    "BLZ",
+    "SLV",
+    "HND",
+    "NIC",
+    "CRI",
+    "PAN"
+   ]
+  },
+  {
+   "id": "r_CAR",
+   "region": "EL CARIBE",
+   "isos": [
+    "CUB",
+    "JAM",
+    "HTI",
+    "DOM",
+    "BHS",
+    "BRB",
+    "TTO"
+   ]
+  },
+  {
+   "id": "r_SUD",
+   "region": "SUDAMÉRICA",
+   "isos": [
+    "GUY",
+    "SUR",
+    "ECU",
+    "BOL",
+    "PRY",
+    "URY"
+   ]
+  },
+  {
+   "id": "r_OCE",
+   "region": "OCEANÍA",
+   "isos": [
+    "FJI",
+    "PNG"
+   ]
+  },
+  {
+   "id": "r_AFR",
+   "region": "ÁFRICA",
+   "isos": [
+    "UGA",
+    "TZA",
+    "COD",
+    "GHA",
+    "AGO",
+    "ZMB",
+    "MOZ",
+    "ZWE",
+    "NAM"
    ]
   }
  ],
@@ -1348,9 +1511,10 @@
   }
  ],
  "sectors": {
-  "BEB": 57,
-  "TEC": 12,
-  "MOT": 20,
-  "MOD": 17
+  "BEB": 48,
+  "TEC": 15,
+  "MOT": 13,
+  "MOD": 12,
+  "FIN": 18
  }
 }

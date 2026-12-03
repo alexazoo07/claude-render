@@ -119,3 +119,47 @@ B = {
  'NAM': ('Windhoek', 'Windhoek', 'BEB', 'CERVEZA', 'Windhoek Lager', None),
  'ZAF': ("Nando's", 'Nando\'s', 'BEB', 'POLLO', "Nando's", 'Nació en Johannesburgo y hoy está en más de veinte países.'),
 }
+
+# ---- La marca MÁS VALIOSA de cada país (Brand Finance 2025/2026; si no hay ranking, la mayor empresa del país).
+# None = es la misma que la más famosa (no hay ruleta).
+SECTORS = SECTORS + [('FIN', 'BANCOS Y ENERGÍA', (150, 104, 210))]
+V = {
+ 'ESP': ('Santander', 'Santander', 'FIN', 'Banco Santander'), 'PRT': ('Caixa', 'Caixa', 'FIN', 'Caixa Geral de Depósitos'),
+ 'FRA': ('Chanel', 'Chanel', 'MOD', 'Chanel'), 'GBR': ('Shell', 'Shell', 'FIN', 'Shell plc'), 'IRL': ('Accenture', 'Accénchur', 'TEC', 'Accenture'),
+ 'ISL': None, 'NOR': ('Equinor', 'Équinor', 'FIN', 'Equinor'), 'SWE': None, 'FIN': None, 'DNK': None,
+ 'NLD': ('Shell', 'Shell', 'FIN', 'Shell plc'), 'BEL': ('AB InBev', 'a be in bev', 'BEB', 'AB InBev'), 'LUX': ('ArcelorMittal', 'Árcelor Mítal', 'FIN', 'ArcelorMittal'),
+ 'DEU': ('Deutsche Telekom', 'Dóiche Telecom', 'TEC', 'Deutsche Telekom'), 'CHE': ('Nestlé', 'Nestlé', 'BEB', 'Nestlé'), 'LIE': None, 'AUT': None,
+ 'ITA': ('Generali', 'Generali', 'FIN', 'Assicurazioni Generali'), 'SVN': ('Krka', 'Krka', 'MOD', 'Krka (company)'), 'HRV': ('INA', 'Ina', 'FIN', 'INA (company)'),
+ 'GRC': ('Cosmote', 'Cósmote', 'TEC', 'Cosmote'), 'ROU': ('Petrom', 'Petrom', 'FIN', 'OMV Petrom'), 'HUN': ('OTP Bank', 'o te pe banc', 'FIN', 'OTP Bank'),
+ 'SVK': None, 'CZE': None, 'POL': ('Orlen', 'Órlen', 'FIN', 'Orlen'), 'LTU': None, 'LVA': ('Latvenergo', 'Latvenergo', 'FIN', 'Latvenergo'), 'EST': None,
+ 'BLR': ('Belaruskali', 'Belaruskali', 'FIN', 'Belaruskali'), 'UKR': ('Kyivstar', 'Kíivstar', 'TEC', 'Kyivstar'), 'RUS': ('Sber', 'Sber', 'FIN', 'Sberbank'),
+ 'TUR': None, 'GEO': ('TBC Bank', 'te be ce banc', 'FIN', 'TBC Bank'), 'ARM': None, 'AZE': None, 'KAZ': ('Kaspi.kz', 'Kaspi', 'TEC', 'Kaspi.kz'), 'LBN': None,
+ 'ISR': ('Teva', 'Teva', 'MOD', 'Teva Pharmaceuticals'), 'SAU': None, 'QAT': ('QNB', 'cu ene be', 'FIN', 'QNB Group'), 'ARE': ('ADNOC', 'Adnoc', 'FIN', 'ADNOC'),
+ 'OMN': ('Omantel', 'Omantel', 'TEC', 'Omantel'), 'IND': None, 'LKA': None, 'CHN': ('State Grid', 'State Grid', 'FIN', 'State Grid Corporation of China'),
+ 'KOR': None, 'JPN': None, 'TWN': ('TSMC', 'te ese eme ce', 'TEC', 'TSMC'), 'THA': ('PTT', 'pe te te', 'FIN', 'PTT Public Company Limited'), 'LAO': None, 'KHM': None,
+ 'VNM': ('Viettel', 'Viettel', 'TEC', 'Viettel'), 'MYS': None, 'SGP': ('DBS', 'de be ese', 'FIN', 'DBS Bank'), 'IDN': ('BCA', 'be ce a', 'FIN', 'Bank Central Asia'),
+ 'PHL': ('SM', 'ese eme', 'MOD', 'SM Investments'),
+ 'MEX': None, 'USA': ('Apple', 'Ápol', 'TEC', 'Apple Inc.'), 'CAN': ('TD', 'te de', 'FIN', 'Toronto-Dominion Bank'), 'GTM': None, 'BLZ': None, 'SLV': None, 'HND': None, 'NIC': None, 'CRI': None, 'PAN': None,
+ 'CUB': None, 'JAM': ('GraceKennedy', 'Greis Kénedi', 'BEB', 'GraceKennedy'), 'HTI': None, 'DOM': ('Banreservas', 'Banreservas', 'FIN', 'Banreservas'), 'BHS': None, 'BRB': None,
+ 'TTO': ('Republic Bank', 'Ripáblic Banc', 'FIN', 'Republic Bank (Trinidad and Tobago)'),
+ 'COL': ('Ecopetrol', 'Ecopetrol', 'FIN', 'Ecopetrol'), 'VEN': ('PDVSA', 'pe de uve ese a', 'FIN', 'PDVSA'), 'GUY': None, 'SUR': None, 'ECU': ('Banco Pichincha', 'Banco Pichincha', 'FIN', 'Banco Pichincha'),
+ 'PER': ('BCP', 'be ce pe', 'FIN', 'Banco de Crédito del Perú'), 'BRA': ('Itaú', 'Itaú', 'FIN', 'Itaú Unibanco'), 'BOL': None, 'PRY': None, 'URY': None, 'ARG': None,
+ 'CHL': ('Banco de Chile', 'Banco de Chile', 'FIN', 'Banco de Chile'),
+ 'AUS': ('CommBank', 'Comonuelz Banc', 'FIN', 'Commonwealth Bank'), 'NZL': ('Fonterra', 'Fonterra', 'BEB', 'Fonterra'), 'FJI': None, 'PNG': None,
+ 'EGY': ('CIB', 'ce i be', 'FIN', 'Commercial International Bank'), 'DZA': ('Sonatrach', 'Sónatrach', 'FIN', 'Sonatrach'), 'MAR': ('Attijariwafa', 'Atiyariwafa', 'FIN', 'Attijariwafa Bank'),
+ 'ETH': None, 'KEN': ('Safaricom', 'Safaricom', 'TEC', 'Safaricom'), 'UGA': ('MTN', 'eme te ene', 'TEC', 'MTN Group'), 'TZA': None, 'COD': None, 'NGA': None,
+ 'GHA': ('MTN', 'eme te ene', 'TEC', 'MTN Group'), 'AGO': ('Sonangol', 'Sonangol', 'FIN', 'Sonangol Group'), 'ZMB': None, 'MOZ': None, 'ZWE': ('Econet', 'Ecónet', 'TEC', 'Econet Wireless'),
+ 'NAM': None, 'ZAF': ('MTN', 'eme te ene', 'TEC', 'MTN Group'),
+}
+# Resultado de la ruleta: 'V' gana la más valiosa (si no se indica, gana la más famosa)
+WIN_V = {'ESP', 'GBR', 'DEU', 'USA', 'BRA', 'CHN', 'TWN', 'RUS', 'KAZ', 'CAN', 'ITA', 'POL', 'NOR', 'COL', 'ARE', 'AUS', 'KEN', 'ZAF', 'HUN', 'SGP', 'UGA', 'TTO', 'LVA', 'DZA', 'PER'}
+# Ráfagas: países pequeños que tiran todas las ruletas de golpe (por región)
+BURST = {
+ 'EUROPA': ['LUX', 'LIE', 'SVN', 'HRV', 'LTU', 'LVA', 'EST', 'BLR'],
+ 'ASIA': ['GEO', 'ARM', 'AZE', 'LBN', 'OMN', 'LKA', 'LAO', 'KHM'],
+ 'NORTEAMÉRICA Y CENTROAMÉRICA': ['GTM', 'BLZ', 'SLV', 'HND', 'NIC', 'CRI', 'PAN'],
+ 'EL CARIBE': ['CUB', 'JAM', 'HTI', 'DOM', 'BHS', 'BRB', 'TTO'],
+ 'SUDAMÉRICA': ['GUY', 'SUR', 'ECU', 'BOL', 'PRY', 'URY'],
+ 'OCEANÍA': ['FJI', 'PNG'],
+ 'ÁFRICA': ['UGA', 'TZA', 'COD', 'GHA', 'AGO', 'ZMB', 'MOZ', 'ZWE', 'NAM'],
+}

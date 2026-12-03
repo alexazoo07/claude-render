@@ -1,243 +1,17 @@
 [
  {
-  "iso": "MEX",
-  "name": "México",
-  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
-  "brand": "Corona",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "USA",
-  "name": "Estados Unidos",
-  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
-  "brand": "Coca-Cola",
-  "sec": "BEB",
-  "kind": "REFRESCO"
- },
- {
-  "iso": "CAN",
-  "name": "Canadá",
-  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
-  "brand": "Tim Hortons",
-  "sec": "BEB",
-  "kind": "CAFETERÍAS"
- },
- {
-  "iso": "GTM",
-  "name": "Guatemala",
-  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
-  "brand": "Pollo Campero",
-  "sec": "BEB",
-  "kind": "POLLO FRITO"
- },
- {
-  "iso": "BLZ",
-  "name": "Belice",
-  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
-  "brand": "Belikin",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "SLV",
-  "name": "El Salvador",
-  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
-  "brand": "Diana",
-  "sec": "BEB",
-  "kind": "SNACKS"
- },
- {
-  "iso": "HND",
-  "name": "Honduras",
-  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
-  "brand": "Salva Vida",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "NIC",
-  "name": "Nicaragua",
-  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
-  "brand": "Flor de Caña",
-  "sec": "BEB",
-  "kind": "RON"
- },
- {
-  "iso": "CRI",
-  "name": "Costa Rica",
-  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
-  "brand": "Imperial",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "PAN",
-  "name": "Panamá",
-  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
-  "brand": "Copa Airlines",
-  "sec": "MOT",
-  "kind": "AEROLÍNEA"
- },
- {
-  "iso": "CUB",
-  "name": "Cuba",
-  "region": "EL CARIBE",
-  "brand": "Havana Club",
-  "sec": "BEB",
-  "kind": "RON"
- },
- {
-  "iso": "JAM",
-  "name": "Jamaica",
-  "region": "EL CARIBE",
-  "brand": "Red Stripe",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "HTI",
-  "name": "Haití",
-  "region": "EL CARIBE",
-  "brand": "Barbancourt",
-  "sec": "BEB",
-  "kind": "RON"
- },
- {
-  "iso": "DOM",
-  "name": "República Dominicana",
-  "region": "EL CARIBE",
-  "brand": "Presidente",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "BHS",
-  "name": "Bahamas",
-  "region": "EL CARIBE",
-  "brand": "Kalik",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "BRB",
-  "name": "Barbados",
-  "region": "EL CARIBE",
-  "brand": "Mount Gay",
-  "sec": "BEB",
-  "kind": "RON"
- },
- {
-  "iso": "TTO",
-  "name": "Trinidad y Tobago",
-  "region": "EL CARIBE",
-  "brand": "Angostura",
-  "sec": "BEB",
-  "kind": "AMARGO"
- },
- {
-  "iso": "COL",
-  "name": "Colombia",
-  "region": "SUDAMÉRICA",
-  "brand": "Juan Valdez",
-  "sec": "BEB",
-  "kind": "CAFÉ"
- },
- {
-  "iso": "VEN",
-  "name": "Venezuela",
-  "region": "SUDAMÉRICA",
-  "brand": "Harina P.A.N.",
-  "sec": "BEB",
-  "kind": "HARINA"
- },
- {
-  "iso": "GUY",
-  "name": "Guyana",
-  "region": "SUDAMÉRICA",
-  "brand": "El Dorado",
-  "sec": "BEB",
-  "kind": "RON"
- },
- {
-  "iso": "SUR",
-  "name": "Surinam",
-  "region": "SUDAMÉRICA",
-  "brand": "Parbo",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "ECU",
-  "name": "Ecuador",
-  "region": "SUDAMÉRICA",
-  "brand": "Pilsener",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "PER",
-  "name": "Perú",
-  "region": "SUDAMÉRICA",
-  "brand": "Inca Kola",
-  "sec": "BEB",
-  "kind": "REFRESCO"
- },
- {
-  "iso": "BRA",
-  "name": "Brasil",
-  "region": "SUDAMÉRICA",
-  "brand": "Havaianas",
-  "sec": "MOD",
-  "kind": "CHANCLAS"
- },
- {
-  "iso": "BOL",
-  "name": "Bolivia",
-  "region": "SUDAMÉRICA",
-  "brand": "Paceña",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "PRY",
-  "name": "Paraguay",
-  "region": "SUDAMÉRICA",
-  "brand": "Pilsen",
-  "sec": "BEB",
-  "kind": "CERVEZA"
- },
- {
-  "iso": "URY",
-  "name": "Uruguay",
-  "region": "SUDAMÉRICA",
-  "brand": "Conaprole",
-  "sec": "BEB",
-  "kind": "LÁCTEOS"
- },
- {
-  "iso": "ARG",
-  "name": "Argentina",
-  "region": "SUDAMÉRICA",
-  "brand": "Mercado Libre",
-  "sec": "TEC",
-  "kind": "COMPRAS ONLINE"
- },
- {
-  "iso": "CHL",
-  "name": "Chile",
-  "region": "SUDAMÉRICA",
-  "brand": "Casillero del Diablo",
-  "sec": "BEB",
-  "kind": "VINO"
- },
- {
   "iso": "ESP",
   "name": "España",
   "region": "EUROPA",
   "brand": "Zara",
   "sec": "MOD",
-  "kind": "MODA"
+  "kind": "MODA",
+  "vbrand": "Santander",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Santander",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "PRT",
@@ -245,7 +19,13 @@
   "region": "EUROPA",
   "brand": "Super Bock",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": "Caixa",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Super Bock",
+  "wsec": "BEB",
+  "burst": false
  },
  {
   "iso": "FRA",
@@ -253,7 +33,13 @@
   "region": "EUROPA",
   "brand": "Louis Vuitton",
   "sec": "MOD",
-  "kind": "LUJO"
+  "kind": "LUJO",
+  "vbrand": "Chanel",
+  "vsec": "MOD",
+  "win": "F",
+  "wbrand": "Louis Vuitton",
+  "wsec": "MOD",
+  "burst": false
  },
  {
   "iso": "GBR",
@@ -261,7 +47,13 @@
   "region": "EUROPA",
   "brand": "Rolls-Royce",
   "sec": "MOT",
-  "kind": "COCHES"
+  "kind": "COCHES",
+  "vbrand": "Shell",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Shell",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "IRL",
@@ -269,7 +61,13 @@
   "region": "EUROPA",
   "brand": "Guinness",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": "Accenture",
+  "vsec": "TEC",
+  "win": "F",
+  "wbrand": "Guinness",
+  "wsec": "BEB",
+  "burst": false
  },
  {
   "iso": "ISL",
@@ -277,7 +75,13 @@
   "region": "EUROPA",
   "brand": "Icelandair",
   "sec": "MOT",
-  "kind": "AEROLÍNEA"
+  "kind": "AEROLÍNEA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Icelandair",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "NOR",
@@ -285,7 +89,13 @@
   "region": "EUROPA",
   "brand": "Helly Hansen",
   "sec": "MOD",
-  "kind": "ROPA DE MONTAÑA"
+  "kind": "ROPA DE MONTAÑA",
+  "vbrand": "Equinor",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Equinor",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "SWE",
@@ -293,7 +103,13 @@
   "region": "EUROPA",
   "brand": "IKEA",
   "sec": "MOD",
-  "kind": "MUEBLES"
+  "kind": "MUEBLES",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "IKEA",
+  "wsec": "MOD",
+  "burst": false
  },
  {
   "iso": "FIN",
@@ -301,7 +117,13 @@
   "region": "EUROPA",
   "brand": "Nokia",
   "sec": "TEC",
-  "kind": "MÓVILES"
+  "kind": "MÓVILES",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Nokia",
+  "wsec": "TEC",
+  "burst": false
  },
  {
   "iso": "DNK",
@@ -309,7 +131,13 @@
   "region": "EUROPA",
   "brand": "LEGO",
   "sec": "MOD",
-  "kind": "JUGUETES"
+  "kind": "JUGUETES",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "LEGO",
+  "wsec": "MOD",
+  "burst": false
  },
  {
   "iso": "NLD",
@@ -317,7 +145,13 @@
   "region": "EUROPA",
   "brand": "Heineken",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": "Shell",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Heineken",
+  "wsec": "BEB",
+  "burst": false
  },
  {
   "iso": "BEL",
@@ -325,7 +159,13 @@
   "region": "EUROPA",
   "brand": "Stella Artois",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": "AB InBev",
+  "vsec": "BEB",
+  "win": "F",
+  "wbrand": "Stella Artois",
+  "wsec": "BEB",
+  "burst": false
  },
  {
   "iso": "LUX",
@@ -333,7 +173,13 @@
   "region": "EUROPA",
   "brand": "RTL",
   "sec": "MOD",
-  "kind": "TELEVISIÓN"
+  "kind": "TELEVISIÓN",
+  "vbrand": "ArcelorMittal",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "RTL",
+  "wsec": "MOD",
+  "burst": true
  },
  {
   "iso": "DEU",
@@ -341,7 +187,13 @@
   "region": "EUROPA",
   "brand": "Mercedes-Benz",
   "sec": "MOT",
-  "kind": "COCHES"
+  "kind": "COCHES",
+  "vbrand": "Deutsche Telekom",
+  "vsec": "TEC",
+  "win": "V",
+  "wbrand": "Deutsche Telekom",
+  "wsec": "TEC",
+  "burst": false
  },
  {
   "iso": "CHE",
@@ -349,7 +201,13 @@
   "region": "EUROPA",
   "brand": "Rolex",
   "sec": "MOD",
-  "kind": "RELOJES"
+  "kind": "RELOJES",
+  "vbrand": "Nestlé",
+  "vsec": "BEB",
+  "win": "F",
+  "wbrand": "Rolex",
+  "wsec": "MOD",
+  "burst": false
  },
  {
   "iso": "LIE",
@@ -357,7 +215,13 @@
   "region": "EUROPA",
   "brand": "Hilti",
   "sec": "MOD",
-  "kind": "HERRAMIENTAS"
+  "kind": "HERRAMIENTAS",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Hilti",
+  "wsec": "MOD",
+  "burst": true
  },
  {
   "iso": "AUT",
@@ -365,7 +229,13 @@
   "region": "EUROPA",
   "brand": "Red Bull",
   "sec": "BEB",
-  "kind": "BEBIDA ENERGÉTICA"
+  "kind": "BEBIDA ENERGÉTICA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Red Bull",
+  "wsec": "BEB",
+  "burst": false
  },
  {
   "iso": "ITA",
@@ -373,7 +243,13 @@
   "region": "EUROPA",
   "brand": "Ferrari",
   "sec": "MOT",
-  "kind": "COCHES"
+  "kind": "COCHES",
+  "vbrand": "Generali",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Generali",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "SVN",
@@ -381,7 +257,13 @@
   "region": "EUROPA",
   "brand": "Elan",
   "sec": "MOD",
-  "kind": "ESQUÍS"
+  "kind": "ESQUÍS",
+  "vbrand": "Krka",
+  "vsec": "MOD",
+  "win": "F",
+  "wbrand": "Elan",
+  "wsec": "MOD",
+  "burst": true
  },
  {
   "iso": "HRV",
@@ -389,7 +271,13 @@
   "region": "EUROPA",
   "brand": "Vegeta",
   "sec": "BEB",
-  "kind": "CONDIMENTO"
+  "kind": "CONDIMENTO",
+  "vbrand": "INA",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Vegeta",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "GRC",
@@ -397,7 +285,13 @@
   "region": "EUROPA",
   "brand": "FAGE",
   "sec": "BEB",
-  "kind": "YOGUR"
+  "kind": "YOGUR",
+  "vbrand": "Cosmote",
+  "vsec": "TEC",
+  "win": "F",
+  "wbrand": "FAGE",
+  "wsec": "BEB",
+  "burst": false
  },
  {
   "iso": "ROU",
@@ -405,7 +299,13 @@
   "region": "EUROPA",
   "brand": "Dacia",
   "sec": "MOT",
-  "kind": "COCHES"
+  "kind": "COCHES",
+  "vbrand": "Petrom",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Dacia",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "HUN",
@@ -413,7 +313,13 @@
   "region": "EUROPA",
   "brand": "Rubik's",
   "sec": "MOD",
-  "kind": "JUGUETES"
+  "kind": "JUGUETES",
+  "vbrand": "OTP Bank",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "OTP Bank",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "SVK",
@@ -421,7 +327,13 @@
   "region": "EUROPA",
   "brand": "ESET",
   "sec": "TEC",
-  "kind": "ANTIVIRUS"
+  "kind": "ANTIVIRUS",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "ESET",
+  "wsec": "TEC",
+  "burst": false
  },
  {
   "iso": "CZE",
@@ -429,7 +341,13 @@
   "region": "EUROPA",
   "brand": "Škoda",
   "sec": "MOT",
-  "kind": "COCHES"
+  "kind": "COCHES",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Škoda",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "POL",
@@ -437,7 +355,13 @@
   "region": "EUROPA",
   "brand": "CD Projekt",
   "sec": "TEC",
-  "kind": "VIDEOJUEGOS"
+  "kind": "VIDEOJUEGOS",
+  "vbrand": "Orlen",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Orlen",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "LTU",
@@ -445,7 +369,13 @@
   "region": "EUROPA",
   "brand": "Vinted",
   "sec": "TEC",
-  "kind": "ROPA DE SEGUNDA MANO"
+  "kind": "ROPA DE SEGUNDA MANO",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Vinted",
+  "wsec": "TEC",
+  "burst": true
  },
  {
   "iso": "LVA",
@@ -453,7 +383,13 @@
   "region": "EUROPA",
   "brand": "airBaltic",
   "sec": "MOT",
-  "kind": "AEROLÍNEA"
+  "kind": "AEROLÍNEA",
+  "vbrand": "Latvenergo",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Latvenergo",
+  "wsec": "FIN",
+  "burst": true
  },
  {
   "iso": "EST",
@@ -461,7 +397,13 @@
   "region": "EUROPA",
   "brand": "Bolt",
   "sec": "TEC",
-  "kind": "TRANSPORTE"
+  "kind": "TRANSPORTE",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Bolt",
+  "wsec": "TEC",
+  "burst": true
  },
  {
   "iso": "BLR",
@@ -469,7 +411,13 @@
   "region": "EUROPA",
   "brand": "BelAZ",
   "sec": "MOT",
-  "kind": "CAMIONES GIGANTES"
+  "kind": "CAMIONES GIGANTES",
+  "vbrand": "Belaruskali",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "BelAZ",
+  "wsec": "MOT",
+  "burst": true
  },
  {
   "iso": "UKR",
@@ -477,7 +425,13 @@
   "region": "EUROPA",
   "brand": "Grammarly",
   "sec": "TEC",
-  "kind": "APP"
+  "kind": "APP",
+  "vbrand": "Kyivstar",
+  "vsec": "TEC",
+  "win": "F",
+  "wbrand": "Grammarly",
+  "wsec": "TEC",
+  "burst": false
  },
  {
   "iso": "RUS",
@@ -485,7 +439,13 @@
   "region": "EUROPA",
   "brand": "Kaspersky",
   "sec": "TEC",
-  "kind": "ANTIVIRUS"
+  "kind": "ANTIVIRUS",
+  "vbrand": "Sber",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Sber",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "TUR",
@@ -493,7 +453,13 @@
   "region": "ASIA",
   "brand": "Turkish Airlines",
   "sec": "MOT",
-  "kind": "AEROLÍNEA"
+  "kind": "AEROLÍNEA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Turkish Airlines",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "GEO",
@@ -501,7 +467,13 @@
   "region": "ASIA",
   "brand": "Borjomi",
   "sec": "BEB",
-  "kind": "AGUA MINERAL"
+  "kind": "AGUA MINERAL",
+  "vbrand": "TBC Bank",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Borjomi",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "ARM",
@@ -509,7 +481,13 @@
   "region": "ASIA",
   "brand": "Ararat",
   "sec": "BEB",
-  "kind": "BRANDY"
+  "kind": "BRANDY",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Ararat",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "AZE",
@@ -517,7 +495,13 @@
   "region": "ASIA",
   "brand": "SOCAR",
   "sec": "MOD",
-  "kind": "PETRÓLEO"
+  "kind": "PETRÓLEO",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "SOCAR",
+  "wsec": "MOD",
+  "burst": true
  },
  {
   "iso": "KAZ",
@@ -525,7 +509,13 @@
   "region": "ASIA",
   "brand": "Air Astana",
   "sec": "MOT",
-  "kind": "AEROLÍNEA"
+  "kind": "AEROLÍNEA",
+  "vbrand": "Kaspi.kz",
+  "vsec": "TEC",
+  "win": "V",
+  "wbrand": "Kaspi.kz",
+  "wsec": "TEC",
+  "burst": false
  },
  {
   "iso": "LBN",
@@ -533,7 +523,13 @@
   "region": "ASIA",
   "brand": "Patchi",
   "sec": "BEB",
-  "kind": "CHOCOLATE"
+  "kind": "CHOCOLATE",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Patchi",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "ISR",
@@ -541,7 +537,13 @@
   "region": "ASIA",
   "brand": "Waze",
   "sec": "TEC",
-  "kind": "APP DE MAPAS"
+  "kind": "APP DE MAPAS",
+  "vbrand": "Teva",
+  "vsec": "MOD",
+  "win": "F",
+  "wbrand": "Waze",
+  "wsec": "TEC",
+  "burst": false
  },
  {
   "iso": "SAU",
@@ -549,7 +551,13 @@
   "region": "ASIA",
   "brand": "Aramco",
   "sec": "MOD",
-  "kind": "PETRÓLEO"
+  "kind": "PETRÓLEO",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Aramco",
+  "wsec": "MOD",
+  "burst": false
  },
  {
   "iso": "QAT",
@@ -557,7 +565,13 @@
   "region": "ASIA",
   "brand": "Qatar Airways",
   "sec": "MOT",
-  "kind": "AEROLÍNEA"
+  "kind": "AEROLÍNEA",
+  "vbrand": "QNB",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Qatar Airways",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "ARE",
@@ -565,7 +579,13 @@
   "region": "ASIA",
   "brand": "Emirates",
   "sec": "MOT",
-  "kind": "AEROLÍNEA"
+  "kind": "AEROLÍNEA",
+  "vbrand": "ADNOC",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "ADNOC",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "OMN",
@@ -573,7 +593,13 @@
   "region": "ASIA",
   "brand": "Amouage",
   "sec": "MOD",
-  "kind": "PERFUMES"
+  "kind": "PERFUMES",
+  "vbrand": "Omantel",
+  "vsec": "TEC",
+  "win": "F",
+  "wbrand": "Amouage",
+  "wsec": "MOD",
+  "burst": true
  },
  {
   "iso": "IND",
@@ -581,7 +607,13 @@
   "region": "ASIA",
   "brand": "Tata",
   "sec": "MOT",
-  "kind": "COCHES"
+  "kind": "COCHES",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Tata",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "LKA",
@@ -589,7 +621,13 @@
   "region": "ASIA",
   "brand": "Dilmah",
   "sec": "BEB",
-  "kind": "TÉ"
+  "kind": "TÉ",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Dilmah",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "CHN",
@@ -597,7 +635,13 @@
   "region": "ASIA",
   "brand": "TikTok",
   "sec": "TEC",
-  "kind": "RED SOCIAL"
+  "kind": "RED SOCIAL",
+  "vbrand": "State Grid",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "State Grid",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "KOR",
@@ -605,7 +649,13 @@
   "region": "ASIA",
   "brand": "Samsung",
   "sec": "TEC",
-  "kind": "MÓVILES"
+  "kind": "MÓVILES",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Samsung",
+  "wsec": "TEC",
+  "burst": false
  },
  {
   "iso": "JPN",
@@ -613,7 +663,13 @@
   "region": "ASIA",
   "brand": "Toyota",
   "sec": "MOT",
-  "kind": "COCHES"
+  "kind": "COCHES",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Toyota",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "TWN",
@@ -621,7 +677,13 @@
   "region": "ASIA",
   "brand": "ASUS",
   "sec": "TEC",
-  "kind": "ORDENADORES"
+  "kind": "ORDENADORES",
+  "vbrand": "TSMC",
+  "vsec": "TEC",
+  "win": "V",
+  "wbrand": "TSMC",
+  "wsec": "TEC",
+  "burst": false
  },
  {
   "iso": "THA",
@@ -629,7 +691,13 @@
   "region": "ASIA",
   "brand": "Krating Daeng",
   "sec": "BEB",
-  "kind": "BEBIDA ENERGÉTICA"
+  "kind": "BEBIDA ENERGÉTICA",
+  "vbrand": "PTT",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Krating Daeng",
+  "wsec": "BEB",
+  "burst": false
  },
  {
   "iso": "LAO",
@@ -637,7 +705,13 @@
   "region": "ASIA",
   "brand": "Beerlao",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Beerlao",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "KHM",
@@ -645,7 +719,13 @@
   "region": "ASIA",
   "brand": "Angkor",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Angkor",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "VNM",
@@ -653,7 +733,13 @@
   "region": "ASIA",
   "brand": "VinFast",
   "sec": "MOT",
-  "kind": "COCHES"
+  "kind": "COCHES",
+  "vbrand": "Viettel",
+  "vsec": "TEC",
+  "win": "F",
+  "wbrand": "VinFast",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "MYS",
@@ -661,7 +747,13 @@
   "region": "ASIA",
   "brand": "Petronas",
   "sec": "MOD",
-  "kind": "PETRÓLEO"
+  "kind": "PETRÓLEO",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Petronas",
+  "wsec": "MOD",
+  "burst": false
  },
  {
   "iso": "SGP",
@@ -669,7 +761,13 @@
   "region": "ASIA",
   "brand": "Singapore Airlines",
   "sec": "MOT",
-  "kind": "AEROLÍNEA"
+  "kind": "AEROLÍNEA",
+  "vbrand": "DBS",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "DBS",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "IDN",
@@ -677,7 +775,13 @@
   "region": "ASIA",
   "brand": "Indomie",
   "sec": "BEB",
-  "kind": "FIDEOS"
+  "kind": "FIDEOS",
+  "vbrand": "BCA",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Indomie",
+  "wsec": "BEB",
+  "burst": false
  },
  {
   "iso": "PHL",
@@ -685,7 +789,419 @@
   "region": "ASIA",
   "brand": "Jollibee",
   "sec": "BEB",
-  "kind": "COMIDA RÁPIDA"
+  "kind": "COMIDA RÁPIDA",
+  "vbrand": "SM",
+  "vsec": "MOD",
+  "win": "F",
+  "wbrand": "Jollibee",
+  "wsec": "BEB",
+  "burst": false
+ },
+ {
+  "iso": "MEX",
+  "name": "México",
+  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+  "brand": "Corona",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Corona",
+  "wsec": "BEB",
+  "burst": false
+ },
+ {
+  "iso": "USA",
+  "name": "Estados Unidos",
+  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+  "brand": "Coca-Cola",
+  "sec": "BEB",
+  "kind": "REFRESCO",
+  "vbrand": "Apple",
+  "vsec": "TEC",
+  "win": "V",
+  "wbrand": "Apple",
+  "wsec": "TEC",
+  "burst": false
+ },
+ {
+  "iso": "CAN",
+  "name": "Canadá",
+  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+  "brand": "Tim Hortons",
+  "sec": "BEB",
+  "kind": "CAFETERÍAS",
+  "vbrand": "TD",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "TD",
+  "wsec": "FIN",
+  "burst": false
+ },
+ {
+  "iso": "GTM",
+  "name": "Guatemala",
+  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+  "brand": "Pollo Campero",
+  "sec": "BEB",
+  "kind": "POLLO FRITO",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Pollo Campero",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "BLZ",
+  "name": "Belice",
+  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+  "brand": "Belikin",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Belikin",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "SLV",
+  "name": "El Salvador",
+  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+  "brand": "Diana",
+  "sec": "BEB",
+  "kind": "SNACKS",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Diana",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "HND",
+  "name": "Honduras",
+  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+  "brand": "Salva Vida",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Salva Vida",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "NIC",
+  "name": "Nicaragua",
+  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+  "brand": "Flor de Caña",
+  "sec": "BEB",
+  "kind": "RON",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Flor de Caña",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "CRI",
+  "name": "Costa Rica",
+  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+  "brand": "Imperial",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Imperial",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "PAN",
+  "name": "Panamá",
+  "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+  "brand": "Copa Airlines",
+  "sec": "MOT",
+  "kind": "AEROLÍNEA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Copa Airlines",
+  "wsec": "MOT",
+  "burst": true
+ },
+ {
+  "iso": "CUB",
+  "name": "Cuba",
+  "region": "EL CARIBE",
+  "brand": "Havana Club",
+  "sec": "BEB",
+  "kind": "RON",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Havana Club",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "JAM",
+  "name": "Jamaica",
+  "region": "EL CARIBE",
+  "brand": "Red Stripe",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": "GraceKennedy",
+  "vsec": "BEB",
+  "win": "F",
+  "wbrand": "Red Stripe",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "HTI",
+  "name": "Haití",
+  "region": "EL CARIBE",
+  "brand": "Barbancourt",
+  "sec": "BEB",
+  "kind": "RON",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Barbancourt",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "DOM",
+  "name": "República Dominicana",
+  "region": "EL CARIBE",
+  "brand": "Presidente",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": "Banreservas",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Presidente",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "BHS",
+  "name": "Bahamas",
+  "region": "EL CARIBE",
+  "brand": "Kalik",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Kalik",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "BRB",
+  "name": "Barbados",
+  "region": "EL CARIBE",
+  "brand": "Mount Gay",
+  "sec": "BEB",
+  "kind": "RON",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Mount Gay",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "TTO",
+  "name": "Trinidad y Tobago",
+  "region": "EL CARIBE",
+  "brand": "Angostura",
+  "sec": "BEB",
+  "kind": "AMARGO",
+  "vbrand": "Republic Bank",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Republic Bank",
+  "wsec": "FIN",
+  "burst": true
+ },
+ {
+  "iso": "COL",
+  "name": "Colombia",
+  "region": "SUDAMÉRICA",
+  "brand": "Juan Valdez",
+  "sec": "BEB",
+  "kind": "CAFÉ",
+  "vbrand": "Ecopetrol",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Ecopetrol",
+  "wsec": "FIN",
+  "burst": false
+ },
+ {
+  "iso": "VEN",
+  "name": "Venezuela",
+  "region": "SUDAMÉRICA",
+  "brand": "Harina P.A.N.",
+  "sec": "BEB",
+  "kind": "HARINA",
+  "vbrand": "PDVSA",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Harina P.A.N.",
+  "wsec": "BEB",
+  "burst": false
+ },
+ {
+  "iso": "GUY",
+  "name": "Guyana",
+  "region": "SUDAMÉRICA",
+  "brand": "El Dorado",
+  "sec": "BEB",
+  "kind": "RON",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "El Dorado",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "SUR",
+  "name": "Surinam",
+  "region": "SUDAMÉRICA",
+  "brand": "Parbo",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Parbo",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "ECU",
+  "name": "Ecuador",
+  "region": "SUDAMÉRICA",
+  "brand": "Pilsener",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": "Banco Pichincha",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Pilsener",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "PER",
+  "name": "Perú",
+  "region": "SUDAMÉRICA",
+  "brand": "Inca Kola",
+  "sec": "BEB",
+  "kind": "REFRESCO",
+  "vbrand": "BCP",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "BCP",
+  "wsec": "FIN",
+  "burst": false
+ },
+ {
+  "iso": "BRA",
+  "name": "Brasil",
+  "region": "SUDAMÉRICA",
+  "brand": "Havaianas",
+  "sec": "MOD",
+  "kind": "CHANCLAS",
+  "vbrand": "Itaú",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Itaú",
+  "wsec": "FIN",
+  "burst": false
+ },
+ {
+  "iso": "BOL",
+  "name": "Bolivia",
+  "region": "SUDAMÉRICA",
+  "brand": "Paceña",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Paceña",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "PRY",
+  "name": "Paraguay",
+  "region": "SUDAMÉRICA",
+  "brand": "Pilsen",
+  "sec": "BEB",
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Pilsen",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "URY",
+  "name": "Uruguay",
+  "region": "SUDAMÉRICA",
+  "brand": "Conaprole",
+  "sec": "BEB",
+  "kind": "LÁCTEOS",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Conaprole",
+  "wsec": "BEB",
+  "burst": true
+ },
+ {
+  "iso": "ARG",
+  "name": "Argentina",
+  "region": "SUDAMÉRICA",
+  "brand": "Mercado Libre",
+  "sec": "TEC",
+  "kind": "COMPRAS ONLINE",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Mercado Libre",
+  "wsec": "TEC",
+  "burst": false
+ },
+ {
+  "iso": "CHL",
+  "name": "Chile",
+  "region": "SUDAMÉRICA",
+  "brand": "Casillero del Diablo",
+  "sec": "BEB",
+  "kind": "VINO",
+  "vbrand": "Banco de Chile",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Casillero del Diablo",
+  "wsec": "BEB",
+  "burst": false
  },
  {
   "iso": "AUS",
@@ -693,7 +1209,13 @@
   "region": "OCEANÍA",
   "brand": "UGG",
   "sec": "MOD",
-  "kind": "BOTAS"
+  "kind": "BOTAS",
+  "vbrand": "CommBank",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "CommBank",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "PNG",
@@ -701,7 +1223,13 @@
   "region": "OCEANÍA",
   "brand": "SP Lager",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "SP Lager",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "NZL",
@@ -709,7 +1237,13 @@
   "region": "OCEANÍA",
   "brand": "Zespri",
   "sec": "BEB",
-  "kind": "KIWIS"
+  "kind": "KIWIS",
+  "vbrand": "Fonterra",
+  "vsec": "BEB",
+  "win": "F",
+  "wbrand": "Zespri",
+  "wsec": "BEB",
+  "burst": false
  },
  {
   "iso": "FJI",
@@ -717,7 +1251,13 @@
   "region": "OCEANÍA",
   "brand": "Fiji Water",
   "sec": "BEB",
-  "kind": "AGUA"
+  "kind": "AGUA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Fiji Water",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "EGY",
@@ -725,7 +1265,13 @@
   "region": "ÁFRICA",
   "brand": "EgyptAir",
   "sec": "MOT",
-  "kind": "AEROLÍNEA"
+  "kind": "AEROLÍNEA",
+  "vbrand": "CIB",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "EgyptAir",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "DZA",
@@ -733,7 +1279,13 @@
   "region": "ÁFRICA",
   "brand": "Hamoud Boualem",
   "sec": "BEB",
-  "kind": "REFRESCO"
+  "kind": "REFRESCO",
+  "vbrand": "Sonatrach",
+  "vsec": "FIN",
+  "win": "V",
+  "wbrand": "Sonatrach",
+  "wsec": "FIN",
+  "burst": false
  },
  {
   "iso": "MAR",
@@ -741,7 +1293,13 @@
   "region": "ÁFRICA",
   "brand": "Royal Air Maroc",
   "sec": "MOT",
-  "kind": "AEROLÍNEA"
+  "kind": "AEROLÍNEA",
+  "vbrand": "Attijariwafa",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Royal Air Maroc",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "ETH",
@@ -749,7 +1307,13 @@
   "region": "ÁFRICA",
   "brand": "Ethiopian Airlines",
   "sec": "MOT",
-  "kind": "AEROLÍNEA"
+  "kind": "AEROLÍNEA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Ethiopian Airlines",
+  "wsec": "MOT",
+  "burst": false
  },
  {
   "iso": "KEN",
@@ -757,7 +1321,13 @@
   "region": "ÁFRICA",
   "brand": "Tusker",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": "Safaricom",
+  "vsec": "TEC",
+  "win": "V",
+  "wbrand": "Safaricom",
+  "wsec": "TEC",
+  "burst": false
  },
  {
   "iso": "UGA",
@@ -765,7 +1335,13 @@
   "region": "ÁFRICA",
   "brand": "Nile Special",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": "MTN",
+  "vsec": "TEC",
+  "win": "V",
+  "wbrand": "MTN",
+  "wsec": "TEC",
+  "burst": true
  },
  {
   "iso": "TZA",
@@ -773,7 +1349,13 @@
   "region": "ÁFRICA",
   "brand": "Kilimanjaro",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Kilimanjaro",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "COD",
@@ -781,7 +1363,13 @@
   "region": "ÁFRICA",
   "brand": "Primus",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Primus",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "NGA",
@@ -789,7 +1377,13 @@
   "region": "ÁFRICA",
   "brand": "Dangote",
   "sec": "MOD",
-  "kind": "CEMENTO"
+  "kind": "CEMENTO",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Dangote",
+  "wsec": "MOD",
+  "burst": false
  },
  {
   "iso": "GHA",
@@ -797,7 +1391,13 @@
   "region": "ÁFRICA",
   "brand": "Golden Tree",
   "sec": "BEB",
-  "kind": "CHOCOLATE"
+  "kind": "CHOCOLATE",
+  "vbrand": "MTN",
+  "vsec": "TEC",
+  "win": "F",
+  "wbrand": "Golden Tree",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "AGO",
@@ -805,7 +1405,13 @@
   "region": "ÁFRICA",
   "brand": "Cuca",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": "Sonangol",
+  "vsec": "FIN",
+  "win": "F",
+  "wbrand": "Cuca",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "ZMB",
@@ -813,7 +1419,13 @@
   "region": "ÁFRICA",
   "brand": "Mosi",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Mosi",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "MOZ",
@@ -821,7 +1433,13 @@
   "region": "ÁFRICA",
   "brand": "2M",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "2M",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "ZWE",
@@ -829,7 +1447,13 @@
   "region": "ÁFRICA",
   "brand": "Mazoe",
   "sec": "BEB",
-  "kind": "REFRESCO DE NARANJA"
+  "kind": "REFRESCO DE NARANJA",
+  "vbrand": "Econet",
+  "vsec": "TEC",
+  "win": "F",
+  "wbrand": "Mazoe",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "NAM",
@@ -837,7 +1461,13 @@
   "region": "ÁFRICA",
   "brand": "Windhoek",
   "sec": "BEB",
-  "kind": "CERVEZA"
+  "kind": "CERVEZA",
+  "vbrand": null,
+  "vsec": null,
+  "win": "F",
+  "wbrand": "Windhoek",
+  "wsec": "BEB",
+  "burst": true
  },
  {
   "iso": "ZAF",
@@ -845,6 +1475,12 @@
   "region": "ÁFRICA",
   "brand": "Nando's",
   "sec": "BEB",
-  "kind": "POLLO"
+  "kind": "POLLO",
+  "vbrand": "MTN",
+  "vsec": "TEC",
+  "win": "V",
+  "wbrand": "MTN",
+  "wsec": "TEC",
+  "burst": false
  }
 ]

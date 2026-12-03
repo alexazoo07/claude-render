@@ -18,9 +18,9 @@ LV = {k: np.load(D + ('map.npy' if k == 1 else f'map_{k}.npy'), mmap_mode='r') f
 FONT = D + 'Fredoka.ttf'
 OCEAN = (12, 47, 66)
 SEC = {k: (nm, col) for k, nm, col in brands.SECTORS}
-SEC_SHORT = {'BEB': 'COMIDA', 'TEC': 'TECNO', 'MOT': 'MOTOR', 'MOD': 'MODA'}
-SEC_EX = {'BEB': 'Cervezas, refrescos, café…', 'TEC': 'Móviles, apps, juegos…', 'MOT': 'Coches y aerolíneas', 'MOD': 'Ropa, lujo, juguetes…'}
-SEC_ORDER = ['BEB', 'TEC', 'MOT', 'MOD']
+SEC_SHORT = {'BEB': 'COMIDA', 'TEC': 'TECNO', 'MOT': 'MOTOR', 'MOD': 'MODA', 'FIN': 'BANCOS'}
+SEC_EX = {'BEB': 'Cervezas, refrescos, café…', 'TEC': 'Móviles, apps, juegos…', 'MOT': 'Coches y aerolíneas', 'MOD': 'Ropa, lujo, juguetes…', 'FIN': 'Bancos y petroleras'}
+SEC_ORDER = ['BEB', 'TEC', 'MOT', 'MOD', 'FIN']
 GREY = (128, 134, 146)
 CO = json.load(open(D + 'countries.json'))
 S = json.load(open(D + 'script.json'))
@@ -48,13 +48,51 @@ def wt(lid, pref, k=0, end=False):
 # elementos en orden: países, grupos "sin marca" y escenas especiales
 ITEMS = []
 CT = []
+BU = []
+for b in S.get('bursts', []):
+    x = dict(b, t0=L[b['id'] + 'a']['t0'], kind_='b', ta=L[b['id'] + 'a'], tb=L[b['id'] + 'b']); BU.append(x); ITEMS.append(x)
+BUBY = {i: b for b in BU for i in b['isos']}
+def name_time(lid, name, k=0):
+    """momento en que se dice el nombre (primera palabra) dentro de una línea"""
+    ws = L[lid]['words']; first = name.split()[0].lower().strip('.,')
+    import difflib
+    best = None
+    for j, w in enumerate(ws):
+        sc = difflib.SequenceMatcher(None, first, w['w'].lower().strip('¿?¡!.,:')).ratio()
+        if best is None or sc > best[0]: best = (sc, j)
+    return ws[best[1]]
 for i, c in enumerate(CO):
-    n = L['n_' + c['iso']]; ws = n['words']
-    k_ = len(c['name'].split()) + len(brands.B[c['iso']][1].split()) - 1
-    pill = ws[min(k_, len(ws) - 1)]['e']
-    ct = dict(c, t0=n['t0'], pill=pill, talk=L.get('c_' + c['iso']), iso2=G[c['iso']]['iso2'], kind_='c',
-              newreg=i == 0 or c['region'] != CO[i - 1]['region'], idx=i)
+    c = dict(c); iso = c['iso']
+    if c['burst']:
+        b = BUBY[iso]; tb = b['tb']
+        # el nombre del país en la línea de resultados -> la marca ganadora llega justo después
+        ws = tb['words']; names = [CO_[ 'name'] for CO_ in CO if CO_['iso'] in b['isos']]
+        j = b['isos'].index(iso)
+        seq = [w for w in ws]
+        # reparto por orden: buscar nombres secuencialmente
+        t_name = None; pos = 0
+        for jj, iso2 in enumerate(b['isos']):
+            nm = next(x['name'] for x in CO if x['iso'] == iso2).split()[0].lower()
+            import difflib
+            cand = [(difflib.SequenceMatcher(None, nm, seq[p]['w'].lower().strip('.,')).ratio(), p) for p in range(pos, len(seq))]
+            sc, p = max(cand[:6]) if cand else (0, len(seq) - 1)
+            if jj == j: t_name = seq[p]; break
+            pos = p + 1
+        pill = (t_name['e'] if t_name else tb['t0']) + 0.35
+        ct = dict(c, t0=b['t0'], pill=pill, talk=None, iso2=G[iso]['iso2'], kind_='cb', spin0=b['ta']['t1'] - 0.2, spin1=pill)
+        CT.append(ct); continue
+    n = L['n_' + iso]; ws = n['words']
+    if c['vbrand'] is None:
+        k_ = len(c['name'].split()) + len(brands.B[iso][1].split()) - 1
+        pill = ws[min(k_, len(ws) - 1)]['e']; spin0 = spin1 = None
+    else:
+        w = L['w_' + iso]; pill = w['t0'] + 0.02; spin0 = n['t1'] - 0.05; spin1 = w['t0']
+    ct = dict(c, t0=n['t0'], pill=pill, talk=L.get('c_' + iso), iso2=G[iso]['iso2'], kind_='c', spin0=spin0, spin1=spin1)
     CT.append(ct); ITEMS.append(ct)
+CT.sort(key=lambda c: (c['pill']))
+for i, c in enumerate(CT):
+    c['idx'] = i
+    c['newreg'] = i == 0 or c['region'] != CT[i - 1]['region']
 GR = []
 for g in S['groups']:
     x = dict(g, t0=L[g['id']]['t0'], kind_='g'); GR.append(x); ITEMS.append(x)
@@ -68,22 +106,29 @@ for k, x in enumerate(ITEMS):
     x['t1'] = nxt - (0.1 if ITEMS[k + 1:] and ITEMS[k + 1]['kind_'] != 'c' else 0.0) if k + 1 < len(ITEMS) else T_E1 - 0.2
     x['next_t0'] = nxt
 for g in GR: g['t1'] = g['next_t0'] - 0.3
+for b in BU: b['t1'] = b['next_t0'] - 0.3
+for c in CT:
+    if c['kind_'] == 'cb': c['t1'] = c['pill'] + 0.25; c['next_t0'] = c['t1']
 for sp in SPS: sp['t1'] = sp['next_t0'] - 0.3
 def sp_at(t):
     for sp in SPS:
         if sp['t0'] - 0.5 <= t <= sp['t1'] + 0.3: return sp
     return None
+def bu_at(t):
+    for b in BU:
+        if b['t0'] - 0.5 <= t <= b['t1'] + 0.3: return b
+    return None
 def gr_at(t):
     for g in GR:
         if g['t0'] - 0.5 <= t <= g['t1'] + 0.3: return g
     return None
-def cur_item(t):
+def cur_item_unused(t):
     c = None
     for x in ITEMS:
         if t >= x['t0'] - 0.12: c = x
     return c
 T_VAMOS = L['h4']['t1']
-T_LEG = [wt('h3', 'comida'), wt('h3', 'tecnolog'), wt('h3', 'motor'), wt('h3', 'moda')]
+T_LEG = [L['h3']['t0'] + 0.4 + 0.3 * i for i in range(5)]
 
 with wave.open(P + 'out/voice.wav') as wf:
     VOX = np.frombuffer(wf.readframes(wf.getnframes()), '<i2').astype(np.float32) / 32768
@@ -155,7 +200,10 @@ def logo_card(key, h, text=None, col=(40, 40, 50)):
     lg = src.resize((iw * S2, ih * S2), Image.LANCZOS)
     card.alpha_composite(lg, (int((cw + 2 - iw) / 2 * S2), int((h + 2 - ih) / 2 * S2)))
     return card.resize((cw + 6, h + 8), Image.LANCZOS)
-def brand_card(c, h): return logo_card(c['iso'], h, c['brand'], SEC[c['sec']][1])
+def brand_card(c, h, which=None):
+    w = which or c.get('win', 'F')
+    if w == 'V' and c.get('vbrand'): return logo_card('V_' + c['iso'], h, c['vbrand'], SEC[c['vsec']][1])
+    return logo_card(c['iso'], h, c['brand'], SEC[c['sec']][1])
 def paste_c(base, im, x, y, alpha=1.0):
     if alpha < 0.999:
         im = im.copy(); im.putalpha(im.getchannel('A').point(lambda v: int(v * alpha)))
@@ -176,10 +224,14 @@ def view_box(isos, k=1.35, up=0.0, minw=900.0):
     return ((b[0] + b[2]) / 2 + 60 * s, (b[1] + b[3]) / 2 + up * s, w)
 SEG = [(0.0, None, (10550.0, 4380.0, 15800.0), 0.0015)]
 for i, c in enumerate(CT):
+    if c['kind_'] == 'cb': continue
     if i == 0: st, du = T_VAMOS - 0.05, c['t0'] + 0.55 - (T_VAMOS - 0.05)
     elif c['newreg']: st, du = c['t0'] - 1.05, 1.6
     else: st, du = c['t0'] - 0.55, 0.95
     SEG.append((st, du, view_for(c['iso']), 0.022))
+for b in BU:
+    isos = [i for i in b['isos'] if i not in ('FJI',)] or b['isos']
+    SEG.append((b['t0'] - 0.6, 1.3, view_box(isos, 1.25, up=-120, minw=1400.0), 0.004))
 NOCAM = {'KIR', 'TUV', 'FJI', 'WSM', 'TON', 'MDV', 'SYC', 'MUS', 'COM', 'CPV', 'STP'}
 for g in GR:
     isos = [i for i in g['isos'] if i not in NOCAM] or g['isos']
@@ -391,7 +443,7 @@ def hud(t, base, cam, cur):
         xs = []; tot = 0
         hh = 104
         while True:
-            cards = [brand_card(COBY[k], hh) for k in INTRO_LOGOS]
+            cards = [brand_card(COBY[k], hh, 'F') for k in INTRO_LOGOS]
             tot = sum(c.width for c in cards) + 26 * (len(cards) - 1)
             if tot <= 1560 or hh < 50: break
             hh -= 6
@@ -403,7 +455,7 @@ def hud(t, base, cam, cur):
                 bob = math.sin(t * 2.2 + i * 1.1) * 5 * (1 - u)
                 rot = math.sin(t * 1.3 + i) * 3 * (1 - u)
                 h2 = hh + (70 - hh) * u
-                im1 = brand_card(COBY[INTRO_LOGOS[i]], h2) if u > 0 else im
+                im1 = brand_card(COBY[INTRO_LOGOS[i]], h2, 'F') if u > 0 else im
                 im2 = im1.rotate(rot, Image.BICUBIC, expand=True) if abs(rot) > 0.05 else im1
                 land = math.sin(math.pi * min(1, max(0, (t - T_FLY - 0.18 * i - 0.9) / 0.3))) * 0.18
                 sc = max(0.01, ap) * (1 + land); im2 = im2.resize((max(1, int(im2.width * sc)), max(1, int(im2.height * sc))), Image.LANCZOS)
@@ -421,7 +473,7 @@ def hud(t, base, cam, cur):
             if ap <= 0: continue
             def tz(l, ox, oy, key=key, nm=nm, q=q):
                 dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 520, 96, DARK, YEL, 4, 20)
-                im = logo_card(key, 70, nm)
+                im = brand_card(COBY[key], 70, 'F') if key in COBY else logo_card(key, 70, nm)
                 if im.width > 180: im = logo_card(key, int(70 * 180 / im.width), nm)
                 l.alpha_composite(im, (ox + 14, oy + 48 - im.height // 2))
                 txt(dd, (ox + 500, oy + 48), q, font(30 if len(q) < 14 else 27), (255, 255, 255), 'rm')
@@ -429,7 +481,7 @@ def hud(t, base, cam, cur):
         for i, k in enumerate(SEC_ORDER):
             ap = back((t - T_LEG[i]) / 0.38) * (1 - ease((t - T_TEASE + 0.4) / 0.35))
             if ap <= 0.01: continue
-            name, col = SEC[k]; x = 960 + (i - 1.5) * 345
+            name, col = SEC[k]; x = 960 + (i - 2) * 345
             def lg(l, ox, oy, name=name, col=col, ex=SEC_EX[k]):
                 dd = ImageDraw.Draw(l)
                 dd.rounded_rectangle((ox, oy + 5, ox + 320, oy + 85), 16, fill=(0, 0, 0, 80))
@@ -477,18 +529,18 @@ def hud(t, base, cam, cur):
         if cur_row: dl.ellipse((1862, y + 13, 1878, y + 29), fill=(70, 190, 90, 255), outline=(255, 255, 255, 255), width=2)
     counts = {k: 0 for k in SEC_ORDER}; pops = {k: -9.0 for k in SEC_ORDER}
     for x in CT:
-        if t >= x['pill']: counts[x['sec']] += 1; pops[x['sec']] = x['pill']
+        if t >= x['pill']: counts[x['wsec']] += 1; pops[x['wsec']] = x['pill']
     for i, k in enumerate(SEC_ORDER):
         name, col = SEC[k]
-        x0 = 26 + i * 96; y0 = 958
+        x0 = 18 + i * 92; y0 = 958
         sc = 1 + 0.25 * math.sin(math.pi * min(1, max(0, (t - pops[k]) / 0.35)))
         def box(l, ox, oy, k=k, col=col):
             dd = ImageDraw.Draw(l)
-            dd.rounded_rectangle((ox, oy + 5, ox + 86, oy + 101), 14, fill=(0, 0, 0, 80))
-            dd.rounded_rectangle((ox, oy, ox + 86, oy + 96), 14, fill=CREAM + (255,), outline=col + (255,), width=4)
-            txt(dd, (ox + 43, oy + 40), str(counts[k]), font(46), tuple(int(v * 0.85) for v in col), 'mm', 2, (40, 30, 20))
-            txt(dd, (ox + 43, oy + 79), SEC_SHORT[k], font(15), (70, 70, 80), 'mm')
-        scaled_layer(lay, box, (x0, y0, x0 + 86, y0 + 96), sc)
+            dd.rounded_rectangle((ox, oy + 5, ox + 84, oy + 101), 14, fill=(0, 0, 0, 80))
+            dd.rounded_rectangle((ox, oy, ox + 84, oy + 96), 14, fill=CREAM + (255,), outline=col + (255,), width=4)
+            txt(dd, (ox + 42, oy + 40), str(counts[k]), font(44), tuple(int(v * 0.85) for v in col), 'mm', 2, (40, 30, 20))
+            txt(dd, (ox + 42, oy + 79), SEC_SHORT[k], font(14), (70, 70, 80), 'mm')
+        scaled_layer(lay, box, (x0, y0, x0 + 84, y0 + 96), sc)
     pc = back((t - c['t0'] + 0.05) / 0.35)
     def card(l, ox, oy, c=c):
         dd = ImageDraw.Draw(l)
@@ -501,23 +553,26 @@ def hud(t, base, cam, cur):
         while fsz > 22 and font(fsz).getlength(nm) > 400: fsz -= 1
         txt(dd, (ox + 124, oy + 34), nm, font(fsz), INK, 'lm')
         if t >= c['pill']:
-            name, col = SEC[c['sec']]
-            txt(dd, (ox + 126, oy + 70), c['kind'], font(24, 'SemiBold'), tuple(int(v * 0.8) for v in col), 'lm')
+            name, col = SEC[c['wsec']]
+            lab = c['kind'] if c['vbrand'] is None else (('MÁS FAMOSA · ' + c['kind']) if c['win'] == 'F' else ('MÁS VALIOSA · ' + name))
+            fs_ = 24
+            while fs_ > 15 and font(fs_, 'SemiBold').getlength(lab) > 440: fs_ -= 1
+            txt(dd, (ox + 126, oy + 70), lab, font(fs_, 'SemiBold'), tuple(int(v * 0.8) for v in col), 'lm')
             ap = back((t - c['pill'] + 0.05) / 0.3)
             im = brand_card(c, 74)
-            if im.width > 330: im = logo_card(c['iso'], int(74 * 330 / im.width), c['brand'], SEC[c['sec']][1])
+            if im.width > 330: im = brand_card(c, int(74 * 330 / im.width))
             im = im.resize((max(1, int(im.width * max(0.01, ap))), max(1, int(im.height * max(0.01, ap)))), Image.LANCZOS)
             paste_c(l, im, ox + 885 - 170, oy + 46)
         else:
-            txt(dd, (ox + 126, oy + 70), 'MARCA MÁS FAMOSA…', font(22, 'SemiBold'), (140, 140, 150), 'lm')
+            txt(dd, (ox + 126, oy + 70), '¿LA MÁS FAMOSA O LA MÁS VALIOSA?' if c['vbrand'] else 'MARCA MÁS FAMOSA…', font(22, 'SemiBold'), (140, 140, 150), 'lm')
             dd.rounded_rectangle((ox + 790, oy + 26, ox + 860, oy + 66), 12, fill=(225, 220, 205, 255), outline=(150, 145, 135, 255), width=2)
             for q in range(3):
                 ph = (t * 3 + q * 0.33) % 1
                 dd.ellipse((ox + 806 + q * 16 - 4, oy + 46 - 4 - 3 * math.sin(ph * math.pi), ox + 806 + q * 16 + 4, oy + 46 + 4 - 3 * math.sin(ph * math.pi)), fill=(90, 90, 100, 255))
-    scaled_layer(lay, card, (510, 966, 1410, 1058), 0.85 + 0.15 * min(1, pc) if pc < 1 else 1.0)
+    scaled_layer(lay, card, (530, 966, 1430, 1058), 0.85 + 0.15 * min(1, pc) if pc < 1 else 1.0)
     # se oculta durante escenas especiales y grupos
     a_sp = 0.0
-    for x in (sp_at(t), gr_at(t)):
+    for x in (sp_at(t), gr_at(t), bu_at(t)):
         if x: a_sp = max(a_sp, ease((t - x['t0'] + 0.3) / 0.35) * (1 - ease((t - x['t1']) / 0.35)))
     if a_sp > 0.01: lay.putalpha(lay.getchannel('A').point(lambda v: int(v * (1 - a_sp))))
     lay_main.alpha_composite(lay); lay, dl = lay_main, dl_main
@@ -576,20 +631,20 @@ def frame(t):
     img = map_frame(*cam).astype(np.float32)
     cur = None
     for c in CT:
-        if t >= c['t0'] - 0.12: cur = c
-    sp = sp_at(t); gr = gr_at(t)
+        if c['kind_'] == 'c' and t >= c['t0'] - 0.12: cur = c
+    sp = sp_at(t); gr = gr_at(t); bu = bu_at(t)
     # ya revisados: color del sector
     colL = np.zeros((H, W, 3), np.uint8); mskL = np.zeros((H, W), np.uint8); edges = []
     fading = []
     for c in CT:
-        if t < c['t1'] - 0.35: break
+        if t < c['t1'] - 0.35: continue
         if not on_screen(c['iso'], cam): continue
         a_cat = ease((t - c['t1'] + 0.35) / 0.45)
         P = poly_screen(c['iso'], cam)
         if a_cat < 0.999: fading.append((c, P, a_cat)); continue
         flat = [r for p_ in P for r in p_]
         if flat:
-            cv2.fillPoly(colL, flat, SEC[c['sec']][1], lineType=cv2.LINE_8, shift=3)
+            cv2.fillPoly(colL, flat, SEC[c['wsec']][1], lineType=cv2.LINE_8, shift=3)
             cv2.fillPoly(mskL, flat, 255, lineType=cv2.LINE_AA, shift=3)
             edges += flat
     for g in GR:   # grupos sin marca ya vistos: gris
@@ -612,7 +667,7 @@ def frame(t):
         img = img * (1 - g_) + 255 * g_; img = img * (1 - a) + 255 * a
     for c, P, a_cat in fading:
         M = mask_of(P); m = M.astype(np.float32)[..., None] / 255 * 0.58 * a_cat
-        img = img * (1 - m) + np.array(SEC[c['sec']][1], np.float32) * m
+        img = img * (1 - m) + np.array(SEC[c['wsec']][1], np.float32) * m
         stroke(img, P, (255, 255, 255), 1.6, 0.85 * a_cat, 0.25 * a_cat)
     if t < T_VAMOS + 0.6:   # gancho: los países de los logos se pintan al aterrizar
         a_out = 1 - ease((t - T_VAMOS + 0.1) / 0.5)
@@ -625,8 +680,16 @@ def frame(t):
         fill_many(img, gr['isos'], cam, (255, 255, 255), (0.16 + 0.08 * math.sin(t * 5)) * fade, edge=fade)
     if sp: sp_faces = special_map(t, sp, img, cam)
     act = None
+    if bu:   # ráfaga: banderas de los países que aún no han salido
+        for c in CT:
+            if c['kind_'] != 'cb' or c['iso'] not in bu['isos'] or not on_screen(c['iso'], cam): continue
+            a = ease((t - bu['t0'] - 0.2) / 0.4) * (1 - ease((t - c['pill'] + 0.1) / 0.3))
+            if a > 0.01:
+                P = poly_screen(c['iso'], cam); M = mask_of(P)
+                flag_fill(img, c['iso'], cam, a, M); stroke(img, P, (255, 255, 255), 1.8, a, 0.4 * a)
     for c in CT:
-        if t < c['t0'] - 0.25: break
+        if c['kind_'] != 'c': continue
+        if t < c['t0'] - 0.25: continue
         if t > c['t1'] + 0.2 or not on_screen(c['iso'], cam): continue
         a_flag = ease((t - c['t0'] + 0.2) / 0.35) * (1 - ease((t - c['t1'] + 0.35) / 0.45))
         if a_flag > 0.01:
@@ -721,10 +784,139 @@ def frame(t):
             if tk['t0'] - 0.05 <= t <= tk['t1'] + 0.8:
                 bubble(base, script_words(tk['id']), t, (fx - R_ * 1.2, fy - R_ * 0.9), side=-1)
     hud(t, base, cam, cur)
+    roulette_hud(t, base, cam)
+    burst_hud(t, base, cam)
     special_hud(t, base, cam)
     group_hud(t, base)
     ending(t, base)
     return np.asarray(base.convert('RGB'))
+
+
+# ------------------------------------------------------------------ ruleta
+PEGS = 16
+def spin_angle(c, t):
+    """ángulo de la ruleta (grados). El puntero está arriba (270). Mitad famosa = [θ, θ+180)."""
+    import random
+    rnd = random.Random(hash(c['iso']) & 0xffff)
+    end = (180.0 if c['win'] == 'F' else 0.0) + rnd.uniform(-55, 55)
+    D = 360.0 * (3 if c['kind_'] == 'c' else 4) + rnd.uniform(0, 180)
+    s0, s1 = c['spin0'], c['spin1']
+    if t <= s0: return end + D
+    if t >= s1: return end
+    u = (t - s0) / (s1 - s0)
+    return end + D * (1 - u) ** 3
+def spin_ticks(c):
+    """momentos en que una clavija pasa por el puntero (para el sonido)"""
+    out = []; s0, s1 = c['spin0'], c['spin1']; prev = None; t = s0
+    while t <= s1:
+        k = int(spin_angle(c, t) // (360 / PEGS))
+        if prev is not None and k != prev: out.append(t)
+        prev = k; t += 1 / 240
+    return out
+@lru_cache(512)
+def wheel_base(iso, R, mini):
+    c = COBY[iso]; S2 = 2; Rs = R * S2
+    size = 2 * Rs + 24 * S2
+    im = Image.new('RGBA', (size, size), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    cx = cy = size / 2
+    d.ellipse((cx - Rs + 6 * S2, cy - Rs + 10 * S2, cx + Rs + 6 * S2, cy + Rs + 10 * S2), fill=(0, 0, 0, 90))
+    return im
+def draw_wheel(base, c, cx, cy, R, theta, alpha=1.0, mini=False, glow=0.0):
+    S2 = 2; Rs = int(R * S2); size = 2 * Rs + 30 * S2
+    im = Image.new('RGBA', (size, size), (0, 0, 0, 0)); d = ImageDraw.Draw(im); o = size / 2
+    d.ellipse((o - Rs + 5 * S2, o - Rs + 9 * S2, o + Rs + 5 * S2, o + Rs + 9 * S2), fill=(0, 0, 0, 85))
+    cf = tuple(min(255, int(v * 0.55 + 255 * 0.45)) for v in SEC[c['sec']][1])
+    cv_ = tuple(min(255, int(v * 0.55 + 255 * 0.45)) for v in SEC[c['vsec'] or c['sec']][1])
+    box = (o - Rs, o - Rs, o + Rs, o + Rs)
+    d.pieslice(box, theta, theta + 180, fill=cf + (255,))
+    d.pieslice(box, theta + 180, theta + 360, fill=cv_ + (255,))
+    d.ellipse(box, outline=(20, 22, 28, 255), width=max(3, int(Rs * 0.05)))
+    for k in range(PEGS):
+        a = math.radians(theta + k * 360 / PEGS); pr = Rs * 0.9
+        px, py = o + pr * math.cos(a), o + pr * math.sin(a); r_ = max(2, Rs * 0.035)
+        d.ellipse((px - r_, py - r_, px + r_, py + r_), fill=(255, 255, 255, 255), outline=(20, 22, 28, 255))
+    # separador
+    for a0 in (theta, theta + 180):
+        a = math.radians(a0); d.line((o, o, o + Rs * 0.86 * math.cos(a), o + Rs * 0.86 * math.sin(a)), fill=(255, 255, 255, 255), width=max(2, int(Rs * 0.025)))
+    lh = int(R * (0.36 if mini else 0.30))
+    for k, (which, lab) in enumerate((('F', 'FAMOSA'), ('V', 'VALIOSA'))):
+        a = math.radians(theta + 90 + 180 * k); pr = Rs * 0.5
+        lx, ly = o + pr * math.cos(a), o + pr * math.sin(a)
+        card = brand_card(c, lh * S2, which)
+        mw = Rs * (0.8 if mini else 0.72)
+        if card.width > mw: card = card.resize((int(mw), max(1, int(card.height * mw / card.width))), Image.LANCZOS)
+        im.alpha_composite(card, (int(lx - card.width / 2), int(ly - card.height / 2)))
+        if not mini:
+            f = font(int(13 * S2 * R / 120 + 8)); txt(d, (lx, ly + card.height / 2 + 14 * S2), lab, f, (30, 32, 40), 'mm', 2, (255, 255, 255))
+    hr = Rs * 0.13
+    d.ellipse((o - hr, o - hr, o + hr, o + hr), fill=(255, 206, 40, 255), outline=(20, 22, 28, 255), width=max(2, int(Rs * 0.03)))
+    # puntero arriba
+    pw = Rs * 0.16
+    d.polygon([(o - pw, o - Rs - pw * 0.9), (o + pw, o - Rs - pw * 0.9), (o, o - Rs + pw * 1.1)], fill=(228, 32, 40, 255), outline=(20, 22, 28, 255))
+    im = im.resize((size // S2, size // S2), Image.LANCZOS)
+    if glow > 0:
+        g = Image.new('RGBA', im.size, (0, 0, 0, 0)); dg = ImageDraw.Draw(g); q = im.width / 2
+        dg.ellipse((q - R - 10, q - R - 10, q + R + 10, q + R + 10), outline=(255, 230, 80, int(220 * glow)), width=8)
+        g = g.filter(ImageFilter.GaussianBlur(6)); g.alpha_composite(im); im = g
+    if alpha < 0.999: im.putalpha(im.getchannel('A').point(lambda v: int(v * alpha)))
+    base.alpha_composite(im, (int(cx - im.width / 2), int(cy - im.height / 2)))
+def roulette_hud(t, base, cam):
+    c = None
+    for x in CT:
+        if x['kind_'] == 'c' and x['vbrand'] and x['t0'] - 0.1 <= t <= x['pill'] + 1.2: c = x
+    if c is None: return
+    ap = back((t - c['t0'] - 0.25) / 0.4)
+    out = ease((t - c['pill'] - 0.75) / 0.4)
+    if ap <= 0 or out >= 1: return
+    sc = max(0.01, ap) * (1 - 0.6 * out)
+    R = 175 * sc
+    th = spin_angle(c, t)
+    glow = math.sin(math.pi * min(1, max(0, (t - c['pill']) / 0.7))) if t >= c['pill'] else 0
+    draw_wheel(base, c, 1360, 540, max(10, R), th, 1 - out, glow=glow)
+    if t >= c['pill'] - 0.02:
+        a = back((t - c['pill']) / 0.3) * (1 - out)
+        if a > 0.01:
+            def wl(l, ox, oy):
+                dd = ImageDraw.Draw(l); card_bg(dd, ox, oy, 300, 56, DARK, YEL, 4, 16)
+                txt(dd, (ox + 150, oy + 28), '¡' + ('MÁS FAMOSA' if c['win'] == 'F' else 'MÁS VALIOSA') + '!', font(30), YEL, 'mm')
+            panel(base, (1210, 300, 1510, 356), wl, a)
+def burst_hud(t, base, cam):
+    b = bu_at(t)
+    if not b: return
+    fade = ease((t - b['t0'] + 0.3) / 0.4) * (1 - ease((t - b['t1']) / 0.4))
+    if fade <= 0.01: return
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    badge(lay, t, b['t0'], '¡RÁFAGA DE RULETAS!')
+    mem = [COBY[i] for i in b['isos']]; n = len(mem)
+    cols = n if n <= 5 else (n + 1) // 2; rows = (n + cols - 1) // cols
+    cw, ch = 320, 236
+    x0 = 960 - cols * cw / 2; y0 = 1050 - rows * ch
+    d0 = ImageDraw.Draw(lay)
+    d0.rounded_rectangle((x0 - 20, y0 - 16, x0 + cols * cw + 20, 1060), 30, fill=(17, 22, 30, 238), outline=(255, 255, 255, 60), width=2)
+    for j, c in enumerate(mem):
+        r_, k_ = divmod(j, cols)
+        rowc = cols if r_ < rows - 1 else n - cols * (rows - 1)
+        cx = 960 - rowc * cw / 2 + cw * (k_ + 0.5); cy = y0 + ch * r_ + 132
+        ap = back((t - b['t0'] - 0.2 - 0.06 * j) / 0.35)
+        if ap <= 0: continue
+        lay.alpha_composite(flag_small(c['iso2'], 40, 30, 4), (int(cx - 125), int(cy - 118)))
+        nm = c['name'].upper(); fs = 22
+        while fs > 12 and font(fs).getlength(nm) > 200: fs -= 1
+        txt(d0, (cx - 78, cy - 103), nm, font(fs), (255, 255, 255), 'lm')
+        if t < c['pill']:
+            if c['vbrand']: draw_wheel(lay, c, cx, cy + 6, 74 * max(0.01, ap), spin_angle(c, t), 1.0, mini=True)
+            else:
+                im = brand_card(c, 60); paste_c(lay, im, cx, cy + 6)
+                txt(d0, (cx, cy + 58), 'SIN RULETA', font(18), YEL, 'mm')
+        else:
+            a = back((t - c['pill']) / 0.3)
+            im = brand_card(c, int(70 * max(0.01, a)))
+            if im.width > 280: im = brand_card(c, int(70 * 280 / im.width * max(0.01, a)))
+            paste_c(lay, im, cx, cy + 6)
+            name, col = SEC[c['wsec']]
+            if c['vbrand']: txt(d0, (cx, cy + 62), 'MÁS FAMOSA' if c['win'] == 'F' else 'MÁS VALIOSA', font(18), YEL, 'mm')
+    if fade < 1: lay.putalpha(lay.getchannel('A').point(lambda v: int(v * fade)))
+    base.alpha_composite(lay)
 
 # ------------------------------------------------------------------ escenas especiales
 RUM = ['CUB', 'HTI', 'BRB', 'NIC', 'GUY']
@@ -814,7 +1006,7 @@ def special_hud(t, base, cam):
             for j, iso in enumerate(RUM):
                 ap = back((t - L[ids[0]]['t0'] - 0.25 * j) / 0.35)
                 if ap <= 0: continue
-                im = brand_card(COBY[iso], 80)
+                im = brand_card(COBY[iso], 80, 'F')
                 if im.width > 200: im = logo_card(iso, int(80 * 200 / im.width), COBY[iso]['brand'], SEC['BEB'][1])
                 im = im.resize((max(1, int(im.width * ap)), max(1, int(im.height * ap))), Image.LANCZOS)
                 l.alpha_composite(im, (int(x), int(oy + 22 + (80 - im.height) / 2))); x += 212
@@ -1002,13 +1194,13 @@ def ending(t, base):
     a = ease((t - T_E1 + 0.3) / 0.5)
     txt(d, (960, 200), 'RESULTADO FINAL', font(92), YEL, 'mm', 8, (14, 18, 26))
     counts = S['sectors']
-    keys = ['comida', 'tecnolog', 'motor', 'moda']
+    keys = ['comida', 'tecnolog', 'motor', 'moda', 'bancos']
     for j, k in enumerate(SEC_ORDER):
         tt = wt('e2', keys[j]) - 0.05
         ap = back((t - tt) / 0.4)
         if ap <= 0: continue
         name, col = SEC[k]
-        x = 960 + (j - 1.5) * 330
+        x = 960 + (j - 2) * 330
         def box(l, ox, oy, name=name, col=col, k=k):
             dd = ImageDraw.Draw(l)
             dd.rounded_rectangle((ox, oy + 8, ox + 300, oy + 268), 26, fill=(0, 0, 0, 90))
