@@ -112,9 +112,13 @@ for ci, c in enumerate(COUNTRIES):
             KEYS.append((tland - dz, av[0], av[1], av[2] * 0.93, 'lin'))   # slow push on arrival shot
             KEYS.append((tland, *iv, 'zoom'))
         else:
-            KEYS.append((tland - 0.34, prev[0], prev[1], prev[2] * 0.975, 'lin'))
-            KEYS.append((tland, *iv, 'pan'))
-        prev = iv
+            # fast speech: let the previous logo rest at least 0.40 s before panning on (pan >= 0.25 s)
+            p0 = max(tland - 0.34, prev_land + 0.40)
+            p1 = max(tland, p0 + 0.25)
+            KEYS.append((p0, prev[0], prev[1], prev[2] * 0.975, 'lin'))
+            KEYS.append((p1, *iv, 'pan'))
+            tland = p1
+        prev = iv; prev_land = tland
     nxt = CSTART.get(ci + 1, TOTAL + 1)
     KEYS.append((LEAVE[ci + 1] if ci + 1 < len(COUNTRIES) else TOTAL + 0.5, prev[0], prev[1], prev[2] * 0.95, 'lin'))
 

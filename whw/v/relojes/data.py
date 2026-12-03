@@ -13,7 +13,7 @@ COUNTRIES = [
  dict(iso='BRA', name='Brasil', say='Brasil tiene', col=(60, 190, 90), bbox=(-74, -34.5, -34, 5.5), iw=24,
       items=it([('Technos', 'technos', -51, -10)])),
  dict(iso='GBR', name='Reino Unido', say='Reino Unido tiene', col=(205, 40, 38), bbox=(-9, 2.5, 49.8, 59), iw=7.5,
-      items=it([('Bremont', 'bremont', -0.6, 51.7), ('Sekonda', 'sekonda', -1.7, 53.9), ('Accurist', 'accurist', -3.9, 56.5)])),
+      items=it([('Bremont', 'bremont', -0.9, 52.0), ('Sekonda', 'sekonda', -3.6, 56.6), ('Accurist', 'accurist', -2.0, 54.2)])),
  dict(iso='FRA', name='Francia', say='Francia tiene', col=(40, 120, 230), bbox=(-5.2, 8.3, 42.3, 51.1), iw=9,
       items=it([('Cartier', 'cartier', 2.0, 48.8), ('Lip', 'lip', 1.2, 45.0)])),
  dict(iso='ESP', name='España', say='España tiene', col=(235, 120, 40), bbox=(-9.6, 3.6, 35.8, 44), iw=8.5,
