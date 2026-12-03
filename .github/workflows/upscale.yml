@@ -1,0 +1,42 @@
+name: upscale
+on:
+  workflow_dispatch:
+    inputs:
+      file: {description: 'image path in repo', required: true}
+      tag: {description: 'output name', required: true}
+permissions:
+  contents: write
+jobs:
+  up:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install spandrel pillow numpy
+      - run: curl -sfL -o x4.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth
+      - name: run
+        run: |
+          cat > up.py <<'PY'
+          import sys, torch, numpy as np
+          from PIL import Image
+          from spandrel import ModelLoader
+          m = ModelLoader().load_from_file('x4.pth').model.eval()
+          im = np.asarray(Image.open(sys.argv[1]).convert('RGB')).astype(np.float32) / 255
+          x = torch.from_numpy(im).permute(2, 0, 1)[None]
+          H, W = x.shape[2:]; T, P = 256, 16
+          out = torch.zeros(1, 3, H * 4, W * 4)
+          with torch.no_grad():
+              for y in range(0, H, T):
+                  for xx in range(0, W, T):
+                      y0, x0 = max(0, y - P), max(0, xx - P)
+                      y1, x1 = min(H, y + T + P), min(W, xx + T + P)
+                      o = m(x[:, :, y0:y1, x0:x1]).clamp(0, 1)
+                      oy, ox = (y - y0) * 4, (xx - x0) * 4
+                      th, tw = min(T, H - y) * 4, min(T, W - xx) * 4
+                      out[:, :, y * 4:y * 4 + th, xx * 4:xx * 4 + tw] = o[:, :, oy:oy + th, ox:ox + tw]
+          Image.fromarray((out[0].permute(1, 2, 0).numpy() * 255).round().astype(np.uint8)).save(sys.argv[2])
+          PY
+          python up.py "${{ inputs.file }}" out.png
+      - run: |
+          git config user.name bot && git config user.email bot@x
+          git checkout --orphan upscale-out-${{ inputs.tag }}
+          git rm -rfq --cached . && git add -f out.png && git commit -qm up && git push -f origin HEAD:upscale-out-${{ inputs.tag }}
