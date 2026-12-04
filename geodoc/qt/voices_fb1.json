@@ -1,0 +1,2096 @@
+{
+"model": "eleven_turbo_v2_5",
+"plain": true,
+"lines": [
+{
+"id": "n_ITA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: seis. Francia, Suiza, Austria, Eslovenia, y dos países que están metidos dentro de Italia: San Marino y el Vaticano.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ITA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: seis. Francia, Suiza, Austria, Eslovenia, y dos países que están metidos dentro de Italia: San Marino y el Vaticano.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ITA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Italia: seis. Francia, Suiza, Austria, Eslovenia, y dos países que están metidos dentro de Italia: San Marino y el Vaticano.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VAT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Vaticano: uno, Italia. Y su frontera mide poco más de tres kilómetros: la más corta de todos los países.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VAT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Vaticano: uno, Italia. Y su frontera mide poco más de tres kilómetros: la más corta de todos los países.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_VAT__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Vaticano: uno, Italia. Y su frontera mide poco más de tres kilómetros: la más corta de todos los países.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_MED__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y por el Mediterráneo: Mónaco, uno. San Marino, uno. Malta, cero, es una isla. Y Chipre, uno, con Reino Unido, por sus bases.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_MED__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y por el Mediterráneo: Mónaco, uno. San Marino, uno. Malta, cero, es una isla. Y Chipre, uno, con Reino Unido, por sus bases.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_MED__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y por el Mediterráneo: Mónaco, uno. San Marino, uno. Malta, cero, es una isla. Y Chipre, uno, con Reino Unido, por sus bases.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suiza: cinco. Francia, Alemania, Austria, Liechtenstein e Italia. Y ni un solo metro de costa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suiza: cinco. Francia, Alemania, Austria, Liechtenstein e Italia. Y ni un solo metro de costa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHE__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Suiza: cinco. Francia, Alemania, Austria, Liechtenstein e Italia. Y ni un solo metro de costa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LIE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Liechtenstein: dos, Suiza y Austria. Y es uno de los dos únicos países doblemente sin mar: ni él ni ninguno de sus vecinos tiene costa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LIE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Liechtenstein: dos, Suiza y Austria. Y es uno de los dos únicos países doblemente sin mar: ni él ni ninguno de sus vecinos tiene costa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LIE__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Liechtenstein: dos, Suiza y Austria. Y es uno de los dos únicos países doblemente sin mar: ni él ni ninguno de sus vecinos tiene costa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria: ocho. Alemania, Chequia, Eslovaquia, Hungría, Eslovenia, Italia, Suiza y Liechtenstein.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria: ocho. Alemania, Chequia, Eslovaquia, Hungría, Eslovenia, Italia, Suiza y Liechtenstein.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_AUT__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Austria: ocho. Alemania, Chequia, Eslovaquia, Hungría, Eslovenia, Italia, Suiza y Liechtenstein.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DEU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania: nueve. Dinamarca, Polonia, Chequia, Austria, Suiza, Francia, Luxemburgo, Bélgica y Países Bajos. Después de Rusia, ningún país de Europa tiene más vecinos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DEU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania: nueve. Dinamarca, Polonia, Chequia, Austria, Suiza, Francia, Luxemburgo, Bélgica y Países Bajos. Después de Rusia, ningún país de Europa tiene más vecinos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DEU__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Alemania: nueve. Dinamarca, Polonia, Chequia, Austria, Suiza, Francia, Luxemburgo, Bélgica y Países Bajos. Después de Rusia, ningún país de Europa tiene más vecinos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_BNL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del Benelux: Bélgica, cuatro. Países Bajos, tres, contando San Martín, en el Caribe. Y Luxemburgo, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_BNL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del Benelux: Bélgica, cuatro. Países Bajos, tres, contando San Martín, en el Caribe. Y Luxemburgo, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_BNL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del Benelux: Bélgica, cuatro. Países Bajos, tres, contando San Martín, en el Caribe. Y Luxemburgo, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "sp_baarle__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Sabías que en el pueblo de Baarle la frontera entre Bélgica y Países Bajos pasa por dentro de casas y cafeterías? Hay viviendas con la puerta en un país, y el salón en el otro.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "sp_baarle__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Sabías que en el pueblo de Baarle la frontera entre Bélgica y Países Bajos pasa por dentro de casas y cafeterías? Hay viviendas con la puerta en un país, y el salón en el otro.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "sp_baarle__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Sabías que en el pueblo de Baarle la frontera entre Bélgica y Países Bajos pasa por dentro de casas y cafeterías? Hay viviendas con la puerta en un país, y el salón en el otro.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: tres. Irlanda, España, por Gibraltar, y Chipre, por sus bases militares. Y en la isla de Gran Bretaña, ninguna: es toda costa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: tres. Irlanda, España, por Gibraltar, y Chipre, por sus bases militares. Y en la isla de Gran Bretaña, ninguna: es toda costa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_GBR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Reino Unido: tres. Irlanda, España, por Gibraltar, y Chipre, por sus bases militares. Y en la isla de Gran Bretaña, ninguna: es toda costa.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_GBR__A",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"model": "eleven_multilingual_v2",
+"text": "Y Gibraltar es británico desde mil setecientos trece.",
+"language": "es",
+"stability": 0.6,
+"similarity": 0.8,
+"style": 0.2
+},
+{
+"id": "c_GBR__B",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"model": "eleven_multilingual_v2",
+"text": "Y Gibraltar es británico desde mil setecientos trece.",
+"language": "es",
+"stability": 0.6,
+"similarity": 0.8,
+"style": 0.2
+},
+{
+"id": "r_NOR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el norte: Irlanda, uno. Islandia, cero. Noruega, tres. Suecia, dos. Finlandia, tres. Y Dinamarca, uno, solo Alemania.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_NOR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el norte: Irlanda, uno. Islandia, cero. Noruega, tres. Suecia, dos. Finlandia, tres. Y Dinamarca, uno, solo Alemania.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_NOR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el norte: Irlanda, uno. Islandia, cero. Noruega, tres. Suecia, dos. Finlandia, tres. Y Dinamarca, uno, solo Alemania.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_POL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia: siete. Alemania, Chequia, Eslovaquia, Ucrania, Bielorrusia, Lituania, y Rusia, por Kaliningrado.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_POL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia: siete. Alemania, Chequia, Eslovaquia, Ucrania, Bielorrusia, Lituania, y Rusia, por Kaliningrado.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_POL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Polonia: siete. Alemania, Chequia, Eslovaquia, Ucrania, Bielorrusia, Lituania, y Rusia, por Kaliningrado.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_BAT__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga báltica: Lituania, cuatro. Letonia, cuatro. Estonia, dos. Y Bielorrusia, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_BAT__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga báltica: Lituania, cuatro. Letonia, cuatro. Estonia, dos. Y Bielorrusia, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_BAT__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga báltica: Lituania, cuatro. Letonia, cuatro. Estonia, dos. Y Bielorrusia, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CEN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En el centro: Chequia, cuatro. Eslovaquia, cinco. Eslovenia, cuatro. Y Croacia, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CEN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En el centro: Chequia, cuatro. Eslovaquia, cinco. Eslovenia, cuatro. Y Croacia, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CEN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En el centro: Chequia, cuatro. Eslovaquia, cinco. Eslovenia, cuatro. Y Croacia, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HUN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hungría: siete. Austria, Eslovaquia, Ucrania, Rumanía, Serbia, Croacia y Eslovenia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HUN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hungría: siete. Austria, Eslovaquia, Ucrania, Rumanía, Serbia, Croacia y Eslovenia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_HUN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hungría: siete. Austria, Eslovaquia, Ucrania, Rumanía, Serbia, Croacia y Eslovenia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SRB__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Serbia: ocho, contando Kosovo. Hungría, Rumanía, Bulgaria, Macedonia del Norte, Kosovo, Montenegro, Bosnia y Croacia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SRB__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Serbia: ocho, contando Kosovo. Hungría, Rumanía, Bulgaria, Macedonia del Norte, Kosovo, Montenegro, Bosnia y Croacia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SRB__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Serbia: ocho, contando Kosovo. Hungría, Rumanía, Bulgaria, Macedonia del Norte, Kosovo, Montenegro, Bosnia y Croacia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_BAL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga de los Balcanes: Bosnia, tres. Montenegro, cinco. Albania, cuatro. Kosovo, cuatro. Macedonia del Norte, cinco. Grecia, cuatro. Bulgaria, cinco. Rumanía, cinco. Y Moldavia, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_BAL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga de los Balcanes: Bosnia, tres. Montenegro, cinco. Albania, cuatro. Kosovo, cuatro. Macedonia del Norte, cinco. Grecia, cuatro. Bulgaria, cinco. Rumanía, cinco. Y Moldavia, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_BAL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga de los Balcanes: Bosnia, tres. Montenegro, cinco. Albania, cuatro. Kosovo, cuatro. Macedonia del Norte, cinco. Grecia, cuatro. Bulgaria, cinco. Rumanía, cinco. Y Moldavia, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_UKR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ucrania: siete. Rusia, Bielorrusia, Polonia, Eslovaquia, Hungría, Rumanía y Moldavia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_UKR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ucrania: siete. Rusia, Bielorrusia, Polonia, Eslovaquia, Hungría, Rumanía y Moldavia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_UKR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ucrania: siete. Rusia, Bielorrusia, Polonia, Eslovaquia, Hungría, Rumanía y Moldavia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_RUS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia: catorce, el récord del mundo. Noruega, Finlandia, Estonia, Letonia, Lituania, Polonia, Bielorrusia, Ucrania, Georgia, Azerbaiyán, Kazajistán, China, Mongolia, y Corea del Norte.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_RUS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia: catorce, el récord del mundo. Noruega, Finlandia, Estonia, Letonia, Lituania, Polonia, Bielorrusia, Ucrania, Georgia, Azerbaiyán, Kazajistán, China, Mongolia, y Corea del Norte.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_RUS__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Rusia: catorce, el récord del mundo. Noruega, Finlandia, Estonia, Letonia, Lituania, Polonia, Bielorrusia, Ucrania, Georgia, Azerbaiyán, Kazajistán, China, Mongolia, y Corea del Norte.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_RUS__A",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"model": "eleven_multilingual_v2",
+"text": "¡Catorce! A ver quién me supera.",
+"language": "es",
+"stability": 0.6,
+"similarity": 0.8,
+"style": 0.2
+},
+{
+"id": "c_RUS__B",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"model": "eleven_multilingual_v2",
+"text": "¡Catorce! A ver quién me supera.",
+"language": "es",
+"stability": 0.6,
+"similarity": 0.8,
+"style": 0.2
+},
+{
+"id": "n_TUR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía: ocho. Grecia, Bulgaria, Georgia, Armenia, Azerbaiyán, Irán, Irak y Siria. Y la de Azerbaiyán mide solo unos diecisiete kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TUR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía: ocho. Grecia, Bulgaria, Georgia, Armenia, Azerbaiyán, Irán, Irak y Siria. Y la de Azerbaiyán mide solo unos diecisiete kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_TUR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Turquía: ocho. Grecia, Bulgaria, Georgia, Armenia, Azerbaiyán, Irán, Irak y Siria. Y la de Azerbaiyán mide solo unos diecisiete kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del Cáucaso: Georgia, cuatro. Armenia, cuatro. Y Azerbaiyán, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del Cáucaso: Georgia, cuatro. Armenia, cuatro. Y Azerbaiyán, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAU__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del Cáucaso: Georgia, cuatro. Armenia, cuatro. Y Azerbaiyán, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IRN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irán: siete. Irak, Turquía, Armenia, Azerbaiyán, Turkmenistán, Afganistán y Pakistán.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IRN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irán: siete. Irak, Turquía, Armenia, Azerbaiyán, Turkmenistán, Afganistán y Pakistán.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IRN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Irán: siete. Irak, Turquía, Armenia, Azerbaiyán, Turkmenistán, Afganistán y Pakistán.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ORI__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Oriente Próximo: Irak, seis. Siria, cinco. Líbano, dos. Israel, cinco. Palestina, tres. Y Jordania, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ORI__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Oriente Próximo: Irak, seis. Siria, cinco. Líbano, dos. Israel, cinco. Palestina, tres. Y Jordania, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ORI__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Oriente Próximo: Irak, seis. Siria, cinco. Líbano, dos. Israel, cinco. Palestina, tres. Y Jordania, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SAU__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí: siete. Jordania, Irak, Kuwait, Catar, Emiratos, Omán y Yemen. Y con Baréin solo la une un puente de veinticinco kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SAU__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí: siete. Jordania, Irak, Kuwait, Catar, Emiratos, Omán y Yemen. Y con Baréin solo la une un puente de veinticinco kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_SAU__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arabia Saudí: siete. Jordania, Irak, Kuwait, Catar, Emiratos, Omán y Yemen. Y con Baréin solo la une un puente de veinticinco kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_GOL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del Golfo: Kuwait, dos. Catar, uno. Emiratos, dos. Omán, tres. Y Yemen, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_GOL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del Golfo: Kuwait, dos. Catar, uno. Emiratos, dos. Omán, tres. Y Yemen, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_GOL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del Golfo: Kuwait, dos. Catar, uno. Emiratos, dos. Omán, tres. Y Yemen, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KAZ__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kazajistán: cinco. Rusia, China, Kirguistán, Uzbekistán y Turkmenistán. Y con Rusia comparte la segunda frontera más larga del mundo: más de siete mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KAZ__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kazajistán: cinco. Rusia, China, Kirguistán, Uzbekistán y Turkmenistán. Y con Rusia comparte la segunda frontera más larga del mundo: más de siete mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_KAZ__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Kazajistán: cinco. Rusia, China, Kirguistán, Uzbekistán y Turkmenistán. Y con Rusia comparte la segunda frontera más larga del mundo: más de siete mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAS__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Asia Central: Uzbekistán, cinco, el otro país doblemente sin mar. Turkmenistán, cuatro. Kirguistán, cuatro. Tayikistán, cuatro. Y Afganistán, seis.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAS__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Asia Central: Uzbekistán, cinco, el otro país doblemente sin mar. Turkmenistán, cuatro. Kirguistán, cuatro. Tayikistán, cuatro. Y Afganistán, seis.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAS__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Asia Central: Uzbekistán, cinco, el otro país doblemente sin mar. Turkmenistán, cuatro. Kirguistán, cuatro. Tayikistán, cuatro. Y Afganistán, seis.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IND__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India: seis. Pakistán, China, Nepal, Bután, Bangladés y Birmania. Y la de Bangladés mide más de cuatro mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IND__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India: seis. Pakistán, China, Nepal, Bután, Bangladés y Birmania. Y la de Bangladés mide más de cuatro mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IND__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "India: seis. Pakistán, China, Nepal, Bután, Bangladés y Birmania. Y la de Bangladés mide más de cuatro mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sur de Asia: Pakistán, cuatro. Nepal, dos. Bután, dos. Y Bangladés, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sur de Asia: Pakistán, cuatro. Nepal, dos. Bután, dos. Y Bangladés, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SUR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sur de Asia: Pakistán, cuatro. Nepal, dos. Bután, dos. Y Bangladés, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China: catorce, empatada con Rusia en el récord. Corea del Norte, Rusia, Mongolia, Kazajistán, Kirguistán, Tayikistán, Afganistán, Pakistán, India, Nepal, Bután, Birmania, Laos y Vietnam. Y con Nepal comparte la cima del Everest: la frontera pasa justo por arriba.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China: catorce, empatada con Rusia en el récord. Corea del Norte, Rusia, Mongolia, Kazajistán, Kirguistán, Tayikistán, Afganistán, Pakistán, India, Nepal, Bután, Birmania, Laos y Vietnam. Y con Nepal comparte la cima del Everest: la frontera pasa justo por arriba.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CHN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "China: catorce, empatada con Rusia en el récord. Corea del Norte, Rusia, Mongolia, Kazajistán, Kirguistán, Tayikistán, Afganistán, Pakistán, India, Nepal, Bután, Birmania, Laos y Vietnam. Y con Nepal comparte la cima del Everest: la frontera pasa justo por arriba.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EST__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Extremo Oriente: Mongolia, dos, encajada entre los dos gigantes. Corea del Norte, tres. Y Corea del Sur, uno, y esa frontera está cerrada.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EST__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Extremo Oriente: Mongolia, dos, encajada entre los dos gigantes. Corea del Norte, tres. Y Corea del Sur, uno, y esa frontera está cerrada.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EST__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Extremo Oriente: Mongolia, dos, encajada entre los dos gigantes. Corea del Norte, tres. Y Corea del Sur, uno, y esa frontera está cerrada.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LAO__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Laos: cinco. China, Vietnam, Camboya, Tailandia y Birmania. Y es el único país sin mar del sudeste asiático.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LAO__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Laos: cinco. China, Vietnam, Camboya, Tailandia y Birmania. Y es el único país sin mar del sudeste asiático.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_LAO__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Laos: cinco. China, Vietnam, Camboya, Tailandia y Birmania. Y es el único país sin mar del sudeste asiático.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SEA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del sudeste: Birmania, cinco. Tailandia, cuatro. Camboya, tres. Y Vietnam, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SEA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del sudeste: Birmania, cinco. Tailandia, cuatro. Camboya, tres. Y Vietnam, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SEA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del sudeste: Birmania, cinco. Tailandia, cuatro. Camboya, tres. Y Vietnam, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IDN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Indonesia: tres, y todas en islas compartidas. Malasia, Papúa Nueva Guinea y Timor Oriental. Borneo es la única isla del mundo repartida entre tres países.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IDN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Indonesia: tres, y todas en islas compartidas. Malasia, Papúa Nueva Guinea y Timor Oriental. Borneo es la única isla del mundo repartida entre tres países.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_IDN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Indonesia: tres, y todas en islas compartidas. Malasia, Papúa Nueva Guinea y Timor Oriental. Borneo es la única isla del mundo repartida entre tres países.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_MAL__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malasia, tres. Brunéi, uno, rodeado por Malasia. Y Timor Oriental, uno.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_MAL__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malasia, tres. Brunéi, uno, rodeado por Malasia. Y Timor Oriental, uno.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_MAL__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Malasia, tres. Brunéi, uno, rodeado por Malasia. Y Timor Oriental, uno.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_ASI__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en Asia, sin ningún vecino: Japón, Taiwán, Filipinas, Sri Lanka, Maldivas, Singapur, y Baréin.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_ASI__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en Asia, sin ningún vecino: Japón, Taiwán, Filipinas, Sri Lanka, Maldivas, Singapur, y Baréin.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_ASI__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en Asia, sin ningún vecino: Japón, Taiwán, Filipinas, Sri Lanka, Maldivas, Singapur, y Baréin.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_USA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estados Unidos: dos. Canadá y México. Y con Canadá comparte la frontera más larga del mundo: casi nueve mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_USA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estados Unidos: dos. Canadá y México. Y con Canadá comparte la frontera más larga del mundo: casi nueve mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_USA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estados Unidos: dos. Canadá y México. Y con Canadá comparte la frontera más larga del mundo: casi nueve mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CAN__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá: solo uno, Estados Unidos. Aunque desde dos mil veintidós comparte con Dinamarca una isla diminuta en el Ártico: la isla Hans.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CAN__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá: solo uno, Estados Unidos. Aunque desde dos mil veintidós comparte con Dinamarca una isla diminuta en el Ártico: la isla Hans.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_CAN__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Canadá: solo uno, Estados Unidos. Aunque desde dos mil veintidós comparte con Dinamarca una isla diminuta en el Ártico: la isla Hans.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MEX__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México: tres. Estados Unidos, Guatemala y Belice.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MEX__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México: tres. Estados Unidos, Guatemala y Belice.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MEX__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "México: tres. Estados Unidos, Guatemala y Belice.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_MEX__A",
+"voice": "9ZVfdvBemUaGEWZgCiv0",
+"model": "eleven_multilingual_v2",
+"text": "¡Y con Estados Unidos son más de tres mil kilómetros, güey!",
+"language": "es",
+"stability": 0.6,
+"similarity": 0.8,
+"style": 0.2
+},
+{
+"id": "c_MEX__B",
+"voice": "9ZVfdvBemUaGEWZgCiv0",
+"model": "eleven_multilingual_v2",
+"text": "¡Y con Estados Unidos son más de tres mil kilómetros, güey!",
+"language": "es",
+"stability": 0.6,
+"similarity": 0.8,
+"style": 0.2
+},
+{
+"id": "r_CAM__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga centroamericana: Guatemala, cuatro. Belice, dos. El Salvador, dos. Honduras, tres. Nicaragua, dos. Costa Rica, dos. Y Panamá, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAM__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga centroamericana: Guatemala, cuatro. Belice, dos. El Salvador, dos. Honduras, tres. Nicaragua, dos. Costa Rica, dos. Y Panamá, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAM__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga centroamericana: Guatemala, cuatro. Belice, dos. El Salvador, dos. Honduras, tres. Nicaragua, dos. Costa Rica, dos. Y Panamá, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ESP__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En el Caribe solo dos países comparten isla: Haití, uno. Y República Dominicana, uno. Los dos, en La Española.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ESP__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En el Caribe solo dos países comparten isla: Haití, uno. Y República Dominicana, uno. Los dos, en La Española.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ESP__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En el Caribe solo dos países comparten isla: Haití, uno. Y República Dominicana, uno. Los dos, en La Española.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_CAR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El resto, todo islas, sin ningún vecino: Cuba, Jamaica, Bahamas, Trinidad y Tobago, Barbados, Granada, Santa Lucía, San Vicente, Dominica, Antigua y San Cristóbal.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_CAR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El resto, todo islas, sin ningún vecino: Cuba, Jamaica, Bahamas, Trinidad y Tobago, Barbados, Granada, Santa Lucía, San Vicente, Dominica, Antigua y San Cristóbal.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_CAR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El resto, todo islas, sin ningún vecino: Cuba, Jamaica, Bahamas, Trinidad y Tobago, Barbados, Granada, Santa Lucía, San Vicente, Dominica, Antigua y San Cristóbal.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BRA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil: diez. Uruguay, Argentina, Paraguay, Bolivia, Perú, Colombia, Venezuela, Guyana, Surinam, y Francia. En Sudamérica solo Chile y Ecuador no lo tocan.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BRA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil: diez. Uruguay, Argentina, Paraguay, Bolivia, Perú, Colombia, Venezuela, Guyana, Surinam, y Francia. En Sudamérica solo Chile y Ecuador no lo tocan.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_BRA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil: diez. Uruguay, Argentina, Paraguay, Bolivia, Perú, Colombia, Venezuela, Guyana, Surinam, y Francia. En Sudamérica solo Chile y Ecuador no lo tocan.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_NSA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del norte: Colombia, cinco. Venezuela, tres. Guyana, tres. Y Surinam, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_NSA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del norte: Colombia, cinco. Venezuela, tres. Guyana, tres. Y Surinam, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_NSA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del norte: Colombia, cinco. Venezuela, tres. Guyana, tres. Y Surinam, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARG__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina: cinco. Chile, Bolivia, Paraguay, Brasil y Uruguay. Y con Chile comparte la tercera frontera más larga del mundo: más de cinco mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARG__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina: cinco. Chile, Bolivia, Paraguay, Brasil y Uruguay. Y con Chile comparte la tercera frontera más larga del mundo: más de cinco mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ARG__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina: cinco. Chile, Bolivia, Paraguay, Brasil y Uruguay. Y con Chile comparte la tercera frontera más larga del mundo: más de cinco mil kilómetros.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "c_ARG__A",
+"voice": "N6aRe3hk1YqaHDtQpTAH",
+"model": "eleven_multilingual_v2",
+"text": "¡Che, y con toda la cordillera de los Andes en el medio!",
+"language": "es",
+"stability": 0.6,
+"similarity": 0.8,
+"style": 0.2
+},
+{
+"id": "c_ARG__B",
+"voice": "N6aRe3hk1YqaHDtQpTAH",
+"model": "eleven_multilingual_v2",
+"text": "¡Che, y con toda la cordillera de los Andes en el medio!",
+"language": "es",
+"stability": 0.6,
+"similarity": 0.8,
+"style": 0.2
+},
+{
+"id": "r_AND__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga andina: Ecuador, dos. Perú, cinco. Bolivia, cinco. Chile, tres. Paraguay, tres. Y Uruguay, dos. Bolivia y Paraguay, los únicos de América sin mar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AND__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga andina: Ecuador, dos. Perú, cinco. Bolivia, cinco. Chile, tres. Paraguay, tres. Y Uruguay, dos. Bolivia y Paraguay, los únicos de América sin mar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_AND__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga andina: Ecuador, dos. Perú, cinco. Bolivia, cinco. Chile, tres. Paraguay, tres. Y Uruguay, dos. Bolivia y Paraguay, los únicos de América sin mar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PNG__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Papúa Nueva Guinea: uno, Indonesia. Es el único país de Oceanía con frontera terrestre.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PNG__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Papúa Nueva Guinea: uno, Indonesia. Es el único país de Oceanía con frontera terrestre.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_PNG__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Papúa Nueva Guinea: uno, Indonesia. Es el único país de Oceanía con frontera terrestre.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_OCE__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el resto de Oceanía, cero: Australia, que es un continente entero, Nueva Zelanda, Fiyi, Salomón, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Marshall, Micronesia y Palaos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_OCE__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el resto de Oceanía, cero: Australia, que es un continente entero, Nueva Zelanda, Fiyi, Salomón, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Marshall, Micronesia y Palaos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_OCE__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el resto de Oceanía, cero: Australia, que es un continente entero, Nueva Zelanda, Fiyi, Salomón, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Marshall, Micronesia y Palaos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_NAF__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del norte de África: Egipto, cuatro. Libia, seis. Y Túnez, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_NAF__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del norte de África: Egipto, cuatro. Libia, seis. Y Túnez, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_NAF__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del norte de África: Egipto, cuatro. Libia, seis. Y Túnez, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DZA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argelia: siete, contando el Sáhara Occidental. Túnez, Libia, Níger, Malí, Mauritania, Sáhara Occidental y Marruecos. Y la frontera con Marruecos está cerrada desde mil novecientos noventa y cuatro.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DZA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argelia: siete, contando el Sáhara Occidental. Túnez, Libia, Níger, Malí, Mauritania, Sáhara Occidental y Marruecos. Y la frontera con Marruecos está cerrada desde mil novecientos noventa y cuatro.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_DZA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argelia: siete, contando el Sáhara Occidental. Túnez, Libia, Níger, Malí, Mauritania, Sáhara Occidental y Marruecos. Y la frontera con Marruecos está cerrada desde mil novecientos noventa y cuatro.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MAR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Marruecos: tres. Argelia, el Sáhara Occidental, y España, en Ceuta y Melilla.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MAR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Marruecos: tres. Argelia, el Sáhara Occidental, y España, en Ceuta y Melilla.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_MAR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Marruecos: tres. Argelia, el Sáhara Occidental, y España, en Ceuta y Melilla.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SAH__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Sahel: Mauritania, cuatro. Malí, siete. Níger, siete. Chad, seis. Y Burkina Faso, seis.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SAH__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Sahel: Mauritania, cuatro. Malí, siete. Níger, siete. Chad, seis. Y Burkina Faso, seis.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SAH__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El Sahel: Mauritania, cuatro. Malí, siete. Níger, siete. Chad, seis. Y Burkina Faso, seis.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EAF__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuerno de África: Sudán, siete. Sudán del Sur, seis. Eritrea, tres. Yibuti, tres. Etiopía, seis. Y Somalia, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EAF__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuerno de África: Sudán, siete. Sudán del Sur, seis. Eritrea, tres. Yibuti, tres. Etiopía, seis. Y Somalia, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_EAF__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuerno de África: Sudán, siete. Sudán del Sur, seis. Eritrea, tres. Yibuti, tres. Etiopía, seis. Y Somalia, tres.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_GLA__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grandes Lagos: Kenia, cinco. Uganda, cinco. Ruanda, cuatro. Burundi, tres. Y Tanzania, ocho.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_GLA__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grandes Lagos: Kenia, cinco. Uganda, cinco. Ruanda, cuatro. Burundi, tres. Y Tanzania, ocho.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_GLA__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Grandes Lagos: Kenia, cinco. Uganda, cinco. Ruanda, cuatro. Burundi, tres. Y Tanzania, ocho.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_COD__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Democrática del Congo: nueve, el récord de África. Congo, República Centroafricana, Sudán del Sur, Uganda, Ruanda, Burundi, Tanzania, Zambia y Angola.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_COD__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Democrática del Congo: nueve, el récord de África. Congo, República Centroafricana, Sudán del Sur, Uganda, Ruanda, Burundi, Tanzania, Zambia y Angola.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_COD__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "República Democrática del Congo: nueve, el récord de África. Congo, República Centroafricana, Sudán del Sur, Uganda, Ruanda, Burundi, Tanzania, Zambia y Angola.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAF__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "África central: Camerún, seis. República Centroafricana, seis. Congo, cinco. Gabón, tres. Y Guinea Ecuatorial, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAF__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "África central: Camerún, seis. República Centroafricana, seis. Congo, cinco. Gabón, tres. Y Guinea Ecuatorial, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_CAF__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "África central: Camerún, seis. República Centroafricana, seis. Congo, cinco. Gabón, tres. Y Guinea Ecuatorial, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_WA2__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Golfo de Guinea: Nigeria, cuatro. Benín, cuatro. Togo, tres. Ghana, tres. Y Costa de Marfil, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_WA2__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Golfo de Guinea: Nigeria, cuatro. Benín, cuatro. Togo, tres. Ghana, tres. Y Costa de Marfil, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_WA2__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Golfo de Guinea: Nigeria, cuatro. Benín, cuatro. Togo, tres. Ghana, tres. Y Costa de Marfil, cinco.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_WA1__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el oeste: Liberia, tres. Sierra Leona, dos. Guinea, seis. Guinea-Bisáu, dos. Senegal, cinco. Y Gambia, uno, Senegal la rodea por completo, menos por el mar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_WA1__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el oeste: Liberia, tres. Sierra Leona, dos. Guinea, seis. Guinea-Bisáu, dos. Senegal, cinco. Y Gambia, uno, Senegal la rodea por completo, menos por el mar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_WA1__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el oeste: Liberia, tres. Sierra Leona, dos. Guinea, seis. Guinea-Bisáu, dos. Senegal, cinco. Y Gambia, uno, Senegal la rodea por completo, menos por el mar.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SAF__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del sur: Angola, cuatro. Zambia, ocho. Malaui, tres. Mozambique, seis. Zimbabue, cuatro. Botsuana, cuatro. Y Namibia, cuatro.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SAF__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del sur: Angola, cuatro. Zambia, ocho. Malaui, tres. Mozambique, seis. Zimbabue, cuatro. Botsuana, cuatro. Y Namibia, cuatro.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_SAF__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ráfaga del sur: Angola, cuatro. Zambia, ocho. Malaui, tres. Mozambique, seis. Zimbabue, cuatro. Botsuana, cuatro. Y Namibia, cuatro.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZAF__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudáfrica: seis. Namibia, Botsuana, Zimbabue, Mozambique, Esuatini, y Lesoto, que está completamente dentro de Sudáfrica.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZAF__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudáfrica: seis. Namibia, Botsuana, Zimbabue, Mozambique, Esuatini, y Lesoto, que está completamente dentro de Sudáfrica.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "n_ZAF__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Sudáfrica: seis. Namibia, Botsuana, Zimbabue, Mozambique, Esuatini, y Lesoto, que está completamente dentro de Sudáfrica.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ENC__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Lesoto, uno. Y Esuatini, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ENC__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Lesoto, uno. Y Esuatini, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "r_ENC__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Lesoto, uno. Y Esuatini, dos.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "sp_encl__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Solo hay tres países en el mundo rodeados por completo por otro: Lesoto, dentro de Sudáfrica, y San Marino y el Vaticano, dentro de Italia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "sp_encl__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Solo hay tres países en el mundo rodeados por completo por otro: Lesoto, dentro de Sudáfrica, y San Marino y el Vaticano, dentro de Italia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "sp_encl__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Solo hay tres países en el mundo rodeados por completo por otro: Lesoto, dentro de Sudáfrica, y San Marino y el Vaticano, dentro de Italia.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_AFR__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y las islas de África, cero: Madagascar, Cabo Verde, Santo Tomé, Comoras, Mauricio y Seychelles.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_AFR__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y las islas de África, cero: Madagascar, Cabo Verde, Santo Tomé, Comoras, Mauricio y Seychelles.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "g_AFR__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y las islas de África, cero: Madagascar, Cabo Verde, Santo Tomé, Comoras, Mauricio y Seychelles.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "sp_rank__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El ranking final de los que más vecinos tienen: China y Rusia, con catorce. Francia, once. Brasil, diez. Y Alemania y la República Democrática del Congo, nueve.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "sp_rank__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El ranking final de los que más vecinos tienen: China y Rusia, con catorce. Francia, once. Brasil, diez. Y Alemania y la República Democrática del Congo, nueve.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "sp_rank__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El ranking final de los que más vecinos tienen: China y Rusia, con catorce. Francia, once. Brasil, diez. Y Alemania y la República Democrática del Congo, nueve.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e1__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y este es el resultado final.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e1__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y este es el resultado final.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e1__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y este es el resultado final.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e2__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Treinta y nueve países sin ningún vecino. Setenta y tres con entre uno y tres. Setenta y cuatro con entre cuatro y siete. Y solo once con ocho o más.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e2__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Treinta y nueve países sin ningún vecino. Setenta y tres con entre uno y tres. Setenta y cuatro con entre cuatro y siete. Y solo once con ocho o más.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e2__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Treinta y nueve países sin ningún vecino. Setenta y tres con entre uno y tres. Setenta y cuatro con entre cuatro y siete. Y solo once con ocho o más.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e3__A",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y tu país? ¿Cuántos vecinos tiene? Te leo en los comentarios.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e3__B",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y tu país? ¿Cuántos vecinos tiene? Te leo en los comentarios.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+},
+{
+"id": "e3__C",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y tu país? ¿Cuántos vecinos tiene? Te leo en los comentarios.",
+"language": "es",
+"strict": true,
+"stability": 0.75,
+"similarity": 0.85,
+"style": 0.0
+}
+]
+}
