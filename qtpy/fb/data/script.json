@@ -1,0 +1,4839 @@
+{
+ "order": [
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "n_ESP",
+  "n_PRT",
+  "n_AND",
+  "n_FRA",
+  "c_FRA",
+  "n_ITA",
+  "n_VAT",
+  "r_MED",
+  "n_CHE",
+  "n_LIE",
+  "n_AUT",
+  "n_DEU",
+  "r_BNL",
+  "sp_baarle",
+  "n_GBR",
+  "c_GBR",
+  "r_NOR",
+  "n_POL",
+  "r_BAT",
+  "r_CEN",
+  "n_HUN",
+  "n_SRB",
+  "r_BAL",
+  "n_UKR",
+  "n_RUS",
+  "c_RUS",
+  "n_TUR",
+  "r_CAU",
+  "n_IRN",
+  "r_ORI",
+  "n_SAU",
+  "r_GOL",
+  "n_KAZ",
+  "r_CAS",
+  "n_IND",
+  "r_SUR",
+  "n_CHN",
+  "r_EST",
+  "n_LAO",
+  "r_SEA",
+  "n_IDN",
+  "r_MAL",
+  "g_ASI",
+  "n_USA",
+  "n_CAN",
+  "n_MEX",
+  "c_MEX",
+  "r_CAM",
+  "r_ESP",
+  "g_CAR",
+  "n_BRA",
+  "r_NSA",
+  "n_ARG",
+  "c_ARG",
+  "r_AND",
+  "n_PNG",
+  "g_OCE",
+  "r_NAF",
+  "n_DZA",
+  "n_MAR",
+  "r_SAH",
+  "r_EAF",
+  "r_GLA",
+  "n_COD",
+  "r_CAF",
+  "r_WA2",
+  "r_WA1",
+  "r_SAF",
+  "n_ZAF",
+  "r_ENC",
+  "sp_encl",
+  "g_AFR",
+  "sp_rank",
+  "e1",
+  "e2",
+  "e3"
+ ],
+ "lines": {
+  "h1": {
+   "id": "h1",
+   "text": "¿Cuántas fronteras tiene cada país?",
+   "say": "¿Cuántas fronteras tiene cada país?",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "h2": {
+   "id": "h2",
+   "text": "Hay países que no tienen ni un solo vecino... y otros que tienen catorce.",
+   "say": "Hay países que no tienen ni un solo vecino... y otros que tienen catorce.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "h3": {
+   "id": "h3",
+   "text": "Y te adelanto algo: la frontera más larga de Francia... no está en Europa.",
+   "say": "Y te adelanto algo: la frontera más larga de Francia... no está en Europa.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "h4": {
+   "id": "h4",
+   "text": "Hoy vamos país por país contando todos sus vecinos. ¡Empezamos!",
+   "say": "Hoy vamos país por país contando todos sus vecinos. ¡Empezamos!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_ESP": {
+   "id": "n_ESP",
+   "text": "España: cinco fronteras. Portugal, Francia, Andorra, Gibraltar... y Marruecos, por Ceuta y Melilla. Y con Marruecos tiene una de las fronteras más cortas del mundo: menos de cien metros, en el Peñón de Vélez de la Gomera.",
+   "say": "España: cinco fronteras. Portugal, Francia, Andorra, Gibraltar... y Marruecos, por Ceuta y Melilla. Y con Marruecos tiene una de las fronteras más cortas del mundo: menos de cien metros, en el Peñón de Vélez de la Gomera.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "cinco"
+  },
+  "n_PRT": {
+   "id": "n_PRT",
+   "text": "Portugal: solo una, España. Pero es una de las fronteras más antiguas de Europa: casi no ha cambiado desde 1297.",
+   "say": "Portugal: solo una, España. Pero es una de las fronteras más antiguas de Europa: casi no ha cambiado desde mil doscientos noventa y siete.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "uno"
+  },
+  "n_AND": {
+   "id": "n_AND",
+   "text": "Andorra: dos, Francia y España. Y es tan pequeña que cabría más de mil veces dentro de España.",
+   "say": "Andorra: dos, Francia y España. Y es tan pequeña que cabría más de mil veces dentro de España.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "dos"
+  },
+  "n_FRA": {
+   "id": "n_FRA",
+   "text": "Francia: once fronteras. España, Andorra, Italia, Mónaco, Suiza, Alemania, Luxemburgo, Bélgica... y fuera de Europa, Brasil, Surinam y Países Bajos, en la isla de San Martín. Y su frontera más larga es... ¡con Brasil!",
+   "say": "Francia: once fronteras. España, Andorra, Italia, Mónaco, Suiza, Alemania, Luxemburgo, Bélgica... y fuera de Europa, Brasil, Surinam y Países Bajos, en la isla de San Martín. Y su frontera más larga es... ¡con Brasil!",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "once"
+  },
+  "c_FRA": {
+   "id": "c_FRA",
+   "text": "¡Oi! ¡Hola, vecino francés!",
+   "say": "¡Oi! ¡Hola, vecino francés!",
+   "voice": "ZuuXsIgssLuaZ8Slz3yX",
+   "who": "BRA"
+  },
+  "n_ITA": {
+   "id": "n_ITA",
+   "text": "Italia: seis. Francia, Suiza, Austria, Eslovenia... y dos países que están metidos dentro de Italia: San Marino y el Vaticano.",
+   "say": "Italia: seis. Francia, Suiza, Austria, Eslovenia, y dos países que están metidos dentro de Italia: San Marino y el Vaticano.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "seis"
+  },
+  "n_VAT": {
+   "id": "n_VAT",
+   "text": "El Vaticano: uno, Italia. Y su frontera mide poco más de tres kilómetros: la más corta de todos los países.",
+   "say": "El Vaticano: uno, Italia. Y su frontera mide poco más de tres kilómetros: la más corta de todos los países.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "uno"
+  },
+  "r_MED": {
+   "id": "r_MED",
+   "text": "Y por el Mediterráneo: Mónaco, uno. San Marino, uno. Malta, cero... es una isla. Y Chipre, uno... con Reino Unido, por sus bases.",
+   "say": "Y por el Mediterráneo: Mónaco, uno. San Marino, uno. Malta, cero, es una isla. Y Chipre, uno, con Reino Unido, por sus bases.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_CHE": {
+   "id": "n_CHE",
+   "text": "Suiza: cinco. Francia, Alemania, Austria, Liechtenstein e Italia. Y ni un solo metro de costa.",
+   "say": "Suiza: cinco. Francia, Alemania, Austria, Liechtenstein e Italia. Y ni un solo metro de costa.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "cinco"
+  },
+  "n_LIE": {
+   "id": "n_LIE",
+   "text": "Liechtenstein: dos, Suiza y Austria. Y es uno de los dos únicos países doblemente sin mar: ni él ni ninguno de sus vecinos tiene costa.",
+   "say": "Liechtenstein: dos, Suiza y Austria. Y es uno de los dos únicos países doblemente sin mar: ni él ni ninguno de sus vecinos tiene costa.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "dos"
+  },
+  "n_AUT": {
+   "id": "n_AUT",
+   "text": "Austria: ocho. Alemania, Chequia, Eslovaquia, Hungría, Eslovenia, Italia, Suiza y Liechtenstein.",
+   "say": "Austria: ocho. Alemania, Chequia, Eslovaquia, Hungría, Eslovenia, Italia, Suiza y Liechtenstein.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "ocho"
+  },
+  "n_DEU": {
+   "id": "n_DEU",
+   "text": "Alemania: nueve. Dinamarca, Polonia, Chequia, Austria, Suiza, Francia, Luxemburgo, Bélgica y Países Bajos. Después de Rusia, ningún país de Europa tiene más vecinos.",
+   "say": "Alemania: nueve. Dinamarca, Polonia, Chequia, Austria, Suiza, Francia, Luxemburgo, Bélgica y Países Bajos. Después de Rusia, ningún país de Europa tiene más vecinos.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "nueve"
+  },
+  "r_BNL": {
+   "id": "r_BNL",
+   "text": "Ráfaga del Benelux: Bélgica, cuatro. Países Bajos, tres... contando San Martín, en el Caribe. Y Luxemburgo, tres.",
+   "say": "Ráfaga del Benelux: Bélgica, cuatro. Países Bajos, tres, contando San Martín, en el Caribe. Y Luxemburgo, tres.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "sp_baarle": {
+   "id": "sp_baarle",
+   "text": "¿Sabías que en el pueblo de Baarle la frontera entre Bélgica y Países Bajos pasa por dentro de casas y cafeterías? Hay viviendas con la puerta en un país... y el salón en el otro.",
+   "say": "¿Sabías que en el pueblo de Baarle la frontera entre Bélgica y Países Bajos pasa por dentro de casas y cafeterías? Hay viviendas con la puerta en un país, y el salón en el otro.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_GBR": {
+   "id": "n_GBR",
+   "text": "Reino Unido: tres. Irlanda... España, por Gibraltar... y Chipre, por sus bases militares. Y en la isla de Gran Bretaña, ninguna: es toda costa.",
+   "say": "Reino Unido: tres. Irlanda, España, por Gibraltar, y Chipre, por sus bases militares. Y en la isla de Gran Bretaña, ninguna: es toda costa.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "tres"
+  },
+  "c_GBR": {
+   "id": "c_GBR",
+   "text": "Y Gibraltar es británico desde mil setecientos trece.",
+   "say": "Y Gibraltar es británico desde mil setecientos trece.",
+   "voice": "xuWkhjhJVDpt7iU0oRDd",
+   "who": "GBR"
+  },
+  "r_NOR": {
+   "id": "r_NOR",
+   "text": "Y el norte: Irlanda, uno. Islandia, cero. Noruega, tres. Suecia, dos. Finlandia, tres. Y Dinamarca, uno... solo Alemania.",
+   "say": "Y el norte: Irlanda, uno. Islandia, cero. Noruega, tres. Suecia, dos. Finlandia, tres. Y Dinamarca, uno, solo Alemania.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_POL": {
+   "id": "n_POL",
+   "text": "Polonia: siete. Alemania, Chequia, Eslovaquia, Ucrania, Bielorrusia, Lituania... y Rusia, por Kaliningrado.",
+   "say": "Polonia: siete. Alemania, Chequia, Eslovaquia, Ucrania, Bielorrusia, Lituania, y Rusia, por Kaliningrado.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "siete"
+  },
+  "r_BAT": {
+   "id": "r_BAT",
+   "text": "Ráfaga báltica: Lituania, cuatro. Letonia, cuatro. Estonia, dos. Y Bielorrusia, cinco.",
+   "say": "Ráfaga báltica: Lituania, cuatro. Letonia, cuatro. Estonia, dos. Y Bielorrusia, cinco.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_CEN": {
+   "id": "r_CEN",
+   "text": "En el centro: Chequia, cuatro. Eslovaquia, cinco. Eslovenia, cuatro. Y Croacia, cinco.",
+   "say": "En el centro: Chequia, cuatro. Eslovaquia, cinco. Eslovenia, cuatro. Y Croacia, cinco.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_HUN": {
+   "id": "n_HUN",
+   "text": "Hungría: siete. Austria, Eslovaquia, Ucrania, Rumanía, Serbia, Croacia y Eslovenia.",
+   "say": "Hungría: siete. Austria, Eslovaquia, Ucrania, Rumanía, Serbia, Croacia y Eslovenia.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "siete"
+  },
+  "n_SRB": {
+   "id": "n_SRB",
+   "text": "Serbia: ocho, contando Kosovo. Hungría, Rumanía, Bulgaria, Macedonia del Norte, Kosovo, Montenegro, Bosnia y Croacia.",
+   "say": "Serbia: ocho, contando Kosovo. Hungría, Rumanía, Bulgaria, Macedonia del Norte, Kosovo, Montenegro, Bosnia y Croacia.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "ocho"
+  },
+  "r_BAL": {
+   "id": "r_BAL",
+   "text": "Ráfaga de los Balcanes: Bosnia, tres. Montenegro, cinco. Albania, cuatro. Kosovo, cuatro. Macedonia del Norte, cinco. Grecia, cuatro. Bulgaria, cinco. Rumanía, cinco. Y Moldavia, dos.",
+   "say": "Ráfaga de los Balcanes: Bosnia, tres. Montenegro, cinco. Albania, cuatro. Kosovo, cuatro. Macedonia del Norte, cinco. Grecia, cuatro. Bulgaria, cinco. Rumanía, cinco. Y Moldavia, dos.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_UKR": {
+   "id": "n_UKR",
+   "text": "Ucrania: siete. Rusia, Bielorrusia, Polonia, Eslovaquia, Hungría, Rumanía y Moldavia.",
+   "say": "Ucrania: siete. Rusia, Bielorrusia, Polonia, Eslovaquia, Hungría, Rumanía y Moldavia.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "siete"
+  },
+  "n_RUS": {
+   "id": "n_RUS",
+   "text": "Rusia: catorce, el récord del mundo. Noruega, Finlandia, Estonia, Letonia, Lituania, Polonia, Bielorrusia, Ucrania, Georgia, Azerbaiyán, Kazajistán, China, Mongolia... y Corea del Norte.",
+   "say": "Rusia: catorce, el récord del mundo. Noruega, Finlandia, Estonia, Letonia, Lituania, Polonia, Bielorrusia, Ucrania, Georgia, Azerbaiyán, Kazajistán, China, Mongolia, y Corea del Norte.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "catorce"
+  },
+  "c_RUS": {
+   "id": "c_RUS",
+   "text": "¡Catorce! A ver quién me supera.",
+   "say": "¡Catorce! A ver quién me supera.",
+   "voice": "fawH90GsqqfRlrMoVpk5",
+   "who": "RUS"
+  },
+  "n_TUR": {
+   "id": "n_TUR",
+   "text": "Turquía: ocho. Grecia, Bulgaria, Georgia, Armenia, Azerbaiyán, Irán, Irak y Siria. Y la de Azerbaiyán mide solo unos diecisiete kilómetros.",
+   "say": "Turquía: ocho. Grecia, Bulgaria, Georgia, Armenia, Azerbaiyán, Irán, Irak y Siria. Y la de Azerbaiyán mide solo unos diecisiete kilómetros.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "ocho"
+  },
+  "r_CAU": {
+   "id": "r_CAU",
+   "text": "Ráfaga del Cáucaso: Georgia, cuatro. Armenia, cuatro. Y Azerbaiyán, cinco.",
+   "say": "Ráfaga del Cáucaso: Georgia, cuatro. Armenia, cuatro. Y Azerbaiyán, cinco.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_IRN": {
+   "id": "n_IRN",
+   "text": "Irán: siete. Irak, Turquía, Armenia, Azerbaiyán, Turkmenistán, Afganistán y Pakistán.",
+   "say": "Irán: siete. Irak, Turquía, Armenia, Azerbaiyán, Turkmenistán, Afganistán y Pakistán.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "siete"
+  },
+  "r_ORI": {
+   "id": "r_ORI",
+   "text": "Oriente Próximo: Irak, seis. Siria, cinco. Líbano, dos. Israel, cinco. Palestina, tres. Y Jordania, cinco.",
+   "say": "Oriente Próximo: Irak, seis. Siria, cinco. Líbano, dos. Israel, cinco. Palestina, tres. Y Jordania, cinco.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_SAU": {
+   "id": "n_SAU",
+   "text": "Arabia Saudí: siete. Jordania, Irak, Kuwait, Catar, Emiratos, Omán y Yemen. Y con Baréin solo la une un puente de veinticinco kilómetros.",
+   "say": "Arabia Saudí: siete. Jordania, Irak, Kuwait, Catar, Emiratos, Omán y Yemen. Y con Baréin solo la une un puente de veinticinco kilómetros.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "siete"
+  },
+  "r_GOL": {
+   "id": "r_GOL",
+   "text": "Ráfaga del Golfo: Kuwait, dos. Catar, uno. Emiratos, dos. Omán, tres. Y Yemen, dos.",
+   "say": "Ráfaga del Golfo: Kuwait, dos. Catar, uno. Emiratos, dos. Omán, tres. Y Yemen, dos.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_KAZ": {
+   "id": "n_KAZ",
+   "text": "Kazajistán: cinco. Rusia, China, Kirguistán, Uzbekistán y Turkmenistán. Y con Rusia comparte la segunda frontera más larga del mundo: más de siete mil kilómetros.",
+   "say": "Kazajistán: cinco. Rusia, China, Kirguistán, Uzbekistán y Turkmenistán. Y con Rusia comparte la segunda frontera más larga del mundo: más de siete mil kilómetros.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "cinco"
+  },
+  "r_CAS": {
+   "id": "r_CAS",
+   "text": "Asia Central: Uzbekistán, cinco... el otro país doblemente sin mar. Turkmenistán, cuatro. Kirguistán, cuatro. Tayikistán, cuatro. Y Afganistán, seis.",
+   "say": "Asia Central: Uzbekistán, cinco, el otro país doblemente sin mar. Turkmenistán, cuatro. Kirguistán, cuatro. Tayikistán, cuatro. Y Afganistán, seis.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_IND": {
+   "id": "n_IND",
+   "text": "India: seis. Pakistán, China, Nepal, Bután, Bangladés y Birmania. Y la de Bangladés mide más de cuatro mil kilómetros.",
+   "say": "India: seis. Pakistán, China, Nepal, Bután, Bangladés y Birmania. Y la de Bangladés mide más de cuatro mil kilómetros.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "seis"
+  },
+  "r_SUR": {
+   "id": "r_SUR",
+   "text": "Sur de Asia: Pakistán, cuatro. Nepal, dos. Bután, dos. Y Bangladés, dos.",
+   "say": "Sur de Asia: Pakistán, cuatro. Nepal, dos. Bután, dos. Y Bangladés, dos.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_CHN": {
+   "id": "n_CHN",
+   "text": "China: catorce, empatada con Rusia en el récord. Corea del Norte, Rusia, Mongolia, Kazajistán, Kirguistán, Tayikistán, Afganistán, Pakistán, India, Nepal, Bután, Birmania, Laos y Vietnam. Y con Nepal comparte la cima del Everest: la frontera pasa justo por arriba.",
+   "say": "China: catorce, empatada con Rusia en el récord. Corea del Norte, Rusia, Mongolia, Kazajistán, Kirguistán, Tayikistán, Afganistán, Pakistán, India, Nepal, Bután, Birmania, Laos y Vietnam. Y con Nepal comparte la cima del Everest: la frontera pasa justo por arriba.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "catorce"
+  },
+  "r_EST": {
+   "id": "r_EST",
+   "text": "Extremo Oriente: Mongolia, dos... encajada entre los dos gigantes. Corea del Norte, tres. Y Corea del Sur, uno... y esa frontera está cerrada.",
+   "say": "Extremo Oriente: Mongolia, dos, encajada entre los dos gigantes. Corea del Norte, tres. Y Corea del Sur, uno, y esa frontera está cerrada.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_LAO": {
+   "id": "n_LAO",
+   "text": "Laos: cinco. China, Vietnam, Camboya, Tailandia y Birmania. Y es el único país sin mar del sudeste asiático.",
+   "say": "Laos: cinco. China, Vietnam, Camboya, Tailandia y Birmania. Y es el único país sin mar del sudeste asiático.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "cinco"
+  },
+  "r_SEA": {
+   "id": "r_SEA",
+   "text": "Ráfaga del sudeste: Birmania, cinco. Tailandia, cuatro. Camboya, tres. Y Vietnam, tres.",
+   "say": "Ráfaga del sudeste: Birmania, cinco. Tailandia, cuatro. Camboya, tres. Y Vietnam, tres.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_IDN": {
+   "id": "n_IDN",
+   "text": "Indonesia: tres, y todas en islas compartidas. Malasia, Papúa Nueva Guinea y Timor Oriental. Borneo es la única isla del mundo repartida entre tres países.",
+   "say": "Indonesia: tres, y todas en islas compartidas. Malasia, Papúa Nueva Guinea y Timor Oriental. Borneo es la única isla del mundo repartida entre tres países.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "tres"
+  },
+  "r_MAL": {
+   "id": "r_MAL",
+   "text": "Malasia, tres. Brunéi, uno... rodeado por Malasia. Y Timor Oriental, uno.",
+   "say": "Malasia, tres. Brunéi, uno, rodeado por Malasia. Y Timor Oriental, uno.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "g_ASI": {
+   "id": "g_ASI",
+   "text": "Y en Asia, sin ningún vecino: Japón, Taiwán, Filipinas, Sri Lanka, Maldivas, Singapur... y Baréin.",
+   "say": "Y en Asia, sin ningún vecino: Japón, Taiwán, Filipinas, Sri Lanka, Maldivas, Singapur, y Baréin.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_USA": {
+   "id": "n_USA",
+   "text": "Estados Unidos: dos. Canadá y México. Y con Canadá comparte la frontera más larga del mundo: casi nueve mil kilómetros.",
+   "say": "Estados Unidos: dos. Canadá y México. Y con Canadá comparte la frontera más larga del mundo: casi nueve mil kilómetros.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "dos"
+  },
+  "n_CAN": {
+   "id": "n_CAN",
+   "text": "Canadá: solo uno, Estados Unidos. Aunque desde 2022 comparte con Dinamarca una isla diminuta en el Ártico: la isla Hans.",
+   "say": "Canadá: solo uno, Estados Unidos. Aunque desde dos mil veintidós comparte con Dinamarca una isla diminuta en el Ártico: la isla Hans.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "uno"
+  },
+  "n_MEX": {
+   "id": "n_MEX",
+   "text": "México: tres. Estados Unidos, Guatemala y Belice.",
+   "say": "México: tres. Estados Unidos, Guatemala y Belice.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "tres"
+  },
+  "c_MEX": {
+   "id": "c_MEX",
+   "text": "¡Y con Estados Unidos son más de tres mil kilómetros, güey!",
+   "say": "¡Y con Estados Unidos son más de tres mil kilómetros, güey!",
+   "voice": "9ZVfdvBemUaGEWZgCiv0",
+   "who": "MEX"
+  },
+  "r_CAM": {
+   "id": "r_CAM",
+   "text": "Ráfaga centroamericana: Guatemala, cuatro. Belice, dos. El Salvador, dos. Honduras, tres. Nicaragua, dos. Costa Rica, dos. Y Panamá, dos.",
+   "say": "Ráfaga centroamericana: Guatemala, cuatro. Belice, dos. El Salvador, dos. Honduras, tres. Nicaragua, dos. Costa Rica, dos. Y Panamá, dos.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_ESP": {
+   "id": "r_ESP",
+   "text": "En el Caribe solo dos países comparten isla: Haití, uno. Y República Dominicana, uno. Los dos, en La Española.",
+   "say": "En el Caribe solo dos países comparten isla: Haití, uno. Y República Dominicana, uno. Los dos, en La Española.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "g_CAR": {
+   "id": "g_CAR",
+   "text": "El resto, todo islas, sin ningún vecino: Cuba, Jamaica, Bahamas, Trinidad y Tobago, Barbados, Granada, Santa Lucía, San Vicente, Dominica, Antigua y San Cristóbal.",
+   "say": "El resto, todo islas, sin ningún vecino: Cuba, Jamaica, Bahamas, Trinidad y Tobago, Barbados, Granada, Santa Lucía, San Vicente, Dominica, Antigua y San Cristóbal.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_BRA": {
+   "id": "n_BRA",
+   "text": "Brasil: diez. Uruguay, Argentina, Paraguay, Bolivia, Perú, Colombia, Venezuela, Guyana, Surinam... y Francia. En Sudamérica solo Chile y Ecuador no lo tocan.",
+   "say": "Brasil: diez. Uruguay, Argentina, Paraguay, Bolivia, Perú, Colombia, Venezuela, Guyana, Surinam, y Francia. En Sudamérica solo Chile y Ecuador no lo tocan.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "diez"
+  },
+  "r_NSA": {
+   "id": "r_NSA",
+   "text": "Ráfaga del norte: Colombia, cinco. Venezuela, tres. Guyana, tres. Y Surinam, tres.",
+   "say": "Ráfaga del norte: Colombia, cinco. Venezuela, tres. Guyana, tres. Y Surinam, tres.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_ARG": {
+   "id": "n_ARG",
+   "text": "Argentina: cinco. Chile, Bolivia, Paraguay, Brasil y Uruguay. Y con Chile comparte la tercera frontera más larga del mundo: más de cinco mil kilómetros.",
+   "say": "Argentina: cinco. Chile, Bolivia, Paraguay, Brasil y Uruguay. Y con Chile comparte la tercera frontera más larga del mundo: más de cinco mil kilómetros.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "cinco"
+  },
+  "c_ARG": {
+   "id": "c_ARG",
+   "text": "¡Che, y con toda la cordillera de los Andes en el medio!",
+   "say": "¡Che, y con toda la cordillera de los Andes en el medio!",
+   "voice": "N6aRe3hk1YqaHDtQpTAH",
+   "who": "ARG"
+  },
+  "r_AND": {
+   "id": "r_AND",
+   "text": "Ráfaga andina: Ecuador, dos. Perú, cinco. Bolivia, cinco. Chile, tres. Paraguay, tres. Y Uruguay, dos. Bolivia y Paraguay, los únicos de América sin mar.",
+   "say": "Ráfaga andina: Ecuador, dos. Perú, cinco. Bolivia, cinco. Chile, tres. Paraguay, tres. Y Uruguay, dos. Bolivia y Paraguay, los únicos de América sin mar.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_PNG": {
+   "id": "n_PNG",
+   "text": "Papúa Nueva Guinea: uno, Indonesia. Es el único país de Oceanía con frontera terrestre.",
+   "say": "Papúa Nueva Guinea: uno, Indonesia. Es el único país de Oceanía con frontera terrestre.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "uno"
+  },
+  "g_OCE": {
+   "id": "g_OCE",
+   "text": "Y el resto de Oceanía, cero: Australia, que es un continente entero, Nueva Zelanda, Fiyi, Salomón, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Marshall, Micronesia y Palaos.",
+   "say": "Y el resto de Oceanía, cero: Australia, que es un continente entero, Nueva Zelanda, Fiyi, Salomón, Vanuatu, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Marshall, Micronesia y Palaos.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_NAF": {
+   "id": "r_NAF",
+   "text": "Ráfaga del norte de África: Egipto, cuatro. Libia, seis. Y Túnez, dos.",
+   "say": "Ráfaga del norte de África: Egipto, cuatro. Libia, seis. Y Túnez, dos.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_DZA": {
+   "id": "n_DZA",
+   "text": "Argelia: siete, contando el Sáhara Occidental. Túnez, Libia, Níger, Malí, Mauritania, Sáhara Occidental y Marruecos. Y la frontera con Marruecos está cerrada desde 1994.",
+   "say": "Argelia: siete, contando el Sáhara Occidental. Túnez, Libia, Níger, Malí, Mauritania, Sáhara Occidental y Marruecos. Y la frontera con Marruecos está cerrada desde mil novecientos noventa y cuatro.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "siete"
+  },
+  "n_MAR": {
+   "id": "n_MAR",
+   "text": "Marruecos: tres. Argelia, el Sáhara Occidental... y España, en Ceuta y Melilla.",
+   "say": "Marruecos: tres. Argelia, el Sáhara Occidental, y España, en Ceuta y Melilla.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "tres"
+  },
+  "r_SAH": {
+   "id": "r_SAH",
+   "text": "El Sahel: Mauritania, cuatro. Malí, siete. Níger, siete. Chad, seis. Y Burkina Faso, seis.",
+   "say": "El Sahel: Mauritania, cuatro. Malí, siete. Níger, siete. Chad, seis. Y Burkina Faso, seis.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_EAF": {
+   "id": "r_EAF",
+   "text": "Cuerno de África: Sudán, siete. Sudán del Sur, seis. Eritrea, tres. Yibuti, tres. Etiopía, seis. Y Somalia, tres.",
+   "say": "Cuerno de África: Sudán, siete. Sudán del Sur, seis. Eritrea, tres. Yibuti, tres. Etiopía, seis. Y Somalia, tres.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_GLA": {
+   "id": "r_GLA",
+   "text": "Grandes Lagos: Kenia, cinco. Uganda, cinco. Ruanda, cuatro. Burundi, tres. Y Tanzania, ocho.",
+   "say": "Grandes Lagos: Kenia, cinco. Uganda, cinco. Ruanda, cuatro. Burundi, tres. Y Tanzania, ocho.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_COD": {
+   "id": "n_COD",
+   "text": "República Democrática del Congo: nueve, el récord de África. Congo, República Centroafricana, Sudán del Sur, Uganda, Ruanda, Burundi, Tanzania, Zambia y Angola.",
+   "say": "República Democrática del Congo: nueve, el récord de África. Congo, República Centroafricana, Sudán del Sur, Uganda, Ruanda, Burundi, Tanzania, Zambia y Angola.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "nueve"
+  },
+  "r_CAF": {
+   "id": "r_CAF",
+   "text": "África central: Camerún, seis. República Centroafricana, seis. Congo, cinco. Gabón, tres. Y Guinea Ecuatorial, dos.",
+   "say": "África central: Camerún, seis. República Centroafricana, seis. Congo, cinco. Gabón, tres. Y Guinea Ecuatorial, dos.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_WA2": {
+   "id": "r_WA2",
+   "text": "Golfo de Guinea: Nigeria, cuatro. Benín, cuatro. Togo, tres. Ghana, tres. Y Costa de Marfil, cinco.",
+   "say": "Golfo de Guinea: Nigeria, cuatro. Benín, cuatro. Togo, tres. Ghana, tres. Y Costa de Marfil, cinco.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_WA1": {
+   "id": "r_WA1",
+   "text": "Y el oeste: Liberia, tres. Sierra Leona, dos. Guinea, seis. Guinea-Bisáu, dos. Senegal, cinco. Y Gambia, uno... Senegal la rodea por completo, menos por el mar.",
+   "say": "Y el oeste: Liberia, tres. Sierra Leona, dos. Guinea, seis. Guinea-Bisáu, dos. Senegal, cinco. Y Gambia, uno, Senegal la rodea por completo, menos por el mar.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "r_SAF": {
+   "id": "r_SAF",
+   "text": "Ráfaga del sur: Angola, cuatro. Zambia, ocho. Malaui, tres. Mozambique, seis. Zimbabue, cuatro. Botsuana, cuatro. Y Namibia, cuatro.",
+   "say": "Ráfaga del sur: Angola, cuatro. Zambia, ocho. Malaui, tres. Mozambique, seis. Zimbabue, cuatro. Botsuana, cuatro. Y Namibia, cuatro.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "n_ZAF": {
+   "id": "n_ZAF",
+   "text": "Sudáfrica: seis. Namibia, Botsuana, Zimbabue, Mozambique, Esuatini... y Lesoto, que está completamente dentro de Sudáfrica.",
+   "say": "Sudáfrica: seis. Namibia, Botsuana, Zimbabue, Mozambique, Esuatini, y Lesoto, que está completamente dentro de Sudáfrica.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null,
+   "num": "seis"
+  },
+  "r_ENC": {
+   "id": "r_ENC",
+   "text": "Lesoto, uno. Y Esuatini, dos.",
+   "say": "Lesoto, uno. Y Esuatini, dos.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "sp_encl": {
+   "id": "sp_encl",
+   "text": "Solo hay tres países en el mundo rodeados por completo por otro: Lesoto, dentro de Sudáfrica... y San Marino y el Vaticano, dentro de Italia.",
+   "say": "Solo hay tres países en el mundo rodeados por completo por otro: Lesoto, dentro de Sudáfrica, y San Marino y el Vaticano, dentro de Italia.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "g_AFR": {
+   "id": "g_AFR",
+   "text": "Y las islas de África, cero: Madagascar, Cabo Verde, Santo Tomé, Comoras, Mauricio y Seychelles.",
+   "say": "Y las islas de África, cero: Madagascar, Cabo Verde, Santo Tomé, Comoras, Mauricio y Seychelles.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "sp_rank": {
+   "id": "sp_rank",
+   "text": "El ranking final de los que más vecinos tienen: China y Rusia, con catorce. Francia, once. Brasil, diez. Y Alemania y la República Democrática del Congo, nueve.",
+   "say": "El ranking final de los que más vecinos tienen: China y Rusia, con catorce. Francia, once. Brasil, diez. Y Alemania y la República Democrática del Congo, nueve.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "e1": {
+   "id": "e1",
+   "text": "Y este es el resultado final.",
+   "say": "Y este es el resultado final.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "e2": {
+   "id": "e2",
+   "text": "Treinta y nueve países sin ningún vecino. Setenta y tres con entre uno y tres. Setenta y cuatro con entre cuatro y siete. Y solo once con ocho o más.",
+   "say": "Treinta y nueve países sin ningún vecino. Setenta y tres con entre uno y tres. Setenta y cuatro con entre cuatro y siete. Y solo once con ocho o más.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  },
+  "e3": {
+   "id": "e3",
+   "text": "¿Y tu país? ¿Cuántos vecinos tiene? Te leo en los comentarios.",
+   "say": "¿Y tu país? ¿Cuántos vecinos tiene? Te leo en los comentarios.",
+   "voice": "gpMzl7dbkfC9dIxAqQZT",
+   "who": null
+  }
+ },
+ "items": [
+  {
+   "kind": "c",
+   "id": "n_ESP",
+   "iso": "ESP",
+   "region": "EUROPA",
+   "name": "España",
+   "nbs": [
+    {
+     "iso": "PRT",
+     "key": "portugal",
+     "geo": "PRT"
+    },
+    {
+     "iso": "FRA",
+     "key": "francia",
+     "geo": "FRA"
+    },
+    {
+     "iso": "AND",
+     "key": "andorra",
+     "geo": "AND"
+    },
+    {
+     "iso": "GBR",
+     "key": "gibraltar",
+     "geo": "GIB"
+    },
+    {
+     "iso": "MAR",
+     "key": "marruecos",
+     "geo": "MAR"
+    }
+   ],
+   "n": 5,
+   "fact": "una",
+   "chip": "PEÑÓN DE VÉLEZ: < 100 M"
+  },
+  {
+   "kind": "c",
+   "id": "n_PRT",
+   "iso": "PRT",
+   "region": "EUROPA",
+   "name": "Portugal",
+   "nbs": [
+    {
+     "iso": "ESP",
+     "key": "espana",
+     "geo": "ESP"
+    }
+   ],
+   "n": 1,
+   "fact": "pero",
+   "chip": "LA RAYA · DESDE 1297"
+  },
+  {
+   "kind": "c",
+   "id": "n_AND",
+   "iso": "AND",
+   "region": "EUROPA",
+   "name": "Andorra",
+   "nbs": [
+    {
+     "iso": "FRA",
+     "key": "francia",
+     "geo": "FRA"
+    },
+    {
+     "iso": "ESP",
+     "key": "espana",
+     "geo": "ESP"
+    }
+   ],
+   "n": 2,
+   "fact": "tan",
+   "chip": "468 KM²"
+  },
+  {
+   "kind": "c",
+   "id": "n_FRA",
+   "iso": "FRA",
+   "region": "EUROPA",
+   "name": "Francia",
+   "nbs": [
+    {
+     "iso": "ESP",
+     "key": "espana",
+     "geo": "ESP"
+    },
+    {
+     "iso": "AND",
+     "key": "andorra",
+     "geo": "AND"
+    },
+    {
+     "iso": "ITA",
+     "key": "italia",
+     "geo": "ITA"
+    },
+    {
+     "iso": "MCO",
+     "key": "monaco",
+     "geo": "MCO"
+    },
+    {
+     "iso": "CHE",
+     "key": "suiza",
+     "geo": "CHE"
+    },
+    {
+     "iso": "DEU",
+     "key": "alemania",
+     "geo": "DEU"
+    },
+    {
+     "iso": "LUX",
+     "key": "luxemburgo",
+     "geo": "LUX"
+    },
+    {
+     "iso": "BEL",
+     "key": "belgica",
+     "geo": "BEL"
+    },
+    {
+     "iso": "BRA",
+     "key": "brasil",
+     "geo": "BRA"
+    },
+    {
+     "iso": "SUR",
+     "key": "surinam",
+     "geo": "SUR"
+    },
+    {
+     "iso": "NLD",
+     "key": "países",
+     "geo": "NLD"
+    }
+   ],
+   "n": 11,
+   "fact": "su",
+   "chip": "LA MÁS LARGA: BRASIL"
+  },
+  {
+   "kind": "c",
+   "id": "n_ITA",
+   "iso": "ITA",
+   "region": "EUROPA",
+   "name": "Italia",
+   "nbs": [
+    {
+     "iso": "FRA",
+     "key": "francia",
+     "geo": "FRA"
+    },
+    {
+     "iso": "CHE",
+     "key": "suiza",
+     "geo": "CHE"
+    },
+    {
+     "iso": "AUT",
+     "key": "austria",
+     "geo": "AUT"
+    },
+    {
+     "iso": "SVN",
+     "key": "eslovenia",
+     "geo": "SVN"
+    },
+    {
+     "iso": "SMR",
+     "key": "san",
+     "geo": "SMR"
+    },
+    {
+     "iso": "VAT",
+     "key": "vaticano",
+     "geo": "VAT"
+    }
+   ],
+   "n": 6,
+   "fact": "metidos",
+   "chip": "DOS PAÍSES DENTRO"
+  },
+  {
+   "kind": "c",
+   "id": "n_VAT",
+   "iso": "VAT",
+   "region": "EUROPA",
+   "name": "Vaticano",
+   "nbs": [
+    {
+     "iso": "ITA",
+     "key": "italia",
+     "geo": "ITA"
+    }
+   ],
+   "n": 1,
+   "fact": "frontera",
+   "chip": "3,2 KM DE FRONTERA"
+  },
+  {
+   "kind": "b",
+   "id": "r_MED",
+   "region": "EUROPA",
+   "title": "PEQUEÑOS DEL MEDITERRÁNEO",
+   "mem": [
+    {
+     "iso": "MCO",
+     "key": "mónaco",
+     "name": "Mónaco",
+     "n": 1,
+     "nbs": [
+      "FRA"
+     ]
+    },
+    {
+     "iso": "SMR",
+     "key": "san",
+     "name": "San Marino",
+     "n": 1,
+     "nbs": [
+      "ITA"
+     ]
+    },
+    {
+     "iso": "MLT",
+     "key": "malta",
+     "name": "Malta",
+     "n": 0,
+     "nbs": []
+    },
+    {
+     "iso": "CYP",
+     "key": "chipre",
+     "name": "Chipre",
+     "n": 1,
+     "nbs": [
+      "GBR"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_CHE",
+   "iso": "CHE",
+   "region": "EUROPA",
+   "name": "Suiza",
+   "nbs": [
+    {
+     "iso": "FRA",
+     "key": "francia",
+     "geo": "FRA"
+    },
+    {
+     "iso": "DEU",
+     "key": "alemania",
+     "geo": "DEU"
+    },
+    {
+     "iso": "AUT",
+     "key": "austria",
+     "geo": "AUT"
+    },
+    {
+     "iso": "LIE",
+     "key": "liechtenstein",
+     "geo": "LIE"
+    },
+    {
+     "iso": "ITA",
+     "key": "italia",
+     "geo": "ITA"
+    }
+   ],
+   "n": 5,
+   "fact": "metro",
+   "chip": "SIN SALIDA AL MAR"
+  },
+  {
+   "kind": "c",
+   "id": "n_LIE",
+   "iso": "LIE",
+   "region": "EUROPA",
+   "name": "Liechtenstein",
+   "nbs": [
+    {
+     "iso": "CHE",
+     "key": "suiza",
+     "geo": "CHE"
+    },
+    {
+     "iso": "AUT",
+     "key": "austria",
+     "geo": "AUT"
+    }
+   ],
+   "n": 2,
+   "fact": "doblemente",
+   "chip": "DOBLEMENTE SIN MAR"
+  },
+  {
+   "kind": "c",
+   "id": "n_AUT",
+   "iso": "AUT",
+   "region": "EUROPA",
+   "name": "Austria",
+   "nbs": [
+    {
+     "iso": "DEU",
+     "key": "alemania",
+     "geo": "DEU"
+    },
+    {
+     "iso": "CZE",
+     "key": "chequia",
+     "geo": "CZE"
+    },
+    {
+     "iso": "SVK",
+     "key": "eslovaquia",
+     "geo": "SVK"
+    },
+    {
+     "iso": "HUN",
+     "key": "hungria",
+     "geo": "HUN"
+    },
+    {
+     "iso": "SVN",
+     "key": "eslovenia",
+     "geo": "SVN"
+    },
+    {
+     "iso": "ITA",
+     "key": "italia",
+     "geo": "ITA"
+    },
+    {
+     "iso": "CHE",
+     "key": "suiza",
+     "geo": "CHE"
+    },
+    {
+     "iso": "LIE",
+     "key": "liechtenstein",
+     "geo": "LIE"
+    }
+   ],
+   "n": 8,
+   "fact": null,
+   "chip": null
+  },
+  {
+   "kind": "c",
+   "id": "n_DEU",
+   "iso": "DEU",
+   "region": "EUROPA",
+   "name": "Alemania",
+   "nbs": [
+    {
+     "iso": "DNK",
+     "key": "dinamarca",
+     "geo": "DNK"
+    },
+    {
+     "iso": "POL",
+     "key": "polonia",
+     "geo": "POL"
+    },
+    {
+     "iso": "CZE",
+     "key": "chequia",
+     "geo": "CZE"
+    },
+    {
+     "iso": "AUT",
+     "key": "austria",
+     "geo": "AUT"
+    },
+    {
+     "iso": "CHE",
+     "key": "suiza",
+     "geo": "CHE"
+    },
+    {
+     "iso": "FRA",
+     "key": "francia",
+     "geo": "FRA"
+    },
+    {
+     "iso": "LUX",
+     "key": "luxemburgo",
+     "geo": "LUX"
+    },
+    {
+     "iso": "BEL",
+     "key": "belgica",
+     "geo": "BEL"
+    },
+    {
+     "iso": "NLD",
+     "key": "países",
+     "geo": "NLD"
+    }
+   ],
+   "n": 9,
+   "fact": "despues",
+   "chip": "Nº 2 DE EUROPA"
+  },
+  {
+   "kind": "b",
+   "id": "r_BNL",
+   "region": "EUROPA",
+   "title": "RÁFAGA DEL BENELUX",
+   "mem": [
+    {
+     "iso": "BEL",
+     "key": "bélgica",
+     "name": "Bélgica",
+     "n": 4,
+     "nbs": [
+      "FRA",
+      "NLD",
+      "LUX",
+      "DEU"
+     ]
+    },
+    {
+     "iso": "NLD",
+     "key": "países",
+     "name": "Países Bajos",
+     "n": 3,
+     "nbs": [
+      "BEL",
+      "DEU",
+      "FRA"
+     ]
+    },
+    {
+     "iso": "LUX",
+     "key": "luxemburgo",
+     "name": "Luxemburgo",
+     "n": 3,
+     "nbs": [
+      "FRA",
+      "BEL",
+      "DEU"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "s",
+   "id": "sp_baarle",
+   "region": "EUROPA",
+   "type": "baarle",
+   "title": "¿SABÍAS QUE...?"
+  },
+  {
+   "kind": "c",
+   "id": "n_GBR",
+   "iso": "GBR",
+   "region": "EUROPA",
+   "name": "Reino Unido",
+   "nbs": [
+    {
+     "iso": "IRL",
+     "key": "irlanda",
+     "geo": "IRL"
+    },
+    {
+     "iso": "ESP",
+     "key": "españa",
+     "geo": "GIB"
+    },
+    {
+     "iso": "CYP",
+     "key": "chipre",
+     "geo": "CYP"
+    }
+   ],
+   "n": 3,
+   "fact": "isla",
+   "chip": "0 EN GRAN BRETAÑA"
+  },
+  {
+   "kind": "b",
+   "id": "r_NOR",
+   "region": "EUROPA",
+   "title": "IRLANDA Y EL NORTE",
+   "mem": [
+    {
+     "iso": "IRL",
+     "key": "irlanda",
+     "name": "Irlanda",
+     "n": 1,
+     "nbs": [
+      "GBR"
+     ]
+    },
+    {
+     "iso": "ISL",
+     "key": "islandia",
+     "name": "Islandia",
+     "n": 0,
+     "nbs": []
+    },
+    {
+     "iso": "NOR",
+     "key": "noruega",
+     "name": "Noruega",
+     "n": 3,
+     "nbs": [
+      "RUS",
+      "SWE",
+      "FIN"
+     ]
+    },
+    {
+     "iso": "SWE",
+     "key": "suecia",
+     "name": "Suecia",
+     "n": 2,
+     "nbs": [
+      "NOR",
+      "FIN"
+     ]
+    },
+    {
+     "iso": "FIN",
+     "key": "finlandia",
+     "name": "Finlandia",
+     "n": 3,
+     "nbs": [
+      "NOR",
+      "RUS",
+      "SWE"
+     ]
+    },
+    {
+     "iso": "DNK",
+     "key": "dinamarca",
+     "name": "Dinamarca",
+     "n": 1,
+     "nbs": [
+      "DEU"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_POL",
+   "iso": "POL",
+   "region": "EUROPA",
+   "name": "Polonia",
+   "nbs": [
+    {
+     "iso": "DEU",
+     "key": "alemania",
+     "geo": "DEU"
+    },
+    {
+     "iso": "CZE",
+     "key": "chequia",
+     "geo": "CZE"
+    },
+    {
+     "iso": "SVK",
+     "key": "eslovaquia",
+     "geo": "SVK"
+    },
+    {
+     "iso": "UKR",
+     "key": "ucrania",
+     "geo": "UKR"
+    },
+    {
+     "iso": "BLR",
+     "key": "bielorrusia",
+     "geo": "BLR"
+    },
+    {
+     "iso": "LTU",
+     "key": "lituania",
+     "geo": "LTU"
+    },
+    {
+     "iso": "RUS",
+     "key": "rusia",
+     "geo": "RUS"
+    }
+   ],
+   "n": 7,
+   "fact": "kaliningrado",
+   "chip": "RUSIA: KALININGRADO"
+  },
+  {
+   "kind": "b",
+   "id": "r_BAT",
+   "region": "EUROPA",
+   "title": "RÁFAGA BÁLTICA",
+   "mem": [
+    {
+     "iso": "LTU",
+     "key": "lituania",
+     "name": "Lituania",
+     "n": 4,
+     "nbs": [
+      "RUS",
+      "POL",
+      "BLR",
+      "LVA"
+     ]
+    },
+    {
+     "iso": "LVA",
+     "key": "letonia",
+     "name": "Letonia",
+     "n": 4,
+     "nbs": [
+      "RUS",
+      "BLR",
+      "LTU",
+      "EST"
+     ]
+    },
+    {
+     "iso": "EST",
+     "key": "estonia",
+     "name": "Estonia",
+     "n": 2,
+     "nbs": [
+      "RUS",
+      "LVA"
+     ]
+    },
+    {
+     "iso": "BLR",
+     "key": "bielorrusia",
+     "name": "Bielorrusia",
+     "n": 5,
+     "nbs": [
+      "RUS",
+      "UKR",
+      "POL",
+      "LTU",
+      "LVA"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_CEN",
+   "region": "EUROPA",
+   "title": "CENTRO DE EUROPA",
+   "mem": [
+    {
+     "iso": "CZE",
+     "key": "chequia",
+     "name": "Chequia",
+     "n": 4,
+     "nbs": [
+      "AUT",
+      "DEU",
+      "SVK",
+      "POL"
+     ]
+    },
+    {
+     "iso": "SVK",
+     "key": "eslovaquia",
+     "name": "Eslovaquia",
+     "n": 5,
+     "nbs": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "UKR",
+      "POL"
+     ]
+    },
+    {
+     "iso": "SVN",
+     "key": "eslovenia",
+     "name": "Eslovenia",
+     "n": 4,
+     "nbs": [
+      "ITA",
+      "HRV",
+      "AUT",
+      "HUN"
+     ]
+    },
+    {
+     "iso": "HRV",
+     "key": "croacia",
+     "name": "Croacia",
+     "n": 5,
+     "nbs": [
+      "SVN",
+      "MNE",
+      "BIH",
+      "SRB",
+      "HUN"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_HUN",
+   "iso": "HUN",
+   "region": "EUROPA",
+   "name": "Hungría",
+   "nbs": [
+    {
+     "iso": "AUT",
+     "key": "austria",
+     "geo": "AUT"
+    },
+    {
+     "iso": "SVK",
+     "key": "eslovaquia",
+     "geo": "SVK"
+    },
+    {
+     "iso": "UKR",
+     "key": "ucrania",
+     "geo": "UKR"
+    },
+    {
+     "iso": "ROU",
+     "key": "rumania",
+     "geo": "ROU"
+    },
+    {
+     "iso": "SRB",
+     "key": "serbia",
+     "geo": "SRB"
+    },
+    {
+     "iso": "HRV",
+     "key": "croacia",
+     "geo": "HRV"
+    },
+    {
+     "iso": "SVN",
+     "key": "eslovenia",
+     "geo": "SVN"
+    }
+   ],
+   "n": 7,
+   "fact": null,
+   "chip": null
+  },
+  {
+   "kind": "c",
+   "id": "n_SRB",
+   "iso": "SRB",
+   "region": "EUROPA",
+   "name": "Serbia",
+   "nbs": [
+    {
+     "iso": "HUN",
+     "key": "hungria",
+     "geo": "HUN"
+    },
+    {
+     "iso": "ROU",
+     "key": "rumania",
+     "geo": "ROU"
+    },
+    {
+     "iso": "BGR",
+     "key": "bulgaria",
+     "geo": "BGR"
+    },
+    {
+     "iso": "MKD",
+     "key": "macedonia",
+     "geo": "MKD"
+    },
+    {
+     "iso": "KOS",
+     "key": "kosovo",
+     "geo": "KOS"
+    },
+    {
+     "iso": "MNE",
+     "key": "montenegro",
+     "geo": "MNE"
+    },
+    {
+     "iso": "BIH",
+     "key": "bosnia",
+     "geo": "BIH"
+    },
+    {
+     "iso": "HRV",
+     "key": "croacia",
+     "geo": "HRV"
+    }
+   ],
+   "n": 8,
+   "fact": "contando",
+   "chip": "CONTANDO KOSOVO"
+  },
+  {
+   "kind": "b",
+   "id": "r_BAL",
+   "region": "EUROPA",
+   "title": "RÁFAGA DE LOS BALCANES",
+   "mem": [
+    {
+     "iso": "BIH",
+     "key": "bosnia",
+     "name": "Bosnia y Herzegovina",
+     "n": 3,
+     "nbs": [
+      "HRV",
+      "MNE",
+      "SRB"
+     ]
+    },
+    {
+     "iso": "MNE",
+     "key": "montenegro",
+     "name": "Montenegro",
+     "n": 5,
+     "nbs": [
+      "HRV",
+      "ALB",
+      "KOS",
+      "BIH",
+      "SRB"
+     ]
+    },
+    {
+     "iso": "ALB",
+     "key": "albania",
+     "name": "Albania",
+     "n": 4,
+     "nbs": [
+      "GRC",
+      "MKD",
+      "KOS",
+      "MNE"
+     ]
+    },
+    {
+     "iso": "KOS",
+     "key": "kosovo",
+     "name": "Kosovo",
+     "n": 4,
+     "nbs": [
+      "ALB",
+      "MKD",
+      "MNE",
+      "SRB"
+     ]
+    },
+    {
+     "iso": "MKD",
+     "key": "macedonia",
+     "name": "Macedonia del Norte",
+     "n": 5,
+     "nbs": [
+      "GRC",
+      "ALB",
+      "KOS",
+      "BGR",
+      "SRB"
+     ]
+    },
+    {
+     "iso": "GRC",
+     "key": "grecia",
+     "name": "Grecia",
+     "n": 4,
+     "nbs": [
+      "TUR",
+      "ALB",
+      "MKD",
+      "BGR"
+     ]
+    },
+    {
+     "iso": "BGR",
+     "key": "bulgaria",
+     "name": "Bulgaria",
+     "n": 5,
+     "nbs": [
+      "TUR",
+      "GRC",
+      "MKD",
+      "SRB",
+      "ROU"
+     ]
+    },
+    {
+     "iso": "ROU",
+     "key": "rumanía",
+     "name": "Rumanía",
+     "n": 5,
+     "nbs": [
+      "BGR",
+      "SRB",
+      "MDA",
+      "HUN",
+      "UKR"
+     ]
+    },
+    {
+     "iso": "MDA",
+     "key": "moldavia",
+     "name": "Moldavia",
+     "n": 2,
+     "nbs": [
+      "ROU",
+      "UKR"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_UKR",
+   "iso": "UKR",
+   "region": "EUROPA",
+   "name": "Ucrania",
+   "nbs": [
+    {
+     "iso": "RUS",
+     "key": "rusia",
+     "geo": "RUS"
+    },
+    {
+     "iso": "BLR",
+     "key": "bielorrusia",
+     "geo": "BLR"
+    },
+    {
+     "iso": "POL",
+     "key": "polonia",
+     "geo": "POL"
+    },
+    {
+     "iso": "SVK",
+     "key": "eslovaquia",
+     "geo": "SVK"
+    },
+    {
+     "iso": "HUN",
+     "key": "hungria",
+     "geo": "HUN"
+    },
+    {
+     "iso": "ROU",
+     "key": "rumania",
+     "geo": "ROU"
+    },
+    {
+     "iso": "MDA",
+     "key": "moldavia",
+     "geo": "MDA"
+    }
+   ],
+   "n": 7,
+   "fact": null,
+   "chip": null
+  },
+  {
+   "kind": "c",
+   "id": "n_RUS",
+   "iso": "RUS",
+   "region": "EUROPA",
+   "name": "Rusia",
+   "nbs": [
+    {
+     "iso": "NOR",
+     "key": "noruega",
+     "geo": "NOR"
+    },
+    {
+     "iso": "FIN",
+     "key": "finlandia",
+     "geo": "FIN"
+    },
+    {
+     "iso": "EST",
+     "key": "estonia",
+     "geo": "EST"
+    },
+    {
+     "iso": "LVA",
+     "key": "letonia",
+     "geo": "LVA"
+    },
+    {
+     "iso": "LTU",
+     "key": "lituania",
+     "geo": "LTU"
+    },
+    {
+     "iso": "POL",
+     "key": "polonia",
+     "geo": "POL"
+    },
+    {
+     "iso": "BLR",
+     "key": "bielorrusia",
+     "geo": "BLR"
+    },
+    {
+     "iso": "UKR",
+     "key": "ucrania",
+     "geo": "UKR"
+    },
+    {
+     "iso": "GEO",
+     "key": "georgia",
+     "geo": "GEO"
+    },
+    {
+     "iso": "AZE",
+     "key": "azerbaiyan",
+     "geo": "AZE"
+    },
+    {
+     "iso": "KAZ",
+     "key": "kazajistan",
+     "geo": "KAZ"
+    },
+    {
+     "iso": "CHN",
+     "key": "china",
+     "geo": "CHN"
+    },
+    {
+     "iso": "MNG",
+     "key": "mongolia",
+     "geo": "MNG"
+    },
+    {
+     "iso": "PRK",
+     "key": "corea",
+     "geo": "PRK"
+    }
+   ],
+   "n": 14,
+   "fact": "record",
+   "chip": "RÉCORD MUNDIAL"
+  },
+  {
+   "kind": "c",
+   "id": "n_TUR",
+   "iso": "TUR",
+   "region": "ASIA",
+   "name": "Turquía",
+   "nbs": [
+    {
+     "iso": "GRC",
+     "key": "grecia",
+     "geo": "GRC"
+    },
+    {
+     "iso": "BGR",
+     "key": "bulgaria",
+     "geo": "BGR"
+    },
+    {
+     "iso": "GEO",
+     "key": "georgia",
+     "geo": "GEO"
+    },
+    {
+     "iso": "ARM",
+     "key": "armenia",
+     "geo": "ARM"
+    },
+    {
+     "iso": "AZE",
+     "key": "azerbaiyan",
+     "geo": "AZE"
+    },
+    {
+     "iso": "IRN",
+     "key": "iran",
+     "geo": "IRN"
+    },
+    {
+     "iso": "IRQ",
+     "key": "irak",
+     "geo": "IRQ"
+    },
+    {
+     "iso": "SYR",
+     "key": "siria",
+     "geo": "SYR"
+    }
+   ],
+   "n": 8,
+   "fact": "mide",
+   "chip": "AZERBAIYÁN: 17 KM"
+  },
+  {
+   "kind": "b",
+   "id": "r_CAU",
+   "region": "ASIA",
+   "title": "RÁFAGA DEL CÁUCASO",
+   "mem": [
+    {
+     "iso": "GEO",
+     "key": "georgia",
+     "name": "Georgia",
+     "n": 4,
+     "nbs": [
+      "TUR",
+      "ARM",
+      "AZE",
+      "RUS"
+     ]
+    },
+    {
+     "iso": "ARM",
+     "key": "armenia",
+     "name": "Armenia",
+     "n": 4,
+     "nbs": [
+      "IRN",
+      "TUR",
+      "AZE",
+      "GEO"
+     ]
+    },
+    {
+     "iso": "AZE",
+     "key": "azerbaiyán",
+     "name": "Azerbaiyán",
+     "n": 5,
+     "nbs": [
+      "IRN",
+      "TUR",
+      "ARM",
+      "RUS",
+      "GEO"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_IRN",
+   "iso": "IRN",
+   "region": "ASIA",
+   "name": "Irán",
+   "nbs": [
+    {
+     "iso": "IRQ",
+     "key": "irak",
+     "geo": "IRQ"
+    },
+    {
+     "iso": "TUR",
+     "key": "turquia",
+     "geo": "TUR"
+    },
+    {
+     "iso": "ARM",
+     "key": "armenia",
+     "geo": "ARM"
+    },
+    {
+     "iso": "AZE",
+     "key": "azerbaiyan",
+     "geo": "AZE"
+    },
+    {
+     "iso": "TKM",
+     "key": "turkmenistan",
+     "geo": "TKM"
+    },
+    {
+     "iso": "AFG",
+     "key": "afganistan",
+     "geo": "AFG"
+    },
+    {
+     "iso": "PAK",
+     "key": "pakistan",
+     "geo": "PAK"
+    }
+   ],
+   "n": 7,
+   "fact": null,
+   "chip": null
+  },
+  {
+   "kind": "b",
+   "id": "r_ORI",
+   "region": "ASIA",
+   "title": "ORIENTE PRÓXIMO",
+   "mem": [
+    {
+     "iso": "IRQ",
+     "key": "irak",
+     "name": "Irak",
+     "n": 6,
+     "nbs": [
+      "SAU",
+      "KWT",
+      "JOR",
+      "IRN",
+      "SYR",
+      "TUR"
+     ]
+    },
+    {
+     "iso": "SYR",
+     "key": "siria",
+     "name": "Siria",
+     "n": 5,
+     "nbs": [
+      "JOR",
+      "ISR",
+      "IRQ",
+      "LBN",
+      "TUR"
+     ]
+    },
+    {
+     "iso": "LBN",
+     "key": "líbano",
+     "name": "Líbano",
+     "n": 2,
+     "nbs": [
+      "ISR",
+      "SYR"
+     ]
+    },
+    {
+     "iso": "ISR",
+     "key": "israel",
+     "name": "Israel",
+     "n": 5,
+     "nbs": [
+      "EGY",
+      "JOR",
+      "PSX",
+      "LBN",
+      "SYR"
+     ]
+    },
+    {
+     "iso": "PSX",
+     "key": "palestina",
+     "name": "Palestina",
+     "n": 3,
+     "nbs": [
+      "EGY",
+      "JOR",
+      "ISR"
+     ]
+    },
+    {
+     "iso": "JOR",
+     "key": "jordania",
+     "name": "Jordania",
+     "n": 5,
+     "nbs": [
+      "SAU",
+      "ISR",
+      "PSX",
+      "IRQ",
+      "SYR"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_SAU",
+   "iso": "SAU",
+   "region": "ASIA",
+   "name": "Arabia Saudí",
+   "nbs": [
+    {
+     "iso": "JOR",
+     "key": "jordania",
+     "geo": "JOR"
+    },
+    {
+     "iso": "IRQ",
+     "key": "irak",
+     "geo": "IRQ"
+    },
+    {
+     "iso": "KWT",
+     "key": "kuwait",
+     "geo": "KWT"
+    },
+    {
+     "iso": "QAT",
+     "key": "catar",
+     "geo": "QAT"
+    },
+    {
+     "iso": "ARE",
+     "key": "emiratos",
+     "geo": "ARE"
+    },
+    {
+     "iso": "OMN",
+     "key": "oman",
+     "geo": "OMN"
+    },
+    {
+     "iso": "YEM",
+     "key": "yemen",
+     "geo": "YEM"
+    }
+   ],
+   "n": 7,
+   "fact": "puente",
+   "chip": "BARÉIN: UN PUENTE"
+  },
+  {
+   "kind": "b",
+   "id": "r_GOL",
+   "region": "ASIA",
+   "title": "RÁFAGA DEL GOLFO",
+   "mem": [
+    {
+     "iso": "KWT",
+     "key": "kuwait",
+     "name": "Kuwait",
+     "n": 2,
+     "nbs": [
+      "SAU",
+      "IRQ"
+     ]
+    },
+    {
+     "iso": "QAT",
+     "key": "catar",
+     "name": "Catar",
+     "n": 1,
+     "nbs": [
+      "SAU"
+     ]
+    },
+    {
+     "iso": "ARE",
+     "key": "emiratos",
+     "name": "Emiratos Árabes Unidos",
+     "n": 2,
+     "nbs": [
+      "OMN",
+      "SAU"
+     ]
+    },
+    {
+     "iso": "OMN",
+     "key": "omán",
+     "name": "Omán",
+     "n": 3,
+     "nbs": [
+      "YEM",
+      "SAU",
+      "ARE"
+     ]
+    },
+    {
+     "iso": "YEM",
+     "key": "yemen",
+     "name": "Yemen",
+     "n": 2,
+     "nbs": [
+      "OMN",
+      "SAU"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_KAZ",
+   "iso": "KAZ",
+   "region": "ASIA",
+   "name": "Kazajistán",
+   "nbs": [
+    {
+     "iso": "RUS",
+     "key": "rusia",
+     "geo": "RUS"
+    },
+    {
+     "iso": "CHN",
+     "key": "china",
+     "geo": "CHN"
+    },
+    {
+     "iso": "KGZ",
+     "key": "kirguistan",
+     "geo": "KGZ"
+    },
+    {
+     "iso": "UZB",
+     "key": "uzbekistan",
+     "geo": "UZB"
+    },
+    {
+     "iso": "TKM",
+     "key": "turkmenistan",
+     "geo": "TKM"
+    }
+   ],
+   "n": 5,
+   "fact": "segunda",
+   "chip": "RUSIA: +7.000 KM"
+  },
+  {
+   "kind": "b",
+   "id": "r_CAS",
+   "region": "ASIA",
+   "title": "ASIA CENTRAL",
+   "mem": [
+    {
+     "iso": "UZB",
+     "key": "uzbekistán",
+     "name": "Uzbekistán",
+     "n": 5,
+     "nbs": [
+      "AFG",
+      "TJK",
+      "TKM",
+      "KGZ",
+      "KAZ"
+     ]
+    },
+    {
+     "iso": "TKM",
+     "key": "turkmenistán",
+     "name": "Turkmenistán",
+     "n": 4,
+     "nbs": [
+      "IRN",
+      "AFG",
+      "UZB",
+      "KAZ"
+     ]
+    },
+    {
+     "iso": "KGZ",
+     "key": "kirguistán",
+     "name": "Kirguistán",
+     "n": 4,
+     "nbs": [
+      "CHN",
+      "TJK",
+      "UZB",
+      "KAZ"
+     ]
+    },
+    {
+     "iso": "TJK",
+     "key": "tayikistán",
+     "name": "Tayikistán",
+     "n": 4,
+     "nbs": [
+      "CHN",
+      "AFG",
+      "KGZ",
+      "UZB"
+     ]
+    },
+    {
+     "iso": "AFG",
+     "key": "afganistán",
+     "name": "Afganistán",
+     "n": 6,
+     "nbs": [
+      "PAK",
+      "IRN",
+      "CHN",
+      "TJK",
+      "TKM",
+      "UZB"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_IND",
+   "iso": "IND",
+   "region": "ASIA",
+   "name": "India",
+   "nbs": [
+    {
+     "iso": "PAK",
+     "key": "pakistan",
+     "geo": "PAK"
+    },
+    {
+     "iso": "CHN",
+     "key": "china",
+     "geo": "CHN"
+    },
+    {
+     "iso": "NPL",
+     "key": "nepal",
+     "geo": "NPL"
+    },
+    {
+     "iso": "BTN",
+     "key": "butan",
+     "geo": "BTN"
+    },
+    {
+     "iso": "BGD",
+     "key": "banglades",
+     "geo": "BGD"
+    },
+    {
+     "iso": "MMR",
+     "key": "birmania",
+     "geo": "MMR"
+    }
+   ],
+   "n": 6,
+   "fact": "mide",
+   "chip": "BANGLADÉS: +4.000 KM"
+  },
+  {
+   "kind": "b",
+   "id": "r_SUR",
+   "region": "ASIA",
+   "title": "SUR DE ASIA",
+   "mem": [
+    {
+     "iso": "PAK",
+     "key": "pakistán",
+     "name": "Pakistán",
+     "n": 4,
+     "nbs": [
+      "IND",
+      "IRN",
+      "CHN",
+      "AFG"
+     ]
+    },
+    {
+     "iso": "NPL",
+     "key": "nepal",
+     "name": "Nepal",
+     "n": 2,
+     "nbs": [
+      "IND",
+      "CHN"
+     ]
+    },
+    {
+     "iso": "BTN",
+     "key": "bután",
+     "name": "Bután",
+     "n": 2,
+     "nbs": [
+      "IND",
+      "CHN"
+     ]
+    },
+    {
+     "iso": "BGD",
+     "key": "bangladés",
+     "name": "Bangladés",
+     "n": 2,
+     "nbs": [
+      "MMR",
+      "IND"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_CHN",
+   "iso": "CHN",
+   "region": "ASIA",
+   "name": "China",
+   "nbs": [
+    {
+     "iso": "PRK",
+     "key": "corea",
+     "geo": "PRK"
+    },
+    {
+     "iso": "RUS",
+     "key": "rusia",
+     "geo": "RUS"
+    },
+    {
+     "iso": "MNG",
+     "key": "mongolia",
+     "geo": "MNG"
+    },
+    {
+     "iso": "KAZ",
+     "key": "kazajistan",
+     "geo": "KAZ"
+    },
+    {
+     "iso": "KGZ",
+     "key": "kirguistan",
+     "geo": "KGZ"
+    },
+    {
+     "iso": "TJK",
+     "key": "tayikistan",
+     "geo": "TJK"
+    },
+    {
+     "iso": "AFG",
+     "key": "afganistan",
+     "geo": "AFG"
+    },
+    {
+     "iso": "PAK",
+     "key": "pakistan",
+     "geo": "PAK"
+    },
+    {
+     "iso": "IND",
+     "key": "india",
+     "geo": "IND"
+    },
+    {
+     "iso": "NPL",
+     "key": "nepal",
+     "geo": "NPL"
+    },
+    {
+     "iso": "BTN",
+     "key": "butan",
+     "geo": "BTN"
+    },
+    {
+     "iso": "MMR",
+     "key": "birmania",
+     "geo": "MMR"
+    },
+    {
+     "iso": "LAO",
+     "key": "laos",
+     "geo": "LAO"
+    },
+    {
+     "iso": "VNM",
+     "key": "vietnam",
+     "geo": "VNM"
+    }
+   ],
+   "n": 14,
+   "fact": "cima",
+   "chip": "EVEREST: CHINA Y NEPAL"
+  },
+  {
+   "kind": "b",
+   "id": "r_EST",
+   "region": "ASIA",
+   "title": "EXTREMO ORIENTE",
+   "mem": [
+    {
+     "iso": "MNG",
+     "key": "mongolia",
+     "name": "Mongolia",
+     "n": 2,
+     "nbs": [
+      "CHN",
+      "RUS"
+     ]
+    },
+    {
+     "iso": "PRK",
+     "key": "corea",
+     "name": "Corea del Norte",
+     "n": 3,
+     "nbs": [
+      "CHN",
+      "KOR",
+      "RUS"
+     ]
+    },
+    {
+     "iso": "KOR",
+     "key": "corea",
+     "name": "Corea del Sur",
+     "n": 1,
+     "nbs": [
+      "PRK"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_LAO",
+   "iso": "LAO",
+   "region": "ASIA",
+   "name": "Laos",
+   "nbs": [
+    {
+     "iso": "CHN",
+     "key": "china",
+     "geo": "CHN"
+    },
+    {
+     "iso": "VNM",
+     "key": "vietnam",
+     "geo": "VNM"
+    },
+    {
+     "iso": "KHM",
+     "key": "camboya",
+     "geo": "KHM"
+    },
+    {
+     "iso": "THA",
+     "key": "tailandia",
+     "geo": "THA"
+    },
+    {
+     "iso": "MMR",
+     "key": "birmania",
+     "geo": "MMR"
+    }
+   ],
+   "n": 5,
+   "fact": "unico",
+   "chip": "SIN MAR"
+  },
+  {
+   "kind": "b",
+   "id": "r_SEA",
+   "region": "ASIA",
+   "title": "SUDESTE ASIÁTICO",
+   "mem": [
+    {
+     "iso": "MMR",
+     "key": "birmania",
+     "name": "Birmania",
+     "n": 5,
+     "nbs": [
+      "THA",
+      "LAO",
+      "IND",
+      "BGD",
+      "CHN"
+     ]
+    },
+    {
+     "iso": "THA",
+     "key": "tailandia",
+     "name": "Tailandia",
+     "n": 4,
+     "nbs": [
+      "MYS",
+      "KHM",
+      "LAO",
+      "MMR"
+     ]
+    },
+    {
+     "iso": "KHM",
+     "key": "camboya",
+     "name": "Camboya",
+     "n": 3,
+     "nbs": [
+      "THA",
+      "VNM",
+      "LAO"
+     ]
+    },
+    {
+     "iso": "VNM",
+     "key": "vietnam",
+     "name": "Vietnam",
+     "n": 3,
+     "nbs": [
+      "KHM",
+      "LAO",
+      "CHN"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_IDN",
+   "iso": "IDN",
+   "region": "ASIA",
+   "name": "Indonesia",
+   "nbs": [
+    {
+     "iso": "MYS",
+     "key": "malasia",
+     "geo": "MYS"
+    },
+    {
+     "iso": "PNG",
+     "key": "papua",
+     "geo": "PNG"
+    },
+    {
+     "iso": "TLS",
+     "key": "timor",
+     "geo": "TLS"
+    }
+   ],
+   "n": 3,
+   "fact": "borneo",
+   "chip": "BORNEO: 3 PAÍSES"
+  },
+  {
+   "kind": "b",
+   "id": "r_MAL",
+   "region": "ASIA",
+   "title": "MALASIA Y VECINOS",
+   "mem": [
+    {
+     "iso": "MYS",
+     "key": "malasia",
+     "name": "Malasia",
+     "n": 3,
+     "nbs": [
+      "IDN",
+      "BRN",
+      "THA"
+     ]
+    },
+    {
+     "iso": "BRN",
+     "key": "brunéi",
+     "name": "Brunéi",
+     "n": 1,
+     "nbs": [
+      "MYS"
+     ]
+    },
+    {
+     "iso": "TLS",
+     "key": "timor",
+     "name": "Timor Oriental",
+     "n": 1,
+     "nbs": [
+      "IDN"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "g",
+   "id": "g_ASI",
+   "region": "ASIA",
+   "isos": [
+    "JPN",
+    "TWN",
+    "PHL",
+    "LKA",
+    "MDV",
+    "SGP",
+    "BHR"
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_USA",
+   "iso": "USA",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "name": "Estados Unidos",
+   "nbs": [
+    {
+     "iso": "CAN",
+     "key": "canada",
+     "geo": "CAN"
+    },
+    {
+     "iso": "MEX",
+     "key": "mexico",
+     "geo": "MEX"
+    }
+   ],
+   "n": 2,
+   "fact": "comparte",
+   "chip": "CANADÁ: 8.891 KM"
+  },
+  {
+   "kind": "c",
+   "id": "n_CAN",
+   "iso": "CAN",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "name": "Canadá",
+   "nbs": [
+    {
+     "iso": "USA",
+     "key": "estados",
+     "geo": "USA"
+    }
+   ],
+   "n": 1,
+   "fact": "aunque",
+   "chip": "ISLA HANS · 2022"
+  },
+  {
+   "kind": "c",
+   "id": "n_MEX",
+   "iso": "MEX",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "name": "México",
+   "nbs": [
+    {
+     "iso": "USA",
+     "key": "estados",
+     "geo": "USA"
+    },
+    {
+     "iso": "GTM",
+     "key": "guatemala",
+     "geo": "GTM"
+    },
+    {
+     "iso": "BLZ",
+     "key": "belice",
+     "geo": "BLZ"
+    }
+   ],
+   "n": 3,
+   "fact": null,
+   "chip": null
+  },
+  {
+   "kind": "b",
+   "id": "r_CAM",
+   "region": "NORTEAMÉRICA Y CENTROAMÉRICA",
+   "title": "RÁFAGA CENTROAMERICANA",
+   "mem": [
+    {
+     "iso": "GTM",
+     "key": "guatemala",
+     "name": "Guatemala",
+     "n": 4,
+     "nbs": [
+      "SLV",
+      "HND",
+      "BLZ",
+      "MEX"
+     ]
+    },
+    {
+     "iso": "BLZ",
+     "key": "belice",
+     "name": "Belice",
+     "n": 2,
+     "nbs": [
+      "GTM",
+      "MEX"
+     ]
+    },
+    {
+     "iso": "SLV",
+     "key": "el",
+     "name": "El Salvador",
+     "n": 2,
+     "nbs": [
+      "HND",
+      "GTM"
+     ]
+    },
+    {
+     "iso": "HND",
+     "key": "honduras",
+     "name": "Honduras",
+     "n": 3,
+     "nbs": [
+      "NIC",
+      "SLV",
+      "GTM"
+     ]
+    },
+    {
+     "iso": "NIC",
+     "key": "nicaragua",
+     "name": "Nicaragua",
+     "n": 2,
+     "nbs": [
+      "CRI",
+      "HND"
+     ]
+    },
+    {
+     "iso": "CRI",
+     "key": "costa",
+     "name": "Costa Rica",
+     "n": 2,
+     "nbs": [
+      "PAN",
+      "NIC"
+     ]
+    },
+    {
+     "iso": "PAN",
+     "key": "panamá",
+     "name": "Panamá",
+     "n": 2,
+     "nbs": [
+      "COL",
+      "CRI"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_ESP",
+   "region": "EL CARIBE",
+   "title": "LA ESPAÑOLA",
+   "mem": [
+    {
+     "iso": "HTI",
+     "key": "haití",
+     "name": "Haití",
+     "n": 1,
+     "nbs": [
+      "DOM"
+     ]
+    },
+    {
+     "iso": "DOM",
+     "key": "república",
+     "name": "República Dominicana",
+     "n": 1,
+     "nbs": [
+      "HTI"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "g",
+   "id": "g_CAR",
+   "region": "EL CARIBE",
+   "isos": [
+    "CUB",
+    "JAM",
+    "BHS",
+    "TTO",
+    "BRB",
+    "GRD",
+    "LCA",
+    "VCT",
+    "DMA",
+    "ATG",
+    "KNA"
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_BRA",
+   "iso": "BRA",
+   "region": "SUDAMÉRICA",
+   "name": "Brasil",
+   "nbs": [
+    {
+     "iso": "URY",
+     "key": "uruguay",
+     "geo": "URY"
+    },
+    {
+     "iso": "ARG",
+     "key": "argentina",
+     "geo": "ARG"
+    },
+    {
+     "iso": "PRY",
+     "key": "paraguay",
+     "geo": "PRY"
+    },
+    {
+     "iso": "BOL",
+     "key": "bolivia",
+     "geo": "BOL"
+    },
+    {
+     "iso": "PER",
+     "key": "peru",
+     "geo": "PER"
+    },
+    {
+     "iso": "COL",
+     "key": "colombia",
+     "geo": "COL"
+    },
+    {
+     "iso": "VEN",
+     "key": "venezuela",
+     "geo": "VEN"
+    },
+    {
+     "iso": "GUY",
+     "key": "guyana",
+     "geo": "GUY"
+    },
+    {
+     "iso": "SUR",
+     "key": "surinam",
+     "geo": "SUR"
+    },
+    {
+     "iso": "FRA",
+     "key": "francia",
+     "geo": "FRA"
+    }
+   ],
+   "n": 10,
+   "fact": "sudamerica",
+   "chip": "TODOS MENOS CHILE Y ECUADOR"
+  },
+  {
+   "kind": "b",
+   "id": "r_NSA",
+   "region": "SUDAMÉRICA",
+   "title": "NORTE DE SUDAMÉRICA",
+   "mem": [
+    {
+     "iso": "COL",
+     "key": "colombia",
+     "name": "Colombia",
+     "n": 5,
+     "nbs": [
+      "BRA",
+      "PER",
+      "ECU",
+      "VEN",
+      "PAN"
+     ]
+    },
+    {
+     "iso": "VEN",
+     "key": "venezuela",
+     "name": "Venezuela",
+     "n": 3,
+     "nbs": [
+      "BRA",
+      "GUY",
+      "COL"
+     ]
+    },
+    {
+     "iso": "GUY",
+     "key": "guyana",
+     "name": "Guyana",
+     "n": 3,
+     "nbs": [
+      "BRA",
+      "SUR",
+      "VEN"
+     ]
+    },
+    {
+     "iso": "SUR",
+     "key": "surinam",
+     "name": "Surinam",
+     "n": 3,
+     "nbs": [
+      "BRA",
+      "GUY",
+      "FRA"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_ARG",
+   "iso": "ARG",
+   "region": "SUDAMÉRICA",
+   "name": "Argentina",
+   "nbs": [
+    {
+     "iso": "CHL",
+     "key": "chile",
+     "geo": "CHL"
+    },
+    {
+     "iso": "BOL",
+     "key": "bolivia",
+     "geo": "BOL"
+    },
+    {
+     "iso": "PRY",
+     "key": "paraguay",
+     "geo": "PRY"
+    },
+    {
+     "iso": "BRA",
+     "key": "brasil",
+     "geo": "BRA"
+    },
+    {
+     "iso": "URY",
+     "key": "uruguay",
+     "geo": "URY"
+    }
+   ],
+   "n": 5,
+   "fact": "tercera",
+   "chip": "CHILE: +5.000 KM"
+  },
+  {
+   "kind": "b",
+   "id": "r_AND",
+   "region": "SUDAMÉRICA",
+   "title": "RÁFAGA ANDINA",
+   "mem": [
+    {
+     "iso": "ECU",
+     "key": "ecuador",
+     "name": "Ecuador",
+     "n": 2,
+     "nbs": [
+      "PER",
+      "COL"
+     ]
+    },
+    {
+     "iso": "PER",
+     "key": "perú",
+     "name": "Perú",
+     "n": 5,
+     "nbs": [
+      "CHL",
+      "BOL",
+      "BRA",
+      "ECU",
+      "COL"
+     ]
+    },
+    {
+     "iso": "BOL",
+     "key": "bolivia",
+     "name": "Bolivia",
+     "n": 5,
+     "nbs": [
+      "ARG",
+      "CHL",
+      "PRY",
+      "BRA",
+      "PER"
+     ]
+    },
+    {
+     "iso": "CHL",
+     "key": "chile",
+     "name": "Chile",
+     "n": 3,
+     "nbs": [
+      "ARG",
+      "BOL",
+      "PER"
+     ]
+    },
+    {
+     "iso": "PRY",
+     "key": "paraguay",
+     "name": "Paraguay",
+     "n": 3,
+     "nbs": [
+      "ARG",
+      "BOL",
+      "BRA"
+     ]
+    },
+    {
+     "iso": "URY",
+     "key": "uruguay",
+     "name": "Uruguay",
+     "n": 2,
+     "nbs": [
+      "ARG",
+      "BRA"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_PNG",
+   "iso": "PNG",
+   "region": "OCEANÍA",
+   "name": "Papúa Nueva Guinea",
+   "nbs": [
+    {
+     "iso": "IDN",
+     "key": "indonesia",
+     "geo": "IDN"
+    }
+   ],
+   "n": 1,
+   "fact": "unico",
+   "chip": "ÚNICO EN OCEANÍA"
+  },
+  {
+   "kind": "g",
+   "id": "g_OCE",
+   "region": "OCEANÍA",
+   "isos": [
+    "AUS",
+    "NZL",
+    "FJI",
+    "SLB",
+    "VUT",
+    "WSM",
+    "TON",
+    "KIR",
+    "TUV",
+    "NRU",
+    "MHL",
+    "FSM",
+    "PLW"
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_NAF",
+   "region": "ÁFRICA",
+   "title": "NORTE DE ÁFRICA",
+   "mem": [
+    {
+     "iso": "EGY",
+     "key": "egipto",
+     "name": "Egipto",
+     "n": 4,
+     "nbs": [
+      "LBY",
+      "SDN",
+      "ISR",
+      "PSX"
+     ]
+    },
+    {
+     "iso": "LBY",
+     "key": "libia",
+     "name": "Libia",
+     "n": 6,
+     "nbs": [
+      "NER",
+      "DZA",
+      "TCD",
+      "SDN",
+      "EGY",
+      "TUN"
+     ]
+    },
+    {
+     "iso": "TUN",
+     "key": "túnez",
+     "name": "Túnez",
+     "n": 2,
+     "nbs": [
+      "LBY",
+      "DZA"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_DZA",
+   "iso": "DZA",
+   "region": "ÁFRICA",
+   "name": "Argelia",
+   "nbs": [
+    {
+     "iso": "TUN",
+     "key": "tunez",
+     "geo": "TUN"
+    },
+    {
+     "iso": "LBY",
+     "key": "libia",
+     "geo": "LBY"
+    },
+    {
+     "iso": "NER",
+     "key": "niger",
+     "geo": "NER"
+    },
+    {
+     "iso": "MLI",
+     "key": "mali",
+     "geo": "MLI"
+    },
+    {
+     "iso": "MRT",
+     "key": "mauritania",
+     "geo": "MRT"
+    },
+    {
+     "iso": "SAH",
+     "key": "sáhara",
+     "geo": "SAH"
+    },
+    {
+     "iso": "MAR",
+     "key": "marruecos",
+     "geo": "MAR"
+    }
+   ],
+   "n": 7,
+   "fact": "cerrada",
+   "chip": "CERRADA DESDE 1994"
+  },
+  {
+   "kind": "c",
+   "id": "n_MAR",
+   "iso": "MAR",
+   "region": "ÁFRICA",
+   "name": "Marruecos",
+   "nbs": [
+    {
+     "iso": "DZA",
+     "key": "argelia",
+     "geo": "DZA"
+    },
+    {
+     "iso": "SAH",
+     "key": "sáhara",
+     "geo": "SAH"
+    },
+    {
+     "iso": "ESP",
+     "key": "espana",
+     "geo": "ESP"
+    }
+   ],
+   "n": 3,
+   "fact": "ceuta",
+   "chip": "CEUTA Y MELILLA"
+  },
+  {
+   "kind": "b",
+   "id": "r_SAH",
+   "region": "ÁFRICA",
+   "title": "EL SAHEL",
+   "mem": [
+    {
+     "iso": "MRT",
+     "key": "mauritania",
+     "name": "Mauritania",
+     "n": 4,
+     "nbs": [
+      "MLI",
+      "DZA",
+      "SEN",
+      "SAH"
+     ]
+    },
+    {
+     "iso": "MLI",
+     "key": "malí",
+     "name": "Malí",
+     "n": 7,
+     "nbs": [
+      "BFA",
+      "NER",
+      "DZA",
+      "CIV",
+      "GIN",
+      "SEN",
+      "MRT"
+     ]
+    },
+    {
+     "iso": "NER",
+     "key": "níger",
+     "name": "Níger",
+     "n": 7,
+     "nbs": [
+      "NGA",
+      "BEN",
+      "BFA",
+      "MLI",
+      "LBY",
+      "DZA",
+      "TCD"
+     ]
+    },
+    {
+     "iso": "TCD",
+     "key": "chad",
+     "name": "Chad",
+     "n": 6,
+     "nbs": [
+      "CMR",
+      "NGA",
+      "NER",
+      "LBY",
+      "CAF",
+      "SDN"
+     ]
+    },
+    {
+     "iso": "BFA",
+     "key": "burkina",
+     "name": "Burkina Faso",
+     "n": 6,
+     "nbs": [
+      "GHA",
+      "TGO",
+      "BEN",
+      "MLI",
+      "NER",
+      "CIV"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_EAF",
+   "region": "ÁFRICA",
+   "title": "CUERNO DE ÁFRICA",
+   "mem": [
+    {
+     "iso": "SDN",
+     "key": "sudán",
+     "name": "Sudán",
+     "n": 7,
+     "nbs": [
+      "LBY",
+      "CAF",
+      "SDS",
+      "TCD",
+      "EGY",
+      "ETH",
+      "ERI"
+     ]
+    },
+    {
+     "iso": "SDS",
+     "key": "sudán",
+     "name": "Sudán del Sur",
+     "n": 6,
+     "nbs": [
+      "KEN",
+      "COD",
+      "UGA",
+      "CAF",
+      "SDN",
+      "ETH"
+     ]
+    },
+    {
+     "iso": "ERI",
+     "key": "eritrea",
+     "name": "Eritrea",
+     "n": 3,
+     "nbs": [
+      "SDN",
+      "ETH",
+      "DJI"
+     ]
+    },
+    {
+     "iso": "DJI",
+     "key": "yibuti",
+     "name": "Yibuti",
+     "n": 3,
+     "nbs": [
+      "SOM",
+      "ETH",
+      "ERI"
+     ]
+    },
+    {
+     "iso": "ETH",
+     "key": "etiopía",
+     "name": "Etiopía",
+     "n": 6,
+     "nbs": [
+      "KEN",
+      "SDS",
+      "SDN",
+      "SOM",
+      "DJI",
+      "ERI"
+     ]
+    },
+    {
+     "iso": "SOM",
+     "key": "somalia",
+     "name": "Somalia",
+     "n": 3,
+     "nbs": [
+      "KEN",
+      "ETH",
+      "DJI"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_GLA",
+   "region": "ÁFRICA",
+   "title": "GRANDES LAGOS",
+   "mem": [
+    {
+     "iso": "KEN",
+     "key": "kenia",
+     "name": "Kenia",
+     "n": 5,
+     "nbs": [
+      "TZA",
+      "UGA",
+      "SDS",
+      "SOM",
+      "ETH"
+     ]
+    },
+    {
+     "iso": "UGA",
+     "key": "uganda",
+     "name": "Uganda",
+     "n": 5,
+     "nbs": [
+      "TZA",
+      "KEN",
+      "COD",
+      "RWA",
+      "SDS"
+     ]
+    },
+    {
+     "iso": "RWA",
+     "key": "ruanda",
+     "name": "Ruanda",
+     "n": 4,
+     "nbs": [
+      "TZA",
+      "COD",
+      "BDI",
+      "UGA"
+     ]
+    },
+    {
+     "iso": "BDI",
+     "key": "burundi",
+     "name": "Burundi",
+     "n": 3,
+     "nbs": [
+      "TZA",
+      "COD",
+      "RWA"
+     ]
+    },
+    {
+     "iso": "TZA",
+     "key": "tanzania",
+     "name": "Tanzania",
+     "n": 8,
+     "nbs": [
+      "MWI",
+      "ZMB",
+      "MOZ",
+      "KEN",
+      "COD",
+      "BDI",
+      "RWA",
+      "UGA"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_COD",
+   "iso": "COD",
+   "region": "ÁFRICA",
+   "name": "R. D. del Congo",
+   "nbs": [
+    {
+     "iso": "COG",
+     "key": "congo",
+     "geo": "COG"
+    },
+    {
+     "iso": "CAF",
+     "key": "república",
+     "geo": "CAF"
+    },
+    {
+     "iso": "SDS",
+     "key": "sudan",
+     "geo": "SDS"
+    },
+    {
+     "iso": "UGA",
+     "key": "uganda",
+     "geo": "UGA"
+    },
+    {
+     "iso": "RWA",
+     "key": "ruanda",
+     "geo": "RWA"
+    },
+    {
+     "iso": "BDI",
+     "key": "burundi",
+     "geo": "BDI"
+    },
+    {
+     "iso": "TZA",
+     "key": "tanzania",
+     "geo": "TZA"
+    },
+    {
+     "iso": "ZMB",
+     "key": "zambia",
+     "geo": "ZMB"
+    },
+    {
+     "iso": "AGO",
+     "key": "angola",
+     "geo": "AGO"
+    }
+   ],
+   "n": 9,
+   "fact": "record",
+   "chip": "RÉCORD DE ÁFRICA"
+  },
+  {
+   "kind": "b",
+   "id": "r_CAF",
+   "region": "ÁFRICA",
+   "title": "ÁFRICA CENTRAL",
+   "mem": [
+    {
+     "iso": "CMR",
+     "key": "camerún",
+     "name": "Camerún",
+     "n": 6,
+     "nbs": [
+      "GAB",
+      "COG",
+      "GNQ",
+      "NGA",
+      "CAF",
+      "TCD"
+     ]
+    },
+    {
+     "iso": "CAF",
+     "key": "república",
+     "name": "República Centroafricana",
+     "n": 6,
+     "nbs": [
+      "COG",
+      "CMR",
+      "COD",
+      "SDS",
+      "TCD",
+      "SDN"
+     ]
+    },
+    {
+     "iso": "COG",
+     "key": "congo",
+     "name": "Congo",
+     "n": 5,
+     "nbs": [
+      "GAB",
+      "CMR",
+      "AGO",
+      "COD",
+      "CAF"
+     ]
+    },
+    {
+     "iso": "GAB",
+     "key": "gabón",
+     "name": "Gabón",
+     "n": 3,
+     "nbs": [
+      "COG",
+      "GNQ",
+      "CMR"
+     ]
+    },
+    {
+     "iso": "GNQ",
+     "key": "guinea",
+     "name": "Guinea Ecuatorial",
+     "n": 2,
+     "nbs": [
+      "GAB",
+      "CMR"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_WA2",
+   "region": "ÁFRICA",
+   "title": "GOLFO DE GUINEA",
+   "mem": [
+    {
+     "iso": "NGA",
+     "key": "nigeria",
+     "name": "Nigeria",
+     "n": 4,
+     "nbs": [
+      "CMR",
+      "BEN",
+      "NER",
+      "TCD"
+     ]
+    },
+    {
+     "iso": "BEN",
+     "key": "benín",
+     "name": "Benín",
+     "n": 4,
+     "nbs": [
+      "TGO",
+      "NGA",
+      "BFA",
+      "NER"
+     ]
+    },
+    {
+     "iso": "TGO",
+     "key": "togo",
+     "name": "Togo",
+     "n": 3,
+     "nbs": [
+      "GHA",
+      "BEN",
+      "BFA"
+     ]
+    },
+    {
+     "iso": "GHA",
+     "key": "ghana",
+     "name": "Ghana",
+     "n": 3,
+     "nbs": [
+      "TGO",
+      "BFA",
+      "CIV"
+     ]
+    },
+    {
+     "iso": "CIV",
+     "key": "costa",
+     "name": "Costa de Marfil",
+     "n": 5,
+     "nbs": [
+      "GHA",
+      "LBR",
+      "BFA",
+      "MLI",
+      "GIN"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_WA1",
+   "region": "ÁFRICA",
+   "title": "OESTE DE ÁFRICA",
+   "mem": [
+    {
+     "iso": "LBR",
+     "key": "liberia",
+     "name": "Liberia",
+     "n": 3,
+     "nbs": [
+      "CIV",
+      "SLE",
+      "GIN"
+     ]
+    },
+    {
+     "iso": "SLE",
+     "key": "sierra",
+     "name": "Sierra Leona",
+     "n": 2,
+     "nbs": [
+      "LBR",
+      "GIN"
+     ]
+    },
+    {
+     "iso": "GIN",
+     "key": "guinea",
+     "name": "Guinea",
+     "n": 6,
+     "nbs": [
+      "LBR",
+      "MLI",
+      "CIV",
+      "SLE",
+      "GNB",
+      "SEN"
+     ]
+    },
+    {
+     "iso": "GNB",
+     "key": "guinea",
+     "name": "Guinea-Bisáu",
+     "n": 2,
+     "nbs": [
+      "GIN",
+      "SEN"
+     ]
+    },
+    {
+     "iso": "SEN",
+     "key": "senegal",
+     "name": "Senegal",
+     "n": 5,
+     "nbs": [
+      "MLI",
+      "GIN",
+      "GNB",
+      "GMB",
+      "MRT"
+     ]
+    },
+    {
+     "iso": "GMB",
+     "key": "gambia",
+     "name": "Gambia",
+     "n": 1,
+     "nbs": [
+      "SEN"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "b",
+   "id": "r_SAF",
+   "region": "ÁFRICA",
+   "title": "RÁFAGA DEL SUR",
+   "mem": [
+    {
+     "iso": "AGO",
+     "key": "angola",
+     "name": "Angola",
+     "n": 4,
+     "nbs": [
+      "COG",
+      "NAM",
+      "ZMB",
+      "COD"
+     ]
+    },
+    {
+     "iso": "ZMB",
+     "key": "zambia",
+     "name": "Zambia",
+     "n": 8,
+     "nbs": [
+      "NAM",
+      "BWA",
+      "ZWE",
+      "MWI",
+      "AGO",
+      "TZA",
+      "MOZ",
+      "COD"
+     ]
+    },
+    {
+     "iso": "MWI",
+     "key": "malaui",
+     "name": "Malaui",
+     "n": 3,
+     "nbs": [
+      "ZMB",
+      "TZA",
+      "MOZ"
+     ]
+    },
+    {
+     "iso": "MOZ",
+     "key": "mozambique",
+     "name": "Mozambique",
+     "n": 6,
+     "nbs": [
+      "ZAF",
+      "SWZ",
+      "ZWE",
+      "MWI",
+      "ZMB",
+      "TZA"
+     ]
+    },
+    {
+     "iso": "ZWE",
+     "key": "zimbabue",
+     "name": "Zimbabue",
+     "n": 4,
+     "nbs": [
+      "ZAF",
+      "BWA",
+      "ZMB",
+      "MOZ"
+     ]
+    },
+    {
+     "iso": "BWA",
+     "key": "botsuana",
+     "name": "Botsuana",
+     "n": 4,
+     "nbs": [
+      "ZAF",
+      "NAM",
+      "ZWE",
+      "ZMB"
+     ]
+    },
+    {
+     "iso": "NAM",
+     "key": "namibia",
+     "name": "Namibia",
+     "n": 4,
+     "nbs": [
+      "ZAF",
+      "BWA",
+      "ZMB",
+      "AGO"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "c",
+   "id": "n_ZAF",
+   "iso": "ZAF",
+   "region": "ÁFRICA",
+   "name": "Sudáfrica",
+   "nbs": [
+    {
+     "iso": "NAM",
+     "key": "namibia",
+     "geo": "NAM"
+    },
+    {
+     "iso": "BWA",
+     "key": "botsuana",
+     "geo": "BWA"
+    },
+    {
+     "iso": "ZWE",
+     "key": "zimbabue",
+     "geo": "ZWE"
+    },
+    {
+     "iso": "MOZ",
+     "key": "mozambique",
+     "geo": "MOZ"
+    },
+    {
+     "iso": "SWZ",
+     "key": "esuatini",
+     "geo": "SWZ"
+    },
+    {
+     "iso": "LSO",
+     "key": "lesoto",
+     "geo": "LSO"
+    }
+   ],
+   "n": 6,
+   "fact": "completamente",
+   "chip": "LESOTO, DENTRO"
+  },
+  {
+   "kind": "b",
+   "id": "r_ENC",
+   "region": "ÁFRICA",
+   "title": "LESOTO Y ESUATINI",
+   "mem": [
+    {
+     "iso": "LSO",
+     "key": "lesoto",
+     "name": "Lesoto",
+     "n": 1,
+     "nbs": [
+      "ZAF"
+     ]
+    },
+    {
+     "iso": "SWZ",
+     "key": "esuatini",
+     "name": "Esuatini",
+     "n": 2,
+     "nbs": [
+      "ZAF",
+      "MOZ"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "s",
+   "id": "sp_encl",
+   "region": "ÁFRICA",
+   "type": "enclave",
+   "title": "RODEADOS POR OTRO PAÍS"
+  },
+  {
+   "kind": "g",
+   "id": "g_AFR",
+   "region": "ÁFRICA",
+   "isos": [
+    "MDG",
+    "CPV",
+    "STP",
+    "COM",
+    "MUS",
+    "SYC"
+   ]
+  },
+  {
+   "kind": "s",
+   "id": "sp_rank",
+   "region": "ÁFRICA",
+   "type": "rank",
+   "title": "LOS QUE MÁS VECINOS TIENEN"
+  }
+ ],
+ "cat": [
+  39,
+  73,
+  74,
+  11
+ ],
+ "nb": {
+  "MEX": [
+   "GTM",
+   "BLZ",
+   "USA"
+  ],
+  "USA": [
+   "MEX",
+   "CAN"
+  ],
+  "CAN": [
+   "USA"
+  ],
+  "GTM": [
+   "SLV",
+   "HND",
+   "BLZ",
+   "MEX"
+  ],
+  "BLZ": [
+   "GTM",
+   "MEX"
+  ],
+  "SLV": [
+   "HND",
+   "GTM"
+  ],
+  "HND": [
+   "NIC",
+   "SLV",
+   "GTM"
+  ],
+  "NIC": [
+   "CRI",
+   "HND"
+  ],
+  "CRI": [
+   "PAN",
+   "NIC"
+  ],
+  "PAN": [
+   "COL",
+   "CRI"
+  ],
+  "CUB": [],
+  "JAM": [],
+  "HTI": [
+   "DOM"
+  ],
+  "DOM": [
+   "HTI"
+  ],
+  "BHS": [],
+  "KNA": [],
+  "ATG": [],
+  "DMA": [],
+  "LCA": [],
+  "VCT": [],
+  "BRB": [],
+  "GRD": [],
+  "TTO": [],
+  "COL": [
+   "BRA",
+   "PER",
+   "ECU",
+   "VEN",
+   "PAN"
+  ],
+  "VEN": [
+   "BRA",
+   "GUY",
+   "COL"
+  ],
+  "GUY": [
+   "BRA",
+   "SUR",
+   "VEN"
+  ],
+  "SUR": [
+   "BRA",
+   "GUY",
+   "FRA"
+  ],
+  "ECU": [
+   "PER",
+   "COL"
+  ],
+  "PER": [
+   "CHL",
+   "BOL",
+   "BRA",
+   "ECU",
+   "COL"
+  ],
+  "BRA": [
+   "ARG",
+   "BOL",
+   "URY",
+   "PRY",
+   "SUR",
+   "GUY",
+   "PER",
+   "COL",
+   "VEN",
+   "FRA"
+  ],
+  "BOL": [
+   "ARG",
+   "CHL",
+   "PRY",
+   "BRA",
+   "PER"
+  ],
+  "PRY": [
+   "ARG",
+   "BOL",
+   "BRA"
+  ],
+  "URY": [
+   "ARG",
+   "BRA"
+  ],
+  "ARG": [
+   "CHL",
+   "BOL",
+   "URY",
+   "PRY",
+   "BRA"
+  ],
+  "CHL": [
+   "ARG",
+   "BOL",
+   "PER"
+  ],
+  "ESP": [
+   "FRA",
+   "MAR",
+   "PRT",
+   "AND",
+   "GBR"
+  ],
+  "PRT": [
+   "ESP"
+  ],
+  "AND": [
+   "FRA",
+   "ESP"
+  ],
+  "FRA": [
+   "BRA",
+   "SUR",
+   "ESP",
+   "ITA",
+   "AND",
+   "MCO",
+   "CHE",
+   "LUX",
+   "BEL",
+   "DEU",
+   "NLD"
+  ],
+  "MCO": [
+   "FRA"
+  ],
+  "GBR": [
+   "IRL",
+   "ESP",
+   "CYP"
+  ],
+  "IRL": [
+   "GBR"
+  ],
+  "ISL": [],
+  "NOR": [
+   "RUS",
+   "SWE",
+   "FIN"
+  ],
+  "SWE": [
+   "NOR",
+   "FIN"
+  ],
+  "FIN": [
+   "NOR",
+   "RUS",
+   "SWE"
+  ],
+  "DNK": [
+   "DEU"
+  ],
+  "NLD": [
+   "BEL",
+   "DEU",
+   "FRA"
+  ],
+  "BEL": [
+   "FRA",
+   "NLD",
+   "LUX",
+   "DEU"
+  ],
+  "LUX": [
+   "FRA",
+   "BEL",
+   "DEU"
+  ],
+  "DEU": [
+   "FRA",
+   "NLD",
+   "CHE",
+   "AUT",
+   "CZE",
+   "LUX",
+   "BEL",
+   "DNK",
+   "POL"
+  ],
+  "CHE": [
+   "FRA",
+   "ITA",
+   "LIE",
+   "AUT",
+   "DEU"
+  ],
+  "LIE": [
+   "CHE",
+   "AUT"
+  ],
+  "AUT": [
+   "ITA",
+   "SVN",
+   "CHE",
+   "LIE",
+   "CZE",
+   "DEU",
+   "HUN",
+   "SVK"
+  ],
+  "ITA": [
+   "FRA",
+   "VAT",
+   "SMR",
+   "SVN",
+   "CHE",
+   "AUT"
+  ],
+  "SMR": [
+   "ITA"
+  ],
+  "MLT": [],
+  "SVN": [
+   "ITA",
+   "HRV",
+   "AUT",
+   "HUN"
+  ],
+  "HRV": [
+   "SVN",
+   "MNE",
+   "BIH",
+   "SRB",
+   "HUN"
+  ],
+  "BIH": [
+   "HRV",
+   "MNE",
+   "SRB"
+  ],
+  "MNE": [
+   "HRV",
+   "ALB",
+   "KOS",
+   "BIH",
+   "SRB"
+  ],
+  "ALB": [
+   "GRC",
+   "MKD",
+   "KOS",
+   "MNE"
+  ],
+  "KOS": [
+   "ALB",
+   "MKD",
+   "MNE",
+   "SRB"
+  ],
+  "SRB": [
+   "HRV",
+   "MKD",
+   "KOS",
+   "MNE",
+   "BGR",
+   "BIH",
+   "ROU",
+   "HUN"
+  ],
+  "MKD": [
+   "GRC",
+   "ALB",
+   "KOS",
+   "BGR",
+   "SRB"
+  ],
+  "GRC": [
+   "TUR",
+   "ALB",
+   "MKD",
+   "BGR"
+  ],
+  "BGR": [
+   "TUR",
+   "GRC",
+   "MKD",
+   "SRB",
+   "ROU"
+  ],
+  "ROU": [
+   "BGR",
+   "SRB",
+   "MDA",
+   "HUN",
+   "UKR"
+  ],
+  "MDA": [
+   "ROU",
+   "UKR"
+  ],
+  "HUN": [
+   "HRV",
+   "SVN",
+   "AUT",
+   "SRB",
+   "ROU",
+   "SVK",
+   "UKR"
+  ],
+  "SVK": [
+   "AUT",
+   "CZE",
+   "HUN",
+   "UKR",
+   "POL"
+  ],
+  "CZE": [
+   "AUT",
+   "DEU",
+   "SVK",
+   "POL"
+  ],
+  "POL": [
+   "CZE",
+   "DEU",
+   "RUS",
+   "SVK",
+   "UKR",
+   "BLR",
+   "LTU"
+  ],
+  "LTU": [
+   "RUS",
+   "POL",
+   "BLR",
+   "LVA"
+  ],
+  "LVA": [
+   "RUS",
+   "BLR",
+   "LTU",
+   "EST"
+  ],
+  "EST": [
+   "RUS",
+   "LVA"
+  ],
+  "BLR": [
+   "RUS",
+   "UKR",
+   "POL",
+   "LTU",
+   "LVA"
+  ],
+  "UKR": [
+   "RUS",
+   "ROU",
+   "MDA",
+   "HUN",
+   "SVK",
+   "POL",
+   "BLR"
+  ],
+  "RUS": [
+   "NOR",
+   "CHN",
+   "PRK",
+   "MNG",
+   "AZE",
+   "GEO",
+   "KAZ",
+   "UKR",
+   "POL",
+   "BLR",
+   "LTU",
+   "LVA",
+   "EST",
+   "FIN"
+  ],
+  "CYP": [
+   "GBR"
+  ],
+  "TUR": [
+   "IRN",
+   "IRQ",
+   "SYR",
+   "ARM",
+   "AZE",
+   "GRC",
+   "BGR",
+   "GEO"
+  ],
+  "GEO": [
+   "TUR",
+   "ARM",
+   "AZE",
+   "RUS"
+  ],
+  "ARM": [
+   "IRN",
+   "TUR",
+   "AZE",
+   "GEO"
+  ],
+  "AZE": [
+   "IRN",
+   "TUR",
+   "ARM",
+   "RUS",
+   "GEO"
+  ],
+  "KAZ": [
+   "CHN",
+   "TKM",
+   "KGZ",
+   "RUS",
+   "UZB"
+  ],
+  "UZB": [
+   "AFG",
+   "TJK",
+   "TKM",
+   "KGZ",
+   "KAZ"
+  ],
+  "TKM": [
+   "IRN",
+   "AFG",
+   "UZB",
+   "KAZ"
+  ],
+  "KGZ": [
+   "CHN",
+   "TJK",
+   "UZB",
+   "KAZ"
+  ],
+  "TJK": [
+   "CHN",
+   "AFG",
+   "KGZ",
+   "UZB"
+  ],
+  "AFG": [
+   "PAK",
+   "IRN",
+   "CHN",
+   "TJK",
+   "TKM",
+   "UZB"
+  ],
+  "IRN": [
+   "PAK",
+   "IRQ",
+   "AFG",
+   "TUR",
+   "TKM",
+   "ARM",
+   "AZE"
+  ],
+  "IRQ": [
+   "SAU",
+   "KWT",
+   "JOR",
+   "IRN",
+   "SYR",
+   "TUR"
+  ],
+  "SYR": [
+   "JOR",
+   "ISR",
+   "IRQ",
+   "LBN",
+   "TUR"
+  ],
+  "LBN": [
+   "ISR",
+   "SYR"
+  ],
+  "ISR": [
+   "EGY",
+   "JOR",
+   "PSX",
+   "LBN",
+   "SYR"
+  ],
+  "PSX": [
+   "EGY",
+   "JOR",
+   "ISR"
+  ],
+  "JOR": [
+   "SAU",
+   "ISR",
+   "PSX",
+   "IRQ",
+   "SYR"
+  ],
+  "SAU": [
+   "YEM",
+   "OMN",
+   "ARE",
+   "QAT",
+   "KWT",
+   "JOR",
+   "IRQ"
+  ],
+  "KWT": [
+   "SAU",
+   "IRQ"
+  ],
+  "BHR": [],
+  "QAT": [
+   "SAU"
+  ],
+  "ARE": [
+   "OMN",
+   "SAU"
+  ],
+  "OMN": [
+   "YEM",
+   "SAU",
+   "ARE"
+  ],
+  "YEM": [
+   "OMN",
+   "SAU"
+  ],
+  "PAK": [
+   "IND",
+   "IRN",
+   "CHN",
+   "AFG"
+  ],
+  "IND": [
+   "MMR",
+   "NPL",
+   "PAK",
+   "BGD",
+   "BTN",
+   "CHN"
+  ],
+  "NPL": [
+   "IND",
+   "CHN"
+  ],
+  "BTN": [
+   "IND",
+   "CHN"
+  ],
+  "BGD": [
+   "MMR",
+   "IND"
+  ],
+  "LKA": [],
+  "MDV": [],
+  "CHN": [
+   "VNM",
+   "LAO",
+   "MMR",
+   "IND",
+   "NPL",
+   "PAK",
+   "BTN",
+   "PRK",
+   "MNG",
+   "AFG",
+   "TJK",
+   "KGZ",
+   "RUS",
+   "KAZ"
+  ],
+  "MNG": [
+   "CHN",
+   "RUS"
+  ],
+  "PRK": [
+   "CHN",
+   "KOR",
+   "RUS"
+  ],
+  "KOR": [
+   "PRK"
+  ],
+  "JPN": [],
+  "TWN": [],
+  "MMR": [
+   "THA",
+   "LAO",
+   "IND",
+   "BGD",
+   "CHN"
+  ],
+  "THA": [
+   "MYS",
+   "KHM",
+   "LAO",
+   "MMR"
+  ],
+  "LAO": [
+   "KHM",
+   "THA",
+   "VNM",
+   "MMR",
+   "CHN"
+  ],
+  "KHM": [
+   "THA",
+   "VNM",
+   "LAO"
+  ],
+  "VNM": [
+   "KHM",
+   "LAO",
+   "CHN"
+  ],
+  "MYS": [
+   "IDN",
+   "BRN",
+   "THA"
+  ],
+  "SGP": [],
+  "BRN": [
+   "MYS"
+  ],
+  "IDN": [
+   "TLS",
+   "PNG",
+   "MYS"
+  ],
+  "TLS": [
+   "IDN"
+  ],
+  "PHL": [],
+  "AUS": [],
+  "PNG": [
+   "IDN"
+  ],
+  "NZL": [],
+  "FJI": [],
+  "SLB": [],
+  "VUT": [],
+  "WSM": [],
+  "TON": [],
+  "KIR": [],
+  "TUV": [],
+  "NRU": [],
+  "MHL": [],
+  "FSM": [],
+  "PLW": [],
+  "EGY": [
+   "LBY",
+   "SDN",
+   "ISR",
+   "PSX"
+  ],
+  "LBY": [
+   "NER",
+   "DZA",
+   "TCD",
+   "SDN",
+   "EGY",
+   "TUN"
+  ],
+  "TUN": [
+   "LBY",
+   "DZA"
+  ],
+  "DZA": [
+   "MLI",
+   "NER",
+   "LBY",
+   "MRT",
+   "MAR",
+   "TUN",
+   "SAH"
+  ],
+  "MAR": [
+   "DZA",
+   "ESP",
+   "SAH"
+  ],
+  "MRT": [
+   "MLI",
+   "DZA",
+   "SEN",
+   "SAH"
+  ],
+  "MLI": [
+   "BFA",
+   "NER",
+   "DZA",
+   "CIV",
+   "GIN",
+   "SEN",
+   "MRT"
+  ],
+  "NER": [
+   "NGA",
+   "BEN",
+   "BFA",
+   "MLI",
+   "LBY",
+   "DZA",
+   "TCD"
+  ],
+  "TCD": [
+   "CMR",
+   "NGA",
+   "NER",
+   "LBY",
+   "CAF",
+   "SDN"
+  ],
+  "SDN": [
+   "LBY",
+   "CAF",
+   "SDS",
+   "TCD",
+   "EGY",
+   "ETH",
+   "ERI"
+  ],
+  "SDS": [
+   "KEN",
+   "COD",
+   "UGA",
+   "CAF",
+   "SDN",
+   "ETH"
+  ],
+  "ERI": [
+   "SDN",
+   "ETH",
+   "DJI"
+  ],
+  "DJI": [
+   "SOM",
+   "ETH",
+   "ERI"
+  ],
+  "ETH": [
+   "KEN",
+   "SDS",
+   "SDN",
+   "SOM",
+   "DJI",
+   "ERI"
+  ],
+  "SOM": [
+   "KEN",
+   "ETH",
+   "DJI"
+  ],
+  "KEN": [
+   "TZA",
+   "UGA",
+   "SDS",
+   "SOM",
+   "ETH"
+  ],
+  "UGA": [
+   "TZA",
+   "KEN",
+   "COD",
+   "RWA",
+   "SDS"
+  ],
+  "RWA": [
+   "TZA",
+   "COD",
+   "BDI",
+   "UGA"
+  ],
+  "BDI": [
+   "TZA",
+   "COD",
+   "RWA"
+  ],
+  "TZA": [
+   "MWI",
+   "ZMB",
+   "MOZ",
+   "KEN",
+   "COD",
+   "BDI",
+   "RWA",
+   "UGA"
+  ],
+  "COD": [
+   "COG",
+   "ZMB",
+   "AGO",
+   "TZA",
+   "BDI",
+   "RWA",
+   "UGA",
+   "CAF",
+   "SDS"
+  ],
+  "COG": [
+   "GAB",
+   "CMR",
+   "AGO",
+   "COD",
+   "CAF"
+  ],
+  "CAF": [
+   "COG",
+   "CMR",
+   "COD",
+   "SDS",
+   "TCD",
+   "SDN"
+  ],
+  "CMR": [
+   "GAB",
+   "COG",
+   "GNQ",
+   "NGA",
+   "CAF",
+   "TCD"
+  ],
+  "NGA": [
+   "CMR",
+   "BEN",
+   "NER",
+   "TCD"
+  ],
+  "BEN": [
+   "TGO",
+   "NGA",
+   "BFA",
+   "NER"
+  ],
+  "TGO": [
+   "GHA",
+   "BEN",
+   "BFA"
+  ],
+  "GHA": [
+   "TGO",
+   "BFA",
+   "CIV"
+  ],
+  "CIV": [
+   "GHA",
+   "LBR",
+   "BFA",
+   "MLI",
+   "GIN"
+  ],
+  "LBR": [
+   "CIV",
+   "SLE",
+   "GIN"
+  ],
+  "SLE": [
+   "LBR",
+   "GIN"
+  ],
+  "GIN": [
+   "LBR",
+   "MLI",
+   "CIV",
+   "SLE",
+   "GNB",
+   "SEN"
+  ],
+  "GNB": [
+   "GIN",
+   "SEN"
+  ],
+  "SEN": [
+   "MLI",
+   "GIN",
+   "GNB",
+   "GMB",
+   "MRT"
+  ],
+  "GMB": [
+   "SEN"
+  ],
+  "CPV": [],
+  "BFA": [
+   "GHA",
+   "TGO",
+   "BEN",
+   "MLI",
+   "NER",
+   "CIV"
+  ],
+  "GAB": [
+   "COG",
+   "GNQ",
+   "CMR"
+  ],
+  "GNQ": [
+   "GAB",
+   "CMR"
+  ],
+  "STP": [],
+  "AGO": [
+   "COG",
+   "NAM",
+   "ZMB",
+   "COD"
+  ],
+  "ZMB": [
+   "NAM",
+   "BWA",
+   "ZWE",
+   "MWI",
+   "AGO",
+   "TZA",
+   "MOZ",
+   "COD"
+  ],
+  "MWI": [
+   "ZMB",
+   "TZA",
+   "MOZ"
+  ],
+  "MOZ": [
+   "ZAF",
+   "SWZ",
+   "ZWE",
+   "MWI",
+   "ZMB",
+   "TZA"
+  ],
+  "ZWE": [
+   "ZAF",
+   "BWA",
+   "ZMB",
+   "MOZ"
+  ],
+  "BWA": [
+   "ZAF",
+   "NAM",
+   "ZWE",
+   "ZMB"
+  ],
+  "NAM": [
+   "ZAF",
+   "BWA",
+   "ZMB",
+   "AGO"
+  ],
+  "ZAF": [
+   "LSO",
+   "SWZ",
+   "NAM",
+   "BWA",
+   "ZWE",
+   "MOZ"
+  ],
+  "LSO": [
+   "ZAF"
+  ],
+  "SWZ": [
+   "ZAF",
+   "MOZ"
+  ],
+  "MDG": [],
+  "COM": [],
+  "MUS": [],
+  "SYC": [],
+  "VAT": [
+   "ITA"
+  ]
+ }
+}
