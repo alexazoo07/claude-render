@@ -1,0 +1,59 @@
+name: qt-fa
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fa:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: quetiene/fa}
+      - id: chk
+        run: test -f quetiene/fa/c${{ matrix.k }}.txt && echo go=1 >> $GITHUB_OUTPUT || echo go=0 >> $GITHUB_OUTPUT
+      - if: steps.chk.outputs.go == '1'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+      - if: steps.chk.outputs.go == '1'
+        name: align
+        run: |
+          mkdir -p /tmp/tr
+          python3 - <<'P'
+          import json, subprocess, unicodedata, re, torch, torchaudio
+          k = ${{ matrix.k }}
+          lines = [l.strip() for l in open('quetiene/fa/c%d.txt' % k, encoding='utf-8') if l.strip()]
+          raw = subprocess.run(['ffmpeg','-loglevel','error','-i','quetiene/fa/c%d.wav' % k,'-f','f32le','-ac','1','-ar','16000','-'],capture_output=True,check=True).stdout
+          wav = torch.frombuffer(bytearray(raw), dtype=torch.float32).unsqueeze(0)
+          b = torchaudio.pipelines.MMS_FA
+          model = b.get_model(); tok = b.get_tokenizer(); aligner = b.get_aligner()
+          def norm(w):
+              w = unicodedata.normalize('NFKD', w.lower())
+              w = ''.join(c for c in w if not unicodedata.combining(c))
+              return re.sub(r"[^a-z']", '', w)
+          words = []  # (line_idx, original, normalized)
+          for li, l in enumerate(lines):
+              for w in l.split():
+                  n = norm(w)
+                  if n: words.append((li, w, n))
+          with torch.inference_mode():
+              em, _ = model(wav)
+              spans = aligner(em[0], tok([n for _,_,n in words]))
+          ratio = wav.shape[1] / em.shape[1] / 16000
+          out = []
+          for li, l in enumerate(lines):
+              out.append({'text': ' ' + l, 'words': []})
+          for (li, w, n), sp in zip(words, spans):
+              out[li]['words'].append({'w': ' ' + w, 's': round(sp[0].start * ratio, 3), 'e': round(sp[-1].end * ratio, 3)})
+          for o in out:
+              o['start'] = o['words'][0]['s']; o['end'] = o['words'][-1]['e']
+          json.dump(out, open('/tmp/tr/c%d.json' % k, 'w'), ensure_ascii=False, indent=1)
+          print(json.dumps(out[:2], ensure_ascii=False))
+          P
+      - if: steps.chk.outputs.go == '1'
+        name: push
+        run: |
+          cd /tmp/tr && git init -q && git checkout -q -b out-qt-fa-${{ matrix.k }} && git add . && git -c user.name=bot -c user.email=bot@x commit -q -m fa
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out-qt-fa-${{ matrix.k }}
