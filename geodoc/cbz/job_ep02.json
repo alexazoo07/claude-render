@@ -1,0 +1,904 @@
+{
+ "model": "eleven_v3",
+ "full_audio": true,
+ "lines": [
+  {
+   "id": "br-en_7ca1065ac9",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "[excited] Wheee! Wait, where does this end?!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  },
+  {
+   "id": "jp-en_0aefa6bc5b",
+   "voice": "UznIBkKIQe3ZG2tGydre",
+   "text": "[determined] Go! I will hold them... with my voice!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "9e7c5534e5efb72a5ff6f198c97f7582f43e831a5cbdd23c6f1e7e1f4c82f640",
+   "name": "cbz jp"
+  },
+  {
+   "id": "de-en_44af88a56e",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "[shouting] Iceberg! Turn the wheel! TURN IT!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "us-en_74879ce826",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "[panicked] Which way is LEFT on a boat?!",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "gb-en_78b7a1a7f3",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "[calm] Go on. I'll play something calm.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "us-en_fe7f9ed75e",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "[excited] Best. Vacation. EVER!",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "gb-en_623875032a",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "It's raining. And it's night.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "us-en_93954099af",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Exactly! Free water show!",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "jp-en_6271baffc9",
+   "voice": "UznIBkKIQe3ZG2tGydre",
+   "text": "Photo for my family. Everybody say... cheese!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "9e7c5534e5efb72a5ff6f198c97f7582f43e831a5cbdd23c6f1e7e1f4c82f640",
+   "name": "cbz jp"
+  },
+  {
+   "id": "it-en_16ea94ceff",
+   "voice": "iLVmqjzCGGvqtMCk6vVQ",
+   "text": "Not cheese. Parmigiano.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "821a89126651c36a28e155f38dfd0a291e14703a16299e8b6d2af09547715080",
+   "name": "cbz it"
+  },
+  {
+   "id": "es-en_373ec74e29",
+   "voice": "KcKr4ICZEt7dUvSeC7gx",
+   "text": "Spain is tanning.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "facdd25486b53d5ea34dd66ee151fefbcbc42cc18782aafe9f59dd49a38b663e",
+   "name": "cbz es"
+  },
+  {
+   "id": "lu-en_9e16fc8bc6",
+   "voice": "GgV5QStPLpmkN7FOHJtY",
+   "text": "At night? Under the moon?",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "828e0d2b7af68ff91bd863fc705995d6e8b4df971008a78aeece8e295659144e",
+   "name": "cbz lu"
+  },
+  {
+   "id": "es-en_137f48c6ca",
+   "voice": "KcKr4ICZEt7dUvSeC7gx",
+   "text": "It is a lifestyle.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "facdd25486b53d5ea34dd66ee151fefbcbc42cc18782aafe9f59dd49a38b663e",
+   "name": "cbz es"
+  },
+  {
+   "id": "au-en_0720ade1d0",
+   "voice": "dSX8MUEljgxrFygPwhF5",
+   "text": "Water's beautiful, mates! Only slightly full of hair.",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "ar-en_7ea761f5c4",
+   "voice": "qnvusyIjzlSoWYJ0C2Nm",
+   "text": "Che, this mate tastes like seawater.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+   "name": "cbz ar"
+  },
+  {
+   "id": "de-en_30d825cadd",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "I counted the lifeboats. Twenty. Each one exactly where it should be.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "mx-en_52fc70d37a",
+   "voice": "VwFqNuzKDBHmXscEaKvX",
+   "text": "Germany, you are on vacation.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "210cb109312beef9e5cabb4a6fdcba860da64d54051406ef364219c7ca10ee15",
+   "name": "cbz mx"
+  },
+  {
+   "id": "de-en_81b3b42b2d",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "This IS my vacation.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "br-en_2951e59d34",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "Chile! Wake up! You are using three chairs!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  },
+  {
+   "id": "cl-en_8ab73c2833",
+   "voice": "HqDjrw2JtdcxsDBOK5ZW",
+   "text": "They are all... one chair. I am long.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+   "name": "cbz cl"
+  },
+  {
+   "id": "gb-en_6ce9d9686d",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "Ah. A waiter. Splendid. One tea, please.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "gb-en_141f8d703f",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "[shouting] That is NOT tea!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "mx-en_18cb914d81",
+   "voice": "VwFqNuzKDBHmXscEaKvX",
+   "text": "[shouting] ¡Ay, no! RUN!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "210cb109312beef9e5cabb4a6fdcba860da64d54051406ef364219c7ca10ee15",
+   "name": "cbz mx"
+  },
+  {
+   "id": "lu-en_0620fd7a1c",
+   "voice": "GgV5QStPLpmkN7FOHJtY",
+   "text": "Is everybody here? Twelve?",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "828e0d2b7af68ff91bd863fc705995d6e8b4df971008a78aeece8e295659144e",
+   "name": "cbz lu"
+  },
+  {
+   "id": "de-en_39aed8f45f",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "Twelve. And zero lifeboats in my pocket.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "gb-en_f3a0327b43",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "Shh! The speakers!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "pa-en_134eb66b75",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[calm] Attention passengers. Due to a small zombie situation, the last lifeboat leaves at midnight.",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "pa-en_1dfc6d0f4c",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[cheerful] Thank you for cruising with us. Enjoy the buffet.",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "us-en_0cb54a04ca",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "[shouting] SMALL? There are like five hundred of them!",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "de-en_de871cbbc2",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "Lifeboat deck: other side of the ship. Fastest route... through the buffet.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "it-en_665a612645",
+   "voice": "iLVmqjzCGGvqtMCk6vVQ",
+   "text": "Finally. Some real food.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "821a89126651c36a28e155f38dfd0a291e14703a16299e8b6d2af09547715080",
+   "name": "cbz it"
+  },
+  {
+   "id": "jp-en_66167e7edf",
+   "voice": "UznIBkKIQe3ZG2tGydre",
+   "text": "[whispers] Shh. They are eating.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "9e7c5534e5efb72a5ff6f198c97f7582f43e831a5cbdd23c6f1e7e1f4c82f640",
+   "name": "cbz jp"
+  },
+  {
+   "id": "mx-en_23d0b00baa",
+   "voice": "VwFqNuzKDBHmXscEaKvX",
+   "text": "[whispers] Eating what?",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "210cb109312beef9e5cabb4a6fdcba860da64d54051406ef364219c7ca10ee15",
+   "name": "cbz mx"
+  },
+  {
+   "id": "it-en_8582a7cb8b",
+   "voice": "iLVmqjzCGGvqtMCk6vVQ",
+   "text": "[shocked] Is that... ketchup? On CARBONARA?!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "821a89126651c36a28e155f38dfd0a291e14703a16299e8b6d2af09547715080",
+   "name": "cbz it"
+  },
+  {
+   "id": "it-en_82129e9a86",
+   "voice": "iLVmqjzCGGvqtMCk6vVQ",
+   "text": "[shouting] MAMMA MIA! NOT IN MY BUFFET!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "821a89126651c36a28e155f38dfd0a291e14703a16299e8b6d2af09547715080",
+   "name": "cbz it"
+  },
+  {
+   "id": "br-en_53dc25b5ed",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "[excited] Everybody, the chocolate fountain! Slide!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  },
+  {
+   "id": "au-en_67e6008f18",
+   "voice": "dSX8MUEljgxrFygPwhF5",
+   "text": "[shouting] The ice swan! Push it, mates!",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "au-en_c309b5dc14",
+   "voice": "dSX8MUEljgxrFygPwhF5",
+   "text": "Sorry, mate. That swan had to go.",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "br-en_8cab9177bd",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "[excited] And you at home: who will NOT make it? Comment below!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  },
+  {
+   "id": "ar-en_03ae2e44f6",
+   "voice": "qnvusyIjzlSoWYJ0C2Nm",
+   "text": "[shouting] Zombies on the left!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+   "name": "cbz ar"
+  },
+  {
+   "id": "es-en_012f8d01ba",
+   "voice": "KcKr4ICZEt7dUvSeC7gx",
+   "text": "[shouting] And on the right!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "facdd25486b53d5ea34dd66ee151fefbcbc42cc18782aafe9f59dd49a38b663e",
+   "name": "cbz es"
+  },
+  {
+   "id": "jp-en_b6305973d4",
+   "voice": "UznIBkKIQe3ZG2tGydre",
+   "text": "[shouting] Cabin 404! The door is open!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "9e7c5534e5efb72a5ff6f198c97f7582f43e831a5cbdd23c6f1e7e1f4c82f640",
+   "name": "cbz jp"
+  },
+  {
+   "id": "gb-en_341d02504e",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "Twelve countries. One cabin. How very cosy.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "ar-en_cfaa49aeaa",
+   "voice": "qnvusyIjzlSoWYJ0C2Nm",
+   "text": "Who has their elbow in my face?",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+   "name": "cbz ar"
+  },
+  {
+   "id": "us-en_9ac93e42dc",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "We don't HAVE elbows!",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "cl-en_7e1bb44953",
+   "voice": "HqDjrw2JtdcxsDBOK5ZW",
+   "text": "I am folded in three. Please do not unfold me.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+   "name": "cbz cl"
+  },
+  {
+   "id": "es-en_c2e645dffc",
+   "voice": "KcKr4ICZEt7dUvSeC7gx",
+   "text": "[whispers] Room service?",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "facdd25486b53d5ea34dd66ee151fefbcbc42cc18782aafe9f59dd49a38b663e",
+   "name": "cbz es"
+  },
+  {
+   "id": "it-en_eb2c4024aa",
+   "voice": "iLVmqjzCGGvqtMCk6vVQ",
+   "text": "[whispers] Not now, Spain.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "821a89126651c36a28e155f38dfd0a291e14703a16299e8b6d2af09547715080",
+   "name": "cbz it"
+  },
+  {
+   "id": "us-en_6b63357dcb",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "[whispers] Hey, if you're enjoying this, hit like. We need all the luck we can get.",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "jp-en_afcf412e6d",
+   "voice": "UznIBkKIQe3ZG2tGydre",
+   "text": "[whispers] The air vent! Above the bunk!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "9e7c5534e5efb72a5ff6f198c97f7582f43e831a5cbdd23c6f1e7e1f4c82f640",
+   "name": "cbz jp"
+  },
+  {
+   "id": "de-en_e0d0da9ee2",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "The exit is behind those gamblers. We need a distraction.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "lu-en_fc77c2632c",
+   "voice": "GgV5QStPLpmkN7FOHJtY",
+   "text": "Leave the money to me.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "828e0d2b7af68ff91bd863fc705995d6e8b4df971008a78aeece8e295659144e",
+   "name": "cbz lu"
+  },
+  {
+   "id": "es-en_89e1a9ebcc",
+   "voice": "KcKr4ICZEt7dUvSeC7gx",
+   "text": "[excited] I bet everything on red!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "facdd25486b53d5ea34dd66ee151fefbcbc42cc18782aafe9f59dd49a38b663e",
+   "name": "cbz es"
+  },
+  {
+   "id": "br-en_afe6eb5755",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "Spain, the zombies are red. Their eyes, look.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  },
+  {
+   "id": "lu-en_47a737c010",
+   "voice": "GgV5QStPLpmkN7FOHJtY",
+   "text": "One coin. For science.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "828e0d2b7af68ff91bd863fc705995d6e8b4df971008a78aeece8e295659144e",
+   "name": "cbz lu"
+  },
+  {
+   "id": "mx-en_8bdf35c04b",
+   "voice": "VwFqNuzKDBHmXscEaKvX",
+   "text": "[whispers] Now! Around them! Quietly!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "210cb109312beef9e5cabb4a6fdcba860da64d54051406ef364219c7ca10ee15",
+   "name": "cbz mx"
+  },
+  {
+   "id": "lu-en_68331e6076",
+   "voice": "GgV5QStPLpmkN7FOHJtY",
+   "text": "[sad] Goodbye, my money...",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "828e0d2b7af68ff91bd863fc705995d6e8b4df971008a78aeece8e295659144e",
+   "name": "cbz lu"
+  },
+  {
+   "id": "gb-en_f55ec7b1d6",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "Ten of them. Between us and the stairs.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "jp-en_7f62b87046",
+   "voice": "UznIBkKIQe3ZG2tGydre",
+   "text": "Zombies love music. I saw it in a documentary.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "9e7c5534e5efb72a5ff6f198c97f7582f43e831a5cbdd23c6f1e7e1f4c82f640",
+   "name": "cbz jp"
+  },
+  {
+   "id": "ar-en_db224483b8",
+   "voice": "qnvusyIjzlSoWYJ0C2Nm",
+   "text": "What documentary?!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+   "name": "cbz ar"
+  },
+  {
+   "id": "jp-en_9d714e496b",
+   "voice": "UznIBkKIQe3ZG2tGydre",
+   "text": "Mine. I made it. Leave it to me.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "9e7c5534e5efb72a5ff6f198c97f7582f43e831a5cbdd23c6f1e7e1f4c82f640",
+   "name": "cbz jp"
+  },
+  {
+   "id": "jp-en_2360c6862f",
+   "voice": "UznIBkKIQe3ZG2tGydre",
+   "text": "[sings] La la laaa... oh, my heart will go on!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "9e7c5534e5efb72a5ff6f198c97f7582f43e831a5cbdd23c6f1e7e1f4c82f640",
+   "name": "cbz jp"
+  },
+  {
+   "id": "us-en_7f9b692725",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "It's working! They're vibing!",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "br-en_11acbfb66d",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "[shouting] Japan, come on! Let's go!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  },
+  {
+   "id": "jp-en_8b370d0593",
+   "voice": "UznIBkKIQe3ZG2tGydre",
+   "text": "[determined] If I stop, they follow. Go! I know one more song. A very long one!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "9e7c5534e5efb72a5ff6f198c97f7582f43e831a5cbdd23c6f1e7e1f4c82f640",
+   "name": "cbz jp"
+  },
+  {
+   "id": "mx-en_4619b6d526",
+   "voice": "VwFqNuzKDBHmXscEaKvX",
+   "text": "[sad] Japan...",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "210cb109312beef9e5cabb4a6fdcba860da64d54051406ef364219c7ca10ee15",
+   "name": "cbz mx"
+  },
+  {
+   "id": "it-en_4d7fb20ebd",
+   "voice": "iLVmqjzCGGvqtMCk6vVQ",
+   "text": "[shouting] The stairs are full of them!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "821a89126651c36a28e155f38dfd0a291e14703a16299e8b6d2af09547715080",
+   "name": "cbz it"
+  },
+  {
+   "id": "br-en_e1456c79af",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "[excited] The waterslide! It goes down to deck five!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  },
+  {
+   "id": "gb-en_b0e2a57d85",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "I am NOT going down a waterslide in a top hat.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "br-en_8cd9988d9c",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "You are now!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  },
+  {
+   "id": "es-en_2d9cbf4c8a",
+   "voice": "KcKr4ICZEt7dUvSeC7gx",
+   "text": "[excited] Olééé!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "facdd25486b53d5ea34dd66ee151fefbcbc42cc18782aafe9f59dd49a38b663e",
+   "name": "cbz es"
+  },
+  {
+   "id": "mx-en_d7a0c996bc",
+   "voice": "VwFqNuzKDBHmXscEaKvX",
+   "text": "[worried] Australia! Did it bite you?!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "210cb109312beef9e5cabb4a6fdcba860da64d54051406ef364219c7ca10ee15",
+   "name": "cbz mx"
+  },
+  {
+   "id": "au-en_d74e01ef09",
+   "voice": "dSX8MUEljgxrFygPwhF5",
+   "text": "Nah, nah. Just a scratch, mate. From a... dolphin.",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "de-en_66d173711f",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "There are no dolphins in a swimming pool.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "au-en_1d8eb059c7",
+   "voice": "dSX8MUEljgxrFygPwhF5",
+   "text": "Big pool, mate.",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "us-en_ffe0a8dc6a",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "[excited] The captain! He'll get us to the lifeboats!",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "gb-en_bdf16438ce",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "[shouting] The captain is a zombie! Who's driving the ship?!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "mx-en_1152d07150",
+   "voice": "VwFqNuzKDBHmXscEaKvX",
+   "text": "Leave him to me.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "210cb109312beef9e5cabb4a6fdcba860da64d54051406ef364219c7ca10ee15",
+   "name": "cbz mx"
+  },
+  {
+   "id": "de-en_dc3379a754",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "Now. Who knows how to drive a ship?",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "us-en_4dbf2ed04f",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "I played a boat game once!",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "lu-en_0ee452dcff",
+   "voice": "GgV5QStPLpmkN7FOHJtY",
+   "text": "[nervous] Ehm... is that a mountain? Made of ice?",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "828e0d2b7af68ff91bd863fc705995d6e8b4df971008a78aeece8e295659144e",
+   "name": "cbz lu"
+  },
+  {
+   "id": "de-en_8cd4d766df",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "[shouting] ICEBERG! Turn the wheel! TURN IT!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "gb-en_473307b598",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "[shouting] PORT! Left is port!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "us-en_06b4b26a15",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "Port. Got it. Turning... right!",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "it-en_59c89c359a",
+   "voice": "iLVmqjzCGGvqtMCk6vVQ",
+   "text": "[shouting] America!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "821a89126651c36a28e155f38dfd0a291e14703a16299e8b6d2af09547715080",
+   "name": "cbz it"
+  },
+  {
+   "id": "us-en_bdd237122f",
+   "voice": "TX3LPaxmHKxFdv7VOQHJ",
+   "text": "In my defense... the iceberg started it.",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "de-en_dc2827703b",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "Lifeboat deck. NOW.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "ar-en_71af39a112",
+   "voice": "qnvusyIjzlSoWYJ0C2Nm",
+   "text": "[shouting] One lifeboat left! Everybody in!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+   "name": "cbz ar"
+  },
+  {
+   "id": "de-en_ae11cedcdc",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "[shouting] The rope is stuck! Someone has to release the winch by hand!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "gb-en_9b82008604",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "Then someone shall.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "br-en_6ba8750d61",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "[crying] UK, no! Get in the boat!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  },
+  {
+   "id": "gb-en_73fe54fb69",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "A gentleman never leaves before the music ends.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "gb-en_d74b2bba65",
+   "voice": "Qnp3tqhQHIbPOCt45v0T",
+   "text": "[calm] Go. Tell them the tea was terrible.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "ae30760c19991213cf433197c3330d1d6832cadef5b5dc3037abfac7f1643f07",
+   "name": "cbz gb"
+  },
+  {
+   "id": "mx-en_c114d2efa3",
+   "voice": "VwFqNuzKDBHmXscEaKvX",
+   "text": "[crying] Midnight! We made it!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "210cb109312beef9e5cabb4a6fdcba860da64d54051406ef364219c7ca10ee15",
+   "name": "cbz mx"
+  },
+  {
+   "id": "br-en_fa80796451",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "[sad] For Japan... and the UK.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  },
+  {
+   "id": "mx-en_cd568119b6",
+   "voice": "VwFqNuzKDBHmXscEaKvX",
+   "text": "The best karaoke. And the worst tea.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "210cb109312beef9e5cabb4a6fdcba860da64d54051406ef364219c7ca10ee15",
+   "name": "cbz mx"
+  },
+  {
+   "id": "it-en_6c4b360d87",
+   "voice": "iLVmqjzCGGvqtMCk6vVQ",
+   "text": "I am hungry.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "821a89126651c36a28e155f38dfd0a291e14703a16299e8b6d2af09547715080",
+   "name": "cbz it"
+  },
+  {
+   "id": "es-en_83dd83868c",
+   "voice": "KcKr4ICZEt7dUvSeC7gx",
+   "text": "Sunrise! Finally, I can tan.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "facdd25486b53d5ea34dd66ee151fefbcbc42cc18782aafe9f59dd49a38b663e",
+   "name": "cbz es"
+  },
+  {
+   "id": "lu-en_e9c66fc557",
+   "voice": "GgV5QStPLpmkN7FOHJtY",
+   "text": "When we get home, I will buy us a new ship.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "828e0d2b7af68ff91bd863fc705995d6e8b4df971008a78aeece8e295659144e",
+   "name": "cbz lu"
+  },
+  {
+   "id": "de-en_10f1b1902e",
+   "voice": "XJeDCVLci9KGsGtVpFLM",
+   "text": "With MORE lifeboats.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "1c07ef5740387faa0fd1f7e624ce51055c0b270674ab3da0f0e22c2882bce3c4",
+   "name": "cbz de"
+  },
+  {
+   "id": "mx-en_d2f77e0075",
+   "voice": "VwFqNuzKDBHmXscEaKvX",
+   "text": "[nervous] Australia... why are you green?",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "210cb109312beef9e5cabb4a6fdcba860da64d54051406ef364219c7ca10ee15",
+   "name": "cbz mx"
+  },
+  {
+   "id": "au-en_fc276683a8",
+   "voice": "dSX8MUEljgxrFygPwhF5",
+   "text": "[growls] Sunburn, mate. Just... sunburn.",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "lu-en_843547ca92",
+   "voice": "GgV5QStPLpmkN7FOHJtY",
+   "text": "Part three?",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "828e0d2b7af68ff91bd863fc705995d6e8b4df971008a78aeece8e295659144e",
+   "name": "cbz lu"
+  },
+  {
+   "id": "br-en_dfd2aa27df",
+   "voice": "Dn7kHvEWEQXbRGLGqWJV",
+   "text": "[excited] Party!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "a799b5a75f32b85d10487392bc6e57eef5f451e8c942708eb60cd8c7aec339fa",
+   "name": "cbz br"
+  }
+ ]
+}

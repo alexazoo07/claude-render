@@ -1,1 +1,1 @@
-{"project": "cbz", "mode": "script", "args": "voices.py cbz/job_ep01.json cbz_ep01", "id": "cbz-ep01-v1"}
+{"project": "cbz", "mode": "script", "args": "voices.py cbz/job_ep02.json cbz_ep02", "id": "cbz-ep02-v1"}
