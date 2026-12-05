@@ -1,0 +1,437 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.2,
+  "text": " Estados Unidos tiene WhatsApp, Instagram, YouTube y Netflix.",
+  "words": [
+   {
+    "w": " Estados",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": " Unidos",
+    "s": 0.56,
+    "e": 0.9
+   },
+   {
+    "w": " tiene",
+    "s": 0.9,
+    "e": 1.18
+   },
+   {
+    "w": " WhatsApp,",
+    "s": 1.18,
+    "e": 1.74
+   },
+   {
+    "w": " Instagram,",
+    "s": 2.26,
+    "e": 2.68
+   },
+   {
+    "w": " YouTube",
+    "s": 3.06,
+    "e": 3.36
+   },
+   {
+    "w": " y",
+    "s": 3.36,
+    "e": 3.62
+   },
+   {
+    "w": " Netflix.",
+    "s": 3.62,
+    "e": 4.2
+   }
+  ]
+ },
+ {
+  "start": 4.62,
+  "end": 5.78,
+  "text": " Colombia tiene Rappi.",
+  "words": [
+   {
+    "w": " Colombia",
+    "s": 4.62,
+    "e": 4.86
+   },
+   {
+    "w": " tiene",
+    "s": 4.86,
+    "e": 5.18
+   },
+   {
+    "w": " Rappi.",
+    "s": 5.18,
+    "e": 5.78
+   }
+  ]
+ },
+ {
+  "start": 6.0,
+  "end": 7.7,
+  "text": " Argentina tiene Mercado Libre.",
+  "words": [
+   {
+    "w": " Argentina",
+    "s": 6.0,
+    "e": 6.46
+   },
+   {
+    "w": " tiene",
+    "s": 6.46,
+    "e": 6.78
+   },
+   {
+    "w": " Mercado",
+    "s": 6.78,
+    "e": 7.2
+   },
+   {
+    "w": " Libre.",
+    "s": 7.2,
+    "e": 7.7
+   }
+  ]
+ },
+ {
+  "start": 7.98,
+  "end": 10.32,
+  "text": " Reino Unido tiene Shazam y Deliveroo.",
+  "words": [
+   {
+    "w": " Reino",
+    "s": 7.98,
+    "e": 8.22
+   },
+   {
+    "w": " Unido",
+    "s": 8.22,
+    "e": 8.52
+   },
+   {
+    "w": " tiene",
+    "s": 8.52,
+    "e": 8.84
+   },
+   {
+    "w": " Shazam",
+    "s": 8.84,
+    "e": 9.46
+   },
+   {
+    "w": " y",
+    "s": 9.46,
+    "e": 9.7
+   },
+   {
+    "w": " Deliveroo.",
+    "s": 9.7,
+    "e": 10.32
+   }
+  ]
+ },
+ {
+  "start": 10.58,
+  "end": 12.74,
+  "text": " Francia tiene BlablaCar y Deezer.",
+  "words": [
+   {
+    "w": " Francia",
+    "s": 10.58,
+    "e": 10.94
+   },
+   {
+    "w": " tiene",
+    "s": 10.94,
+    "e": 11.24
+   },
+   {
+    "w": " BlablaCar",
+    "s": 11.24,
+    "e": 11.98
+   },
+   {
+    "w": " y",
+    "s": 11.98,
+    "e": 12.3
+   },
+   {
+    "w": " Deezer.",
+    "s": 12.3,
+    "e": 12.74
+   }
+  ]
+ },
+ {
+  "start": 13.08,
+  "end": 15.04,
+  "text": " España tiene Glovo y Wallapop.",
+  "words": [
+   {
+    "w": " España",
+    "s": 13.08,
+    "e": 13.38
+   },
+   {
+    "w": " tiene",
+    "s": 13.38,
+    "e": 13.74
+   },
+   {
+    "w": " Glovo",
+    "s": 13.74,
+    "e": 14.22
+   },
+   {
+    "w": " y",
+    "s": 14.22,
+    "e": 14.5
+   },
+   {
+    "w": " Wallapop.",
+    "s": 14.5,
+    "e": 15.04
+   }
+  ]
+ },
+ {
+  "start": 15.46,
+  "end": 16.72,
+  "text": " Alemania tiene Deepel.",
+  "words": [
+   {
+    "w": " Alemania",
+    "s": 15.46,
+    "e": 15.8
+   },
+   {
+    "w": " tiene",
+    "s": 15.8,
+    "e": 16.18
+   },
+   {
+    "w": " Deepel.",
+    "s": 16.18,
+    "e": 16.72
+   }
+  ]
+ },
+ {
+  "start": 17.04,
+  "end": 18.54,
+  "text": " Países Bajos tiene Booking.",
+  "words": [
+   {
+    "w": " Países",
+    "s": 17.04,
+    "e": 17.44
+   },
+   {
+    "w": " Bajos",
+    "s": 17.44,
+    "e": 17.7
+   },
+   {
+    "w": " tiene",
+    "s": 17.7,
+    "e": 17.96
+   },
+   {
+    "w": " Booking.",
+    "s": 17.96,
+    "e": 18.54
+   }
+  ]
+ },
+ {
+  "start": 18.8,
+  "end": 20.92,
+  "text": " Suecia tiene Spotify y Klarna.",
+  "words": [
+   {
+    "w": " Suecia",
+    "s": 18.8,
+    "e": 19.18
+   },
+   {
+    "w": " tiene",
+    "s": 19.18,
+    "e": 19.46
+   },
+   {
+    "w": " Spotify",
+    "s": 19.46,
+    "e": 20.12
+   },
+   {
+    "w": " y",
+    "s": 20.12,
+    "e": 20.46
+   },
+   {
+    "w": " Klarna.",
+    "s": 20.46,
+    "e": 20.92
+   }
+  ]
+ },
+ {
+  "start": 21.3,
+  "end": 22.34,
+  "text": " Estonia tiene Bolt.",
+  "words": [
+   {
+    "w": " Estonia",
+    "s": 21.3,
+    "e": 21.64
+   },
+   {
+    "w": " tiene",
+    "s": 21.64,
+    "e": 21.96
+   },
+   {
+    "w": " Bolt.",
+    "s": 21.96,
+    "e": 22.34
+   }
+  ]
+ },
+ {
+  "start": 22.82,
+  "end": 24.04,
+  "text": " Rusia tiene Telegram.",
+  "words": [
+   {
+    "w": " Rusia",
+    "s": 22.82,
+    "e": 23.16
+   },
+   {
+    "w": " tiene",
+    "s": 23.16,
+    "e": 23.52
+   },
+   {
+    "w": " Telegram.",
+    "s": 23.52,
+    "e": 24.04
+   }
+  ]
+ },
+ {
+  "start": 24.38,
+  "end": 27.28,
+  "text": " China tiene TikTok, WeChat y Temu.",
+  "words": [
+   {
+    "w": " China",
+    "s": 24.38,
+    "e": 24.68
+   },
+   {
+    "w": " tiene",
+    "s": 24.68,
+    "e": 25.0
+   },
+   {
+    "w": " TikTok,",
+    "s": 25.0,
+    "e": 25.58
+   },
+   {
+    "w": " WeChat",
+    "s": 25.96,
+    "e": 26.42
+   },
+   {
+    "w": " y",
+    "s": 26.42,
+    "e": 26.74
+   },
+   {
+    "w": " Temu.",
+    "s": 26.74,
+    "e": 27.28
+   }
+  ]
+ },
+ {
+  "start": 27.46,
+  "end": 29.3,
+  "text": " Corea del Sur tiene KakaoTalk.",
+  "words": [
+   {
+    "w": " Corea",
+    "s": 27.46,
+    "e": 27.76
+   },
+   {
+    "w": " del",
+    "s": 27.76,
+    "e": 27.94
+   },
+   {
+    "w": " Sur",
+    "s": 27.94,
+    "e": 28.1
+   },
+   {
+    "w": " tiene",
+    "s": 28.1,
+    "e": 28.48
+   },
+   {
+    "w": " KakaoTalk.",
+    "s": 28.48,
+    "e": 29.3
+   }
+  ]
+ },
+ {
+  "start": 29.3,
+  "end": 30.9,
+  "text": " Japón tiene Line.",
+  "words": [
+   {
+    "w": " Japón",
+    "s": 29.3,
+    "e": 30.12
+   },
+   {
+    "w": " tiene",
+    "s": 30.12,
+    "e": 30.38
+   },
+   {
+    "w": " Line.",
+    "s": 30.38,
+    "e": 30.9
+   }
+  ]
+ },
+ {
+  "start": 31.46,
+  "end": 32.56,
+  "text": " Australia tiene Canva.",
+  "words": [
+   {
+    "w": " Australia",
+    "s": 31.46,
+    "e": 31.76
+   },
+   {
+    "w": " tiene",
+    "s": 31.76,
+    "e": 32.1
+   },
+   {
+    "w": " Canva.",
+    "s": 32.1,
+    "e": 32.56
+   }
+  ]
+ }
+]
