@@ -1,0 +1,17 @@
+name: qt-fetch
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: quetiene/fetch}
+      - run: |
+          mkdir -p /tmp/f
+          while read k u; do [ -z "$k" ] && continue; ext="${u##*.}"; curl -sSL -A "WhoHasWhatBot/1.0 (render pipeline)" -o "/tmp/f/$k.$ext" "$u" || echo "FAIL $k"; sleep 1; done < quetiene/fetch/urls.txt
+          ls -la /tmp/f
+          cd /tmp/f && git init -q && git checkout -q -b out-qt-fetch && git add . && git -c user.name=bot -c user.email=bot@x commit -q -m f
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out-qt-fetch
