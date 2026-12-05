@@ -1,0 +1,31 @@
+{
+ "model": "eleven_v3",
+ "full_audio": true,
+ "lines": [
+  {
+   "id": "es-en_1f58b19539",
+   "voice": "KcKr4ICZEt7dUvSeC7gx",
+   "text": "[excited] Leave this to me. Olé!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "facdd25486b53d5ea34dd66ee151fefbcbc42cc18782aafe9f59dd49a38b663e",
+   "name": "cbz es"
+  },
+  {
+   "id": "au-en_71ac7e3fcc",
+   "voice": "dSX8MUEljgxrFygPwhF5",
+   "text": "Spain, that was beautiful, mate.",
+   "stability": 0.5,
+   "language": "en"
+  },
+  {
+   "id": "jp-en_7a571e4cfe",
+   "voice": "UznIBkKIQe3ZG2tGydre",
+   "text": "[sings] La la laaa... zombies, please dance with me!",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "9e7c5534e5efb72a5ff6f198c97f7582f43e831a5cbdd23c6f1e7e1f4c82f640",
+   "name": "cbz jp"
+  }
+ ]
+}
