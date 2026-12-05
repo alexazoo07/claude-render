@@ -1,0 +1,15 @@
+{
+ "model": "eleven_v3",
+ "full_audio": true,
+ "lines": [
+  {
+   "id": "es-en_40706b3c16",
+   "voice": "KcKr4ICZEt7dUvSeC7gx",
+   "text": "Sunrise! Finally, real sunshine.",
+   "stability": 0.5,
+   "language": "en",
+   "owner": "facdd25486b53d5ea34dd66ee151fefbcbc42cc18782aafe9f59dd49a38b663e",
+   "name": "cbz es"
+  }
+ ]
+}
