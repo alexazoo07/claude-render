@@ -1,14 +1,13 @@
-The United States has Nike, Converse, Vans and New Balance.
-Canada has Native.
-Brazil has Olympikus.
-The United Kingdom has Reebok, Gola and Hi-Tec.
-France has Le Coq Sportif and Veja.
-Spain has Joma and Munich.
-Italy has Fila, Kappa, Diadora and Lotto.
-Switzerland has On.
-Germany has Adidas and Puma.
-Denmark has Hummel and Ecco.
-Finland has Karhu.
-China has Li-Ning and Anta.
-Japan has Asics, Mizuno and Onitsuka Tiger.
-And Australia has Volley.
+The United States has Doritos, Cheetos, Pringles and Lay's.
+Mexico has Takis and Sabritas.
+The United Kingdom has Walkers, Hula Hoops and Monster Munch.
+Ireland has Tayto.
+Spain has Risi.
+Italy has San Carlo.
+Belgium has Croky.
+Germany has Chio and Funny-frisch.
+Poland has Lajkonik.
+Turkey has Ülker.
+Japan has Pocky and Calbee.
+South Korea has Pepero and Honey Butter Chip.
+And Australia has Smith's and Shapes.
