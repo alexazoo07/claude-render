@@ -1,0 +1,546 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.12,
+  "text": " The United States has Walmart, Costco, Target and Kroger.",
+  "words": [
+   {
+    "w": " The",
+    "s": 0.0,
+    "e": 0.26
+   },
+   {
+    "w": " United",
+    "s": 0.26,
+    "e": 0.62
+   },
+   {
+    "w": " States",
+    "s": 0.62,
+    "e": 1.06
+   },
+   {
+    "w": " has",
+    "s": 1.06,
+    "e": 1.34
+   },
+   {
+    "w": " Walmart,",
+    "s": 1.34,
+    "e": 1.88
+   },
+   {
+    "w": " Costco,",
+    "s": 2.22,
+    "e": 2.6
+   },
+   {
+    "w": " Target",
+    "s": 3.02,
+    "e": 3.24
+   },
+   {
+    "w": " and",
+    "s": 3.24,
+    "e": 3.52
+   },
+   {
+    "w": " Kroger.",
+    "s": 3.52,
+    "e": 4.12
+   }
+  ]
+ },
+ {
+  "start": 4.32,
+  "end": 5.44,
+  "text": " Canada has Loblaws.",
+  "words": [
+   {
+    "w": " Canada",
+    "s": 4.32,
+    "e": 4.66
+   },
+   {
+    "w": " has",
+    "s": 4.66,
+    "e": 4.94
+   },
+   {
+    "w": " Loblaws.",
+    "s": 4.94,
+    "e": 5.44
+   }
+  ]
+ },
+ {
+  "start": 6.0,
+  "end": 7.3,
+  "text": " Mexico has OXO.",
+  "words": [
+   {
+    "w": " Mexico",
+    "s": 6.0,
+    "e": 6.42
+   },
+   {
+    "w": " has",
+    "s": 6.42,
+    "e": 6.74
+   },
+   {
+    "w": " OXO.",
+    "s": 6.74,
+    "e": 7.3
+   }
+  ]
+ },
+ {
+  "start": 7.74,
+  "end": 11.04,
+  "text": " The United Kingdom has Tesco, Sainsbury's and Asda.",
+  "words": [
+   {
+    "w": " The",
+    "s": 7.74,
+    "e": 7.86
+   },
+   {
+    "w": " United",
+    "s": 7.86,
+    "e": 8.2
+   },
+   {
+    "w": " Kingdom",
+    "s": 8.2,
+    "e": 8.52
+   },
+   {
+    "w": " has",
+    "s": 8.52,
+    "e": 8.82
+   },
+   {
+    "w": " Tesco,",
+    "s": 8.82,
+    "e": 9.44
+   },
+   {
+    "w": " Sainsbury's",
+    "s": 9.66,
+    "e": 10.24
+   },
+   {
+    "w": " and",
+    "s": 10.24,
+    "e": 10.44
+   },
+   {
+    "w": " Asda.",
+    "s": 10.44,
+    "e": 11.04
+   }
+  ]
+ },
+ {
+  "start": 11.44,
+  "end": 12.84,
+  "text": " Ireland has Dunn's Stores.",
+  "words": [
+   {
+    "w": " Ireland",
+    "s": 11.44,
+    "e": 11.74
+   },
+   {
+    "w": " has",
+    "s": 11.74,
+    "e": 12.0
+   },
+   {
+    "w": " Dunn's",
+    "s": 12.0,
+    "e": 12.5
+   },
+   {
+    "w": " Stores.",
+    "s": 12.5,
+    "e": 12.84
+   }
+  ]
+ },
+ {
+  "start": 13.26,
+  "end": 16.3,
+  "text": " France has Carrefour, Orchon and Leclerc.",
+  "words": [
+   {
+    "w": " France",
+    "s": 13.26,
+    "e": 13.6
+   },
+   {
+    "w": " has",
+    "s": 13.6,
+    "e": 13.92
+   },
+   {
+    "w": " Carrefour,",
+    "s": 13.92,
+    "e": 14.54
+   },
+   {
+    "w": " Orchon",
+    "s": 14.84,
+    "e": 15.24
+   },
+   {
+    "w": " and",
+    "s": 15.24,
+    "e": 15.44
+   },
+   {
+    "w": " Leclerc.",
+    "s": 15.44,
+    "e": 16.3
+   }
+  ]
+ },
+ {
+  "start": 16.54,
+  "end": 18.2,
+  "text": " Spain has Mercadona and Dia.",
+  "words": [
+   {
+    "w": " Spain",
+    "s": 16.54,
+    "e": 16.88
+   },
+   {
+    "w": " has",
+    "s": 16.88,
+    "e": 17.14
+   },
+   {
+    "w": " Mercadona",
+    "s": 17.14,
+    "e": 17.7
+   },
+   {
+    "w": " and",
+    "s": 17.7,
+    "e": 17.96
+   },
+   {
+    "w": " Dia.",
+    "s": 17.96,
+    "e": 18.2
+   }
+  ]
+ },
+ {
+  "start": 18.72,
+  "end": 20.24,
+  "text": " Portugal has Pingo Doce.",
+  "words": [
+   {
+    "w": " Portugal",
+    "s": 18.72,
+    "e": 19.18
+   },
+   {
+    "w": " has",
+    "s": 19.18,
+    "e": 19.48
+   },
+   {
+    "w": " Pingo",
+    "s": 19.48,
+    "e": 19.82
+   },
+   {
+    "w": " Doce.",
+    "s": 19.82,
+    "e": 20.24
+   }
+  ]
+ },
+ {
+  "start": 20.78,
+  "end": 22.74,
+  "text": " Italy has Esselunga and Conad.",
+  "words": [
+   {
+    "w": " Italy",
+    "s": 20.78,
+    "e": 21.16
+   },
+   {
+    "w": " has",
+    "s": 21.16,
+    "e": 21.46
+   },
+   {
+    "w": " Esselunga",
+    "s": 21.46,
+    "e": 22.06
+   },
+   {
+    "w": " and",
+    "s": 22.06,
+    "e": 22.34
+   },
+   {
+    "w": " Conad.",
+    "s": 22.34,
+    "e": 22.74
+   }
+  ]
+ },
+ {
+  "start": 23.18,
+  "end": 25.58,
+  "text": " Germany has Aldi, Lidl and Rouet.",
+  "words": [
+   {
+    "w": " Germany",
+    "s": 23.18,
+    "e": 23.62
+   },
+   {
+    "w": " has",
+    "s": 23.62,
+    "e": 23.96
+   },
+   {
+    "w": " Aldi,",
+    "s": 23.96,
+    "e": 24.46
+   },
+   {
+    "w": " Lidl",
+    "s": 24.72,
+    "e": 25.0
+   },
+   {
+    "w": " and",
+    "s": 25.0,
+    "e": 25.28
+   },
+   {
+    "w": " Rouet.",
+    "s": 25.28,
+    "e": 25.58
+   }
+  ]
+ },
+ {
+  "start": 26.06,
+  "end": 28.22,
+  "text": " The Netherlands has Albert Heijn and Jumbo.",
+  "words": [
+   {
+    "w": " The",
+    "s": 26.06,
+    "e": 26.22
+   },
+   {
+    "w": " Netherlands",
+    "s": 26.22,
+    "e": 26.6
+   },
+   {
+    "w": " has",
+    "s": 26.6,
+    "e": 26.94
+   },
+   {
+    "w": " Albert",
+    "s": 26.94,
+    "e": 27.28
+   },
+   {
+    "w": " Heijn",
+    "s": 27.28,
+    "e": 27.56
+   },
+   {
+    "w": " and",
+    "s": 27.56,
+    "e": 27.8
+   },
+   {
+    "w": " Jumbo.",
+    "s": 27.8,
+    "e": 28.22
+   }
+  ]
+ },
+ {
+  "start": 28.22,
+  "end": 30.64,
+  "text": " Belgium has Delhaize and Kohlroet.",
+  "words": [
+   {
+    "w": " Belgium",
+    "s": 28.22,
+    "e": 28.88
+   },
+   {
+    "w": " has",
+    "s": 28.88,
+    "e": 29.24
+   },
+   {
+    "w": " Delhaize",
+    "s": 29.24,
+    "e": 29.82
+   },
+   {
+    "w": " and",
+    "s": 29.82,
+    "e": 30.1
+   },
+   {
+    "w": " Kohlroet.",
+    "s": 30.1,
+    "e": 30.64
+   }
+  ]
+ },
+ {
+  "start": 30.96,
+  "end": 32.94,
+  "text": " Switzerland has Migros and Coop.",
+  "words": [
+   {
+    "w": " Switzerland",
+    "s": 30.96,
+    "e": 31.4
+   },
+   {
+    "w": " has",
+    "s": 31.4,
+    "e": 31.74
+   },
+   {
+    "w": " Migros",
+    "s": 31.74,
+    "e": 32.18
+   },
+   {
+    "w": " and",
+    "s": 32.18,
+    "e": 32.48
+   },
+   {
+    "w": " Coop.",
+    "s": 32.48,
+    "e": 32.94
+   }
+  ]
+ },
+ {
+  "start": 33.3,
+  "end": 34.76,
+  "text": " Sweden has ICA.",
+  "words": [
+   {
+    "w": " Sweden",
+    "s": 33.3,
+    "e": 33.64
+   },
+   {
+    "w": " has",
+    "s": 33.64,
+    "e": 34.0
+   },
+   {
+    "w": " ICA.",
+    "s": 34.0,
+    "e": 34.76
+   }
+  ]
+ },
+ {
+  "start": 35.18,
+  "end": 36.6,
+  "text": " Poland has Biedronka.",
+  "words": [
+   {
+    "w": " Poland",
+    "s": 35.18,
+    "e": 35.5
+   },
+   {
+    "w": " has",
+    "s": 35.5,
+    "e": 35.8
+   },
+   {
+    "w": " Biedronka.",
+    "s": 35.8,
+    "e": 36.6
+   }
+  ]
+ },
+ {
+  "start": 36.94,
+  "end": 38.06,
+  "text": " Japan has Aon.",
+  "words": [
+   {
+    "w": " Japan",
+    "s": 36.94,
+    "e": 37.32
+   },
+   {
+    "w": " has",
+    "s": 37.32,
+    "e": 37.68
+   },
+   {
+    "w": " Aon.",
+    "s": 37.68,
+    "e": 38.06
+   }
+  ]
+ },
+ {
+  "start": 38.6,
+  "end": 40.64,
+  "text": " And Australia has Woolworths and Kohl's.",
+  "words": [
+   {
+    "w": " And",
+    "s": 38.6,
+    "e": 38.84
+   },
+   {
+    "w": " Australia",
+    "s": 38.84,
+    "e": 39.18
+   },
+   {
+    "w": " has",
+    "s": 39.18,
+    "e": 39.56
+   },
+   {
+    "w": " Woolworths",
+    "s": 39.56,
+    "e": 40.08
+   },
+   {
+    "w": " and",
+    "s": 40.08,
+    "e": 40.28
+   },
+   {
+    "w": " Kohl's.",
+    "s": 40.28,
+    "e": 40.64
+   }
+  ]
+ }
+]
