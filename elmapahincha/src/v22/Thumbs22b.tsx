@@ -318,3 +318,20 @@ export const U8: React.FC = () => (
 	</AbsoluteFill>
 );
 export const T22_U = [U1, U2, U3, U4, U5, U6, U7, U8];
+// "¿Qué pasaría si Latinoamérica recuperara su territorio perdido?" · U7 style
+const LostV: React.FC<{two?: boolean; title?: 'a' | 'b'}> = ({two = true, title = 'a'}) => (
+	<AbsoluteFill><Fonts />
+		<Bg cam={{x: 1850, y: 520, z: 1.4}} dark={0.25} mood="panic" />
+		<RightClip><Storm /></RightClip>
+		<SplitBolt x={960} />
+		<StickerX k="USA" w={two ? 600 : 700} x={two ? 400 : 450} y={two ? 430 : 560} m="terror" look={[0.6, 0]} rot={-6} />
+		{two && <StickerX k="ENG" w={300} x={640} y={790} m="shock" look={[0.6, 0]} rot={5} />}
+		<UnionX h={840} x={1450} y={600} m="rage" glow="#B46BFF" look={[-0.6, 0]} />
+		{title === 'a'
+			? <TT parts={[['¿RECUPERA SU'], ['TERRITORIO?', YEL]]} size={112} style={{top: 20}} />
+			: <TT parts={[['¿Y SI LO'], ['RECUPERA TODO?', YEL]]} size={112} style={{top: 20}} />}
+	</AbsoluteFill>
+);
+export const LOST1: React.FC = () => <LostV />;
+export const LOST2: React.FC = () => <LostV two={false} />;
+export const LOST3: React.FC = () => <LostV title="b" />;
