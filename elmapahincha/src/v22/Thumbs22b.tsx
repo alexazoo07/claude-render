@@ -335,3 +335,15 @@ const LostV: React.FC<{two?: boolean; title?: 'a' | 'b'}> = ({two = true, title 
 export const LOST1: React.FC = () => <LostV />;
 export const LOST2: React.FC = () => <LostV two={false} />;
 export const LOST3: React.FC = () => <LostV title="b" />;
+export const LOST4: React.FC = () => (
+	<AbsoluteFill><Fonts />
+		<Bg cam={{x: 1850, y: 520, z: 1.4}} dark={0.25} mood="panic" />
+		<RightClip><Storm /></RightClip>
+		<SplitBolt x={960} />
+		<StickerX k="USA" w={780} x={450} y={390} m="terror" look={[0.6, 0]} rot={-6} face={0.8} />
+		<StickerX k="ENG" w={440} x={560} y={730} m="shock" look={[0.6, 0]} rot={6} face={0.75} />
+		<UnionX h={760} x={1450} y={560} m="rage" glow="#B46BFF" look={[-0.6, 0]} />
+		<TT parts={[['¿Y SI RECUPERA']]} size={118} style={{top: 18}} />
+		<TT parts={[['SU TERRITORIO?', YEL]]} size={130} style={{top: 905}} />
+	</AbsoluteFill>
+);
