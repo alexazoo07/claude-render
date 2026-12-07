@@ -1,0 +1,186 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "c2b",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "¡Así, así! ¡Arrancamos con todo, parce!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d1c",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Perú se defiende con todo... Paraguay toca, toca, y busca el hueco.",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d2",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol, gol de Paraguay! ¡Minuto setenta y siete!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d2b",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Y tres minutos después... otro! ¡Dos a cero!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e0",
+"voice": "w1rsvPqUG3rlqfR8qlTU",
+"text": "Acá abajo hay demasiado aire, jovencito... y me mareo igual.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e1b",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "Tranquilo, abuelo. En el segundo tiempo vas a ver lo que es bueno.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e2",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Y nada más volver, gol de Brasil!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e2b",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Y tres minutos después, el segundo! ¡Brasil no perdona!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f2c",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Remate de Uruguay... y atajó Chile! ¡Sigue el cero a cero!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t0",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Diez goles en la primera jornada... y la mitad, en Barranquilla.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y abajo del todo, Venezuela: la peor diferencia de goles de la jornada.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Colombia y Brasil ganaron, pero suben poco: el Elo ya esperaba que ganaran en casa.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el líder, Colombia, ¿qué responde?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q7",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "Que la cumbia no para, parce. Nos vemos en La Paz.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k1b",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Venezuela contra Ecuador y Chile contra Paraguay: casi parejos. Cualquiera puede ganar.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}

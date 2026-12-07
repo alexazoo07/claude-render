@@ -5,32 +5,32 @@ import {Fonts, LILITA, RUBIK} from '../fonts';
 import {Atlas, Fill, BEIGE, INK, toScreen, FaceMood} from '../v12/Atlas';
 import {WCam} from '../v5/WorldLayer5';
 import {BallI, Bubble, Chip, Title, Trophy, Confetti, Stamp, clamp01, easeOut, easeInOut, backOut, blinkAt, YEL, CREAM} from '../abr/VideoAbr';
-import {PitchBG, PlayersLayer, playersAt, ballWorld, Play, PCam, PL, PW} from './Pitch';
+import {PCam} from './Pitch';
+import {simulateSync, SimOut, SimEvent, Team} from './Sim';
+import {SimPitch, Board, pitchCam, tOf} from './SimView';
 import SCRIPT from './script.json';
 import VO from './vo.json';
-import ELO from './elo.json';
+import WT from './wt.json';
 
 export const FPS = 60;
 export const F = (s: number) => Math.round(s * FPS);
 const vd = (id: string) => (VO as Record<string, number>)[id] ?? 2.0;
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
+const hsh = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 
-// ------------------------------------------------------------------ teams
-type K = 'ARG' | 'BRA' | 'COL' | 'URY' | 'ECU' | 'PRY' | 'CHL' | 'PER' | 'VEN' | 'BOL';
-export const TEAMS: Record<K, {n: string; f: string; c: [string, string]; city: string; elo: number}> = {
-	ARG: {n: 'ARGENTINA', f: 'ar', c: ['#74ACDF', '#FFFFFF'], city: 'Buenos Aires', elo: 0},
-	BRA: {n: 'BRASIL', f: 'br', c: ['#FFDF00', '#009C3B'], city: 'Río de Janeiro', elo: 0},
-	COL: {n: 'COLOMBIA', f: 'co', c: ['#FCD116', '#003893'], city: 'Barranquilla', elo: 0},
-	URY: {n: 'URUGUAY', f: 'uy', c: ['#7CB9E8', '#FFFFFF'], city: 'Montevideo', elo: 0},
-	ECU: {n: 'ECUADOR', f: 'ec', c: ['#FFDD00', '#034EA2'], city: 'Quito', elo: 0},
-	PRY: {n: 'PARAGUAY', f: 'py', c: ['#D52B1E', '#FFFFFF'], city: 'Asunción', elo: 0},
-	CHL: {n: 'CHILE', f: 'cl', c: ['#D52B1E', '#0039A6'], city: 'Santiago', elo: 0},
-	PER: {n: 'PERÚ', f: 'pe', c: ['#D91023', '#FFFFFF'], city: 'Lima', elo: 0},
-	VEN: {n: 'VENEZUELA', f: 've', c: ['#7B1E2B', '#FFCC00'], city: 'Caracas', elo: 0},
-	BOL: {n: 'BOLIVIA', f: 'bo', c: ['#007934', '#F9E300'], city: 'La Paz', elo: 0},
+type K = 'ARG' | 'BRA' | 'COL' | 'URY' | 'ECU' | 'PRY' | 'CHL' | 'VEN' | 'PER' | 'BOL';
+export const TEAMS: Record<K, {n: string; f: string; c: [string, string]; city: string; elo: number; elo2: number}> = {
+	ARG: {n: 'ARGENTINA', f: 'ar', c: ['#75AADB', '#FFFFFF'], city: 'Buenos Aires', elo: 2237, elo2: 2221},
+	BRA: {n: 'BRASIL', f: 'br', c: ['#FEDD00', '#009C3B'], city: 'Río de Janeiro', elo: 2071, elo2: 2075},
+	COL: {n: 'COLOMBIA', f: 'co', c: ['#FCD116', '#003893'], city: 'Barranquilla', elo: 2073, elo2: 2081},
+	URY: {n: 'URUGUAY', f: 'uy', c: ['#5CBFEB', '#FFFFFF'], city: 'Montevideo', elo: 1968, elo2: 1976},
+	ECU: {n: 'ECUADOR', f: 'ec', c: ['#FFD100', '#034EA2'], city: 'Quito', elo: 1952, elo2: 1968},
+	PRY: {n: 'PARAGUAY', f: 'py', c: ['#D52B1E', '#FFFFFF'], city: 'Asunción', elo: 1944, elo2: 1954},
+	CHL: {n: 'CHILE', f: 'cl', c: ['#D52B1E', '#0039A6'], city: 'Santiago', elo: 1814, elo2: 1806},
+	VEN: {n: 'VENEZUELA', f: 've', c: ['#7A1F2B', '#FFCC00'], city: 'Caracas', elo: 1807, elo2: 1799},
+	PER: {n: 'PERÚ', f: 'pe', c: ['#D91023', '#FFFFFF'], city: 'Lima', elo: 1766, elo2: 1756},
+	BOL: {n: 'BOLIVIA', f: 'bo', c: ['#007A33', '#F9E300'], city: 'La Paz', elo: 1696, elo2: 1692},
 };
-const EN: Record<string, K> = {Argentina: 'ARG', Brazil: 'BRA', Colombia: 'COL', Uruguay: 'URY', Ecuador: 'ECU', Paraguay: 'PRY', Chile: 'CHL', Peru: 'PER', Venezuela: 'VEN', Bolivia: 'BOL'};
-for (const [n, v] of Object.entries(ELO as Record<string, number>)) TEAMS[EN[n]].elo = v;
 export const BY_ELO = (Object.keys(TEAMS) as K[]).sort((a, b) => TEAMS[b].elo - TEAMS[a].elo);
 
 // ------------------------------------------------------------------ timeline
@@ -38,22 +38,31 @@ type Who = 'N' | 'R' | K;
 export type Line = {id: string; who: Who; text: string; at: number; dur: number};
 export type Seg = {t: string; st: number; len: number; lines: Line[]};
 const SCR = SCRIPT as unknown as [string, [string, Who, string][]][];
-export const BUILD = ['hook', 'reglas', 'presenta', 'm1'];
-const PRE: Record<string, number> = {hook: 0.8, reglas: 0.5, presenta: 0.6, m1: 1.0};
+export const BUILD = ['hook', 'reglas', 'presenta', 'm1', 'm2', 'm3', 'm4', 'm5', 'tabla', 'elo', 'prensa', 'pronostico', 'cierre'];
+const DROP = ['z1'];
+const PRE: Record<string, number> = {hook: 0.8, reglas: 0.5, presenta: 0.6, m1: 1.0, m2: 0.6, m3: 0.6, m4: 0.6, m5: 0.6, tabla: 0.8, elo: 0.6, prensa: 0.8, pronostico: 0.6, cierre: 0.6};
 const GAP: Record<string, number> = {
-	h1: 0.4, h2: 0.8, h3: 0.3, h4: 0.9, h5: 0.6, h6: 0.3,
+	h1: 0.4, h2: 0.8, h3: 1.5, h4: 0.9, h5: 0.6, h6: 0.3,
 	r1: 0.4, r2: 0.3,
 	p1: 0.3, pARG: 0.35, pCOL: 0.35, pBRA: 0.35, pURY: 0.35, pECU: 0.35, pPRY: 0.35, pCHL: 0.35, pVEN: 0.35, pPER: 0.35, pBOL: 0.45,
-	a1: 2.4, a2: 1.0, a3: 0.2, a4: 2.2, a5: 0.2, a6: 2.6, a7: 0.3, a8: 0.2,
+	a0: 0.3, a0b: 0.9, a1: 0.6, a2: 0.5, a2b: 1.6, a3: 0.2, a4: 1.4, a4b: 0.2, a4c: 1.6, a5: 0.2, a6: 2.0, a6b: 0.3, a6c: 2.4, a7: 0.3, a8: 0.2,
+	c1: 0.2, c1b: 0.2, c1c: 1.4, c2: 1.6, c3: 0.2, c3b: 1.4, c4: 0.2, c5: 0.3, c5b: 1.6, c6: 0.3, c7: 0.2,
+	d1: 0.3, d1b: 1.6, d2: 0.5, d3: 0.3,
+	e0: 0.4, e1: 1.8, e2: 0.4, e3: 0.2,
+	f1: 0.3, f1b: 0.8, f2: 0.4, f2b: 0.4, f3: 1.2, f4: 0.4, f5: 0.3,
+	t1: 0.4, t2: 0.5, t3: 0.4, t4: 0.2,
+	g1: 0.3, g2: 0.5, g3: 0.3,
+	q1: 0.5, q2: 0.3, q3: 0.8, q4: 0.3,
+	k1: 0.6, k2: 0.3, k3: 0.7, k4: 0.3, k5: 0.7, k6: 0.3,
 };
-const TAIL: Record<string, number> = {hook: 2.2, reglas: 0.6, presenta: 0.4, m1: 1.0};
+const TAIL: Record<string, number> = {hook: 2.2, reglas: 0.6, presenta: 0.4, m1: 1.2, m2: 1.0, m3: 1.0, m4: 1.0, m5: 1.2, tabla: 1.0, elo: 0.8, prensa: 1.0, pronostico: 0.8, cierre: 3.0};
 export const SEGS: Seg[] = [];
 let T = 0;
 for (const [t, ls] of SCR) {
 	if (!BUILD.includes(t)) continue;
 	let a = PRE[t] ?? 0.5;
 	const lines: Line[] = [];
-	for (const [id, who, text] of ls) { lines.push({id, who, text, at: a, dur: vd(id)}); a += vd(id) + (GAP[id] ?? 0.3); }
+	for (const [id, who, text] of ls) { if (DROP.includes(id)) continue; lines.push({id, who, text, at: a, dur: vd(id)}); a += vd(id) + (GAP[id] ?? 0.3); }
 	const len = F(a + (TAIL[t] ?? 0.6));
 	SEGS.push({t, st: T, len, lines});
 	T += len;
@@ -61,51 +70,127 @@ for (const [t, ls] of SCR) {
 export const TOTAL = T;
 const segAt = (f: number) => { let lo = 0, hi = SEGS.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (SEGS[m].st <= f) lo = m; else hi = m - 1; } return lo; };
 const segOf = (t: string) => SEGS.find((s) => s.t === t)!;
+const segEnd = (t: string) => segOf(t).st + segOf(t).len;
 export const LS = (id: string) => { for (const s of SEGS) { const l = s.lines.find((q) => q.id === id); if (l) return s.st + F(l.at); } return 1e9; };
 export const LE = (id: string) => LS(id) + F(vd(id));
 const lineAt = (f: number) => { const s = SEGS[segAt(f)]; return s.lines.find((l) => f >= s.st + F(l.at) && f < s.st + F(l.at + l.dur)); };
 const talkOf = (f: number, who: Who) => { const l = lineAt(f); if (!l || l.who !== who) return 0; const u = f - LS(l.id); if (u > F(l.dur) - 4) return 0; return 0.5 + 0.5 * Math.sin(u * 0.9) * Math.sin(u * 0.37 + 1); };
 const textOf = (id: string) => { for (const s of SEGS) { const l = s.lines.find((q) => q.id === id); if (l) return l.text; } return ''; };
-
-// ------------------------------------------------------------------ plays for Argentina–Ecuador
-// shot / header lands on a given word fraction of the commentary line
 const at = (id: string, frac: number) => LS(id) + F(vd(id) * frac);
-const P_KICK: Play = {att: 'h', t0: 0, out: 'none', end: 0, evs: [
-	{t: 0, x: 52.5, y: 34, who: 9}, {t: 24, x: 46, y: 30, who: 6, kind: 'pass'}, {t: 60, x: 40, y: 14, who: 5, kind: 'pass'}, {t: 95, x: 34, y: 24, who: 2, kind: 'pass'},
-	{t: 130, x: 47, y: 38, who: 7, kind: 'pass'}, {t: 165, x: 56, y: 52, who: 10, kind: 'pass'}, {t: 200, x: 62, y: 56, who: 10, kind: 'dribble'}, {t: 235, x: 52, y: 40, who: 6, kind: 'pass'},
-	{t: 270, x: 60, y: 22, who: 8, kind: 'pass'}, {t: 300, x: 66, y: 20, who: 8, kind: 'dribble'}, {t: 335, x: 55, y: 34, who: 6, kind: 'pass'}, {t: 370, x: 47, y: 50, who: 7, kind: 'pass'},
-	{t: 405, x: 58, y: 46, who: 9, kind: 'pass'}, {t: 440, x: 50, y: 30, who: 6, kind: 'pass'}, {t: 480, x: 57, y: 16, who: 8, kind: 'pass'}, {t: 520, x: 49, y: 26, who: 5, kind: 'pass'}]};
-const mkPost = (shotAt: number): Play => {
-	const s = 112;
-	return {att: 'h', t0: shotAt - s, out: 'post', end: s + 70, evs: [
-		{t: 0, x: 50, y: 40, who: 6}, {t: 26, x: 60, y: 52, who: 10, kind: 'pass'}, {t: 52, x: 70, y: 50, who: 10, kind: 'dribble'},
-		{t: 78, x: 80, y: 38, who: 9, kind: 'pass'}, {t: 96, x: 86, y: 33, who: 9, kind: 'dribble'}, {t: s, x: 105, y: 30.4, z: 1.6, who: 9, kind: 'shot'}]};
+// word timing (whisper, already shifted to the trimmed clip); fallback = fraction of the line
+const nrm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9ñ]/g, '');
+const atw = (id: string, word: string, frac: number, end = false, nth = 0) => {
+	const w = (WT as Record<string, [string, number, number][]>)[id];
+	if (w) { const q = w.filter((x) => nrm(x[0]).includes(word)); if (q[nth]) return LS(id) + F(end ? q[nth][2] : q[nth][1]); }
+	return at(id, frac);
 };
-const mkSave = (shotAt: number): Play => {
-	const s = 108;
-	return {att: 'h', t0: shotAt - s, out: 'save', end: s + 70, evs: [
-		{t: 0, x: 56, y: 30, who: 6}, {t: 28, x: 70, y: 14, who: 8, kind: 'pass'}, {t: 60, x: 88, y: 10, who: 8, kind: 'dribble'},
-		{t: 92, x: 98, y: 34, z: 2.2, who: 9, kind: 'cross'}, {t: s, x: 105, y: 37.5, z: 1.8, who: 9, kind: 'head'}]};
+
+// ------------------------------------------------------------------ the five matches (continuous simulations)
+type Clock = [number, number][];
+type MatchDef = {seg: string; h: K; a: K; st0: number; S: SimOut; clock: Clock; resets: number[]; end: number; events: SimEvent[]};
+const mkMatch = (seg: string, h: K, a: K, st0: number, seed: number, start: Team, evs: (Omit<SimEvent, 't'> & {t: number})[], resets: {t: number; team: Team; mode?: 'kick' | 'attack'}[], clock: Clock, end: number): MatchDef => {
+	const s = segOf(seg);
+	const frames = s.st + s.len - st0 + 4;
+	const events = evs.map((e) => ({...e, t: e.t - st0}));
+	const S = simulateSync({frames, seed, start, events, resets: resets.map((r) => ({...r, t: r.t - st0})), endAt: end - st0});
+	return {seg, h, a, st0, S, clock, resets: resets.map((r) => r.t), end, events};
 };
-const P_ECU: Play = {att: 'a', t0: 0, out: 'none', end: 0, evs: [
-	{t: 0, x: 40, y: 34, who: 6}, {t: 30, x: 48, y: 18, who: 8, kind: 'pass'}, {t: 62, x: 58, y: 16, who: 8, kind: 'dribble'}, {t: 95, x: 52, y: 36, who: 6, kind: 'pass'},
-	{t: 130, x: 60, y: 50, who: 10, kind: 'pass'}, {t: 165, x: 66, y: 48, who: 10, kind: 'dribble'}, {t: 200, x: 56, y: 34, who: 9, kind: 'pass'}, {t: 240, x: 46, y: 26, who: 5, kind: 'pass'},
-	{t: 280, x: 52, y: 44, who: 7, kind: 'pass'}, {t: 320, x: 60, y: 30, who: 9, kind: 'pass'}]};
-type Sched = {p: Play; from: number; to: number; min: [number, number]};
-const m1Sched = (): Sched[] => {
-	if (!BUILD.includes('m1')) return [];
-	const s = segOf('m1');
-	const post = mkPost(at('a3', 0.5)), save = mkSave(at('a5', 0.52));
-	return [
-		{p: {...P_KICK, t0: s.st}, from: s.st, to: post.t0, min: [1, 18]},
-		{p: post, from: post.t0, to: LS('a5') - 20, min: [23, 24]},
-		{p: save, from: LS('a5') - 20 < save.t0 ? save.t0 : LS('a5') - 20, to: LS('a7') - 10, min: [61, 62]},
-		{p: {...P_ECU, t0: LS('a7') - 10}, from: LS('a7') - 10, to: s.st + s.len, min: [90, 93]},
-	];
+const minuteAt = (M: MatchDef, f: number) => {
+	const c = M.clock;
+	if (f <= c[0][0]) return c[0][1];
+	for (let i = 1; i < c.length; i++) if (f < c[i][0]) return lerp(c[i - 1][1], c[i][1], (f - c[i - 1][0]) / Math.max(1, c[i][0] - c[i - 1][0]));
+	return c[c.length - 1][1];
 };
-const SCHED = m1Sched();
-// whistle frame
-const WHISTLE = BUILD.includes('m1') ? at('a7', 0.62) : 1e9;
+const minLabel = (M: MatchDef, f: number) => {
+	if (f >= M.end) return 'FINAL';
+	const m = Math.floor(minuteAt(M, f)) + 1;
+	return m > 90 ? `90+${m - 90}'` : `${m}'`;
+};
+const scoreAt = (M: MatchDef, f: number): [number, number] => {
+	let h = 0, a = 0;
+	for (const g of M.S.goals) if (M.st0 + g.t + 6 <= f) { if (g.team === 'h') h++; else a++; }
+	return [h, a];
+};
+const goalFrames = (M: MatchDef) => M.S.goals.map((g) => ({f: M.st0 + g.t, team: g.team}));
+
+let M1: MatchDef, M2: MatchDef, M3: MatchDef, M4: MatchDef, M5: MatchDef;
+{
+	// 1) Argentina 0-0 Ecuador: post, Ecuador counter, header saved
+	const K0 = LE('a0b') + F(0.45);
+	const post = atw('a3', 'palo', 0.45), ecu = atw('a4b', 'saca', 0.8), hdr = atw('a5', 'vuela', 0.5), wh = atw('a7', 'termina', 0.62);
+	M1 = mkMatch('m1', 'ARG', 'ECU', K0, 11, 'h', [
+		{t: post, team: 'h', kind: 'shot', out: 'post', side: 1},
+		{t: ecu, team: 'a', kind: 'shot', out: 'save', side: -1},
+		{t: hdr, team: 'h', kind: 'header', out: 'save', side: 1},
+	], [], [[K0, 0], [post, 23], [ecu, 38], [hdr, 61], [LS('a6b'), 66], [LS('a7'), 89.5], [wh, 93]], wh);
+}
+{
+	// 2) Colombia 4-1 Venezuela: five goals, the cuts are hidden by wipes + minute cards
+	const s = segOf('m2');
+	const S0 = s.st + F(0.3);
+	const g1 = atw('c2', 'gol', 0.1), g2 = atw('c3', 'otro', 0.5), g3 = atw('c4', 'gol', 0.6), g4 = atw('c6', 'perdona', 0.2, true), g5 = atw('c6', 'cuarto', 0.88);
+	const r1 = LE('c2') + F(0.5), r2 = LE('c3b') + F(0.25), r3 = g4 - F(2.6), r4 = g5 - F(2.4);
+	const end = LS('c7') - F(0.1);
+	M2 = mkMatch('m2', 'COL', 'VEN', S0, 23, 'h', [
+		{t: g1, team: 'h', kind: 'shot', out: 'goal', side: -1},
+		{t: g2, team: 'h', kind: 'shot', out: 'goal', side: 1},
+		{t: g3, team: 'a', kind: 'header', out: 'goal', side: -1},
+		{t: g4, team: 'h', kind: 'shot', out: 'goal', side: 1},
+		{t: g5, team: 'h', kind: 'header', out: 'goal', side: -1},
+	], [{t: r1, team: 'h', mode: 'attack'}, {t: r2, team: 'a', mode: 'attack'}, {t: r3, team: 'h', mode: 'attack'}, {t: r4, team: 'h', mode: 'attack'}],
+	[[S0, 0], [g1, 0.6], [r1 - 1, 1.2], [r1, 9.5], [g2, 10.4], [r2 - 1, 11], [r2, 14], [g3, 14.6], [r3 - 1, 16], [r3, 30], [g4, 30.5], [r4 - 1, 31.5], [r4, 78.2], [g5, 78.6], [end, 89.9]], end);
+}
+{
+	// 3) Paraguay 2-0 Perú: tactics board, 77' and 80'
+	const s = segOf('m3');
+	const S0 = s.st + F(0.3);
+	const g1 = atw('d2', 'paraguay', 0.15, true), g2 = atw('d2', 'otro', 0.72);
+	const r1 = g1 + F(1.1);
+	const end = segEnd('m3') - F(0.6);
+	M3 = mkMatch('m3', 'PRY', 'PER', S0, 37, 'h', [
+		{t: g1, team: 'h', kind: 'shot', out: 'goal', side: 1},
+		{t: g2, team: 'h', kind: 'header', out: 'goal', side: -1},
+	], [{t: r1, team: 'h', mode: 'attack'}], [[S0, 52], [LS('d1b'), 68], [g1, 76.4], [r1 - 1, 77], [r1, 79], [g2, 79.6], [end, 90]], end);
+}
+{
+	// 4) Brasil 2-0 Bolivia: first half, half time, two quick goals
+	const s = segOf('m4');
+	const S0 = s.st + F(0.3);
+	const HT = LE('e1') + F(0.1);
+	const g1 = atw('e2', 'gol', 0.3), g2 = atw('e2', 'segundo', 0.85);
+	const r0 = HT + F(0.9), r1 = g1 + F(1.2);
+	const end = segEnd('m4') - F(0.6);
+	M4 = mkMatch('m4', 'BRA', 'BOL', S0, 41, 'a', [
+		{t: g1, team: 'h', kind: 'shot', out: 'goal', side: -1},
+		{t: g2, team: 'h', kind: 'shot', out: 'goal', side: 1},
+	], [{t: r0, team: 'h', mode: 'attack'}, {t: r1, team: 'h', mode: 'attack'}], [[S0, 10], [HT, 44.9], [r0 - 1, 44.9], [r0, 45], [g1, 45.7], [r1 - 1, 46.5], [r1, 48], [g2, 48.6], [end, 62]], end);
+}
+{
+	// 5) Uruguay 1-0 Chile: siege, a save, the 88' header
+	const s = segOf('m5');
+	const S0 = s.st + F(0.3);
+	const sv = at('f2', 0.82), g = atw('f4', 'gol', 0.36);
+	M5 = mkMatch('m5', 'URY', 'CHL', S0, 53, 'h', [
+		{t: sv, team: 'h', kind: 'shot', out: 'save', side: -1},
+		{t: g, team: 'h', kind: 'header', out: 'goal', side: 1},
+	], [], [[S0, 62], [LS('f2'), 84.2], [g, 87.4], [segEnd('m5'), 90]], segEnd('m5') + 999);
+}
+export const MATCHES = [M1, M2, M3, M4, M5];
+const REPLAY0 = LE('f4') + F(0.15);
+
+// ------------------------------------------------------------------ press flashes
+const FLASHES: {f: number; x: number; y: number}[] = [];
+{
+	const s = segOf('prensa');
+	let f = s.st + 20;
+	let i = 0;
+	while (f < s.st + s.len - 20) {
+		const busy = (f >= LS('q2') && f < LE('q3')) || (f >= LS('q4') && f < LE('q5'));
+		FLASHES.push({f, x: 200 + hsh(i * 3.1) * 1520, y: 760 + hsh(i * 7.7) * 260});
+		f += Math.round((busy ? 14 : 30) + hsh(i * 11.3) * (busy ? 26 : 50));
+		i++;
+	}
+}
 
 // ------------------------------------------------------------------ audio cues
 export const ligaCues = () => {
@@ -118,31 +203,46 @@ export const ligaCues = () => {
 	sfx.push([h.st + F(0.1), 'LG:anthem_horn', 0.55]);
 	for (let j = 0; j < 10; j++) sfx.push([LS('h1') + F(0.15) + j * 6, 'sfx3/mpop', 0.3]);
 	sfx.push([LS('h1') + F(vd('h1') * 0.8), 'sfx3/boomimp', 0.5]);
-	sfx.push([at('h2', 0.25), 'LG:post_hit', 0.6]);
-	sfx.push([at('h2', 0.25) + 4, 'LG:near_miss', 0.5]);
+	// hook clips: same sounds as in the matches
+	const hp = hookPost(), hg = hookGoal();
+	sfx.push([LS('h2') - F(0.3), 'LG:crowd_loop', 0.25]);
+	sfx.push([hp, 'LG:post_hit', 0.65]);
+	sfx.push([hp + 4, 'LG:near_miss', 0.5]);
 	sfx.push([LS('h3') + 4, 'sfx3/deephit', 0.45]);
-	sfx.push([at('h4', 0.15), 'LG:net', 0.6]);
-	sfx.push([at('h4', 0.15), 'LG:goal_roar', 0.5]);
+	sfx.push([hookDStart() + 2, 'LG:crowd_loop', 0.25]);
+	sfx.push([hg, 'LG:net', 0.6]);
+	sfx.push([hg, 'LG:goal_roar', 0.5]);
 	sfx.push([LS('h5') + F(vd('h5') * 0.55), 'sfx3/trumpet', 0.4]);
 	sfx.push([LS('h6') + F(vd('h6') * 0.62), 'sfx3/impact', 0.6]);
-	// reglas / presenta
 	sfx.push([LS('r1') + 10, 'sfx3/uipop', 0.4]);
 	sfx.push([LS('r2') + 10, 'sfx3/uipop', 0.4]);
 	for (const k of BY_ELO) sfx.push([LS('p' + k) - 6, 'sfx3/swish', 0.35]);
-	// match 1
-	if (BUILD.includes('m1')) {
-		const s = segOf('m1');
-		for (let t = s.st; t < s.st + s.len; t += F(21)) sfx.push([t, 'LG:crowd_loop', 0.35]);
-		sfx.push([s.st + F(0.6), 'LG:whistle_short', 0.6]);
-		sfx.push([LS('a2') + 8, 'sfx3/uipop', 0.4]);
-		const post = SCHED[1].p, save = SCHED[2].p;
-		for (const pl of [post, save]) for (const e of pl.evs.slice(1)) sfx.push([pl.t0 + e.t - 2, 'LG:kick', 0.35]);
-		sfx.push([post.t0 + post.evs[post.evs.length - 1].t, 'LG:post_hit', 0.7]);
-		sfx.push([post.t0 + post.evs[post.evs.length - 1].t + 3, 'LG:near_miss', 0.55]);
-		sfx.push([save.t0 + save.evs[save.evs.length - 1].t + 2, 'LG:save_crowd', 0.55]);
-		sfx.push([WHISTLE, 'LG:whistle_end', 0.65]);
+	// matches
+	for (const M of MATCHES) {
+		const s = segOf(M.seg);
+		for (let t = s.st; t < s.st + s.len; t += F(21)) sfx.push([t, 'LG:crowd_loop', M.seg === 'm3' ? 0.22 : 0.33]);
+		sfx.push([M.st0 - 6, 'LG:whistle_short', 0.55]);
+		let last = -99;
+		for (const t of M.S.touches) { const f = M.st0 + t; if (f - last < 9 || f >= M.end) continue; last = f; if (M.seg === 'm5' && f >= REPLAY0) continue; sfx.push([f - 1, 'LG:kick', 0.28]); }
+		for (const t of M.S.post) { sfx.push([M.st0 + t, 'LG:post_hit', 0.7]); sfx.push([M.st0 + t + 3, 'LG:near_miss', 0.55]); }
+		for (const t of M.S.saves) sfx.push([M.st0 + t + 2, 'LG:save_crowd', 0.55]);
+		for (const g of goalFrames(M)) { sfx.push([g.f, 'LG:net', 0.6]); sfx.push([g.f + 2, 'LG:goal_roar', 0.55]); }
+		for (const r of M.resets) sfx.push([r - 8, 'sfx3/whhigh', 0.3]);
+		if (M.end < s.st + s.len) sfx.push([M.end, 'LG:whistle_end', 0.6]);
 	}
-	return {total: TOTAL, sfx, music: [[0, 'm_tense'], [segOf('reglas').st, 'Hyperfun'], ...(BUILD.includes('m1') ? [[segOf('m1').st, 'NONE']] : [])]};
+	sfx.push([LS('a2') + 8, 'sfx3/uipop', 0.4]);
+	sfx.push([LE('e1') + F(0.1), 'LG:whistle_end', 0.5]);
+	sfx.push([REPLAY0, 'sfx3/whhigh', 0.4]);
+	// tabla / elo / prensa / pronostico / cierre
+	for (let i = 0; i < 10; i++) sfx.push([LS('t1') + 6 + i * 5, 'sfx3/mpop', 0.22]);
+	sfx.push([atw('t2', 'colombia', 0.85), 'sfx3/trumpet', 0.4]);
+	sfx.push([LS('t4') + 4, 'sfx3/deephit', 0.4]);
+	for (const k of BY_ELO) sfx.push([LS('g1') + F(0.3) + BY_ELO.indexOf(k) * 7, 'sfx3/uipop', 0.2]);
+	for (const fl of FLASHES) sfx.push([fl.f, 'LG:cam_flash', 0.3]);
+	for (const id of ['k1', 'k2', 'k4', 'k6']) sfx.push([LS(id) - 6, 'sfx3/swish', 0.35]);
+	sfx.push([LS('z2') + F(vd('z2') * 0.55), 'sfx3/uipop', 0.45]);
+	const music: [number, string][] = [[0, 'm_tense'], [segOf('reglas').st, 'Hyperfun'], [segOf('m1').st, 'NONE'], [segOf('tabla').st, 'Carefree'], [segOf('prensa').st, 'Sneaky_Snitch'], [segOf('pronostico').st, 'Run_Amok'], [segOf('cierre').st, 'm_triumph']];
+	return {total: TOTAL, sfx, music};
 };
 
 // ------------------------------------------------------------------ shared UI
@@ -155,7 +255,6 @@ const LeagueLogo: React.FC<{s?: number; p?: number}> = ({s = 1, p = 1}) => (
 	</div>
 );
 const Wipe: React.FC<{u: number}> = ({u}) => {
-	// stinger between scenes: diagonal bars in league colours with the ball
 	if (u < -14 || u > 14) return null;
 	const k = (u + 14) / 28;
 	const cols = ['#13306B', '#FFD23F', '#E2453C', '#13306B'];
@@ -180,10 +279,9 @@ export const ScoreBug: React.FC<{h: K; a: K; gh: number; ga: number; min: string
 				</div>
 			</React.Fragment>
 		))}
-		<div style={{background: '#E2453C', color: '#fff', padding: '4px 16px', fontSize: 36, display: 'flex', alignItems: 'center', minWidth: 96, justifyContent: 'center'}}>{min}</div>
+		<div style={{background: '#E2453C', color: '#fff', padding: '4px 16px', fontSize: 36, display: 'flex', alignItems: 'center', minWidth: 120, justifyContent: 'center'}}>{min}</div>
 	</div>
 );
-// commentator lower third
 const Relator: React.FC<{f: number}> = ({f}) => {
 	const l = lineAt(f);
 	if (!l || l.who !== 'R') return null;
@@ -192,70 +290,90 @@ const Relator: React.FC<{f: number}> = ({f}) => {
 	const chars = Math.ceil(l.text.length * clamp01(u / (D * 0.92)));
 	return (
 		<div style={{position: 'absolute', left: 960, bottom: 54, transform: `translateX(-50%) scale(${p})`, transformOrigin: '50% 100%', display: 'flex', alignItems: 'center', gap: 0, maxWidth: 1500}}>
-			<div style={{width: 96, height: 96, borderRadius: '50%', background: '#E2453C', border: `6px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 2, boxShadow: '0 6px 0 rgba(0,0,0,0.4)'}}>
+			<div style={{width: 96, height: 96, borderRadius: '50%', background: '#E2453C', border: `6px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 2, boxShadow: '0 6px 0 rgba(0,0,0,0.4)', flexShrink: 0}}>
 				<svg width={50} height={62} viewBox="0 0 50 62"><rect x={14} y={2} width={22} height={34} rx={11} fill="#fff" stroke={INK} strokeWidth={4} /><path d="M6 26 Q6 46 25 46 Q44 46 44 26 M25 46 V58 M14 58 H36" fill="none" stroke="#fff" strokeWidth={5} strokeLinecap="round" /></svg>
 			</div>
 			<div style={{marginLeft: -24, padding: '12px 30px 12px 44px', background: '#fff', border: `5px solid ${INK}`, borderRadius: 18, boxShadow: '0 7px 0 rgba(0,0,0,0.35)'}}>
 				<div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 18, color: '#E2453C', letterSpacing: 2}}>EL RELATOR</div>
-				<div style={{fontFamily: LILITA, fontSize: 40, color: INK, lineHeight: 1.1}}><span>{l.text.slice(0, chars)}</span><span style={{opacity: 0}}>{l.text.slice(chars)}</span></div>
+				<div style={{fontFamily: LILITA, fontSize: 38, color: INK, lineHeight: 1.1}}><span>{l.text.slice(0, chars)}</span><span style={{opacity: 0}}>{l.text.slice(chars)}</span></div>
 			</div>
 		</div>
 	);
 };
-// big reaction cam in a corner for a team's line
-const ReactCam: React.FC<{f: number; k: K; side: 'l' | 'r'; mood: FaceMood; show: boolean; ids: string[]}> = ({f, k, side, mood, show, ids}) => {
-	const act = ids.map((id) => [LS(id), LE(id)]).find(([a, b]) => f >= a - 12 && f < b + 30);
-	if (!act || !show) return null;
+// narrator caption (top), for N lines over action scenes
+const NarrCap: React.FC<{f: number; ids: string[]; top?: number}> = ({f, ids, top = 150}) => {
+	const l = lineAt(f);
+	if (!l || l.who !== 'N' || !ids.includes(l.id)) return null;
+	const u = f - LS(l.id), D = F(l.dur);
+	const p = backOut(u / 12) * (1 - easeInOut((u - D - 4) / 10));
+	return (
+		<div style={{position: 'absolute', left: 960, top, transform: `translate(-50%,-50%) scale(${p})`, maxWidth: 1400, padding: '12px 30px', background: 'rgba(10,26,61,0.92)', border: `5px solid ${INK}`, borderRadius: 18, boxShadow: '0 7px 0 rgba(0,0,0,0.35)', fontFamily: LILITA, fontSize: 40, color: '#fff', textAlign: 'center', lineHeight: 1.15}}>{l.text}</div>
+	);
+};
+const ReactCam: React.FC<{f: number; k: K; side: 'l' | 'r'; mood: FaceMood | ((id: string) => FaceMood); ids: string[]; y?: number}> = ({f, k, side, mood, ids, y = 820}) => {
+	const act = ids.map((id) => [LS(id), LE(id), id] as const).find(([a, b]) => f >= a - 12 && f < b + 30);
+	if (!act) return null;
 	const u = f - act[0];
 	const p = backOut((u + 12) / 14) * (1 - easeInOut((f - act[1] - 14) / 14));
 	const x = side === 'l' ? 230 : 1690;
-	const id = ids.find((q) => LS(q) === act[0])!;
+	const id = act[2];
+	const md = typeof mood === 'function' ? mood(id) : mood;
 	return (
 		<>
-			<div style={{position: 'absolute', left: x, top: 820, transform: `translate(-50%,-50%) translateX(${(1 - p) * (side === 'l' ? -400 : 400)}px)`}}>
+			<div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) translateX(${(1 - p) * (side === 'l' ? -400 : 400)}px)`}}>
 				<div style={{position: 'absolute', left: -150, top: -150, width: 300, height: 300, borderRadius: '50%', background: `radial-gradient(circle, ${TEAMS[k].c[0]}99, transparent 70%)`}} />
-				<div style={{transform: `translateY(${talkOf(f, k) > 0 ? -Math.abs(Math.sin(f / 7)) * 12 : 0}px)`}}><BallI k={k} d={250} mood={mood} talk={talkOf(f, k)} look={[side === 'l' ? 0.5 : -0.5, -0.1]} blink={blinkAt(f, k.charCodeAt(0))} /></div>
+				<div style={{transform: `translateY(${talkOf(f, k) > 0 ? -Math.abs(Math.sin(f / 7)) * 12 : 0}px)`}}><BallI k={k} d={250} mood={md} talk={talkOf(f, k)} look={[side === 'l' ? 0.5 : -0.5, -0.1]} blink={blinkAt(f, k.charCodeAt(0))} /></div>
 			</div>
-			<Bubble x={side === 'l' ? 330 : 1590} y={640} text={textOf(id)} u={f - LS(id)} dur={vd(id)} side={side === 'l' ? 'r' : 'l'} size={40} />
+			<Bubble x={side === 'l' ? 330 : 1590} y={y - 180} text={textOf(id)} u={f - LS(id)} dur={vd(id)} side={side === 'l' ? 'r' : 'l'} size={40} />
 		</>
 	);
 };
-const GolText: React.FC<{u: number; col: string; text?: string}> = ({u, col, text = '¡GOOOL!'}) => {
-	if (u < 0 || u > 120) return null;
-	const p = backOut(u / 12) * (1 - easeInOut((u - 100) / 20));
+const GolText: React.FC<{u: number; col: string; text?: string; size?: number}> = ({u, col, text = '¡GOL!', size = 260}) => {
+	if (u < 0 || u > 110) return null;
+	const p = backOut(u / 12) * (1 - easeInOut((u - 90) / 20));
 	return (
 		<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center'}}>
-			<div style={{transform: `scale(${p}) rotate(${-6 + Math.sin(u / 6) * 2}deg)`, fontFamily: LILITA, fontSize: 260, color: col, WebkitTextStroke: `18px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 16px 0 ${INK}`}}>{text}</div>
+			<div style={{transform: `translateY(-120px) scale(${p}) rotate(${-6 + Math.sin(u / 6) * 2}deg)`, fontFamily: LILITA, fontSize: size, color: col, WebkitTextStroke: `${size / 15}px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 ${size / 16}px 0 ${INK}`}}>{text}</div>
 		</AbsoluteFill>
 	);
 };
+const MinCard: React.FC<{u: number; text: string}> = ({u, text}) => {
+	if (u < 0 || u > 70) return null;
+	const p = backOut(u / 10) * (1 - easeInOut((u - 52) / 16));
+	return <div style={{position: 'absolute', left: 960, top: 300}}><Chip p={p} bg="#0A1A3D" col="#fff" size={96} style={{textShadow: `0 6px 0 ${INK}`}}>{text}</Chip></div>;
+};
+const Venue: React.FC<{u: number; text: string}> = ({u, text}) => (u < F(4.2) ? <div style={{position: 'absolute', left: 1640, top: 82}}><Chip p={backOut(u / 12) * (1 - easeInOut((u - F(3.6)) / 14))} bg={CREAM} size={34}>📍 {text}</Chip></div> : null);
 
-// ------------------------------------------------------------------ match renderer (used by the hook and by the match scenes)
-const pitchCam = (bx: number, zoom = 1, by = 34): PCam => ({lx: Math.max(28, Math.min(70 + (zoom - 1) * 52, bx - (zoom - 1) * 6)), ly: 31 + (by - 34) * 0.12 * (zoom - 1), dist: 44, h: 19, F: 1950 * zoom});
-const MatchView: React.FC<{f: number; pl: Play | null; u: number; h: K; a: K; flash?: number; netH?: number; zoom?: number; camX?: number}> = ({f, pl, u, h, a, flash = 0, netH = 0, zoom = 1, camX}) => {
-	const ball = ballWorld(pl, u);
-	const c = pitchCam(camX ?? ball[0], zoom, ball[1]);
-	return (
-		<>
-			<PitchBG c={c} f={f} home={TEAMS[h].c} away={TEAMS[a].c} flash={flash} netH={netH} />
-			<PlayersLayer c={c} sprites={playersAt(pl, u, f, flash)} ball={ball} home={TEAMS[h].f} away={TEAMS[a].f} f={f} />
-		</>
-	);
+// one broadcast frame of a match, with goal texts / minute cards
+const MatchFrame: React.FC<{M: MatchDef; f: number; zoomMul?: number; cam?: (t: number) => PCam; noGol?: boolean}> = ({M, f, zoomMul = 1, cam, noGol}) => {
+	const t = f - M.st0;
+	const k = tOf(M.S, t);
+	const [gh, ga] = scoreAt(M, f);
+	const out: React.ReactNode[] = [];
+	const lastG = goalFrames(M).filter((g) => g.f <= f).pop();
+	const cel = lastG ? f - lastG.f : 999;
+	out.push(<SimPitch key="p" S={M.S} t={t} f={f} home={TEAMS[M.h].c} away={TEAMS[M.a].c} fh={TEAMS[M.h].f} fa={TEAMS[M.a].f} zoom={M.S.zoom[k] * zoomMul} flash={cel < 200 ? 1 : 0} cam={cam ? cam(k) : undefined} />);
+	if (!noGol && lastG) {
+		const col = TEAMS[lastG.team === 'h' ? M.h : M.a].c[0];
+		out.push(<GolText key="g" u={cel - 3} col={col} />);
+		out.push(<Confetti key="cf" u={cel - 3} x={960} y={360} n={70} seed={lastG.f % 97} />);
+	}
+	out.push(<ScoreBug key="sb" h={M.h} a={M.a} gh={gh} ga={ga} min={minLabel(M, f)} p={easeOut((f - segOf(M.seg).st) / 20)} />);
+	for (const r of M.resets) out.push(<MinCard key={'mc' + r} u={f - r} text={`MINUTO ${Math.floor(minuteAt(M, r + 2)) + 1}'`} />);
+	return <>{out}</>;
 };
 
 // ------------------------------------------------------------------ HOOK
-const HOOK_POST = mkPost(0); // played inside the hook with its own clock
-const HOOK_GOAL: Play = {att: 'h', t0: 0, out: 'goal', end: 0, evs: [
-	{t: 0, x: 70, y: 8, who: 8}, {t: 34, x: 92, y: 6, who: 8, kind: 'dribble'}, {t: 62, x: 99, y: 35, z: 2.4, who: 9, kind: 'cross'}, {t: 76, x: 105, y: 32, z: 1.6, who: 9, kind: 'head'}]};
+const hookPost = () => atw('h2', 'palo', 0.3);
+const hookGoal = () => atw('h4', 'gol', 0.04);
+const hookDStart = () => LS('h4') - F(1.35);
 const HookScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const out: React.ReactNode[] = [];
 	const u = f - s.st;
-	const h2 = LS('h2') - F(0.25), h3 = LS('h3') - 6, h4 = LS('h4') - F(0.15), h5 = LS('h5') - 6, h6 = LS('h6') - 6;
-	// stage A: logo intro (spotlights + 10 balls + trophy)
+	const h2 = LS('h2') - F(0.25), h3 = LS('h3') - 6, h4 = hookDStart(), h5 = LS('h5') - 6, h6 = LS('h6') - 6;
 	if (f < h2) {
 		const k = u;
 		out.push(<AbsoluteFill key="bg" style={{background: 'radial-gradient(ellipse at 50% 60%, #1F3B7A, #070E22 70%)'}} />);
-		// spotlight beams
 		out.push(
 			<svg key="beams" width={1920} height={1080} style={{position: 'absolute', inset: 0, mixBlendMode: 'screen'}}>
 				{[0, 1, 2, 3].map((i) => {
@@ -269,7 +387,7 @@ const HookScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		const trophyP = backOut((f - t1 - F(vd('h1') * 0.75)) / 16);
 		out.push(<div key="tro" style={{position: 'absolute', left: 960, top: 500, transform: `translate(-50%,-50%) scale(${trophyP * 2.4}) rotate(${Math.sin(k / 30) * 3}deg)`, filter: 'drop-shadow(0 0 40px #FFD23F)'}}><Trophy d={150} /></div>);
 		BY_ELO.forEach((tk, i) => {
-			const a = -Math.PI / 2 + (i / 10) * Math.PI * 2;
+			const a = -Math.PI / 2 + (i / 10) * Math.PI * 2 + k * 0.002;
 			const pp = backOut((f - t1 - F(0.15) - i * 6) / 12);
 			const x = 960 + Math.cos(a) * 660, y = 540 + Math.sin(a) * 330;
 			out.push(<div key={tk} style={{position: 'absolute', left: x, top: y + Math.sin(k / 12 + i) * 8, transform: `translate(-50%,-50%) scale(${pp})`}}><BallI k={tk} d={120} mood={i % 3 === 0 ? 'smug' : i % 3 === 1 ? 'happy' : 'cool'} look={[-Math.cos(a) * 0.6, -Math.sin(a) * 0.6]} blink={blinkAt(f, i)} /></div>);
@@ -280,32 +398,31 @@ const HookScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		};
 		out.push(cnt('10 SELECCIONES', 560, 90, 0.2), cnt('18 JORNADAS', 1360, 90, vd('h1') * 0.45), cnt('1 COPA', 960, 1000, vd('h1') * 0.78));
 	}
-	// stage B: the post (Argentina)
+	// stage B: Argentina's post, straight from the match simulation
 	if (f >= h2 && f < h3) {
-		const pu = f - h2 + 40;
-		out.push(<MatchView key="m" f={f} pl={HOOK_POST} u={pu} h="ARG" a="ECU" zoom={1.5} />);
+		const t = M1.events[0].t + (f - hookPost());
+		out.push(<SimPitch key="m" S={M1.S} t={t} f={f} home={TEAMS.ARG.c} away={TEAMS.ECU.c} fh="ar" fa="ec" zoom={1.55} />);
 		out.push(<ScoreBug key="sb" h="ARG" a="ECU" gh={0} ga={0} min="23'" />);
-		const hit = pu - HOOK_POST.evs[HOOK_POST.evs.length - 1].t;
-		if (hit > 0 && hit < 50) out.push(<AbsoluteFill key="sh" style={{background: '#fff', opacity: 0.35 * (1 - hit / 12)}} />);
+		const hit = f - hookPost();
+		if (hit > 0 && hit < 12) out.push(<AbsoluteFill key="sh" style={{background: '#fff', opacity: 0.35 * (1 - hit / 12)}} />);
 	}
-	// stage C: 0-0 card
 	if (f >= h3 && f < h4) {
 		const k = f - h3;
 		out.push(<AbsoluteFill key="bg" style={{background: 'radial-gradient(circle at 50% 50%, #2A4A8F, #0A1430 75%)'}} />);
 		out.push(<div key="l" style={{position: 'absolute', left: 520, top: 520, transform: `translate(-50%,-50%) scale(${backOut(k / 12)})`}}><BallI k="ARG" d={300} mood="shock" look={[0.5, 0]} blink={blinkAt(f, 1)} /></div>);
 		out.push(<div key="r" style={{position: 'absolute', left: 1400, top: 520, transform: `translate(-50%,-50%) scale(${backOut((k - 4) / 12)})`}}><BallI k="ECU" d={300} mood="cool" look={[-0.5, 0]} blink={blinkAt(f, 2)} /></div>);
-		out.push(<div key="s" style={{position: 'absolute', left: 960, top: 520, transform: `translate(-50%,-50%) scale(${backOut((k - 8) / 12)})`, fontFamily: LILITA, fontSize: 220, color: '#fff', WebkitTextStroke: `14px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 12px 0 ${INK}`}}>0-0</div>);
+		out.push(<div key="s" style={{position: 'absolute', left: 960, top: 520, transform: `translate(-50%,-50%) scale(${backOut((k - 8) / 12) * (1 + 0.03 * Math.sin(k / 5))})`, fontFamily: LILITA, fontSize: 220, color: '#fff', WebkitTextStroke: `14px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 12px 0 ${INK}`}}>0-0</div>);
 	}
-	// stage D: the 88th-minute header (Uruguay)
+	// stage D: Uruguay's 88' header, from the match simulation
 	if (f >= h4 && f < h5) {
-		const pu = f - h4 + 60;
-		const g = pu - HOOK_GOAL.evs[HOOK_GOAL.evs.length - 1].t;
-		out.push(<MatchView key="m" f={f} pl={HOOK_GOAL} u={pu} h="URY" a="CHL" zoom={1.5} flash={g > 0 ? 1 : 0} netH={g > 0 && g < 30 ? Math.sin((g / 30) * Math.PI) : 0} />);
+		const gl = M5.S.goals[0]?.t ?? 0;
+		const t = gl + (f - hookGoal());
+		const g = f - hookGoal();
+		out.push(<SimPitch key="m" S={M5.S} t={t} f={f} home={TEAMS.URY.c} away={TEAMS.CHL.c} fh="uy" fa="cl" zoom={1.55} flash={g > 0 ? 1 : 0} />);
 		out.push(<ScoreBug key="sb" h="URY" a="CHL" gh={g > 4 ? 1 : 0} ga={0} min="88'" />);
 		out.push(<GolText key="gol" u={g - 4} col={TEAMS.URY.c[0]} />);
 		out.push(<Confetti key="cf" u={g - 4} x={960} y={420} n={70} seed={4} />);
 	}
-	// stage E: table flash (Colombia first)
 	if (f >= h5 && f < h6) {
 		const k = f - h5;
 		out.push(<AbsoluteFill key="bg" style={{background: 'radial-gradient(circle at 50% 40%, #1E3E80, #070E22 75%)'}} />);
@@ -323,7 +440,6 @@ const HookScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		});
 		out.push(<div key="cr" style={{position: 'absolute', left: 1460, top: 175, transform: `translate(-50%,-50%) scale(${backOut((k - F(vd('h5') * 0.55)) / 12)}) rotate(14deg)`}}><Stamp text="¡LÍDER!" col="#E2453C" p={1} size={56} /></div>);
 	}
-	// stage F: logo slam
 	if (f >= h6) {
 		const k = f - h6;
 		out.push(<AbsoluteFill key="bg" style={{background: 'radial-gradient(ellipse at 50% 55%, #24489A, #070E22 72%)'}} />);
@@ -333,7 +449,6 @@ const HookScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		out.push(<div key="lg" style={{position: 'absolute', left: 960, top: 470, transform: 'translate(-50%,-50%)'}}><LeagueLogo s={1.5} p={p} /></div>);
 		out.push(<div key="j" style={{position: 'absolute', left: 960, top: 800}}><Chip p={backOut((k - slam - 8) / 12)} bg="#E2453C" col="#fff" size={58} style={{textShadow: `0 4px 0 ${INK}`}}>JORNADA 1</Chip></div>);
 	}
-	// hard-cut flashes
 	for (const c of [h2, h3, h4, h5, h6]) { const k = f - c; if (k >= 0 && k < 8) out.push(<AbsoluteFill key={'fl' + c} style={{background: '#fff', opacity: 0.7 * (1 - k / 8)}} />); }
 	return <>{out}</>;
 };
@@ -342,7 +457,7 @@ const HookScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 const ReglasScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const u = f - s.st;
 	const out: React.ReactNode[] = [];
-	out.push(<div key="bgp" style={{position: 'absolute', inset: 0, filter: 'blur(6px) brightness(0.6)'}}><MatchView f={f} pl={null} u={0} h="ARG" a="ECU" camX={40 + u * 0.05} /></div>);
+	out.push(<div key="bgp" style={{position: 'absolute', inset: 0, filter: 'blur(6px) brightness(0.6)'}}><SimPitch S={M1.S} t={600 + u} f={f} home={TEAMS.ARG.c} away={TEAMS.ECU.c} fh="ar" fa="ec" zoom={1} /></div>);
 	const card = (i: number, x: number, title: string, body: React.ReactNode, d: number) => {
 		const p = backOut((f - d) / 14);
 		return (
@@ -374,15 +489,18 @@ const PCAM: Record<K, [number, number, number]> = {
 	ARG: [1281, 1456, 1.87], COL: [1139, 950, 3.41], BRA: [1338, 1176, 1.45], URY: [1352, 1402, 6.0], ECU: [1084, 1022, 6.0],
 	PRY: [1309, 1289, 6.0], CHL: [1232, 1438, 1.57], VEN: [1209, 921, 4.95], PER: [1121, 1113, 3.1], BOL: [1246, 1201, 4.3],
 };
+// label anchors (country centres on the map)
+const PC: Record<K, [number, number]> = {
+	ARG: [1262, 1470], COL: [1139, 950], BRA: [1360, 1150], URY: [1352, 1402], ECU: [1084, 1022], PRY: [1309, 1289], CHL: [1222, 1420], VEN: [1209, 921], PER: [1115, 1110], BOL: [1246, 1201],
+};
+const WIDE: WCam = {x: 1290, y: 1240, z: 1.05};
 const presentCam = (f: number): WCam => {
-	const s = segOf('presenta');
 	let cur: K | null = null;
 	for (const k of BY_ELO) if (f >= LS('p' + k) - 50) cur = k;
-	if (!cur || f >= LS('p2')) return {x: 1290, y: 1240, z: 1.05};
+	if (!cur || f >= LS('p2')) return WIDE;
 	const [x, y, z] = PCAM[cur];
 	const zz = Math.min(3.6, z * 0.75);
 	return {x: x + 420 / zz, y, z: zz};
-	void s;
 };
 const PresentaUI: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const out: React.ReactNode[] = [];
@@ -410,7 +528,6 @@ const PresentaUI: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		out.push(<Bubble key="b" x={1180} y={560} text={textOf('p' + k)} u={f - LS('p' + k)} dur={vd('p' + k)} side="r" size={42} />);
 		out.push(<div key="ball" style={{position: 'absolute', left: 1130, top: 700 + (talkOf(f, k) ? -Math.abs(Math.sin(f / 7)) * 12 : 0), transform: `translate(-50%,-50%) scale(${p})`}}><BallI k={k} d={230} mood={k === 'BOL' ? 'smug' : k === 'VEN' ? 'happy' : 'cool'} talk={talkOf(f, k)} look={[-0.5, -0.2]} blink={blinkAt(f, idx)} /></div>);
 	}
-	// mini ranking strip at the bottom: teams already presented
 	const shown = BY_ELO.filter((k) => f >= LS('p' + k));
 	out.push(
 		<div key="strip" style={{position: 'absolute', left: 960, top: 990, transform: `translateX(-50%) translateY(${(1 - easeOut((f - s.st) / 20)) * 200}px)`, display: 'flex', gap: 10, padding: '10px 18px', background: 'rgba(10,26,61,0.85)', border: `5px solid ${INK}`, borderRadius: 22}}>
@@ -424,86 +541,413 @@ const PresentaUI: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 };
 
 // ------------------------------------------------------------------ MATCH 1: Argentina–Ecuador
+const ProbPanel: React.FC<{f: number; id: string; h: K; a: K; v: [number, number, number]; top?: number; title?: string; hold?: number}> = ({f, id, h, a, v, top = 330, title = 'PROBABILIDAD SEGÚN EL ELO', hold = 1.6}) => {
+	const ua = f - LS(id);
+	if (ua <= 0 || f >= LE(id) + F(hold)) return null;
+	const pp = backOut(ua / 12) * (1 - easeInOut((f - LE(id) - F(hold - 0.4)) / 14));
+	const bar = (lab: string, val: number, col: string, d: number) => (
+		<div style={{display: 'flex', alignItems: 'center', gap: 14}}>
+			<span style={{fontFamily: LILITA, fontSize: 34, width: 220, color: INK}}>{lab}</span>
+			<div style={{width: 380, height: 38, background: '#E6DCC6', border: `5px solid ${INK}`, borderRadius: 12, overflow: 'hidden'}}><div style={{width: `${val * easeOut((ua - d) / 30)}%`, height: '100%', background: col}} /></div>
+			<span style={{fontFamily: LILITA, fontSize: 40, width: 90, color: INK}}>{val}%</span>
+		</div>
+	);
+	return (
+		<div style={{position: 'absolute', left: 960, top, transform: `translate(-50%,-50%) scale(${pp})`, padding: '20px 30px', background: CREAM, border: `7px solid ${INK}`, borderRadius: 26, boxShadow: '0 10px 0 rgba(0,0,0,0.4)', display: 'flex', flexDirection: 'column', gap: 10}}>
+			<div style={{fontFamily: LILITA, fontSize: 36, color: '#E2453C', textAlign: 'center'}}>{title}</div>
+			{bar(TEAMS[h].n, v[0], TEAMS[h].c[0], 0)}
+			{bar('EMPATE', v[1], '#B9B2A2', 10)}
+			{bar(TEAMS[a].n, v[2], TEAMS[a].c[0], 20)}
+		</div>
+	);
+};
+const VsCard: React.FC<{f: number; h: K; a: K; from: number; to: number}> = ({f, h, a, from, to}) => {
+	if (f < from - 10 || f > to + 20) return null;
+	const p = backOut((f - from + 10) / 14) * (1 - easeInOut((f - to) / 16));
+	return (
+		<div style={{position: 'absolute', left: 960, top: 300, transform: `translate(-50%,-50%) scale(${p})`, display: 'flex', alignItems: 'center', gap: 30, padding: '16px 40px', background: 'rgba(10,26,61,0.9)', border: `6px solid ${INK}`, borderRadius: 30}}>
+			<span style={{fontFamily: LILITA, fontSize: 70, color: '#fff', WebkitTextStroke: `5px ${INK}`, paintOrder: 'stroke fill'}}>{TEAMS[h].n}</span>
+			<span style={{fontFamily: LILITA, fontSize: 90, color: YEL, WebkitTextStroke: `6px ${INK}`, paintOrder: 'stroke fill', transform: `rotate(${Math.sin(f / 8) * 5}deg)`}}>VS</span>
+			<span style={{fontFamily: LILITA, fontSize: 70, color: '#fff', WebkitTextStroke: `5px ${INK}`, paintOrder: 'stroke fill'}}>{TEAMS[a].n}</span>
+		</div>
+	);
+};
 const M1Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const M = M1;
 	const out: React.ReactNode[] = [];
-	const sc = SCHED.find((q) => f >= q.from && f < q.to) ?? SCHED[SCHED.length - 1];
-	const pl = sc.p;
-	let u = f - pl.t0;
-	// idle plays loop their pass sequence
-	if (pl.out === 'none') { const L = pl.evs[pl.evs.length - 1].t; u = u % (L + 1); }
-	const frac = clamp01((f - sc.from) / Math.max(1, sc.to - sc.from));
-	const min = Math.round(lerp(sc.min[0], sc.min[1], frac));
-	const end = f >= WHISTLE;
-	// camera eases into a closer shot around the chances
-	const lastT = pl.evs[pl.evs.length - 1].t;
-	const near = pl.out !== 'none' ? easeInOut(clamp01(1 - (lastT - u) / 110)) * (1 - easeInOut(clamp01((u - lastT - 70) / 60))) : 0;
-	out.push(<MatchView key="mv" f={f} pl={pl} u={u} h="ARG" a="ECU" zoom={1 + near * 0.6} />);
-	// replay-ish shake on post hit
-	const hit = pl.out === 'post' ? u - lastT : -1;
+	// before kick-off the camera drifts over the line-up
+	const pre = f < M.st0;
+	out.push(<MatchFrame key="mf" M={M} f={f} cam={pre ? () => pitchCam(40 + (f - s.st) * 0.05, 1.12, 34) : undefined} />);
+	const post = M.st0 + (M.S.post[0] ?? -999);
+	const hit = f - post;
 	if (hit >= 0 && hit < 12) out.push(<AbsoluteFill key="fl" style={{background: '#fff', opacity: 0.4 * (1 - hit / 12)}} />);
-	out.push(<ScoreBug key="sb" h="ARG" a="ECU" gh={0} ga={0} min={end ? 'FINAL' : min > 90 ? `90+${min - 90}'` : `${min}'`} p={easeOut((f - s.st) / 20)} />);
-	// venue chip at the start
-	const u0 = f - s.st;
-	if (u0 < F(4)) out.push(<div key="venue" style={{position: 'absolute', left: 1650, top: 80}}><Chip p={backOut(u0 / 12) * (1 - easeInOut((u0 - F(3.4)) / 14))} bg={CREAM} size={34}>📍 BUENOS AIRES</Chip></div>);
-	// win probability panel
-	const ua = f - LS('a2');
-	if (ua > 0 && f < LE('a2') + F(1.6)) {
-		const pp = backOut(ua / 12) * (1 - easeInOut((f - LE('a2') - F(1.2)) / 14));
-		const bar = (lab: string, v: number, col: string, d: number) => (
-			<div style={{display: 'flex', alignItems: 'center', gap: 14}}>
-				<span style={{fontFamily: LILITA, fontSize: 34, width: 200, color: INK}}>{lab}</span>
-				<div style={{width: 380, height: 38, background: '#E6DCC6', border: `5px solid ${INK}`, borderRadius: 12, overflow: 'hidden'}}><div style={{width: `${v * easeOut((ua - d) / 30)}%`, height: '100%', background: col}} /></div>
-				<span style={{fontFamily: LILITA, fontSize: 40, width: 90, color: INK}}>{v}%</span>
-			</div>
-		);
-		out.push(
-			<div key="prob" style={{position: 'absolute', left: 960, top: 330, transform: `translate(-50%,-50%) scale(${pp})`, padding: '20px 30px', background: CREAM, border: `7px solid ${INK}`, borderRadius: 26, boxShadow: '0 10px 0 rgba(0,0,0,0.4)', display: 'flex', flexDirection: 'column', gap: 10}}>
-				<div style={{fontFamily: LILITA, fontSize: 36, color: '#E2453C', textAlign: 'center'}}>PROBABILIDAD SEGÚN EL ELO</div>
-				{bar('ARGENTINA', 70, TEAMS.ARG.c[0], 0)}
-				{bar('EMPATE', 20, '#B9B2A2', 10)}
-				{bar('ECUADOR', 10, TEAMS.ECU.c[0], 20)}
-			</div>,
-		);
-	}
-	// reaction cams
-	out.push(<ReactCam key="ra" f={f} k="ARG" side="l" mood={f >= LS('a8') ? 'sad' : 'shock'} show ids={['a4', 'a8']} />);
-	out.push(<ReactCam key="re" f={f} k="ECU" side="r" mood={f >= LS('a9') ? 'smug' : 'cool'} show ids={['a6', 'a9']} />);
-	// final whistle stamp
-	if (end) {
-		const k = f - WHISTLE;
-		out.push(<div key="fin" style={{position: 'absolute', left: 960, top: 330, transform: 'translate(-50%,-50%)'}}><Stamp text="FINAL · 0-0" col="#0A1A3D" p={backOut(k / 12)} size={70} rot={-4} /></div>);
-	}
+	out.push(<Venue key="v" u={f - s.st} text="BUENOS AIRES" />);
+	out.push(<VsCard key="vs" f={f} h="ARG" a="ECU" from={s.st + 10} to={LE('a0b')} />);
+	out.push(<ProbPanel key="pr" f={f} id="a2" h="ARG" a="ECU" v={[70, 20, 10]} />);
+	out.push(<ReactCam key="ra" f={f} k="ARG" side="l" mood={(id) => (id === 'a0' ? 'smug' : id === 'a8' ? 'sad' : id === 'a6c' ? 'worried' : 'shock')} ids={['a0', 'a4', 'a6c', 'a8']} />);
+	out.push(<ReactCam key="re" f={f} k="ECU" side="r" mood={(id) => (id === 'a9' || id === 'a0b' ? 'smug' : id === 'a4c' ? 'happy' : 'cool')} ids={['a0b', 'a4c', 'a6', 'a9']} />);
+	out.push(<NarrCap key="nc" f={f} ids={['a6b']} />);
+	if (f >= M.end) out.push(<div key="fin" style={{position: 'absolute', left: 960, top: 330, transform: 'translate(-50%,-50%)'}}><Stamp text="FINAL · 0-0" col="#0A1A3D" p={backOut((f - M.end) / 12)} size={70} rot={-4} /></div>);
 	out.push(<Relator key="rel" f={f} />);
 	return <>{out}</>;
 };
 
+// ------------------------------------------------------------------ MATCH 2: Colombia–Venezuela (goal montage)
+const M2Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const M = M2;
+	const out: React.ReactNode[] = [];
+	out.push(<MatchFrame key="mf" M={M} f={f} />);
+	for (const r of M.resets) out.push(<Wipe key={'w' + r} u={f - r} />);
+	out.push(<Venue key="v" u={f - s.st} text="BARRANQUILLA" />);
+	out.push(<NarrCap key="nc" f={f} ids={['c1']} top={300} />);
+	out.push(<ReactCam key="rc" f={f} k="COL" side="l" mood={(id) => (id === 'c7' ? 'cool' : 'happy')} ids={['c1b', 'c7']} />);
+	out.push(<ReactCam key="rv" f={f} k="VEN" side="r" mood={(id) => (id === 'c5' ? 'happy' : id === 'c3b' ? 'shock' : id === 'c8' ? 'sad' : 'cool')} ids={['c1c', 'c3b', 'c5', 'c8']} />);
+	if (f >= M.end) out.push(<div key="fin" style={{position: 'absolute', left: 960, top: 330, transform: 'translate(-50%,-50%)'}}><Stamp text="FINAL · 4-1" col="#0A1A3D" p={backOut((f - M.end) / 12)} size={70} rot={-4} /></div>);
+	out.push(<Relator key="rel" f={f} />);
+	return <>{out}</>;
+};
+
+// ------------------------------------------------------------------ MATCH 3: Paraguay–Perú (tactics board)
+const M3Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const M = M3;
+	const out: React.ReactNode[] = [];
+	const t = f - M.st0;
+	const [gh, ga] = scoreAt(M, f);
+	out.push(<AbsoluteFill key="bg" style={{background: 'radial-gradient(ellipse at 50% 45%, #2B3D5E, #0B1222 75%)'}} />);
+	// the board breathes a little (slow push-in)
+	const z = 1 + 0.04 * clamp01((f - s.st) / s.len) + 0.012 * Math.sin(f / 70);
+	out.push(<div key="bd" style={{position: 'absolute', inset: 0, transform: `scale(${z})`}}><Board S={M.S} t={t} f={f} fh="py" fa="pe" ch={TEAMS.PRY.c[0]} ca={TEAMS.PER.c[0]} /></div>);
+	for (const r of M.resets) out.push(<Wipe key={'w' + r} u={f - r} />);
+	out.push(<ScoreBug key="sb" h="PRY" a="PER" gh={gh} ga={ga} min={minLabel(M, f)} p={easeOut((f - s.st) / 20)} />);
+	out.push(<div key="tt" style={{position: 'absolute', left: 1640, top: 82}}><Chip p={backOut((f - s.st) / 12)} bg={CREAM} size={34}>📋 PIZARRA · ASUNCIÓN</Chip></div>);
+	// fast-forward badge while the clock races to 77'
+	const ffOn = f < (goalFrames(M)[0]?.f ?? 0) - F(2.5);
+	if (ffOn) out.push(<div key="ff" style={{position: 'absolute', left: 1700, top: 170}}><Chip p={1} bg="#E2453C" col="#fff" size={40}>{'▶▶'} x{(10 + Math.sin(f / 4)).toFixed(0)}</Chip></div>);
+	const lastG = goalFrames(M).filter((g) => g.f <= f).pop();
+	if (lastG) { out.push(<GolText key="g" u={f - lastG.f - 3} col={TEAMS.PRY.c[0]} size={220} />); out.push(<Confetti key="cf" u={f - lastG.f - 3} x={960} y={360} n={60} seed={lastG.f % 31} />); }
+	for (const r of M.resets) out.push(<MinCard key={'mc' + r} u={f - r} text={`MINUTO ${Math.floor(minuteAt(M, r + 2)) + 1}'`} />);
+	out.push(<NarrCap key="nc" f={f} ids={['d1']} top={1010} />);
+	out.push(<ReactCam key="rp" f={f} k="PER" side="r" mood={(id) => (id === 'd3' ? 'sad' : 'smug')} ids={['d1b', 'd3']} />);
+	out.push(<ReactCam key="ry" f={f} k="PRY" side="l" mood="smug" ids={['d4']} />);
+	if (f >= M.end) out.push(<div key="fin" style={{position: 'absolute', left: 960, top: 330, transform: 'translate(-50%,-50%)'}}><Stamp text="FINAL · 2-0" col="#0A1A3D" p={backOut((f - M.end) / 12)} size={70} rot={-4} /></div>);
+	out.push(<Relator key="rel" f={f} />);
+	return <>{out}</>;
+};
+
+// ------------------------------------------------------------------ MATCH 4: Brasil–Bolivia (high camera, half time)
+const highCam = (M: MatchDef) => (k: number): PCam => {
+	const z = M.S.zoom[k];
+	return {lx: Math.max(30, Math.min(75, M.S.camX[k])), ly: 28, dist: 30, h: 34, F: 1500 * (0.85 + (z - 1) * 0.9)};
+};
+const M4Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const M = M4;
+	const out: React.ReactNode[] = [];
+	out.push(<MatchFrame key="mf" M={M} f={f} cam={highCam(M)} />);
+	for (const r of M.resets) out.push(<Wipe key={'w' + r} u={f - r} />);
+	out.push(<Venue key="v" u={f - s.st} text="RÍO DE JANEIRO" />);
+	const HT = LE('e1') + F(0.1);
+	if (f >= HT - 4 && f < M.resets[0] + 6) out.push(<div key="ht" style={{position: 'absolute', left: 960, top: 420, transform: 'translate(-50%,-50%)'}}><Stamp text="DESCANSO · 0-0" col="#0A1A3D" p={backOut((f - HT + 4) / 12)} size={80} rot={-3} /></div>);
+	out.push(<NarrCap key="nc" f={f} ids={['e1']} />);
+	out.push(<ReactCam key="rb" f={f} k="BOL" side="r" mood={(id) => (id === 'e3' ? 'sad' : 'worried')} ids={['e0', 'e3']} />);
+	out.push(<ReactCam key="rr" f={f} k="BRA" side="l" mood="smug" ids={['e4']} />);
+	if (f >= M.end) out.push(<div key="fin" style={{position: 'absolute', left: 960, top: 330, transform: 'translate(-50%,-50%)'}}><Stamp text="FINAL · 2-0" col="#0A1A3D" p={backOut((f - M.end) / 12)} size={70} rot={-4} /></div>);
+	out.push(<Relator key="rel" f={f} />);
+	return <>{out}</>;
+};
+
+// ------------------------------------------------------------------ MATCH 5: Uruguay–Chile (tension + replay)
+const M5Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const M = M5;
+	const out: React.ReactNode[] = [];
+	const gl = goalFrames(M)[0]?.f ?? 1e9;
+	if (f < REPLAY0) {
+		out.push(<MatchFrame key="mf" M={M} f={f} />);
+		// tension: big clock + heartbeat vignette from 85'
+		const ten = clamp01((f - LS('f2') + 20) / 30) * (1 - clamp01((f - gl) / 20));
+		if (ten > 0) {
+			const beat = Math.pow(Math.max(0, Math.sin(f / 9)), 6);
+			out.push(<AbsoluteFill key="vig" style={{background: `radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(120,0,0,${0.35 * ten + 0.15 * beat * ten}) 100%)`}} />);
+			out.push(<div key="clk" style={{position: 'absolute', left: 1700, top: 220, transform: `translate(-50%,-50%) scale(${ten * (1 + 0.05 * beat)})`, fontFamily: LILITA, fontSize: 120, color: '#fff', WebkitTextStroke: `8px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 8px 0 ${INK}`}}>{minLabel(M, f)}</div>);
+		}
+	} else {
+		// replay: same simulation, slow motion, closer camera
+		const u = f - REPLAY0;
+		const t0 = (M.S.goals[0]?.t ?? 0) - F(3.0) + u * 0.5;
+		const k = tOf(M.S, t0);
+		out.push(<div key="rp" style={{position: 'absolute', inset: 0, filter: 'saturate(1.15) contrast(1.05)'}}><SimPitch S={M.S} t={t0} f={f} home={TEAMS.URY.c} away={TEAMS.CHL.c} fh="uy" fa="cl" zoom={1.75} camX={M.S.bx[k]} flash={1} /></div>);
+		out.push(<AbsoluteFill key="lb" style={{boxShadow: 'inset 0 0 0 0 transparent', borderTop: '70px solid #000', borderBottom: '70px solid #000'}} />);
+		out.push(<div key="rl" style={{position: 'absolute', left: 1640, top: 140}}><Chip p={backOut(u / 12)} bg="#E2453C" col="#fff" size={46}>⟲ REPETICIÓN</Chip></div>);
+		out.push(<ScoreBug key="sb" h="URY" a="CHL" gh={1} ga={0} min="88'" />);
+	}
+	out.push(<Venue key="v" u={f - s.st} text="MONTEVIDEO" />);
+	out.push(<NarrCap key="nc" f={f} ids={['f1']} top={300} />);
+	out.push(<ReactCam key="rc" f={f} k="CHL" side="r" mood={(id) => (id === 'f6' ? 'sad' : id === 'f3' ? 'worried' : 'cool')} ids={['f1b', 'f3', 'f6']} />);
+	out.push(<ReactCam key="ru" f={f} k="URY" side="l" mood="smug" ids={['f5']} />);
+	out.push(<Relator key="rel" f={f} />);
+	return <>{out}</>;
+};
+
+// ------------------------------------------------------------------ TABLA
+const STAND: {k: K; pj: number; g: number; e: number; p: number; gf: number; gc: number; pts: number}[] = [
+	{k: 'COL', pj: 1, g: 1, e: 0, p: 0, gf: 4, gc: 1, pts: 3}, {k: 'BRA', pj: 1, g: 1, e: 0, p: 0, gf: 2, gc: 0, pts: 3}, {k: 'PRY', pj: 1, g: 1, e: 0, p: 0, gf: 2, gc: 0, pts: 3},
+	{k: 'URY', pj: 1, g: 1, e: 0, p: 0, gf: 1, gc: 0, pts: 3}, {k: 'ARG', pj: 1, g: 0, e: 1, p: 0, gf: 0, gc: 0, pts: 1}, {k: 'ECU', pj: 1, g: 0, e: 1, p: 0, gf: 0, gc: 0, pts: 1},
+	{k: 'CHL', pj: 1, g: 0, e: 0, p: 1, gf: 0, gc: 1, pts: 0}, {k: 'BOL', pj: 1, g: 0, e: 0, p: 1, gf: 0, gc: 2, pts: 0}, {k: 'PER', pj: 1, g: 0, e: 0, p: 1, gf: 0, gc: 2, pts: 0},
+	{k: 'VEN', pj: 1, g: 0, e: 0, p: 1, gf: 1, gc: 4, pts: 0},
+];
+const TablaScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const out: React.ReactNode[] = [];
+	const u = f - s.st;
+	out.push(<div key="bgp" style={{position: 'absolute', inset: 0, filter: 'blur(7px) brightness(0.5)'}}><SimPitch S={M2.S} t={200 + u * 0.8} f={f} home={TEAMS.COL.c} away={TEAMS.VEN.c} fh="co" fa="ve" zoom={1.1} /></div>);
+	out.push(<Title key="t" text={<>LA <span style={{color: YEL}}>TABLA</span> · JORNADA 1</>} size={78} p={backOut(u / 14)} style={{top: 26}} />);
+	// rows start in Elo order and slide into the real order on "diferencia de goles"
+	const sortAt = LS('t2') + F(vd('t2') * 0.35);
+	const ks = clamp01((f - sortAt) / 40);
+	const lead = atw('t2', 'colombia', 0.85);
+	const rowH = 82, y0 = 175;
+	const head = ['PJ', 'G', 'E', 'P', 'DG', 'PTS'];
+	out.push(
+		<div key="hd" style={{position: 'absolute', left: 960, top: y0 - 12, transform: `translate(-50%,-50%) scale(${backOut((f - LS('t1')) / 12)})`, width: 1240, display: 'flex', alignItems: 'center', fontFamily: LILITA, fontSize: 30, color: YEL, paddingLeft: 640}}>
+			{head.map((h) => <span key={h} style={{width: 100, textAlign: 'center'}}>{h}</span>)}
+		</div>,
+	);
+	STAND.forEach((r, i) => {
+		const i0 = BY_ELO.indexOf(r.k);
+		const y = y0 + 52 + lerp(i0, i, easeInOut(ks)) * rowH;
+		const pp = easeOut((f - LS('t1') - 6 - i0 * 5) / 14);
+		const isLead = r.k === 'COL' && f >= lead;
+		const isArg = r.k === 'ARG' && f >= LS('t4') - 6 && f < LE('t4') + 20;
+		const dg = r.gf - r.gc;
+		out.push(
+			<div key={r.k} style={{position: 'absolute', left: 960, top: y, transform: `translate(-50%,-50%) translateX(${(1 - pp) * 1600}px) scale(${isLead ? 1.04 + 0.02 * Math.sin(f / 6) : isArg ? 1.03 : 1})`, width: 1240, height: rowH - 10, display: 'flex', alignItems: 'center', gap: 16, padding: '0 20px', background: isLead ? YEL : isArg ? '#F6B4AE' : CREAM, border: `5px solid ${INK}`, borderRadius: 16, boxShadow: '0 6px 0 rgba(0,0,0,0.4)', fontFamily: LILITA, color: INK, zIndex: isLead ? 5 : 1}}>
+				<span style={{fontSize: 44, width: 54, textAlign: 'center'}}>{ks > 0.5 ? i + 1 : i0 + 1}</span>
+				<BallI k={r.k} d={60} mood={isLead ? 'happy' : isArg ? 'shock' : r.pts === 3 ? 'smug' : r.pts === 0 ? 'sad' : 'neutral'} blink={blinkAt(f, i)} talk={talkOf(f, r.k)} />
+				<span style={{fontSize: 44, width: 390}}>{TEAMS[r.k].n}</span>
+				{[r.pj, r.g, r.e, r.p].map((v, j) => <span key={j} style={{fontSize: 40, width: 100, textAlign: 'center'}}>{v}</span>)}
+				<span style={{fontSize: 40, width: 100, textAlign: 'center', color: dg > 0 ? '#1F7A3A' : dg < 0 ? '#B3261E' : INK}}>{dg > 0 ? '+' + dg : dg}</span>
+				<span style={{fontSize: 46, width: 100, textAlign: 'center'}}>{r.pts}</span>
+			</div>,
+		);
+	});
+	if (f >= lead) out.push(<div key="cr" style={{position: 'absolute', left: 1560, top: y0 + 52 - 30, transform: `translate(-50%,-50%) scale(${backOut((f - lead) / 12)}) rotate(12deg)`, zIndex: 9}}><Stamp text="¡LÍDER!" col="#E2453C" p={1} size={50} /></div>);
+	out.push(<ReactCam key="rc" f={f} k="COL" side="r" mood="happy" ids={['t3']} y={700} />);
+	out.push(<ReactCam key="ra" f={f} k="ARG" side="l" mood="shock" ids={['t4']} y={760} />);
+	out.push(<ReactCam key="rp" f={f} k="PRY" side="r" mood="smug" ids={['t5']} y={760} />);
+	return <>{out}</>;
+};
+
+// ------------------------------------------------------------------ ELO (map)
+const eloCam = (f: number): WCam => {
+	if (f >= LS('g3') - 20) return {x: PC.ECU[0] + 200, y: PC.ECU[1] + 60, z: 2.3};
+	if (f >= LS('g1') + F(1.2)) return {x: PC.ARG[0] + 260, y: PC.ARG[1] - 40, z: 1.6};
+	return WIDE;
+};
+const EloUI: React.FC<{f: number; s: Seg; cam: WCam}> = ({f, s, cam}) => {
+	const out: React.ReactNode[] = [];
+	out.push(<Title key="t" text={<>ASÍ SE MOVIÓ EL <span style={{color: YEL}}>ELO</span></>} size={84} p={backOut((f - s.st) / 14)} style={{top: 40}} />);
+	BY_ELO.forEach((k, i) => {
+		const d = TEAMS[k].elo2 - TEAMS[k].elo;
+		const [x, y] = toScreen(cam, PC[k][0], PC[k][1]);
+		const p = backOut((f - LS('g1') - F(0.3) - i * 7) / 12);
+		const big = (k === 'ARG' && f >= LS('g1') + F(1.2) && f < LS('g3') - 20) || (k === 'ECU' && f >= LS('g3') - 20);
+		out.push(<div key={k} style={{position: 'absolute', left: x, top: y, zIndex: big ? 5 : 1}}><Chip p={p * (big ? 1.5 : 1)} bg={d > 0 ? '#3DBE6A' : '#E2453C'} col="#fff" size={34} style={{textShadow: `0 3px 0 ${INK}`}}>{d > 0 ? '▲ +' + d : '▼ ' + d}</Chip></div>);
+	});
+	// old -> new counter for the team in focus
+	const foc: K | null = f >= LS('g3') - 20 ? 'ECU' : f >= LS('g1') + F(1.2) ? 'ARG' : null;
+	if (foc) {
+		const st = foc === 'ECU' ? LS('g3') - 20 : LS('g1') + F(1.2);
+		const v = Math.round(lerp(TEAMS[foc].elo, TEAMS[foc].elo2, easeInOut(clamp01((f - st - 20) / 60))));
+		out.push(
+			<div key="cnt" style={{position: 'absolute', left: 1480, top: 330, transform: `translate(-50%,-50%) scale(${backOut((f - st) / 12)})`, padding: '16px 30px', background: CREAM, border: `7px solid ${INK}`, borderRadius: 26, boxShadow: '0 10px 0 rgba(0,0,0,0.4)', textAlign: 'center'}}>
+				<div style={{fontFamily: LILITA, fontSize: 40, color: INK}}>ELO {TEAMS[foc].n}</div>
+				<div style={{fontFamily: LILITA, fontSize: 110, color: TEAMS[foc].elo2 > TEAMS[foc].elo ? '#1F7A3A' : '#B3261E', lineHeight: 1}}>{v}</div>
+				<div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 24, color: '#6B6255'}}>ANTES: {TEAMS[foc].elo}</div>
+			</div>,
+		);
+	}
+	if (f >= LS('g3') + F(vd('g3') * 0.6)) {
+		const p = backOut((f - LS('g3') - F(vd('g3') * 0.6)) / 12);
+		out.push(<div key="vs" style={{position: 'absolute', left: 1480, top: 560}}><Chip p={p} bg="#0A1A3D" col="#fff" size={38}>URUGUAY {TEAMS.URY.elo2} · ECUADOR {TEAMS.ECU.elo2}</Chip></div>);
+	}
+	out.push(<ReactCam key="ra" f={f} k="ARG" side="l" mood="angry" ids={['g2']} />);
+	out.push(<ReactCam key="re" f={f} k="ECU" side="l" mood="smug" ids={['g4']} />);
+	out.push(<NarrCap key="nc" f={f} ids={['g1', 'g3']} top={1000} />);
+	return <>{out}</>;
+};
+
+// ------------------------------------------------------------------ PRENSA (press room)
+const Mic: React.FC<{x: number; col: string; h: number; rot: number}> = ({x, col, h, rot}) => (
+	<div style={{position: 'absolute', left: x, top: 690 - h, transform: `rotate(${rot}deg)`, transformOrigin: '50% 100%'}}>
+		<div style={{width: 12, height: h, background: '#2B2B2B', marginLeft: 22, border: `3px solid ${INK}`}} />
+		<div style={{position: 'absolute', top: -60, left: 4, width: 48, height: 72, borderRadius: 24, background: '#3A3A3A', border: `5px solid ${INK}`}} />
+		<div style={{position: 'absolute', top: 2, left: 0, width: 56, height: 34, borderRadius: 8, background: col, border: `4px solid ${INK}`}} />
+	</div>
+);
+const PrensaScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const out: React.ReactNode[] = [];
+	const u = f - s.st;
+	const who: K = f >= LS('q4') - 10 ? 'BOL' : 'ARG';
+	const swap = LS('q4') - 10;
+	const z = 1 + 0.06 * clamp01(u / s.len);
+	const room: React.ReactNode[] = [];
+	// backdrop with logos
+	room.push(<AbsoluteFill key="wall" style={{background: '#0E2350'}} />);
+	for (let r = 0; r < 6; r++) for (let c = 0; c < 9; c++) {
+		room.push(<div key={`l${r}_${c}`} style={{position: 'absolute', left: 30 + c * 220 + (r % 2) * 110, top: 20 + r * 115, fontFamily: LILITA, fontSize: 26, color: r % 2 ? '#FFD23F' : '#fff', opacity: 0.55, textAlign: 'center', lineHeight: 1}}>LA LIGA DE<br />SELECCIONES</div>);
+	}
+	// speaker
+	const sp = who === 'ARG' ? backOut((u - 4) / 14) : backOut((f - swap) / 14);
+	room.push(<div key="spk" style={{position: 'absolute', left: 960, top: 520 + (talkOf(f, who) ? -Math.abs(Math.sin(f / 7)) * 8 : 0), transform: `translate(-50%,-50%) scale(${sp})`}}><BallI k={who} d={330} mood={who === 'ARG' ? (f >= LS('q3') ? 'angry' : 'worried') : 'smug'} talk={talkOf(f, who)} look={[0, 0.2]} blink={blinkAt(f, 3)} /></div>);
+	// desk
+	room.push(<div key="desk" style={{position: 'absolute', left: 260, top: 680, width: 1400, height: 420, background: 'linear-gradient(180deg, #1B2F63, #0A1A3D)', border: `7px solid ${INK}`, borderRadius: '18px 18px 0 0'}} />);
+	room.push(<div key="desk2" style={{position: 'absolute', left: 260, top: 680, width: 1400, height: 40, background: '#FFD23F', border: `7px solid ${INK}`}} />);
+	room.push(<div key="dlogo" style={{position: 'absolute', left: 960, top: 860, transform: 'translate(-50%,-50%) scale(0.75)'}}><LeagueLogo /></div>);
+	// name plate
+	room.push(<div key="plate" style={{position: 'absolute', left: 960, top: 650, transform: `translate(-50%,-50%) scale(${sp})`, padding: '6px 30px', background: CREAM, border: `5px solid ${INK}`, borderRadius: 10, fontFamily: LILITA, fontSize: 40, color: INK}}>{TEAMS[who].n}</div>);
+	const micCols = ['#E2453C', '#3DBE6A', '#FFD23F', '#5CBFEB', '#fff', '#F28C28', '#9B5DE5'];
+	micCols.forEach((c, i) => room.push(<Mic key={'m' + i} x={760 + i * 55} col={c} h={70 + (i % 3) * 22} rot={(i - 3) * 7} />));
+	out.push(<div key="room" style={{position: 'absolute', inset: 0, transform: `scale(${z})`, transformOrigin: '50% 45%'}}>{room}</div>);
+	// camera flashes
+	for (const fl of FLASHES) {
+		const d = f - fl.f;
+		if (d < 0 || d > 8) continue;
+		out.push(<div key={'fl' + fl.f} style={{position: 'absolute', left: fl.x - 220, top: fl.y - 220, width: 440, height: 440, borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,255,255,0.95), rgba(255,255,255,0) 65%)', opacity: 1 - d / 8}} />);
+		if (d < 3) out.push(<AbsoluteFill key={'fa' + fl.f} style={{background: '#fff', opacity: 0.18 * (1 - d / 3)}} />);
+	}
+	// reporters' heads silhouettes in the front row
+	const heads = Array.from({length: 9}, (_, i) => <div key={'h' + i} style={{position: 'absolute', left: 60 + i * 215 + Math.sin(f / 40 + i) * 4, top: 960 + (i % 2) * 30, width: 190, height: 220, borderRadius: '95px 95px 30px 30px', background: '#06101F', border: `5px solid ${INK}`}} />);
+	out.push(<div key="hd">{heads}</div>);
+	// journalist question bubbles (narrator voice)
+	for (const id of ['q2', 'q4']) {
+		const uu = f - LS(id);
+		if (uu < -6 || f > LE(id) + 30) continue;
+		out.push(<div key={'jq' + id} style={{position: 'absolute', left: 120, top: 860}}><Chip p={backOut((uu + 6) / 12) * (1 - easeInOut((f - LE(id) - 16) / 12))} bg="#0A1A3D" col="#fff" size={30}>🎤 PERIODISTA</Chip></div>);
+		out.push(<Bubble key={'jb' + id} x={420} y={790} text={textOf(id)} u={uu} dur={vd(id)} side="l" size={42} />);
+	}
+	for (const id of ['q3', 'q5']) {
+		if (f < LS(id) || f > LE(id) + 30) continue;
+		out.push(<Bubble key={'sb' + id} x={1400} y={330} text={textOf(id)} u={f - LS(id)} dur={vd(id)} side="l" size={44} />);
+	}
+	out.push(<NarrCap key="nc" f={f} ids={['q1']} top={120} />);
+	out.push(<div key="ch" style={{position: 'absolute', left: 1700, top: 70}}><Chip p={backOut(u / 12)} bg="#E2453C" col="#fff" size={34}>● EN VIVO · RUEDA DE PRENSA</Chip></div>);
+	return <>{out}</>;
+};
+
+// ------------------------------------------------------------------ PRONÓSTICO J2 (map)
+const J2: [K, K, [number, number, number], string, string][] = [
+	['BRA', 'URY', [60, 24, 17], 'k2', 'k3'],
+	['BOL', 'COL', [16, 23, 60], 'k4', 'k5'],
+	['PER', 'ARG', [13, 22, 65], 'k6', 'k7'],
+];
+const J2ALL: [K, K][] = [['PER', 'ARG'], ['VEN', 'ECU'], ['CHL', 'PRY'], ['BOL', 'COL'], ['BRA', 'URY']];
+const prodCam = (f: number): WCam => {
+	for (let i = J2.length - 1; i >= 0; i--) if (f >= LS(J2[i][3]) - 30) { const [x, y] = PC[J2[i][0]]; const z = J2[i][0] === 'BRA' ? 1.5 : 2.6; return {x: x - 330 / z, y: y + 40, z}; }
+	return WIDE;
+};
+const ProdUI: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const out: React.ReactNode[] = [];
+	out.push(<Title key="t" text={<>JORNADA 2 · <span style={{color: YEL}}>EL ELO DICE...</span></>} size={78} p={backOut((f - s.st) / 14)} style={{top: 30}} />);
+	// all fixtures during k1
+	if (f < LS('k2') - 10) {
+		J2ALL.forEach(([h, a], i) => {
+			const p = backOut((f - LS('k1') - i * 7) / 12) * (1 - easeInOut((f - LS('k2') + 24) / 12));
+			const hot = (h === 'BRA' || h === 'BOL') && f > LS('k1') + F(1.6);
+			out.push(
+				<div key={h} style={{position: 'absolute', left: 960, top: 250 + i * 145, transform: `translate(-50%,-50%) scale(${p * (hot ? 1.06 : 1)})`, width: 820, height: 118, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 26, background: hot ? YEL : CREAM, border: `6px solid ${INK}`, borderRadius: 22, boxShadow: '0 8px 0 rgba(0,0,0,0.4)', fontFamily: LILITA, fontSize: 48, color: INK}}>
+					<span style={{width: 250, textAlign: 'right'}}>{TEAMS[h].n}</span>
+					<BallI k={h} d={86} mood="cool" blink={blinkAt(f, i)} />
+					<span style={{fontSize: 40, color: '#E2453C'}}>VS</span>
+					<BallI k={a} d={86} mood="cool" blink={blinkAt(f, i + 5)} />
+					<span style={{width: 250}}>{TEAMS[a].n}</span>
+				</div>,
+			);
+		});
+	}
+	for (const [h, a, v, idN, idT] of J2) {
+		if (f < LS(idN) - 10 || f > LE(idT) + 26) continue;
+		out.push(<ProbPanel key={'p' + h} f={f} id={idN} h={h} a={a} v={v} top={560} title={`${TEAMS[h].n} – ${TEAMS[a].n}`} hold={vd(idT) + 0.9} />);
+		out.push(<ReactCam key={'r' + h} f={f} k={idT === 'k7' ? 'PER' : idT === 'k5' ? 'BOL' : 'URY'} side="r" mood="smug" ids={[idT]} />);
+	}
+	out.push(<NarrCap key="nc" f={f} ids={['k2', 'k4', 'k6']} top={1010} />);
+	return <>{out}</>;
+};
+
+// ------------------------------------------------------------------ CIERRE
+const CierreUI: React.FC<{f: number; s: Seg}> = ({f, s}) => {
+	const out: React.ReactNode[] = [];
+	const u = f - s.st;
+	out.push(<AbsoluteFill key="dim" style={{background: 'rgba(7,14,34,0.35)'}} />);
+	out.push(<div key="lg" style={{position: 'absolute', left: 960, top: 230, transform: 'translate(-50%,-50%)'}}><LeagueLogo s={1.1} p={backOut(u / 16)} /></div>);
+	const q = LS('z2');
+	out.push(<div key="q" style={{position: 'absolute', left: 960, top: 470}}><Chip p={backOut((f - q) / 12)} bg={CREAM} size={64}>¿QUIÉN GANA LA LIGA?</Chip></div>);
+	out.push(<div key="c" style={{position: 'absolute', left: 960, top: 580}}><Chip p={backOut((f - q - F(1.8)) / 12)} bg="#0A1A3D" col="#fff" size={44}>💬 DÉJALO EN LOS COMENTARIOS</Chip></div>);
+	const sb = q + F(vd('z2') * 0.5);
+	const press = f >= sb + F(1.0) && f < sb + F(1.25);
+	out.push(
+		<div key="sub" style={{position: 'absolute', left: 960, top: 720, transform: `translate(-50%,-50%) scale(${backOut((f - sb) / 12) * (press ? 0.92 : 1)})`, padding: '18px 54px', background: f >= sb + F(1.1) ? '#6B6B6B' : '#E2453C', border: `7px solid ${INK}`, borderRadius: 22, boxShadow: '0 10px 0 rgba(0,0,0,0.45)', fontFamily: LILITA, fontSize: 70, color: '#fff', textShadow: `0 4px 0 ${INK}`}}>
+			{f >= sb + F(1.1) ? 'SUSCRITO ✓' : 'SUSCRÍBETE'}
+		</div>,
+	);
+	BY_ELO.forEach((k, i) => {
+		const x = 120 + i * 187;
+		const y = 950 - Math.abs(Math.sin((f + i * 11) / 13)) * 40;
+		out.push(<div key={k} style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) scale(${backOut((u - i * 4) / 12)})`}}><BallI k={k} d={110} mood={k === 'COL' ? 'happy' : k === 'ARG' ? 'angry' : 'cool'} talk={0} look={[0, -0.6]} blink={blinkAt(f, i)} /></div>);
+	});
+	return <>{out}</>;
+};
+
 // ------------------------------------------------------------------ main
-export const VideoLiga: React.FC = () => {
-	const f = useCurrentFrame();
-	const si = segAt(f);
-	const s = SEGS[si];
-	let body: React.ReactNode = null;
-	if (s.t === 'hook') body = <HookScene f={f} s={s} />;
-	if (s.t === 'reglas') body = <ReglasScene f={f} s={s} />;
-	if (s.t === 'presenta') {
-		const cam = presentCam(f);
-		const fills: Record<string, Fill> = {};
-		const faces: Record<string, any> = {};
-		for (const k of BY_ELO) {
-			const iso = k === 'URY' ? 'URY' : k;
+const MAPSEG = ['presenta', 'elo', 'pronostico', 'cierre'];
+const camTarget = (f: number): WCam => {
+	const s = SEGS[segAt(f)];
+	if (s.t === 'presenta') return presentCam(f);
+	if (s.t === 'elo') return eloCam(f);
+	if (s.t === 'pronostico') return prodCam(f);
+	if (s.t === 'cierre') { const u = (f - s.st) / s.len; return {x: 1290, y: 1240, z: 1.05 - 0.1 * u}; }
+	return WIDE;
+};
+const mapFills = (f: number, t: string): Record<string, Fill> => {
+	const fills: Record<string, Fill> = {};
+	for (const k of BY_ELO) {
+		if (t === 'presenta') {
 			const shown = f >= LS('p' + k) - 10;
 			const curr = f >= LS('p' + k) - 10 && f < LE('p' + k) + F(0.35);
-			fills[iso] = shown ? {color: BEIGE, flag: TEAMS[k].f, lift: curr ? 1 : 0} : {color: BEIGE};
-		}
+			fills[k] = shown ? {color: BEIGE, flag: TEAMS[k].f, lift: curr ? 1 : 0} : {color: BEIGE};
+		} else if (t === 'elo') {
+			const d = TEAMS[k].elo2 - TEAMS[k].elo;
+			const foc = (k === 'ARG' && f >= LS('g1') + F(1.2) && f < LS('g3') - 20) || (k === 'ECU' && f >= LS('g3') - 20);
+			fills[k] = {color: d > 0 ? '#9BE0A8' : '#F2A49C', flag: TEAMS[k].f, flagOp: foc ? 1 : 0.45, lift: foc ? 1 : 0};
+		} else if (t === 'pronostico') {
+			const on = J2.find(([h, a, , n, tt]) => (k === h || k === a) && f >= LS(n) - 30 && f < LE(tt) + 26);
+			fills[k] = {color: BEIGE, flag: TEAMS[k].f, flagOp: on ? 1 : 0.5, lift: on ? 1 : 0};
+		} else fills[k] = {color: BEIGE, flag: TEAMS[k].f};
+	}
+	return fills;
+};
+export const VideoLiga: React.FC = () => {
+	const f = useCurrentFrame();
+	const s = SEGS[segAt(f)];
+	let body: React.ReactNode = null;
+	if (MAPSEG.includes(s.t)) {
+		const cam = camAt(f);
 		body = (
 			<>
-				<Atlas cam={camAt(f)} fills={fills} faces={faces} dark={0.18} />
-				<PresentaUI f={f} s={s} />
+				<Atlas cam={cam} fills={mapFills(f, s.t)} faces={{}} dark={0.18} />
+				{s.t === 'presenta' && <PresentaUI f={f} s={s} />}
+				{s.t === 'elo' && <EloUI f={f} s={s} cam={cam} />}
+				{s.t === 'pronostico' && <ProdUI f={f} s={s} />}
+				{s.t === 'cierre' && <CierreUI f={f} s={s} />}
 			</>
 		);
-		void cam;
 	}
+	if (s.t === 'hook') body = <HookScene f={f} s={s} />;
+	if (s.t === 'reglas') body = <ReglasScene f={f} s={s} />;
 	if (s.t === 'm1') body = <M1Scene f={f} s={s} />;
+	if (s.t === 'm2') body = <M2Scene f={f} s={s} />;
+	if (s.t === 'm3') body = <M3Scene f={f} s={s} />;
+	if (s.t === 'm4') body = <M4Scene f={f} s={s} />;
+	if (s.t === 'm5') body = <M5Scene f={f} s={s} />;
+	if (s.t === 'tabla') body = <TablaScene f={f} s={s} />;
+	if (s.t === 'prensa') body = <PrensaScene f={f} s={s} />;
 	return (
 		<AbsoluteFill style={{background: '#0A1430'}}>
 			<Fonts />
@@ -513,18 +957,19 @@ export const VideoLiga: React.FC = () => {
 	);
 };
 
-// smoothed camera for the map scenes
+// smoothed camera for the map scenes (resets to the new target behind each scene wipe)
 const CAM: WCam[] = [];
 {
-	const st = segOf('presenta');
-	let x = 1290, y = 1240, z = Math.log(1.05), x2 = x, y2 = y, z2 = z;
+	let x = WIDE.x, y = WIDE.y, z = Math.log(WIDE.z), x2 = x, y2 = y, z2 = z;
+	let prevSeg = '';
 	for (let f = 0; f < TOTAL; f++) {
-		const tg = f >= st.st && f < st.st + st.len ? presentCam(f) : {x: 1290, y: 1240, z: 1.05};
-		const a = 0.11;
+		const tg = camTarget(f);
+		const sg = SEGS[segAt(f)].t;
+		if (sg !== prevSeg) { x = x2 = tg.x; y = y2 = tg.y; z = z2 = Math.log(tg.z); prevSeg = sg; }
+		const a = sg === "presenta" ? 0.11 : 0.06;
 		x += (tg.x - x) * a; y += (tg.y - y) * a; z += (Math.log(tg.z) - z) * a;
 		x2 += (x - x2) * a; y2 += (y - y2) * a; z2 += (z - z2) * a;
 		CAM.push({x: x2 + Math.sin(f / 300) * 6, y: y2 + Math.cos(f / 260) * 5, z: Math.exp(z2)});
 	}
 }
 const camAt = (f: number) => CAM[Math.max(0, Math.min(TOTAL - 1, f))];
-void toScreen; void PL; void PW;

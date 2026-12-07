@@ -223,6 +223,11 @@
 "¡Gol! ¡Gol de Colombia en el primer minuto! ¡No dio tiempo ni a sentarse!"
 ],
 [
+"c2b",
+"COL",
+"¡Así, así! ¡Arrancamos con todo, parce!"
+],
+[
 "c3",
 "R",
 "¡Minuto once, y otro más! ¡Dos a cero!"
@@ -278,9 +283,19 @@
 "Cero a cero en Asunción, causa. Este puntito ya es nuestro."
 ],
 [
+"d1c",
+"R",
+"Perú se defiende con todo... Paraguay toca, toca, y busca el hueco."
+],
+[
 "d2",
 "R",
-"¡Gol de Paraguay! ¡Y tres minutos después... otro! ¡Dos a cero!"
+"¡Gol, gol de Paraguay! ¡Minuto setenta y siete!"
+],
+[
+"d2b",
+"R",
+"¡Y tres minutos después... otro! ¡Dos a cero!"
 ],
 [
 "d3",
@@ -300,7 +315,7 @@
 [
 "e0",
 "BOL",
-"Acá abajo sobra el aire, jovencito... y me mareo igual."
+"Acá abajo hay demasiado aire, jovencito... y me mareo igual."
 ],
 [
 "e1",
@@ -308,9 +323,19 @@
 "Brasil contra Bolivia: cero a cero al descanso..."
 ],
 [
+"e1b",
+"BRA",
+"Tranquilo, abuelo. En el segundo tiempo vas a ver lo que es bueno."
+],
+[
 "e2",
 "R",
-"¡Y nada más volver, gol de Brasil! ¡Y tres minutos después, el segundo!"
+"¡Y nada más volver, gol de Brasil!"
+],
+[
+"e2b",
+"R",
+"¡Y tres minutos después, el segundo! ¡Brasil no perdona!"
 ],
 [
 "e3",
@@ -343,6 +368,11 @@
 "Minuto ochenta y cinco... sigue el cero a cero. Chile aguanta, aguanta..."
 ],
 [
+"f2c",
+"R",
+"¡Remate de Uruguay... y atajó Chile! ¡Sigue el cero a cero!"
+],
+[
 "f2b",
 "R",
 "Uruguay carga por la izquierda... Chile la revienta como puede."
@@ -373,6 +403,11 @@
 "tabla",
 [
 [
+"t0",
+"N",
+"Diez goles en la primera jornada... y la mitad, en Barranquilla."
+],
+[
 "t1",
 "N",
 "Y así queda la tabla después de la jornada uno."
@@ -396,6 +431,11 @@
 "t5",
 "PRY",
 "Acostumbrate, che."
+],
+[
+"t6",
+"N",
+"Y abajo del todo, Venezuela: la peor diferencia de goles de la jornada."
 ]
 ]
 ],
@@ -421,6 +461,11 @@
 "g4",
 "ECU",
 "Nadie nos ve venir. Ya les dije."
+],
+[
+"g5",
+"N",
+"Colombia y Brasil ganaron, pero suben poco: el Elo ya esperaba que ganaran en casa."
 ]
 ]
 ],
@@ -451,6 +496,16 @@
 "q5",
 "BOL",
 "Que traigan oxígeno. Lo van a necesitar."
+],
+[
+"q6",
+"N",
+"Y el líder, Colombia, ¿qué responde?"
+],
+[
+"q7",
+"COL",
+"Que la cumbia no para, parce. Nos vemos en La Paz."
 ]
 ]
 ],
@@ -461,6 +516,11 @@
 "k1",
 "N",
 "Y antes de la jornada dos... esto es lo que dice el Elo."
+],
+[
+"k1b",
+"N",
+"Venezuela contra Ecuador y Chile contra Paraguay: casi parejos. Cualquiera puede ganar."
 ],
 [
 "k2",
