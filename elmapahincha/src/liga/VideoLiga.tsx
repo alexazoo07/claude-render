@@ -11,6 +11,7 @@ import {SimPitch, Board, pitchCam, tOf} from './SimView';
 import SCRIPT from './script.json';
 import VO from './vo.json';
 import WT from './wt.json';
+import SC from './simcache.json';
 
 export const FPS = 60;
 export const F = (s: number) => Math.round(s * FPS);
@@ -39,7 +40,7 @@ export type Line = {id: string; who: Who; text: string; at: number; dur: number}
 export type Seg = {t: string; st: number; len: number; lines: Line[]};
 const SCR = SCRIPT as unknown as [string, [string, Who, string][]][];
 export const BUILD = ['hook', 'reglas', 'presenta', 'm1', 'm2', 'm3', 'm4', 'm5', 'tabla', 'elo', 'prensa', 'pronostico', 'cierre'];
-const DROP = ['z1'];
+const DROP: string[] = [];
 const PRE: Record<string, number> = {hook: 0.8, reglas: 0.5, presenta: 0.6, m1: 1.0, m2: 0.6, m3: 0.6, m4: 0.6, m5: 0.6, tabla: 0.8, elo: 0.6, prensa: 0.8, pronostico: 0.6, cierre: 0.6};
 const GAP: Record<string, number> = {
 	h1: 0.4, h2: 0.8, h3: 1.5, h4: 0.9, h5: 0.6, h6: 0.3,
@@ -48,14 +49,14 @@ const GAP: Record<string, number> = {
 	a0: 0.3, a0b: 0.9, a1: 0.6, a2: 0.5, a2b: 1.6, a3: 0.2, a4: 1.4, a4b: 0.2, a4c: 1.6, a5: 0.2, a6: 2.0, a6b: 0.3, a6c: 2.4, a7: 0.3, a8: 0.2,
 	c1: 0.2, c1b: 0.2, c1c: 2.0, c2: 0.2, c2b: 1.6, c3: 0.2, c3b: 1.4, c4: 0.2, c5: 0.3, c5b: 1.6, c6: 0.3, c7: 0.2,
 	d1: 0.3, d1b: 0.3, d1c: 1.4, d2: 0.2, d2b: 0.8, d3: 0.3,
-	e0: 0.6, e1: 0.3, e1b: 0.8, e2: 0.6, e2b: 0.5, e3: 0.2,
-	f1: 0.3, f1b: 1.2, f2: 0.3, f2c: 0.6, f2b: 0.4, f3: 1.6, f4: 0.4, f5: 0.3,
+	e0: 0.6, e1: 0.3, e1b: 0.8, e2: 0.6, e2b: 0.5, e3: 0.6,
+	f1: 0.3, f1b: 1.2, f2: 0.3, f2c: 0.6, f2b: 0.4, f3: 1.6, f4: 0.4, f5: 0.8,
 	t0: 0.5, t1: 0.4, t2: 0.5, t3: 0.4, t4: 0.2, t5: 0.4,
 	g1: 0.3, g2: 0.5, g3: 0.3, g4: 0.5,
-	q1: 0.5, q2: 0.3, q3: 0.8, q4: 0.3, q5: 0.6, q6: 0.3,
-	k1: 0.3, k1b: 0.6, k2: 0.3, k3: 0.7, k4: 0.3, k5: 0.7, k6: 0.3,
+	q1: 0.5, q2: 0.3, q3: 0.8, q4: 0.3, q5: 0.6, q6: 0.3, z1: 0.6,
+	k1: 0.3, k1b: 0.6, k2: 0.3, k3: 1.0, k4: 0.3, k5: 1.0, k6: 0.3,
 };
-const TAIL: Record<string, number> = {hook: 2.2, reglas: 0.6, presenta: 0.4, m1: 1.2, m2: 1.0, m3: 1.0, m4: 1.0, m5: 1.2, tabla: 1.0, elo: 0.8, prensa: 1.0, pronostico: 0.8, cierre: 3.0};
+const TAIL: Record<string, number> = {hook: 2.2, reglas: 0.6, presenta: 0.4, m1: 1.2, m2: 1.6, m3: 1.6, m4: 1.6, m5: 1.4, tabla: 1.4, elo: 0.8, prensa: 1.0, pronostico: 0.8, cierre: 4.5};
 export const SEGS: Seg[] = [];
 let T = 0;
 for (const [t, ls] of SCR) {
@@ -92,7 +93,11 @@ const mkMatch = (seg: string, h: K, a: K, st0: number, seed: number, start: Team
 	const s = segOf(seg);
 	const frames = s.st + s.len - st0 + 4;
 	const events = evs.map((e) => ({...e, t: e.t - st0}));
-	const S = simulateSync({frames, seed, start, events, resets: resets.map((r) => ({...r, t: r.t - st0})), endAt: end - st0});
+	const spec = {frames, seed, start, events, resets: resets.map((r) => ({...r, t: r.t - st0})), endAt: end - st0};
+	const key = JSON.stringify(spec);
+	const c = (SC as unknown as Record<string, {key: string; used: number[]}>)[seg];
+	const S = simulateSync(spec, c && c.key === key ? c.used : undefined);
+	SIMKEYS[seg] = {key, used: S.used ?? []};
 	return {seg, h, a, st0, S, clock, resets: resets.map((r) => r.t), end, events};
 };
 const minuteAt = (M: MatchDef, f: number) => {
@@ -113,6 +118,7 @@ const scoreAt = (M: MatchDef, f: number): [number, number] => {
 };
 const goalFrames = (M: MatchDef) => M.S.goals.map((g) => ({f: M.st0 + g.t, team: g.team}));
 
+export const SIMKEYS: Record<string, {key: string; used: number[]}> = {};
 let M1: MatchDef, M2: MatchDef, M3: MatchDef, M4: MatchDef, M5: MatchDef;
 {
 	// 1) Argentina 0-0 Ecuador: post, Ecuador counter, header saved
@@ -144,7 +150,7 @@ let M1: MatchDef, M2: MatchDef, M3: MatchDef, M4: MatchDef, M5: MatchDef;
 	// 3) Paraguay 2-0 Perú: tactics board, 77' and 80'
 	const s = segOf('m3');
 	const S0 = s.st + F(0.3);
-	const g1 = atw('d2', 'paraguay', 0.3, true), g2 = atw('d2b', 'otro', 0.55);
+	const g1 = atw('d2', 'gol', 0.05), g2 = atw('d2b', 'otro', 0.55);
 	const r1 = LE('d2') + F(0.25);
 	const end = segEnd('m3') - F(0.6);
 	M3 = mkMatch('m3', 'PRY', 'PER', S0, 37, 'h', [
@@ -401,7 +407,7 @@ const HookScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	// stage B: Argentina's post, straight from the match simulation
 	if (f >= h2 && f < h3) {
 		const t = M1.events[0].t + (f - hookPost());
-		out.push(<SimPitch key="m" S={M1.S} t={t} f={f} home={TEAMS.ARG.c} away={TEAMS.ECU.c} fh="ar" fa="ec" zoom={1.55} />);
+		out.push(<SimPitch key="m" S={M1.S} t={t} f={f} home={TEAMS.ARG.c} away={TEAMS.ECU.c} fh="ar" fa="ec" zoom={1.3} />);
 		out.push(<ScoreBug key="sb" h="ARG" a="ECU" gh={0} ga={0} min="23'" />);
 		const hit = f - hookPost();
 		if (hit > 0 && hit < 12) out.push(<AbsoluteFill key="sh" style={{background: '#fff', opacity: 0.35 * (1 - hit / 12)}} />);
@@ -418,7 +424,7 @@ const HookScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		const gl = M5.S.goals[0]?.t ?? 0;
 		const t = gl + (f - hookGoal());
 		const g = f - hookGoal();
-		out.push(<SimPitch key="m" S={M5.S} t={t} f={f} home={TEAMS.URY.c} away={TEAMS.CHL.c} fh="uy" fa="cl" zoom={1.55} flash={g > 0 ? 1 : 0} />);
+		out.push(<SimPitch key="m" S={M5.S} t={t} f={f} home={TEAMS.URY.c} away={TEAMS.CHL.c} fh="uy" fa="cl" zoom={1.35} flash={g > 0 ? 1 : 0} />);
 		out.push(<ScoreBug key="sb" h="URY" a="CHL" gh={g > 4 ? 1 : 0} ga={0} min="88'" />);
 		out.push(<GolText key="gol" u={g - 4} col={TEAMS.URY.c[0]} />);
 		out.push(<Confetti key="cf" u={g - 4} x={960} y={420} n={70} seed={4} />);
@@ -616,7 +622,7 @@ const M3Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	out.push(<AbsoluteFill key="bg" style={{background: 'radial-gradient(ellipse at 50% 45%, #2B3D5E, #0B1222 75%)'}} />);
 	// the board breathes a little (slow push-in)
 	const z = 1 + 0.04 * clamp01((f - s.st) / s.len) + 0.012 * Math.sin(f / 70);
-	out.push(<div key="bd" style={{position: 'absolute', inset: 0, transform: `scale(${z})`}}><Board S={M.S} t={t} f={f} fh="py" fa="pe" ch={TEAMS.PRY.c[0]} ca={TEAMS.PER.c[0]} /></div>);
+	out.push(<div key="bd" style={{position: 'absolute', inset: 0, transform: `scale(${z})`}}><Board S={M.S} t={t} f={f} fh="py" fa="pe" ch="#0038A8" ca="#FFFFFF" /></div>);
 	for (const r of M.resets) out.push(<Wipe key={'w' + r} u={f - r} />);
 	out.push(<ScoreBug key="sb" h="PRY" a="PER" gh={gh} ga={ga} min={minLabel(M, f)} p={easeOut((f - s.st) / 20)} />);
 	out.push(<div key="tt" style={{position: 'absolute', left: 1640, top: 82}}><Chip p={backOut((f - s.st) / 12)} bg={CREAM} size={34}>📋 PIZARRA · ASUNCIÓN</Chip></div>);
@@ -806,7 +812,7 @@ const PrensaScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	}
 	// speaker
 	const sp = who === 'ARG' ? backOut((u - 4) / 14) : backOut((f - swap) / 14);
-	room.push(<div key="spk" style={{position: 'absolute', left: 960, top: 520 + (talkOf(f, who) ? -Math.abs(Math.sin(f / 7)) * 8 : 0), transform: `translate(-50%,-50%) scale(${sp})`}}><BallI k={who} d={330} mood={who === 'ARG' ? (f >= LS('q3') ? 'angry' : 'worried') : who === 'COL' ? 'happy' : 'smug'} talk={talkOf(f, who)} look={[0, 0.2]} blink={blinkAt(f, 3)} /></div>);
+	room.push(<div key="spk" style={{position: 'absolute', left: 960, top: 440 + (talkOf(f, who) ? -Math.abs(Math.sin(f / 7)) * 8 : 0), transform: `translate(-50%,-50%) scale(${sp})`}}><BallI k={who} d={330} mood={who === 'ARG' ? (f >= LS('q3') ? 'angry' : 'worried') : who === 'COL' ? 'happy' : 'smug'} talk={talkOf(f, who)} look={[0, 0.2]} blink={blinkAt(f, 3)} /></div>);
 	// desk
 	room.push(<div key="desk" style={{position: 'absolute', left: 260, top: 680, width: 1400, height: 420, background: 'linear-gradient(180deg, #1B2F63, #0A1A3D)', border: `7px solid ${INK}`, borderRadius: '18px 18px 0 0'}} />);
 	room.push(<div key="desk2" style={{position: 'absolute', left: 260, top: 680, width: 1400, height: 40, background: '#FFD23F', border: `7px solid ${INK}`}} />);
@@ -814,7 +820,7 @@ const PrensaScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	// name plate
 	room.push(<div key="plate" style={{position: 'absolute', left: 960, top: 650, transform: `translate(-50%,-50%) scale(${sp})`, padding: '6px 30px', background: CREAM, border: `5px solid ${INK}`, borderRadius: 10, fontFamily: LILITA, fontSize: 40, color: INK}}>{TEAMS[who].n}</div>);
 	const micCols = ['#E2453C', '#3DBE6A', '#FFD23F', '#5CBFEB', '#fff', '#F28C28', '#9B5DE5'];
-	micCols.forEach((c, i) => room.push(<Mic key={'m' + i} x={760 + i * 55} col={c} h={70 + (i % 3) * 22} rot={(i - 3) * 7} />));
+	micCols.forEach((c, i) => room.push(<Mic key={'m' + i} x={740 + i * 62} col={c} h={26 + (i % 3) * 14} rot={(i - 3) * 9} />));
 	out.push(<div key="room" style={{position: 'absolute', inset: 0, transform: `scale(${z})`, transformOrigin: '50% 45%'}}>{room}</div>);
 	// camera flashes
 	for (const fl of FLASHES) {
@@ -886,8 +892,24 @@ const CierreUI: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const out: React.ReactNode[] = [];
 	const u = f - s.st;
 	out.push(<AbsoluteFill key="dim" style={{background: 'rgba(7,14,34,0.35)'}} />);
-	out.push(<div key="lg" style={{position: 'absolute', left: 960, top: 230, transform: 'translate(-50%,-50%)'}}><LeagueLogo s={1.1} p={backOut(u / 16)} /></div>);
 	const q = LS('z2');
+	if (f < q) {
+		const pOut = 1 - easeInOut((f - q + 16) / 14);
+		out.push(<div key="j2" style={{position: 'absolute', left: 960, top: 200}}><Chip p={backOut(u / 14) * pOut} bg="#E2453C" col="#fff" size={70} style={{textShadow: `0 4px 0 ${INK}`}}>PRÓXIMA JORNADA</Chip></div>);
+		([['BOL', 'COL', 'z1', 0.05, '🏔️ 3.600 m'], ['BRA', 'URY', 'z1', 0.6, '🔥 CLÁSICO']] as [K, K, string, number, string][]).forEach(([h, a2, id, fr, tag], i) => {
+			const p = backOut((f - LS(id) - F(vd(id) * fr)) / 12) * pOut;
+			out.push(
+				<div key={'fx' + i} style={{position: 'absolute', left: 960, top: 420 + i * 230, transform: `translate(-50%,-50%) scale(${p})`, display: 'flex', alignItems: 'center', gap: 30, padding: '18px 40px', background: CREAM, border: `7px solid ${INK}`, borderRadius: 28, boxShadow: '0 10px 0 rgba(0,0,0,0.4)', fontFamily: LILITA, fontSize: 60, color: INK}}>
+					<BallI k={h} d={130} mood={h === 'BOL' ? 'smug' : 'cool'} look={[0.5, 0]} blink={blinkAt(f, i)} />
+					<span style={{width: 260, textAlign: 'center'}}>{TEAMS[h].n}</span>
+					<span style={{color: '#E2453C'}}>VS</span>
+					<span style={{width: 260, textAlign: 'center'}}>{TEAMS[a2].n}</span>
+					<BallI k={a2} d={130} mood={a2 === 'COL' ? 'worried' : 'angry'} look={[-0.5, 0]} blink={blinkAt(f, i + 3)} />
+					<span style={{position: 'absolute', right: -30, top: -34, background: '#0A1A3D', color: '#fff', border: `5px solid ${INK}`, borderRadius: 14, padding: '4px 14px', fontSize: 32, transform: 'rotate(6deg)'}}>{tag}</span>
+				</div>,
+			);
+		});
+	} else out.push(<div key="lg" style={{position: 'absolute', left: 960, top: 230, transform: 'translate(-50%,-50%)'}}><LeagueLogo s={1.1} p={backOut((f - q) / 16)} /></div>);
 	out.push(<div key="q" style={{position: 'absolute', left: 960, top: 470}}><Chip p={backOut((f - q) / 12)} bg={CREAM} size={64}>¿QUIÉN GANA LA LIGA?</Chip></div>);
 	out.push(<div key="c" style={{position: 'absolute', left: 960, top: 580}}><Chip p={backOut((f - q - F(1.8)) / 12)} bg="#0A1A3D" col="#fff" size={44}>💬 DÉJALO EN LOS COMENTARIOS</Chip></div>);
 	const sb = q + F(vd('z2') * 0.5);
@@ -900,7 +922,7 @@ const CierreUI: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	BY_ELO.forEach((k, i) => {
 		const x = 120 + i * 187;
 		const y = 950 - Math.abs(Math.sin((f + i * 11) / 13)) * 40;
-		out.push(<div key={k} style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) scale(${backOut((u - i * 4) / 12)})`}}><BallI k={k} d={110} mood={k === 'COL' ? 'happy' : k === 'ARG' ? 'angry' : 'cool'} talk={0} look={[0, -0.6]} blink={blinkAt(f, i)} /></div>);
+		out.push(<div key={k} style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) scale(${backOut((f - q - i * 4) / 12)})`}}><BallI k={k} d={110} mood={k === 'COL' ? 'happy' : k === 'ARG' ? 'angry' : 'cool'} talk={0} look={[0, -0.6]} blink={blinkAt(f, i)} /></div>);
 	});
 	return <>{out}</>;
 };

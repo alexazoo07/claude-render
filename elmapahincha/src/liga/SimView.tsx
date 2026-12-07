@@ -87,7 +87,7 @@ export const Board: React.FC<{S: SimOut; t: number; f: number; fh: string; fa: s
 						<circle r={r + 4} fill={INK} />
 						<clipPath id={`bd${i}`}><circle r={r} /></clipPath>
 						<image href={staticFile(`flags/${isH ? fh : fa}.svg`)} x={-r * 1.5} y={-r} width={r * 3} height={r * 2} preserveAspectRatio="xMidYMid slice" clipPath={`url(#bd${i})`} />
-						<circle r={r} fill="none" stroke={isH ? ch : ca} strokeWidth={3} />
+						<circle r={r + 2} fill="none" stroke={isH ? ch : ca} strokeWidth={6} />
 						<ellipse cx={-8} cy={-3} rx={6} ry={7} fill="#fff" stroke={INK} strokeWidth={2.5} />
 						<ellipse cx={8} cy={-3} rx={6} ry={7} fill="#fff" stroke={INK} strokeWidth={2.5} />
 						<circle cx={-8 + lx * 0.6} cy={-3 + ly * 0.6} r={2.8} fill={INK} />

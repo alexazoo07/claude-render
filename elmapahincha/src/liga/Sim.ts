@@ -17,6 +17,7 @@ export type SimOut = {
 	touches: number[]; // frames of kicks (for sound)
 	post: number[]; saves: number[];
 	hit: Map<SimEvent, number>; // frame where each scripted shot arrived
+	used?: number[]; // event times actually fed to the sim (after syncing)
 };
 
 const FPS = 60;
@@ -325,7 +326,8 @@ export const frameOf = (s: SimOut, t: number) => {
 };
 
 // runs the sim a few times nudging each chance earlier/later until the ball arrives on the wanted frame
-export function simulateSync(spec: SimSpec): SimOut {
+export function simulateSync(spec: SimSpec, cached?: number[]): SimOut {
+	if (cached && cached.length === spec.events.length) { const ev2 = [...spec.events].sort((a, b) => a.t - b.t).map((e, i) => ({...e, t: cached[i]})); const o = simulate({...spec, events: ev2}); o.used = cached; return o; }
 	const want = [...spec.events].sort((a, b) => a.t - b.t);
 	let evs = want.map((e) => ({...e}));
 	let out = simulate({...spec, events: evs});
@@ -343,5 +345,6 @@ export function simulateSync(spec: SimSpec): SimOut {
 		evs = evs.map((e, j) => (j === k ? {...e, t: bt} : e));
 	}
 	out = simulate({...spec, events: evs});
+	out.used = evs.map((e) => e.t);
 	return out;
 }
