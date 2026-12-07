@@ -190,12 +190,12 @@ export const playersAt = (pl: Play | null, u: number, f: number, celebrate: numb
 				if (isAtt) {
 					for (let k = 0; k < evs.length; k++) {
 						const e = evs[k];
-						if (e.who !== i) continue;
+						if (e.who !== i || e.kind === 'shot' || e.kind === 'head') continue;
 						const prev = k > 0 ? evs[k - 1].t : -30;
-						if (u >= prev - 20 && u <= e.t + 25) {
+						if (u >= prev - 20) {
 							const tt = Math.min(1, Math.max(0, (u - (prev - 20)) / (e.t - prev + 20)));
 							x = lerp(x, e.x - 1.2, ease(tt)); y = lerp(y, e.y, ease(tt));
-							if (u > e.t) { x = e.x - 1.2 + (u - e.t) * 0.05; y = e.y; }
+							if (u > e.t) { const d = Math.min(1, (u - e.t) / 90); x = e.x - 1.2 + d * 4; y = e.y + Math.sin(u / 20 + i) * 0.6; }
 						}
 					}
 					if (b.who === i && b.k < 1) { x = b.x - 1.2; y = b.y + 0.4; }

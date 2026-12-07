@@ -39,7 +39,7 @@ export type Line = {id: string; who: Who; text: string; at: number; dur: number}
 export type Seg = {t: string; st: number; len: number; lines: Line[]};
 const SCR = SCRIPT as unknown as [string, [string, Who, string][]][];
 export const BUILD = ['hook', 'reglas', 'presenta', 'm1'];
-const PRE: Record<string, number> = {hook: 1.4, reglas: 0.5, presenta: 0.6, m1: 1.0};
+const PRE: Record<string, number> = {hook: 0.8, reglas: 0.5, presenta: 0.6, m1: 1.0};
 const GAP: Record<string, number> = {
 	h1: 0.4, h2: 0.8, h3: 0.3, h4: 0.9, h5: 0.6, h6: 0.3,
 	r1: 0.4, r2: 0.3,
@@ -231,10 +231,10 @@ const GolText: React.FC<{u: number; col: string; text?: string}> = ({u, col, tex
 };
 
 // ------------------------------------------------------------------ match renderer (used by the hook and by the match scenes)
-const pitchCam = (bx: number, zoom = 1): PCam => ({lx: Math.max(30, Math.min(75, bx)), ly: 31, dist: 44 / zoom, h: 19 / zoom, F: 1950});
+const pitchCam = (bx: number, zoom = 1, by = 34): PCam => ({lx: Math.max(28, Math.min(70 + (zoom - 1) * 52, bx - (zoom - 1) * 6)), ly: 31 + (by - 34) * 0.12 * (zoom - 1), dist: 44, h: 19, F: 1950 * zoom});
 const MatchView: React.FC<{f: number; pl: Play | null; u: number; h: K; a: K; flash?: number; netH?: number; zoom?: number; camX?: number}> = ({f, pl, u, h, a, flash = 0, netH = 0, zoom = 1, camX}) => {
 	const ball = ballWorld(pl, u);
-	const c = pitchCam(camX ?? ball[0], zoom);
+	const c = pitchCam(camX ?? ball[0], zoom, ball[1]);
 	return (
 		<>
 			<PitchBG c={c} f={f} home={TEAMS[h].c} away={TEAMS[a].c} flash={flash} netH={netH} />
@@ -283,7 +283,7 @@ const HookScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	// stage B: the post (Argentina)
 	if (f >= h2 && f < h3) {
 		const pu = f - h2 + 40;
-		out.push(<MatchView key="m" f={f} pl={HOOK_POST} u={pu} h="ARG" a="ECU" />);
+		out.push(<MatchView key="m" f={f} pl={HOOK_POST} u={pu} h="ARG" a="ECU" zoom={1.5} />);
 		out.push(<ScoreBug key="sb" h="ARG" a="ECU" gh={0} ga={0} min="23'" />);
 		const hit = pu - HOOK_POST.evs[HOOK_POST.evs.length - 1].t;
 		if (hit > 0 && hit < 50) out.push(<AbsoluteFill key="sh" style={{background: '#fff', opacity: 0.35 * (1 - hit / 12)}} />);
@@ -300,7 +300,7 @@ const HookScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	if (f >= h4 && f < h5) {
 		const pu = f - h4 + 60;
 		const g = pu - HOOK_GOAL.evs[HOOK_GOAL.evs.length - 1].t;
-		out.push(<MatchView key="m" f={f} pl={HOOK_GOAL} u={pu} h="URY" a="CHL" flash={g > 0 ? 1 : 0} netH={g > 0 && g < 30 ? Math.sin((g / 30) * Math.PI) : 0} />);
+		out.push(<MatchView key="m" f={f} pl={HOOK_GOAL} u={pu} h="URY" a="CHL" zoom={1.5} flash={g > 0 ? 1 : 0} netH={g > 0 && g < 30 ? Math.sin((g / 30) * Math.PI) : 0} />);
 		out.push(<ScoreBug key="sb" h="URY" a="CHL" gh={g > 4 ? 1 : 0} ga={0} min="88'" />);
 		out.push(<GolText key="gol" u={g - 4} col={TEAMS.URY.c[0]} />);
 		out.push(<Confetti key="cf" u={g - 4} x={960} y={420} n={70} seed={4} />);
@@ -377,7 +377,7 @@ const PCAM: Record<K, [number, number, number]> = {
 const presentCam = (f: number): WCam => {
 	const s = segOf('presenta');
 	let cur: K | null = null;
-	for (const k of BY_ELO) if (f >= LS('p' + k) - 24) cur = k;
+	for (const k of BY_ELO) if (f >= LS('p' + k) - 50) cur = k;
 	if (!cur || f >= LS('p2')) return {x: 1290, y: 1240, z: 1.05};
 	const [x, y, z] = PCAM[cur];
 	const zz = Math.min(3.6, z * 0.75);
@@ -436,8 +436,8 @@ const M1Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const end = f >= WHISTLE;
 	// camera eases into a closer shot around the chances
 	const lastT = pl.evs[pl.evs.length - 1].t;
-	const near = pl.out !== 'none' ? clamp01(1 - Math.abs(u - lastT) / 90) : 0;
-	out.push(<MatchView key="mv" f={f} pl={pl} u={u} h="ARG" a="ECU" zoom={1 + near * 0.25} />);
+	const near = pl.out !== 'none' ? easeInOut(clamp01(1 - (lastT - u) / 110)) * (1 - easeInOut(clamp01((u - lastT - 70) / 60))) : 0;
+	out.push(<MatchView key="mv" f={f} pl={pl} u={u} h="ARG" a="ECU" zoom={1 + near * 0.6} />);
 	// replay-ish shake on post hit
 	const hit = pl.out === 'post' ? u - lastT : -1;
 	if (hit >= 0 && hit < 12) out.push(<AbsoluteFill key="fl" style={{background: '#fff', opacity: 0.4 * (1 - hit / 12)}} />);
@@ -492,11 +492,12 @@ export const VideoLiga: React.FC = () => {
 		for (const k of BY_ELO) {
 			const iso = k === 'URY' ? 'URY' : k;
 			const shown = f >= LS('p' + k) - 10;
-			fills[iso] = shown ? {color: BEIGE, flag: TEAMS[k].f, lift: 1} : {color: BEIGE};
+			const curr = f >= LS('p' + k) - 10 && f < LE('p' + k) + F(0.35);
+			fills[iso] = shown ? {color: BEIGE, flag: TEAMS[k].f, lift: curr ? 1 : 0} : {color: BEIGE};
 		}
 		body = (
 			<>
-				<Atlas cam={camAt(f)} fills={fills} faces={faces} dark={0.1} />
+				<Atlas cam={camAt(f)} fills={fills} faces={faces} dark={0.18} />
 				<PresentaUI f={f} s={s} />
 			</>
 		);
@@ -519,7 +520,7 @@ const CAM: WCam[] = [];
 	let x = 1290, y = 1240, z = Math.log(1.05), x2 = x, y2 = y, z2 = z;
 	for (let f = 0; f < TOTAL; f++) {
 		const tg = f >= st.st && f < st.st + st.len ? presentCam(f) : {x: 1290, y: 1240, z: 1.05};
-		const a = 0.07;
+		const a = 0.11;
 		x += (tg.x - x) * a; y += (tg.y - y) * a; z += (Math.log(tg.z) - z) * a;
 		x2 += (x - x2) * a; y2 += (y - y2) * a; z2 += (z - z2) * a;
 		CAM.push({x: x2 + Math.sin(f / 300) * 6, y: y2 + Math.cos(f / 260) * 5, z: Math.exp(z2)});
