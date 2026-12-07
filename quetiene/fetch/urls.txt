@@ -1,7 +1,3 @@
-nothing https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nothing.svg/960px-Nothing.svg.png
-wiko https://upload.wikimedia.org/wikipedia/commons/f/f2/WIKO_new_logo.png
-gigaset https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gigaset_Communications_logo.svg/960px-Gigaset_Communications_logo.svg.png
-oppo https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/OPPO_LOGO_2019.svg/960px-OPPO_LOGO_2019.svg.png
-vivo https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Vivo_%28China%29_logo.svg/960px-Vivo_%28China%29_logo.svg.png
-oneplus https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/OP_LU_Reg_1L_RGB_red_copy-01.svg/960px-OP_LU_Reg_1L_RGB_red_copy-01.svg.png
-honor https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Honor_Logo_%282020%29.svg/960px-Honor_Logo_%282020%29.svg.png
+boost https://upload.wikimedia.org/wikipedia/en/5/5b/Boost_Drinks_logo.png
+bang https://upload.wikimedia.org/wikipedia/commons/a/aa/BANG-Rainbow-Unicorn-Logo.png
+prime https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Prime_Hydration.svg/960px-Logo_Prime_Hydration.svg.png
