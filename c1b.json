@@ -1,0 +1,44 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.36,
+  "text": " Bienvenidos a Barranquilla, parce, aquí hace calorcito.",
+  "words": [
+   {
+    "w": " Bienvenidos",
+    "s": 0.0,
+    "e": 0.62
+   },
+   {
+    "w": " a",
+    "s": 0.62,
+    "e": 0.8
+   },
+   {
+    "w": " Barranquilla,",
+    "s": 0.8,
+    "e": 1.42
+   },
+   {
+    "w": " parce,",
+    "s": 1.68,
+    "e": 1.8
+   },
+   {
+    "w": " aquí",
+    "s": 2.42,
+    "e": 2.58
+   },
+   {
+    "w": " hace",
+    "s": 2.58,
+    "e": 2.8
+   },
+   {
+    "w": " calorcito.",
+    "s": 2.8,
+    "e": 3.36
+   }
+  ]
+ }
+]

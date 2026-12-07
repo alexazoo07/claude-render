@@ -1,0 +1,54 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.34,
+  "text": " Partido abierto en Barranquilla, esto es Unida y Vuelta.",
+  "words": [
+   {
+    "w": " Partido",
+    "s": 0.0,
+    "e": 0.78
+   },
+   {
+    "w": " abierto",
+    "s": 0.78,
+    "e": 1.38
+   },
+   {
+    "w": " en",
+    "s": 1.38,
+    "e": 1.66
+   },
+   {
+    "w": " Barranquilla,",
+    "s": 1.66,
+    "e": 2.98
+   },
+   {
+    "w": " esto",
+    "s": 3.76,
+    "e": 3.88
+   },
+   {
+    "w": " es",
+    "s": 3.88,
+    "e": 4.24
+   },
+   {
+    "w": " Unida",
+    "s": 4.24,
+    "e": 4.6
+   },
+   {
+    "w": " y",
+    "s": 4.6,
+    "e": 4.82
+   },
+   {
+    "w": " Vuelta.",
+    "s": 4.82,
+    "e": 5.34
+   }
+  ]
+ }
+]

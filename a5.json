@@ -1,0 +1,64 @@
+[
+ {
+  "start": 0.0,
+  "end": 7.2,
+  "text": " otra vez argentina, cabezazo y vuela el arquero ecuatoriano, que atajada.",
+  "words": [
+   {
+    "w": " otra",
+    "s": 0.0,
+    "e": 0.52
+   },
+   {
+    "w": " vez",
+    "s": 0.52,
+    "e": 0.78
+   },
+   {
+    "w": " argentina,",
+    "s": 0.78,
+    "e": 2.24
+   },
+   {
+    "w": " cabezazo",
+    "s": 2.76,
+    "e": 3.9
+   },
+   {
+    "w": " y",
+    "s": 3.9,
+    "e": 4.6
+   },
+   {
+    "w": " vuela",
+    "s": 4.6,
+    "e": 4.82
+   },
+   {
+    "w": " el",
+    "s": 4.82,
+    "e": 5.0
+   },
+   {
+    "w": " arquero",
+    "s": 5.0,
+    "e": 5.4
+   },
+   {
+    "w": " ecuatoriano,",
+    "s": 5.4,
+    "e": 6.22
+   },
+   {
+    "w": " que",
+    "s": 6.42,
+    "e": 6.48
+   },
+   {
+    "w": " atajada.",
+    "s": 6.48,
+    "e": 7.2
+   }
+  ]
+ }
+]
