@@ -1,0 +1,1838 @@
+{
+"GTM": {
+"n": "Guatemala",
+"flag": "gt",
+"p": 33,
+"ow": 4,
+"d": 8,
+"ol": 21,
+"gf": 30,
+"ga": 67,
+"first": "1923",
+"last": [
+0,
+2,
+"Friendly",
+"2023-06-07"
+],
+"cat": "SIN"
+},
+"ESP": {
+"n": "Spain",
+"flag": "es",
+"p": 7,
+"ow": 4,
+"d": 3,
+"ol": 0,
+"gf": 13,
+"ga": 3,
+"first": "1928",
+"last": [
+1,
+1,
+"Friendly",
+"2010-08-11"
+],
+"cat": "PAN"
+},
+"CHL": {
+"n": "Chile",
+"flag": "cl",
+"p": 30,
+"ow": 13,
+"d": 5,
+"ol": 12,
+"gf": 41,
+"ga": 30,
+"first": "1928",
+"last": [
+2,
+0,
+"Friendly",
+"2026-10-06"
+],
+"cat": "MIE"
+},
+"FRA": {
+"n": "France",
+"flag": "fr",
+"p": 7,
+"ow": 5,
+"d": 1,
+"ol": 1,
+"gf": 15,
+"ga": 6,
+"first": "1930",
+"last": [
+0,
+2,
+"FIFA World Cup",
+"2010-06-17"
+],
+"cat": "MIE"
+},
+"ARG": {
+"n": "Argentina",
+"flag": "ar",
+"p": 31,
+"ow": 16,
+"d": 11,
+"ol": 4,
+"gf": 52,
+"ga": 27,
+"first": "1930",
+"last": [
+2,
+0,
+"FIFA World Cup",
+"2022-11-26"
+],
+"cat": "MIE"
+},
+"CUB": {
+"n": "Cuba",
+"flag": "cu",
+"p": 13,
+"ow": 0,
+"d": 0,
+"ol": 13,
+"gf": 6,
+"ga": 51,
+"first": "1934",
+"last": [
+0,
+7,
+"Gold Cup",
+"2019-06-15"
+],
+"cat": "SIN"
+},
+"USA": {
+"n": "United States",
+"flag": "us",
+"p": 76,
+"ow": 24,
+"d": 16,
+"ol": 36,
+"gf": 92,
+"ga": 140,
+"first": "1934",
+"last": [
+3,
+0,
+"Friendly",
+"2026-10-03"
+],
+"cat": "SIN"
+},
+"SLV": {
+"n": "El Salvador",
+"flag": "sv",
+"p": 37,
+"ow": 4,
+"d": 1,
+"ol": 32,
+"gf": 20,
+"ga": 106,
+"first": "1935",
+"last": [
+0,
+2,
+"FIFA World Cup qualification",
+"2022-03-30"
+],
+"cat": "SIN"
+},
+"HND": {
+"n": "Honduras",
+"flag": "hn",
+"p": 46,
+"ow": 9,
+"d": 9,
+"ol": 28,
+"gf": 32,
+"ga": 84,
+"first": "1935",
+"last": [
+0,
+1,
+"Gold Cup",
+"2025-07-02"
+],
+"cat": "SIN"
+},
+"CRI": {
+"n": "Costa Rica",
+"flag": "cr",
+"p": 57,
+"ow": 6,
+"d": 20,
+"ol": 31,
+"gf": 33,
+"ga": 84,
+"first": "1935",
+"last": [
+0,
+0,
+"Gold Cup",
+"2025-06-22"
+],
+"cat": "SIN"
+},
+"COL": {
+"n": "Colombia",
+"flag": "co",
+"p": 30,
+"ow": 10,
+"d": 10,
+"ol": 10,
+"gf": 32,
+"ga": 30,
+"first": "1938",
+"last": [
+1,
+1,
+"Friendly",
+"2026-09-26"
+],
+"cat": "RES"
+},
+"VEN": {
+"n": "Venezuela",
+"flag": "ve",
+"p": 14,
+"ow": 2,
+"d": 3,
+"ol": 9,
+"gf": 14,
+"ga": 27,
+"first": "1938",
+"last": [
+1,
+0,
+"Copa América",
+"2024-06-26"
+],
+"cat": "SIN"
+},
+"PAN": {
+"n": "Panama",
+"flag": "pa",
+"p": 28,
+"ow": 2,
+"d": 6,
+"ol": 20,
+"gf": 16,
+"ga": 51,
+"first": "1938",
+"last": [
+0,
+1,
+"Friendly",
+"2026-01-22"
+],
+"cat": "SIN"
+},
+"BRA": {
+"n": "Brazil",
+"flag": "br",
+"p": 42,
+"ow": 25,
+"d": 7,
+"ol": 10,
+"gf": 78,
+"ga": 38,
+"first": "1950",
+"last": [
+3,
+2,
+"Friendly",
+"2024-06-08"
+],
+"cat": "MIE"
+},
+"CHE": {
+"n": "Switzerland",
+"flag": "ch",
+"p": 7,
+"ow": 5,
+"d": 1,
+"ol": 1,
+"gf": 16,
+"ga": 9,
+"first": "1950",
+"last": [
+4,
+2,
+"Friendly",
+"2025-06-07"
+],
+"cat": "MIE"
+},
+"URY": {
+"n": "Uruguay",
+"flag": "uy",
+"p": 24,
+"ow": 8,
+"d": 8,
+"ol": 8,
+"gf": 35,
+"ga": 29,
+"first": "1952",
+"last": [
+0,
+0,
+"Friendly",
+"2025-11-15"
+],
+"cat": "RES"
+},
+"PER": {
+"n": "Peru",
+"flag": "pe",
+"p": 30,
+"ow": 9,
+"d": 9,
+"ol": 12,
+"gf": 33,
+"ga": 39,
+"first": "1952",
+"last": [
+1,
+1,
+"Friendly",
+"2026-09-29"
+],
+"cat": "SIN"
+},
+"HTI": {
+"n": "Haiti",
+"flag": "ht",
+"p": 11,
+"ow": 0,
+"d": 2,
+"ol": 9,
+"gf": 3,
+"ga": 30,
+"first": "1953",
+"last": [
+1,
+3,
+"Gold Cup",
+"2023-06-29"
+],
+"cat": "SIN"
+},
+"CAN": {
+"n": "Canada",
+"flag": "ca",
+"p": 35,
+"ow": 4,
+"d": 9,
+"ol": 22,
+"gf": 22,
+"ga": 76,
+"first": "1957",
+"last": [
+0,
+2,
+"CONCACAF Nations League",
+"2025-03-20"
+],
+"cat": "SIN"
+},
+"SWE": {
+"n": "Sweden",
+"flag": "se",
+"p": 11,
+"ow": 6,
+"d": 3,
+"ol": 2,
+"gf": 13,
+"ga": 6,
+"first": "1958",
+"last": [
+2,
+1,
+"Friendly",
+"2022-11-16"
+],
+"cat": "MIE"
+},
+"WLS": {
+"n": "Wales",
+"flag": "gb-wls",
+"p": 5,
+"ow": 1,
+"d": 2,
+"ol": 2,
+"gf": 3,
+"ga": 5,
+"first": "1958",
+"last": [
+1,
+0,
+"Friendly",
+"2021-03-27"
+],
+"cat": "SIN"
+},
+"HUN": {
+"n": "Hungary",
+"flag": "hu",
+"p": 9,
+"ow": 2,
+"d": 1,
+"ol": 6,
+"gf": 9,
+"ga": 17,
+"first": "1958",
+"last": [
+0,
+2,
+"Friendly",
+"2005-12-14"
+],
+"cat": "SIN"
+},
+"ENG": {
+"n": "England",
+"flag": "gb-eng",
+"p": 11,
+"ow": 8,
+"d": 1,
+"ol": 2,
+"gf": 30,
+"ga": 6,
+"first": "1959",
+"last": [
+3,
+2,
+"FIFA World Cup",
+"2026-07-05"
+],
+"cat": "MIE"
+},
+"NLD": {
+"n": "Netherlands",
+"flag": "nl",
+"p": 9,
+"ow": 4,
+"d": 1,
+"ol": 4,
+"gf": 15,
+"ga": 16,
+"first": "1960",
+"last": [
+0,
+1,
+"Friendly",
+"2020-10-07"
+],
+"cat": "RES"
+},
+"CUW": {
+"n": "Curaçao",
+"flag": "cw",
+"p": 7,
+"ow": 1,
+"d": 2,
+"ol": 4,
+"gf": 4,
+"ga": 25,
+"first": "1961",
+"last": [
+0,
+2,
+"Gold Cup",
+"2017-07-16"
+],
+"cat": "SIN"
+},
+"NOR": {
+"n": "Norway",
+"flag": "no",
+"p": 6,
+"ow": 2,
+"d": 1,
+"ol": 3,
+"gf": 8,
+"ga": 11,
+"first": "1961",
+"last": [
+1,
+2,
+"Friendly",
+"2006-01-25"
+],
+"cat": "SIN"
+},
+"PRY": {
+"n": "Paraguay",
+"flag": "py",
+"p": 21,
+"ow": 6,
+"d": 5,
+"ol": 10,
+"gf": 19,
+"ga": 37,
+"first": "1961",
+"last": [
+2,
+1,
+"Friendly",
+"2025-11-18"
+],
+"cat": "SIN"
+},
+"JAM": {
+"n": "Jamaica",
+"flag": "jm",
+"p": 32,
+"ow": 5,
+"d": 5,
+"ol": 22,
+"gf": 20,
+"ga": 76,
+"first": "1963",
+"last": [
+0,
+1,
+"CONCACAF Nations League",
+"2026-11-17"
+],
+"cat": "SIN"
+},
+"NIR": {
+"n": "Northern Ireland",
+"flag": "gb-nir",
+"p": 2,
+"ow": 1,
+"d": 0,
+"ol": 1,
+"gf": 4,
+"ga": 4,
+"first": "1966",
+"last": [
+0,
+3,
+"Friendly",
+"1994-06-11"
+],
+"cat": "RES"
+},
+"ITA": {
+"n": "Italy",
+"flag": "it",
+"p": 12,
+"ow": 7,
+"d": 4,
+"ol": 1,
+"gf": 28,
+"ga": 10,
+"first": "1966",
+"last": [
+2,
+1,
+"Confederations Cup",
+"2013-06-16"
+],
+"cat": "MIE"
+},
+"NIC": {
+"n": "Nicaragua",
+"flag": "ni",
+"p": 2,
+"ow": 0,
+"d": 0,
+"ol": 2,
+"gf": 0,
+"ga": 6,
+"first": "1967",
+"last": [
+0,
+2,
+"Gold Cup",
+"2009-07-05"
+],
+"cat": "SIN"
+},
+"TTO": {
+"n": "Trinidad and Tobago",
+"flag": "tt",
+"p": 23,
+"ow": 3,
+"d": 5,
+"ol": 15,
+"gf": 19,
+"ga": 51,
+"first": "1967",
+"last": [
+0,
+0,
+"Gold Cup",
+"2021-07-10"
+],
+"cat": "SIN"
+},
+"RUS": {
+"n": "Russia",
+"flag": "ru",
+"p": 14,
+"ow": 3,
+"d": 8,
+"ol": 3,
+"gf": 12,
+"ga": 10,
+"first": "1967",
+"last": [
+1,
+2,
+"Confederations Cup",
+"2017-06-24"
+],
+"cat": "RES"
+},
+"BLR": {
+"n": "Belarus",
+"flag": "by",
+"p": 2,
+"ow": 2,
+"d": 0,
+"ol": 0,
+"gf": 5,
+"ga": 3,
+"first": "1967",
+"last": [
+3,
+2,
+"Friendly",
+"2014-11-18"
+],
+"cat": "PAN"
+},
+"JPN": {
+"n": "Japan",
+"flag": "jp",
+"p": 8,
+"ow": 1,
+"d": 1,
+"ol": 6,
+"gf": 6,
+"ga": 15,
+"first": "1968",
+"last": [
+0,
+0,
+"Friendly",
+"2025-09-06"
+],
+"cat": "SIN"
+},
+"ETH": {
+"n": "Ethiopia",
+"flag": "et",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 0,
+"ga": 3,
+"first": "1968",
+"last": [
+0,
+3,
+"Friendly",
+"1968-09-29"
+],
+"cat": "SIN"
+},
+"DEU": {
+"n": "Germany",
+"flag": "de",
+"p": 13,
+"ow": 5,
+"d": 6,
+"ol": 2,
+"gf": 26,
+"ga": 13,
+"first": "1968",
+"last": [
+2,
+2,
+"Friendly",
+"2023-10-17"
+],
+"cat": "MIE"
+},
+"DNK": {
+"n": "Denmark",
+"flag": "dk",
+"p": 5,
+"ow": 2,
+"d": 2,
+"ol": 1,
+"gf": 7,
+"ga": 6,
+"first": "1969",
+"last": [
+2,
+0,
+"Friendly",
+"2018-06-09"
+],
+"cat": "MIE"
+},
+"PRT": {
+"n": "Portugal",
+"flag": "pt",
+"p": 6,
+"ow": 3,
+"d": 3,
+"ol": 0,
+"gf": 7,
+"ga": 4,
+"first": "1969",
+"last": [
+0,
+0,
+"Friendly",
+"2026-03-28"
+],
+"cat": "PAN"
+},
+"LUX": {
+"n": "Luxembourg",
+"flag": "lu",
+"p": 1,
+"ow": 1,
+"d": 0,
+"ol": 0,
+"gf": 2,
+"ga": 1,
+"first": "1969",
+"last": [
+2,
+1,
+"Friendly",
+"1969-04-10"
+],
+"cat": "PAN"
+},
+"BEL": {
+"n": "Belgium",
+"flag": "be",
+"p": 8,
+"ow": 2,
+"d": 3,
+"ol": 3,
+"gf": 12,
+"ga": 10,
+"first": "1969",
+"last": [
+1,
+1,
+"Friendly",
+"2026-03-31"
+],
+"cat": "SIN"
+},
+"BMU": {
+"n": "Bermuda",
+"flag": "bm",
+"p": 6,
+"ow": 1,
+"d": 0,
+"ol": 5,
+"gf": 4,
+"ga": 17,
+"first": "1969",
+"last": [
+1,
+2,
+"CONCACAF Nations League",
+"2019-11-19"
+],
+"cat": "SIN"
+},
+"BGR": {
+"n": "Bulgaria",
+"flag": "bg",
+"p": 11,
+"ow": 2,
+"d": 6,
+"ol": 3,
+"gf": 11,
+"ga": 11,
+"first": "1970",
+"last": [
+3,
+0,
+"Friendly",
+"2005-11-16"
+],
+"cat": "SIN"
+},
+"ECU": {
+"n": "Ecuador",
+"flag": "ec",
+"p": 27,
+"ow": 4,
+"d": 8,
+"ol": 15,
+"gf": 27,
+"ga": 45,
+"first": "1970",
+"last": [
+0,
+2,
+"FIFA World Cup",
+"2026-06-30"
+],
+"cat": "SIN"
+},
+"GRC": {
+"n": "Greece",
+"flag": "gr",
+"p": 3,
+"ow": 0,
+"d": 2,
+"ol": 1,
+"gf": 1,
+"ga": 2,
+"first": "1971",
+"last": [
+0,
+0,
+"Confederations Cup",
+"2005-06-22"
+],
+"cat": "SIN"
+},
+"POL": {
+"n": "Poland",
+"flag": "pl",
+"p": 9,
+"ow": 3,
+"d": 3,
+"ol": 3,
+"gf": 9,
+"ga": 13,
+"first": "1973",
+"last": [
+0,
+0,
+"FIFA World Cup",
+"2022-11-22"
+],
+"cat": "RES"
+},
+"ISR": {
+"n": "Israel",
+"flag": "il",
+"p": 1,
+"ow": 1,
+"d": 0,
+"ol": 0,
+"gf": 1,
+"ga": 0,
+"first": "1975",
+"last": [
+1,
+0,
+"Friendly",
+"1975-10-20"
+],
+"cat": "PAN"
+},
+"SUR": {
+"n": "Suriname",
+"flag": "sr",
+"p": 4,
+"ow": 0,
+"d": 0,
+"ol": 4,
+"gf": 1,
+"ga": 15,
+"first": "1977",
+"last": [
+0,
+2,
+"Gold Cup",
+"2025-06-18"
+],
+"cat": "SIN"
+},
+"FIN": {
+"n": "Finland",
+"flag": "fi",
+"p": 3,
+"ow": 0,
+"d": 0,
+"ol": 3,
+"gf": 1,
+"ga": 6,
+"first": "1978",
+"last": [
+1,
+2,
+"Friendly",
+"1985-02-26"
+],
+"cat": "SIN"
+},
+"TUN": {
+"n": "Tunisia",
+"flag": "tn",
+"p": 1,
+"ow": 1,
+"d": 0,
+"ol": 0,
+"gf": 3,
+"ga": 1,
+"first": "1978",
+"last": [
+3,
+1,
+"FIFA World Cup",
+"1978-06-02"
+],
+"cat": "PAN"
+},
+"LBN": {
+"n": "Lebanon",
+"flag": "lb",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 1,
+"ga": 7,
+"first": "1978",
+"last": [
+1,
+7,
+"Korea Cup",
+"1978-09-10"
+],
+"cat": "SIN"
+},
+"KOR": {
+"n": "South Korea",
+"flag": "kr",
+"p": 15,
+"ow": 3,
+"d": 3,
+"ol": 9,
+"gf": 15,
+"ga": 29,
+"first": "1980",
+"last": [
+0,
+1,
+"FIFA World Cup",
+"2026-06-18"
+],
+"cat": "SIN"
+},
+"NZL": {
+"n": "New Zealand",
+"flag": "nz",
+"p": 8,
+"ow": 1,
+"d": 0,
+"ol": 7,
+"gf": 9,
+"ga": 21,
+"first": "1980",
+"last": [
+0,
+3,
+"Friendly",
+"2024-09-07"
+],
+"cat": "SIN"
+},
+"AUS": {
+"n": "Australia",
+"flag": "au",
+"p": 6,
+"ow": 2,
+"d": 3,
+"ol": 1,
+"gf": 10,
+"ga": 7,
+"first": "1980",
+"last": [
+0,
+1,
+"Friendly",
+"2026-05-30"
+],
+"cat": "MIE"
+},
+"FJI": {
+"n": "Fiji",
+"flag": "fj",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 0,
+"ga": 2,
+"first": "1980",
+"last": [
+0,
+2,
+"Friendly",
+"1980-08-30"
+],
+"cat": "SIN"
+},
+"PYF": {
+"n": "Tahiti",
+"flag": "pf",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 0,
+"ga": 1,
+"first": "1980",
+"last": [
+0,
+1,
+"Friendly",
+"1980-09-02"
+],
+"cat": "SIN"
+},
+"MTQ": {
+"n": "Martinique",
+"flag": "mq",
+"p": 4,
+"ow": 0,
+"d": 1,
+"ol": 3,
+"gf": 7,
+"ga": 19,
+"first": "1983",
+"last": [
+2,
+3,
+"Gold Cup",
+"2019-06-23"
+],
+"cat": "SIN"
+},
+"IRL": {
+"n": "Republic of Ireland",
+"flag": "ie",
+"p": 6,
+"ow": 0,
+"d": 4,
+"ol": 2,
+"gf": 6,
+"ga": 9,
+"first": "1984",
+"last": [
+1,
+3,
+"Friendly",
+"2017-06-01"
+],
+"cat": "SIN"
+},
+"LBY": {
+"n": "Libya",
+"flag": "ly",
+"p": 1,
+"ow": 1,
+"d": 0,
+"ol": 0,
+"gf": 3,
+"ga": 1,
+"first": "1985",
+"last": [
+3,
+1,
+"Friendly",
+"1985-10-11"
+],
+"cat": "PAN"
+},
+"YEM": {
+"n": "Yemen",
+"flag": "ye",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 0,
+"ga": 2,
+"first": "1985",
+"last": [
+0,
+2,
+"Friendly",
+"1985-10-15"
+],
+"cat": "SIN"
+},
+"JOR": {
+"n": "Jordan",
+"flag": "jo",
+"p": 1,
+"ow": 0,
+"d": 1,
+"ol": 0,
+"gf": 0,
+"ga": 0,
+"first": "1985",
+"last": [
+0,
+0,
+"Friendly",
+"1985-10-18"
+],
+"cat": "PAN"
+},
+"EGY": {
+"n": "Egypt",
+"flag": "eg",
+"p": 4,
+"ow": 1,
+"d": 1,
+"ol": 2,
+"gf": 4,
+"ga": 8,
+"first": "1985",
+"last": [
+2,
+2,
+"Confederations Cup",
+"1999-07-27"
+],
+"cat": "SIN"
+},
+"KWT": {
+"n": "Kuwait",
+"flag": "kw",
+"p": 1,
+"ow": 0,
+"d": 1,
+"ol": 0,
+"gf": 0,
+"ga": 0,
+"first": "1985",
+"last": [
+0,
+0,
+"Friendly",
+"1985-10-25"
+],
+"cat": "PAN"
+},
+"DZA": {
+"n": "Algeria",
+"flag": "dz",
+"p": 2,
+"ow": 0,
+"d": 1,
+"ol": 1,
+"gf": 2,
+"ga": 4,
+"first": "1985",
+"last": [
+2,
+2,
+"Friendly",
+"2020-10-13"
+],
+"cat": "SIN"
+},
+"IRQ": {
+"n": "Iraq",
+"flag": "iq",
+"p": 2,
+"ow": 0,
+"d": 0,
+"ol": 2,
+"gf": 0,
+"ga": 5,
+"first": "1986",
+"last": [
+0,
+4,
+"Friendly",
+"2022-11-09"
+],
+"cat": "SIN"
+},
+"CHN": {
+"n": "China",
+"flag": "cn",
+"p": 3,
+"ow": 0,
+"d": 0,
+"ol": 3,
+"gf": 2,
+"ga": 7,
+"first": "1987",
+"last": [
+0,
+1,
+"Friendly",
+"2008-04-16"
+],
+"cat": "SIN"
+},
+"ROU": {
+"n": "Romania",
+"flag": "ro",
+"p": 2,
+"ow": 2,
+"d": 0,
+"ol": 0,
+"gf": 4,
+"ga": 0,
+"first": "1992",
+"last": [
+2,
+0,
+"Friendly",
+"1993-02-10"
+],
+"cat": "PAN"
+},
+"HRV": {
+"n": "Croatia",
+"flag": "hr",
+"p": 6,
+"ow": 4,
+"d": 0,
+"ol": 2,
+"gf": 9,
+"ga": 6,
+"first": "1992",
+"last": [
+1,
+0,
+"Friendly",
+"2018-03-27"
+],
+"cat": "MIE"
+},
+"VCT": {
+"n": "Saint Vincent and the Grenadines",
+"flag": "vc",
+"p": 7,
+"ow": 0,
+"d": 0,
+"ol": 7,
+"gf": 1,
+"ga": 36,
+"first": "1992",
+"last": [
+0,
+1,
+"FIFA World Cup qualification",
+"2004-10-10"
+],
+"cat": "SIN"
+},
+"BOL": {
+"n": "Bolivia",
+"flag": "bo",
+"p": 15,
+"ow": 1,
+"d": 2,
+"ol": 12,
+"gf": 5,
+"ga": 23,
+"first": "1993",
+"last": [
+0,
+1,
+"Friendly",
+"2026-01-25"
+],
+"cat": "SIN"
+},
+"CMR": {
+"n": "Cameroon",
+"flag": "cm",
+"p": 3,
+"ow": 0,
+"d": 1,
+"ol": 2,
+"gf": 2,
+"ga": 4,
+"first": "1993",
+"last": [
+2,
+2,
+"Friendly",
+"2023-06-10"
+],
+"cat": "SIN"
+},
+"ZAF": {
+"n": "South Africa",
+"flag": "za",
+"p": 5,
+"ow": 1,
+"d": 1,
+"ol": 3,
+"gf": 5,
+"ga": 12,
+"first": "1993",
+"last": [
+0,
+2,
+"FIFA World Cup",
+"2026-06-11"
+],
+"cat": "SIN"
+},
+"UKR": {
+"n": "Ukraine",
+"flag": "ua",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 1,
+"ga": 2,
+"first": "1993",
+"last": [
+1,
+2,
+"Friendly",
+"1993-10-20"
+],
+"cat": "SIN"
+},
+"SAU": {
+"n": "Saudi Arabia",
+"flag": "sa",
+"p": 7,
+"ow": 0,
+"d": 1,
+"ol": 6,
+"gf": 3,
+"ga": 18,
+"first": "1995",
+"last": [
+0,
+2,
+"Gold Cup",
+"2025-06-28"
+],
+"cat": "SIN"
+},
+"NGA": {
+"n": "Nigeria",
+"flag": "ng",
+"p": 6,
+"ow": 0,
+"d": 3,
+"ol": 3,
+"gf": 7,
+"ga": 13,
+"first": "1995",
+"last": [
+1,
+2,
+"Friendly",
+"2022-05-28"
+],
+"cat": "SIN"
+},
+"SRB": {
+"n": "Serbia",
+"flag": "rs",
+"p": 5,
+"ow": 2,
+"d": 1,
+"ol": 2,
+"gf": 7,
+"ga": 9,
+"first": "1995",
+"last": [
+1,
+5,
+"Friendly",
+"2026-06-04"
+],
+"cat": "RES"
+},
+"SVN": {
+"n": "Slovenia",
+"flag": "si",
+"p": 1,
+"ow": 1,
+"d": 0,
+"ol": 0,
+"gf": 2,
+"ga": 1,
+"first": "1995",
+"last": [
+2,
+1,
+"Friendly",
+"1995-12-06"
+],
+"cat": "PAN"
+},
+"SVK": {
+"n": "Slovakia",
+"flag": "sk",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 2,
+"ga": 5,
+"first": "1996",
+"last": [
+2,
+5,
+"Friendly",
+"1996-05-18"
+],
+"cat": "SIN"
+},
+"EST": {
+"n": "Estonia",
+"flag": "ee",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 0,
+"ga": 6,
+"first": "1998",
+"last": [
+0,
+6,
+"Friendly",
+"1998-05-09"
+],
+"cat": "SIN"
+},
+"IRN": {
+"n": "Iran",
+"flag": "ir",
+"p": 3,
+"ow": 0,
+"d": 0,
+"ol": 3,
+"gf": 2,
+"ga": 9,
+"first": "2000",
+"last": [
+0,
+4,
+"Friendly",
+"2007-06-02"
+],
+"cat": "SIN"
+},
+"CZE": {
+"n": "Czech Republic",
+"flag": "cz",
+"p": 2,
+"ow": 1,
+"d": 0,
+"ol": 1,
+"gf": 2,
+"ga": 4,
+"first": "2000",
+"last": [
+0,
+3,
+"FIFA World Cup",
+"2026-06-24"
+],
+"cat": "RES"
+},
+"LBR": {
+"n": "Liberia",
+"flag": "lr",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 4,
+"ga": 5,
+"first": "2001",
+"last": [
+4,
+5,
+"Friendly",
+"2001-08-23"
+],
+"cat": "SIN"
+},
+"ALB": {
+"n": "Albania",
+"flag": "al",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 0,
+"ga": 4,
+"first": "2002",
+"last": [
+0,
+4,
+"Friendly",
+"2002-03-13"
+],
+"cat": "SIN"
+},
+"ISL": {
+"n": "Iceland",
+"flag": "is",
+"p": 6,
+"ow": 0,
+"d": 2,
+"ol": 4,
+"gf": 1,
+"ga": 10,
+"first": "2003",
+"last": [
+0,
+4,
+"Friendly",
+"2026-02-25"
+],
+"cat": "SIN"
+},
+"DMA": {
+"n": "Dominica",
+"flag": "dm",
+"p": 2,
+"ow": 0,
+"d": 0,
+"ol": 2,
+"gf": 0,
+"ga": 18,
+"first": "2004",
+"last": [
+0,
+8,
+"FIFA World Cup qualification",
+"2004-06-27"
+],
+"cat": "SIN"
+},
+"KNA": {
+"n": "Saint Kitts and Nevis",
+"flag": "kn",
+"p": 2,
+"ow": 0,
+"d": 0,
+"ol": 2,
+"gf": 0,
+"ga": 13,
+"first": "2004",
+"last": [
+0,
+8,
+"FIFA World Cup qualification",
+"2004-11-17"
+],
+"cat": "SIN"
+},
+"GHA": {
+"n": "Ghana",
+"flag": "gh",
+"p": 4,
+"ow": 0,
+"d": 0,
+"ol": 4,
+"gf": 1,
+"ga": 7,
+"first": "2006",
+"last": [
+0,
+2,
+"Friendly",
+"2026-05-22"
+],
+"cat": "SIN"
+},
+"COD": {
+"n": "DR Congo",
+"flag": "cd",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 1,
+"ga": 2,
+"first": "2006",
+"last": [
+1,
+2,
+"Friendly",
+"2006-05-12"
+],
+"cat": "SIN"
+},
+"AGO": {
+"n": "Angola",
+"flag": "ao",
+"p": 2,
+"ow": 0,
+"d": 1,
+"ol": 1,
+"gf": 0,
+"ga": 1,
+"first": "2006",
+"last": [
+0,
+1,
+"Friendly",
+"2010-05-13"
+],
+"cat": "SIN"
+},
+"GLP": {
+"n": "Guadeloupe",
+"flag": "gp",
+"p": 2,
+"ow": 0,
+"d": 0,
+"ol": 2,
+"gf": 0,
+"ga": 3,
+"first": "2007",
+"last": [
+0,
+2,
+"Gold Cup",
+"2009-07-12"
+],
+"cat": "SIN"
+},
+"BLZ": {
+"n": "Belize",
+"flag": "bz",
+"p": 2,
+"ow": 0,
+"d": 0,
+"ol": 2,
+"gf": 0,
+"ga": 9,
+"first": "2008",
+"last": [
+0,
+7,
+"FIFA World Cup qualification",
+"2008-06-21"
+],
+"cat": "SIN"
+},
+"PRK": {
+"n": "North Korea",
+"flag": "kp",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 1,
+"ga": 2,
+"first": "2010",
+"last": [
+1,
+2,
+"Friendly",
+"2010-03-17"
+],
+"cat": "SIN"
+},
+"SEN": {
+"n": "Senegal",
+"flag": "sn",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 0,
+"ga": 1,
+"first": "2010",
+"last": [
+0,
+1,
+"Friendly",
+"2010-05-10"
+],
+"cat": "SIN"
+},
+"GMB": {
+"n": "Gambia",
+"flag": "gm",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 1,
+"ga": 5,
+"first": "2010",
+"last": [
+1,
+5,
+"Friendly",
+"2010-05-30"
+],
+"cat": "SIN"
+},
+"BIH": {
+"n": "Bosnia and Herzegovina",
+"flag": "ba",
+"p": 4,
+"ow": 1,
+"d": 0,
+"ol": 3,
+"gf": 2,
+"ga": 5,
+"first": "2011",
+"last": [
+0,
+1,
+"Friendly",
+"2018-01-31"
+],
+"cat": "SIN"
+},
+"GUY": {
+"n": "Guyana",
+"flag": "gy",
+"p": 2,
+"ow": 0,
+"d": 0,
+"ol": 2,
+"gf": 1,
+"ga": 8,
+"first": "2012",
+"last": [
+0,
+5,
+"FIFA World Cup qualification",
+"2012-10-12"
+],
+"cat": "SIN"
+},
+"CIV": {
+"n": "Ivory Coast",
+"flag": "ci",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 1,
+"ga": 4,
+"first": "2013",
+"last": [
+1,
+4,
+"Friendly",
+"2013-08-14"
+],
+"cat": "SIN"
+},
+"SCT": {
+"n": "Scotland",
+"flag": "gb-sct",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 0,
+"ga": 1,
+"first": "2018",
+"last": [
+0,
+1,
+"Friendly",
+"2018-06-02"
+],
+"cat": "SIN"
+},
+"QAT": {
+"n": "Qatar",
+"flag": "qa",
+"p": 1,
+"ow": 1,
+"d": 0,
+"ol": 0,
+"gf": 1,
+"ga": 0,
+"first": "2023",
+"last": [
+1,
+0,
+"Gold Cup",
+"2023-07-02"
+],
+"cat": "PAN"
+},
+"UZB": {
+"n": "Uzbekistan",
+"flag": "uz",
+"p": 1,
+"ow": 0,
+"d": 1,
+"ol": 0,
+"gf": 3,
+"ga": 3,
+"first": "2023",
+"last": [
+3,
+3,
+"Friendly",
+"2023-09-12"
+],
+"cat": "PAN"
+},
+"TUR": {
+"n": "Turkey",
+"flag": "tr",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 0,
+"ga": 1,
+"first": "2025",
+"last": [
+0,
+1,
+"Friendly",
+"2025-06-10"
+],
+"cat": "SIN"
+},
+"DOM": {
+"n": "Dominican Republic",
+"flag": "do",
+"p": 1,
+"ow": 0,
+"d": 0,
+"ol": 1,
+"gf": 2,
+"ga": 3,
+"first": "2025",
+"last": [
+2,
+3,
+"Gold Cup",
+"2025-06-14"
+],
+"cat": "SIN"
+}
+}
