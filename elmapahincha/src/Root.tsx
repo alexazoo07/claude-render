@@ -121,7 +121,7 @@ import {TEma1, TEma2, TEma3, TEma4, TEma5, TEma6} from './vw/ThumbsEMA';
 import {TLat1, TLat2, TLat3, TLat4, TLat5} from './vw/ThumbsLat';
 import {TSbA, TSbB, TSbC, TSbD, TSbE, TSbF, TSbG, TSbH} from './vw/ThumbsSbux2';
 import {TApA, TApB, TApC, TApD, TApE, TArA, TArB, TArC, TArD} from './vw/ThumbsApodo';
-import {T29a, T29b, T29c, T29d, T29e, T30a, T30b, T30c, T30d, T30e, T31a, T31b, T31c, T31d, T31e, T32a, T32b, T32c, T32d, T32e, T33a, T33b, T33c, T33d, T33e, T34a, T34b, T34c, T34d, T34e, T35a, T35b, T35c, T35d, T35e, T37a, T37b, T37c, T37d, T37e, T38a, T38b, T38c, T38d, T38e} from './vw/ThumbsB';
+import {T29a, T29b, T29c, T29d, T29e, T30a, T30b, T30c, T30d, T30e, T31a, T31b, T31c, T31d, T31e, T32a, T32b, T32c, T32d, T32e, T33a, T33b, T33c, T33d, T33e, T34a, T34b, T34c, T34d, T34e, T35a, T35b, T35c, T35d, T35e, T37a, T37b, T37c, T37d, T37e, T38a, T38b, T38c, T38d, T38e, T43a, T43b, T43c, T43d, T43e} from './vw/ThumbsB';
 import {T27a, T27b, T27c, T27d, T27e, T27f, T27g, T27h, T27i, T27j} from './v24/ThumbsX';
 import {T24f, T24g, T24h, T24i, T24j, T24k, T24r, T24s} from './v24/ThumbsY';
 import {T24l, T24m, T24n, T24o, T24p, T24q} from './v24/ThumbsZ';
@@ -266,6 +266,7 @@ t	<Composition id="V23" component={Video23} durationInFrames={V23_TOTAL} fps={60
 		{[T38a, T38b, T38c, T38d, T38e].map((C, i) => <Still key={'tb38' + i} id={`TB38-${i + 1}`} component={C} width={1920} height={1080} />)}
 		{[T37a, T37b, T37c, T37d, T37e].map((C, i) => <Still key={'tb37' + i} id={`TB37-${i + 1}`} component={C} width={1920} height={1080} />)}
 		{[T31a, T31b, T31c, T31d, T31e].map((C, i) => <Still key={'tb31' + i} id={`TB31-${i + 1}`} component={C} width={1920} height={1080} />)}
+		{[T43a, T43b, T43c, T43d, T43e].map((C, i) => <Still key={'tb43' + i} id={`TB43-${i + 1}`} component={C} width={1920} height={1080} />)}
 		{[T32a, T32b, T32c, T32d, T32e].map((C, i) => <Still key={'tb32' + i} id={`TB32-${i + 1}`} component={C} width={1920} height={1080} />)}
 		{[T33a, T33b, T33c, T33d, T33e].map((C, i) => <Still key={'tb33' + i} id={`TB33-${i + 1}`} component={C} width={1920} height={1080} />)}
 		{[T34a, T34b, T34c, T34d, T34e].map((C, i) => <Still key={'tb34' + i} id={`TB34-${i + 1}`} component={C} width={1920} height={1080} />)}

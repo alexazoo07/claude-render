@@ -103,6 +103,7 @@ const NUN: Record<string, NCfg> = {
 	COL: {k: 'COL', up: 'COLOMBIA', n: 13, rivals: ['ENG', 'PRT', 'NLD', 'HRV', 'SWE', 'TUR'], nem: 'ENG', region: ['COL', 'VEN', 'ECU', 'PER', 'BRA'], z: 1.5, heroMW: 640, heroMH: 700},
 	CHL: {k: 'CHL', up: 'CHILE', n: 18, rivals: ['PRT', 'NLD', 'BEL', 'SCT', 'GRC', 'MAR'], nem: 'PRT', region: ['CHL', 'ARG', 'PER', 'BOL'], z: 1.15, heroMW: 640, heroMH: 980},
 	ECU: {k: 'ECU', up: 'ECUADOR', n: 22, rivals: ['ESP', 'FRA', 'ITA', 'ENG', 'NLD', 'JPN'], nem: 'BRA', region: ['ECU', 'COL', 'PER'], z: 1.6, heroMW: 820, heroMH: 760},
+	MEX: {k: 'MEX', up: 'MÉXICO', n: 13, rivals: ['ESP', 'PRT', 'QAT', 'ROU', 'TUN', 'UZB'], nem: 'ESP', region: ['MEX', 'GTM', 'CUB', 'BLZ'], z: 1.25, heroMW: 860, heroMH: 600},
 	USA: {k: 'USA', up: 'ESTADOS UNIDOS', n: 12, rivals: ['FRA', 'HRV', 'DNK', 'SRB', 'UKR', 'GRC'], nem: 'FRA', region: ['USA', 'MEX', 'CAN'], z: 0.95, heroMW: 820, heroMH: 560},
 };
 const NunBase: React.FC<{c: NCfg; children: React.ReactNode; dz?: number; dx?: number}> = ({c, children, dz = 1, dx = 0}) => (
@@ -141,7 +142,7 @@ const NunD: React.FC<{c: NCfg}> = ({c}) => (
 	<NunBase c={c} dz={1.1}>
 		<Sparkles seed={5} n={14} />
 		{c.rivals.map((k, i) => { const a = (i / c.rivals.length) * Math.PI * 2 - Math.PI / 2; return <Ball key={k} k={k} d={190} x={960 + Math.cos(a) * 650} y={560 + Math.sin(a) * 300} mood="smug" look={[-Math.cos(a) * 0.6, -Math.sin(a) * 0.4]} />; })}
-		<Hero k={c.k} x={960} y={560} mw={c.heroMW * 0.85} mh={c.heroMH * 0.8} m="rage" rot={0} glow="#FF3B3B" />
+		<Hero k={c.k} x={960} y={560} mw={c.heroMW * 0.85} mh={c.heroMH * 0.8} m="rage" rot={0} glow={c.k === 'MEX' ? undefined : '#FF3B3B'} />
 		<TT parts={[['SELECCIONES QUE']]} size={110} sw={SW} style={{top: 18}} />
 		<TT parts={[['NUNCA HA GANADO '], [c.up, YEL]]} size={c.up.length > 10 ? 92 : 110} sw={SW} style={{top: 930}} />
 	</NunBase>
@@ -166,6 +167,7 @@ export const [T29a, T29b, T29c, T29d, T29e] = mk('COL');
 export const [T30a, T30b, T30c, T30d, T30e] = mk('CHL');
 export const [T31a, T31b, T31c, T31d, T31e] = mk('USA');
 export const [T37a, T37b, T37c, T37d, T37e] = mk('ECU');
+export const [T43a, T43b, T43c, T43d, T43e] = mk('MEX');
 
 // ======================= 32 · SI ARGENTINA DESAPARECIERA
 const SAM: Cam = camOn(['ARG', 'BRA', 'CHL', 'URY'], 1.15, 0, 0);
