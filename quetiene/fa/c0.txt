@@ -1,13 +1,13 @@
-The United States has Doritos, Cheetos, Pringles and Lay's.
-Mexico has Takis and Sabritas.
-The United Kingdom has Walkers, Hula Hoops and Monster Munch.
-Ireland has Tayto.
-Spain has Risi.
-Italy has San Carlo.
-Belgium has Croky.
-Germany has Chio and Funny-frisch.
-Poland has Lajkonik.
-Turkey has Ülker.
-Japan has Pocky and Calbee.
-South Korea has Pepero and Honey Butter Chip.
-And Australia has Smith's and Shapes.
+The United States has Apple, Google and Motorola.
+Canada has BlackBerry.
+The United Kingdom has Nothing and Vertu.
+France has Alcatel and Wiko.
+Spain has BQ.
+The Netherlands has Fairphone.
+Germany has Siemens and Gigaset.
+Finland has Nokia.
+Sweden has Ericsson.
+Japan has Sony, Sharp and Panasonic.
+South Korea has Samsung and LG.
+China has Huawei, Xiaomi, Oppo, Vivo, OnePlus and Honor.
+And Taiwan has HTC and Asus.
