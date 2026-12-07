@@ -1,0 +1,173 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.88,
+  "text": " Y cada partido lo decide un ranking ELO calculado con más de cincuenta mil partidos internacionales",
+  "words": [
+   {
+    "w": " Y",
+    "s": 0.0,
+    "e": 0.28
+   },
+   {
+    "w": " cada",
+    "s": 0.28,
+    "e": 0.42
+   },
+   {
+    "w": " partido",
+    "s": 0.42,
+    "e": 0.82
+   },
+   {
+    "w": " lo",
+    "s": 0.82,
+    "e": 1.16
+   },
+   {
+    "w": " decide",
+    "s": 1.16,
+    "e": 1.42
+   },
+   {
+    "w": " un",
+    "s": 1.42,
+    "e": 1.74
+   },
+   {
+    "w": " ranking",
+    "s": 1.74,
+    "e": 2.22
+   },
+   {
+    "w": " ELO",
+    "s": 2.22,
+    "e": 2.7
+   },
+   {
+    "w": " calculado",
+    "s": 2.7,
+    "e": 3.28
+   },
+   {
+    "w": " con",
+    "s": 3.28,
+    "e": 3.5
+   },
+   {
+    "w": " más",
+    "s": 3.5,
+    "e": 3.72
+   },
+   {
+    "w": " de",
+    "s": 3.72,
+    "e": 3.92
+   },
+   {
+    "w": " cincuenta",
+    "s": 3.92,
+    "e": 4.32
+   },
+   {
+    "w": " mil",
+    "s": 4.32,
+    "e": 4.46
+   },
+   {
+    "w": " partidos",
+    "s": 4.46,
+    "e": 5.04
+   },
+   {
+    "w": " internacionales",
+    "s": 5.04,
+    "e": 5.88
+   }
+  ]
+ },
+ {
+  "start": 5.88,
+  "end": 6.66,
+  "text": " de la historia.",
+  "words": [
+   {
+    "w": " de",
+    "s": 5.88,
+    "e": 6.0
+   },
+   {
+    "w": " la",
+    "s": 6.0,
+    "e": 6.22
+   },
+   {
+    "w": " historia.",
+    "s": 6.22,
+    "e": 6.66
+   }
+  ]
+ },
+ {
+  "start": 6.98,
+  "end": 11.08,
+  "text": " Nada de favoritismos, manda la estadística y un poquito de suerte.",
+  "words": [
+   {
+    "w": " Nada",
+    "s": 6.98,
+    "e": 7.16
+   },
+   {
+    "w": " de",
+    "s": 7.16,
+    "e": 7.42
+   },
+   {
+    "w": " favoritismos,",
+    "s": 7.42,
+    "e": 8.22
+   },
+   {
+    "w": " manda",
+    "s": 8.58,
+    "e": 8.72
+   },
+   {
+    "w": " la",
+    "s": 8.72,
+    "e": 8.9
+   },
+   {
+    "w": " estadística",
+    "s": 8.9,
+    "e": 9.54
+   },
+   {
+    "w": " y",
+    "s": 9.54,
+    "e": 10.06
+   },
+   {
+    "w": " un",
+    "s": 10.06,
+    "e": 10.26
+   },
+   {
+    "w": " poquito",
+    "s": 10.26,
+    "e": 10.52
+   },
+   {
+    "w": " de",
+    "s": 10.52,
+    "e": 10.78
+   },
+   {
+    "w": " suerte.",
+    "s": 10.78,
+    "e": 11.08
+   }
+  ]
+ }
+]

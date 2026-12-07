@@ -1,0 +1,51 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.68,
+  "text": " ¿Preocupado? Faltan 17 fechas. Tranquilos.",
+  "words": [
+   {
+    "w": " ¿Preocupado?",
+    "s": 0.0,
+    "e": 0.82
+   },
+   {
+    "w": " Faltan",
+    "s": 1.36,
+    "e": 1.72
+   },
+   {
+    "w": " 17",
+    "s": 1.72,
+    "e": 2.22
+   },
+   {
+    "w": " fechas.",
+    "s": 2.22,
+    "e": 2.74
+   },
+   {
+    "w": " Tranquilos.",
+    "s": 2.92,
+    "e": 3.68
+   }
+  ]
+ },
+ {
+  "start": 3.96,
+  "end": 4.7,
+  "text": " Siguiente pregunta.",
+  "words": [
+   {
+    "w": " Siguiente",
+    "s": 3.96,
+    "e": 4.32
+   },
+   {
+    "w": " pregunta.",
+    "s": 4.32,
+    "e": 4.7
+   }
+  ]
+ }
+]

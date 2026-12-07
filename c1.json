@@ -1,0 +1,49 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.76,
+  "text": " Mientras tanto, en Barranquilla, Colombia recibía a Venezuela.",
+  "words": [
+   {
+    "w": " Mientras",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": " tanto,",
+    "s": 0.48,
+    "e": 0.78
+   },
+   {
+    "w": " en",
+    "s": 1.1,
+    "e": 1.2
+   },
+   {
+    "w": " Barranquilla,",
+    "s": 1.2,
+    "e": 2.0
+   },
+   {
+    "w": " Colombia",
+    "s": 2.44,
+    "e": 2.6
+   },
+   {
+    "w": " recibía",
+    "s": 2.6,
+    "e": 3.26
+   },
+   {
+    "w": " a",
+    "s": 3.26,
+    "e": 3.48
+   },
+   {
+    "w": " Venezuela.",
+    "s": 3.48,
+    "e": 3.76
+   }
+  ]
+ }
+]

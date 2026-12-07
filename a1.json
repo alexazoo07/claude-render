@@ -1,0 +1,54 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.34,
+  "text": " Rueda la pelota en Buenos Aires, Argentina contra Ecuador.",
+  "words": [
+   {
+    "w": " Rueda",
+    "s": 0.0,
+    "e": 0.54
+   },
+   {
+    "w": " la",
+    "s": 0.54,
+    "e": 0.66
+   },
+   {
+    "w": " pelota",
+    "s": 0.66,
+    "e": 0.96
+   },
+   {
+    "w": " en",
+    "s": 0.96,
+    "e": 1.16
+   },
+   {
+    "w": " Buenos",
+    "s": 1.16,
+    "e": 1.46
+   },
+   {
+    "w": " Aires,",
+    "s": 1.46,
+    "e": 2.16
+   },
+   {
+    "w": " Argentina",
+    "s": 2.56,
+    "e": 3.12
+   },
+   {
+    "w": " contra",
+    "s": 3.12,
+    "e": 3.78
+   },
+   {
+    "w": " Ecuador.",
+    "s": 3.78,
+    "e": 4.34
+   }
+  ]
+ }
+]

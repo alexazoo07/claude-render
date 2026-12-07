@@ -1,0 +1,41 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.38,
+  "text": " ¡Pero responde Venezuela!",
+  "words": [
+   {
+    "w": " ¡Pero",
+    "s": 0.0,
+    "e": 0.38
+   },
+   {
+    "w": " responde",
+    "s": 0.38,
+    "e": 0.9
+   },
+   {
+    "w": " Venezuela!",
+    "s": 0.9,
+    "e": 1.38
+   }
+  ]
+ },
+ {
+  "start": 1.9,
+  "end": 2.62,
+  "text": " ¡Golvino Tinto!",
+  "words": [
+   {
+    "w": " ¡Golvino",
+    "s": 1.9,
+    "e": 2.28
+   },
+   {
+    "w": " Tinto!",
+    "s": 2.28,
+    "e": 2.62
+   }
+  ]
+ }
+]
