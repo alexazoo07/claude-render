@@ -118,6 +118,16 @@
 "m1",
 [
 [
+"a0",
+"ARG",
+"Ecuador... ¿vinieron a pedir autógrafos, o qué?"
+],
+[
+"a0b",
+"ECU",
+"Venimos a llevarnos algo, ñaño. Ya vas a ver."
+],
+[
 "a1",
 "R",
 "¡Rueda la pelota en Buenos Aires! Argentina contra Ecuador."
@@ -126,6 +136,11 @@
 "a2",
 "N",
 "Según el Elo, Argentina tenía un setenta por ciento de ganar. Ecuador, apenas un diez."
+],
+[
+"a2b",
+"R",
+"Argentina la mueve de lado a lado... y Ecuador espera, ordenadito, todos atrás."
 ],
 [
 "a3",
@@ -138,6 +153,16 @@
 "¿Cómo no entró esa?"
 ],
 [
+"a4b",
+"R",
+"¡Contra de Ecuador! ¡Se va solo... remata... y la saca el arquero argentino!"
+],
+[
+"a4c",
+"ECU",
+"¡Casi, casi! ¡Por un pelito!"
+],
+[
 "a5",
 "R",
 "¡Otra vez Argentina! Cabezazo... ¡y vuela el arquero ecuatoriano! ¡Qué atajada!"
@@ -146,6 +171,16 @@
 "a6",
 "ECU",
 "¡Aquí no pasa nadie, ñaño!"
+],
+[
+"a6b",
+"N",
+"Pasa la hora de juego y el gol no llega. El estadio empieza a ponerse nervioso."
+],
+[
+"a6c",
+"ARG",
+"Vamos, vamos... ¡que alguien la meta, por favor!"
 ],
 [
 "a7",
@@ -173,6 +208,16 @@
 "Mientras tanto, en Barranquilla... Colombia recibía a Venezuela."
 ],
 [
+"c1b",
+"COL",
+"Bienvenidos a Barranquilla, parce. Aquí hace calorcito."
+],
+[
+"c1c",
+"VEN",
+"Tranquilo, que nosotros venimos con todo, chamo."
+],
+[
 "c2",
 "R",
 "¡Gol! ¡Gol de Colombia en el primer minuto! ¡No dio tiempo ni a sentarse!"
@@ -183,6 +228,11 @@
 "¡Minuto once, y otro más! ¡Dos a cero!"
 ],
 [
+"c3b",
+"VEN",
+"¿Dos ya? ¡Si recién nos estábamos acomodando!"
+],
+[
 "c4",
 "R",
 "¡Pero responde Venezuela! ¡Gol vinotinto!"
@@ -191,6 +241,11 @@
 "c5",
 "VEN",
 "¡Gol, gol! ¡Estamos vivos, chamo!"
+],
+[
+"c5b",
+"R",
+"Partido abierto en Barranquilla... ¡esto es un ida y vuelta!"
 ],
 [
 "c6",
@@ -218,6 +273,11 @@
 "En Asunción, Paraguay y Perú llegaron al minuto setenta y siete... sin goles."
 ],
 [
+"d1b",
+"PER",
+"Cero a cero en Asunción, causa. Este puntito ya es nuestro."
+],
+[
 "d2",
 "R",
 "¡Gol de Paraguay! ¡Y tres minutos después... otro! ¡Dos a cero!"
@@ -237,6 +297,11 @@
 [
 "m4",
 [
+[
+"e0",
+"BOL",
+"Acá abajo sobra el aire, jovencito... y me mareo igual."
+],
 [
 "e1",
 "N",
@@ -268,9 +333,19 @@
 "Y el último partido de la jornada: Uruguay contra Chile, en Montevideo."
 ],
 [
+"f1b",
+"CHL",
+"Hoy nos cerramos atrás. Que no pase ni el aire, po."
+],
+[
 "f2",
 "R",
 "Minuto ochenta y cinco... sigue el cero a cero. Chile aguanta, aguanta..."
+],
+[
+"f2b",
+"R",
+"Uruguay carga por la izquierda... Chile la revienta como puede."
 ],
 [
 "f3",
@@ -280,7 +355,7 @@
 [
 "f4",
 "R",
-"¡Centro al área... cabezazo... gooooool! ¡Gol de Uruguay en el minuto ochenta y ocho!"
+"¡Centro al área... cabezazo... ¡gol, gol, gol! ¡Gol de Uruguay en el minuto ochenta y ocho!"
 ],
 [
 "f5",
@@ -325,6 +400,31 @@
 ]
 ],
 [
+"elo",
+[
+[
+"g1",
+"N",
+"Y el Elo también se movió. Argentina, por empatar en casa, pierde dieciséis puntos."
+],
+[
+"g2",
+"ARG",
+"¿Dieciséis? ¡Pero si no perdí!"
+],
+[
+"g3",
+"N",
+"Ecuador gana esos mismos dieciséis... y ya le pisa los talones a Uruguay."
+],
+[
+"g4",
+"ECU",
+"Nadie nos ve venir. Ya les dije."
+]
+]
+],
+[
 "prensa",
 [
 [
@@ -355,13 +455,48 @@
 ]
 ],
 [
+"pronostico",
+[
+[
+"k1",
+"N",
+"Y antes de la jornada dos... esto es lo que dice el Elo."
+],
+[
+"k2",
+"N",
+"Brasil contra Uruguay: sesenta por ciento para Brasil. Uruguay, solo un diecisiete."
+],
+[
+"k3",
+"URY",
+"¿Diecisiete por ciento? Perfecto. Así nos gusta, bo."
+],
+[
+"k4",
+"N",
+"Bolivia contra Colombia: sesenta por ciento para el líder... pero el Elo no sabe lo que es jugar a tres mil seiscientos metros."
+],
+[
+"k5",
+"BOL",
+"El Elo nunca subió a La Paz, joven."
+],
+[
+"k6",
+"N",
+"Y Argentina visita Lima con un sesenta y cinco por ciento. Después de este empate... nadie se fía."
+],
+[
+"k7",
+"PER",
+"Los esperamos en Lima, causa. Con cariño."
+]
+]
+],
+[
 "cierre",
 [
-[
-"z1",
-"N",
-"En la jornada dos: Bolivia contra el líder, a tres mil seiscientos metros... y un Brasil contra Uruguay que promete fuego."
-],
 [
 "z2",
 "N",

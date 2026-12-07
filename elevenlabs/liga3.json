@@ -1,0 +1,330 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "a0",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "Ecuador... ¿vinieron a pedir autógrafos, o qué?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a0b",
+"voice": "DZksvRcjbVkbnIwYVMEQ",
+"text": "Venimos a llevarnos algo, ñaño. Ya vas a ver.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a2b",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Argentina la mueve de lado a lado... y Ecuador espera, ordenadito, todos atrás.",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a4b",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Contra de Ecuador! ¡Se va solo... remata... y la saca el arquero argentino!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a4c",
+"voice": "DZksvRcjbVkbnIwYVMEQ",
+"text": "¡Casi, casi! ¡Por un pelito!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a6b",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pasa la hora de juego y el gol no llega. El estadio empieza a ponerse nervioso.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a6c",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "Vamos, vamos... ¡que alguien la meta, por favor!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c1b",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "Bienvenidos a Barranquilla, parce. Aquí hace calorcito.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c1c",
+"voice": "mAzgmxqK7kiysmDNW3vx",
+"text": "Tranquilo, que nosotros venimos con todo, chamo.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c3b",
+"voice": "mAzgmxqK7kiysmDNW3vx",
+"text": "¿Dos ya? ¡Si recién nos estábamos acomodando!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c5b",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Partido abierto en Barranquilla... ¡esto es un ida y vuelta!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d1b",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "Cero a cero en Asunción, causa. Este puntito ya es nuestro.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e0",
+"voice": "w1rsvPqUG3rlqfR8qlTU",
+"text": "Acá abajo sobra el aire, jovencito... y me mareo igual.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f1b",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "Hoy nos cerramos atrás. Que no pase ni el aire, po.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f2b",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Uruguay carga por la izquierda... Chile la revienta como puede.",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f4",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Centro al área... cabezazo... ¡gol, gol, gol! ¡Gol de Uruguay en el minuto ochenta y ocho!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el Elo también se movió. Argentina, por empatar en casa, pierde dieciséis puntos.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g2",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¿Dieciséis? ¡Pero si no perdí!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Ecuador gana esos mismos dieciséis... y ya le pisa los talones a Uruguay.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g4",
+"voice": "DZksvRcjbVkbnIwYVMEQ",
+"text": "Nadie nos ve venir. Ya les dije.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y antes de la jornada dos... esto es lo que dice el Elo.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil contra Uruguay: sesenta por ciento para Brasil. Uruguay, solo un diecisiete.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k3",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "¿Diecisiete por ciento? Perfecto. Así nos gusta, bo.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bolivia contra Colombia: sesenta por ciento para el líder... pero el Elo no sabe lo que es jugar a tres mil seiscientos metros.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k5",
+"voice": "w1rsvPqUG3rlqfR8qlTU",
+"text": "El Elo nunca subió a La Paz, joven.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y Argentina visita Lima con un sesenta y cinco por ciento. Después de este empate... nadie se fía.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "k7",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "Los esperamos en Lima, causa. Con cariño.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}
