@@ -643,7 +643,7 @@ const M3Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 // ------------------------------------------------------------------ MATCH 4: Brasil–Bolivia (high camera, half time)
 const highCam = (M: MatchDef) => (k: number): PCam => {
 	const z = M.S.zoom[k];
-	return {lx: Math.max(30, Math.min(75, M.S.camX[k])), ly: 28, dist: 30, h: 34, F: 1500 * (0.85 + (z - 1) * 0.9)};
+	return {lx: Math.max(32, Math.min(73, M.S.camX[k])), ly: 30, dist: 30, h: 30, F: 2050 * (1 + (z - 1) * 0.8)};
 };
 const M4Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	const M = M4;
@@ -836,15 +836,15 @@ const PrensaScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	for (const id of ['q2', 'q4', 'q6']) {
 		const uu = f - LS(id);
 		if (uu < -6 || f > LE(id) + 30) continue;
-		out.push(<div key={'jq' + id} style={{position: 'absolute', left: 120, top: 860}}><Chip p={backOut((uu + 6) / 12) * (1 - easeInOut((f - LE(id) - 16) / 12))} bg="#0A1A3D" col="#fff" size={30}>🎤 PERIODISTA</Chip></div>);
-		out.push(<Bubble key={'jb' + id} x={420} y={790} text={textOf(id)} u={uu} dur={vd(id)} side="l" size={42} />);
+		out.push(<div key={'jq' + id} style={{position: 'absolute', left: 200, top: 880}}><Chip p={backOut((uu + 6) / 12) * (1 - easeInOut((f - LE(id) - 16) / 12))} bg="#0A1A3D" col="#fff" size={30}>🎤 PERIODISTA</Chip></div>);
+		out.push(<Bubble key={'jb' + id} x={300} y={760} text={textOf(id)} u={uu} dur={vd(id)} side="r" size={42} />);
 	}
 	for (const id of ['q3', 'q5', 'q7']) {
 		if (f < LS(id) || f > LE(id) + 30) continue;
 		out.push(<Bubble key={'sb' + id} x={1400} y={330} text={textOf(id)} u={f - LS(id)} dur={vd(id)} side="l" size={44} />);
 	}
 	out.push(<NarrCap key="nc" f={f} ids={['q1']} top={120} />);
-	out.push(<div key="ch" style={{position: 'absolute', left: 1700, top: 70}}><Chip p={backOut(u / 12)} bg="#E2453C" col="#fff" size={34}>● EN VIVO · RUEDA DE PRENSA</Chip></div>);
+	out.push(<div key="ch" style={{position: 'absolute', left: 1580, top: 70}}><Chip p={backOut(u / 12)} bg="#E2453C" col="#fff" size={34}>● EN VIVO · RUEDA DE PRENSA</Chip></div>);
 	return <>{out}</>;
 };
 

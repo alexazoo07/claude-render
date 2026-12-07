@@ -309,9 +309,15 @@ export function simulate(spec: SimSpec): SimOut {
 		void lastTouch;
 	}
 	// camera: smoothed ball x, zoom around chances and goals
-	let cx = o.bx[0], cv = 0;
-	for (let t = 0; t < N; t++) { const tgt = o.bx[t]; cv = lerp(cv, (tgt - cx) * 0.05, 0.08); cx += cv; o.camX[t] = cx; }
 	const keyT = [...spec.events.map((e) => e.t)];
+	// around chances the camera leans towards the goal being attacked so the finish is in frame
+	const lean = (t: number) => {
+		let w = 0, gx = 0;
+		for (const e of spec.events) { const d = t - e.t; if (d > -150 && d < 90) { const k = d < 0 ? 1 - Math.pow(-d / 150, 2) : 1 - Math.pow(d / 90, 2); if (k > w) { w = k; gx = e.team === 'h' ? PL : 0; } } }
+		return [w, gx];
+	};
+	let cx = o.bx[0], cv = 0;
+	for (let t = 0; t < N; t++) { const [w, gx] = lean(t); const tgt = o.bx[t] + w * (gx - o.bx[t]) * 0.45; cv = lerp(cv, (tgt - cx) * 0.06, 0.09); cx += cv; o.camX[t] = cx; }
 	for (let t = 0; t < N; t++) {
 		let z = 0;
 		for (const k of keyT) { const d = t - k; if (d > -100 && d < 140) z = Math.max(z, d < 0 ? 1 - Math.pow(-d / 100, 2) : 1 - Math.pow(d / 140, 2)); }

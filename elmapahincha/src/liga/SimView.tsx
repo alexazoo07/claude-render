@@ -37,7 +37,7 @@ export const netsAt = (S: SimOut, t: number) => {
 	for (const g of S.goals) { const d = t - g.t; if (d >= 0 && d < 34) { const v = Math.sin((d / 34) * Math.PI); if (g.team === 'h') h = v; else a = v; } }
 	return {h, a};
 };
-export const pitchCam = (bx: number, zoom = 1, by = 34): PCam => ({lx: cl(bx - (zoom - 1) * 6, 28, 70 + (zoom - 1) * 52), ly: 31 + (by - 34) * 0.12 * (zoom - 1), dist: 44, h: 19, F: 1950 * zoom});
+export const pitchCam = (bx: number, zoom = 1, by = 34): PCam => ({lx: cl(bx - (zoom - 1) * 4, 35 - (zoom - 1) * 70, 70 + (zoom - 1) * 70), ly: 31 + (by - 34) * 0.12 * (zoom - 1), dist: 44, h: 19, F: 1950 * zoom});
 
 export const SimPitch: React.FC<{S: SimOut; t: number; f: number; home: [string, string]; away: [string, string]; fh: string; fa: string; zoom?: number; camX?: number; flash?: number; cam?: PCam}> = ({S, t, f, home, away, fh, fa, zoom, camX, flash = 0, cam}) => {
 	const k = tOf(S, t);
