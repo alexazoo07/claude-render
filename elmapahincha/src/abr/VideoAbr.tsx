@@ -271,12 +271,12 @@ export const Chip: React.FC<{children: React.ReactNode; p: number; bg?: string; 
 export const Title: React.FC<{text: React.ReactNode; size: number; p?: number; style?: React.CSSProperties}> = ({text, size, p = 1, style}) => (
 	<div style={{position: 'absolute', left: 0, right: 0, textAlign: 'center', fontFamily: LILITA, fontSize: size, lineHeight: 1.04, color: '#fff', WebkitTextStroke: `${Math.round(size / 13)}px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 ${Math.round(size / 12)}px 0 ${INK}, 0 ${Math.round(size / 6)}px 22px rgba(0,0,0,0.4)`, transform: `scale(${p})`, ...style}}>{text}</div>
 );
-const Star: React.FC<{d: number; col?: string}> = ({d, col = YEL}) => (
+export const Star: React.FC<{d: number; col?: string}> = ({d, col = YEL}) => (
 	<svg width={d} height={d} viewBox="-50 -50 100 100" style={{display: 'block', overflow: 'visible'}}>
 		<path d="M0 -46 L13 -15 L46 -14 L20 7 L29 40 L0 21 L-29 40 L-20 7 L-46 -14 L-13 -15 Z" fill={col} stroke={INK} strokeWidth={7} strokeLinejoin="round" />
 	</svg>
 );
-const Trophy: React.FC<{d: number}> = ({d}) => (
+export const Trophy: React.FC<{d: number}> = ({d}) => (
 	<svg width={d} height={d * 1.25} viewBox="0 0 80 100" style={{display: 'block', overflow: 'visible'}}>
 		<path d="M18 8 H62 V30 Q62 56 40 60 Q18 56 18 30 Z" fill="#FFC93C" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
 		<path d="M18 14 Q2 14 6 30 Q10 42 22 42 M62 14 Q78 14 74 30 Q70 42 58 42" fill="none" stroke={INK} strokeWidth={5} />
@@ -306,7 +306,7 @@ const QMark: React.FC<{d: number}> = ({d}) => (
 	<div style={{width: d, height: d, borderRadius: '50%', background: '#E63946', border: `${d * 0.07}px solid ${INK}`, boxShadow: `0 ${d * 0.07}px 0 rgba(0,0,0,0.35)`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: LILITA, fontSize: d * 0.68, color: '#fff', WebkitTextStroke: `${d * 0.04}px ${INK}`, paintOrder: 'stroke fill'}}>?</div>
 );
 // burst of confetti (screen space)
-const Confetti: React.FC<{u: number; x: number; y: number; n?: number; seed?: number; spread?: number}> = ({u, x, y, n = 70, seed = 1, spread = 1}) => {
+export const Confetti: React.FC<{u: number; x: number; y: number; n?: number; seed?: number; spread?: number}> = ({u, x, y, n = 70, seed = 1, spread = 1}) => {
 	if (u < 0 || u > 170) return null;
 	const cols = ['#E2453C', YEL, '#3BA3FF', '#2ECC71', '#FF5FA2', '#fff', CEL];
 	return (
@@ -323,7 +323,7 @@ const Confetti: React.FC<{u: number; x: number; y: number; n?: number; seed?: nu
 		</svg>
 	);
 };
-const Hearts: React.FC<{u: number; x: number; y: number; n?: number}> = ({u, x, y, n = 12}) => {
+export const Hearts: React.FC<{u: number; x: number; y: number; n?: number}> = ({u, x, y, n = 12}) => {
 	if (u < 0 || u > 200) return null;
 	return (
 		<>
@@ -340,10 +340,10 @@ const Hearts: React.FC<{u: number; x: number; y: number; n?: number}> = ({u, x, 
 		</>
 	);
 };
-const Panel: React.FC<{children: React.ReactNode; style?: React.CSSProperties}> = ({children, style}) => (
+export const Panel: React.FC<{children: React.ReactNode; style?: React.CSSProperties}> = ({children, style}) => (
 	<div style={{position: 'absolute', background: CREAM, border: `6px solid ${INK}`, borderRadius: 26, boxShadow: '0 10px 0 rgba(0,0,0,0.35)', ...style}}>{children}</div>
 );
-const Stamp: React.FC<{text: string; col: string; p: number; rot?: number; size?: number}> = ({text, col, p, rot = -8, size = 60}) => (
+export const Stamp: React.FC<{text: string; col: string; p: number; rot?: number; size?: number}> = ({text, col, p, rot = -8, size = 60}) => (
 	<div style={{transform: `scale(${p}) rotate(${rot}deg)`, padding: '6px 22px', borderRadius: 14, background: col, border: `5px solid ${INK}`, fontFamily: LILITA, fontSize: size, color: '#fff', textShadow: `0 3px 0 ${INK}`, boxShadow: '0 7px 0 rgba(0,0,0,0.35)', whiteSpace: 'nowrap'}}>{text}</div>
 );
 const at = (f: number, id: string, d = 0) => f - LS(id) - F(d);
