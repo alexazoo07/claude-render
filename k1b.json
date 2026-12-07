@@ -1,0 +1,76 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.94,
+  "text": " Venezuela contra Ecuador y Chile contra Paraguay, casi parejos.",
+  "words": [
+   {
+    "w": " Venezuela",
+    "s": 0.0,
+    "e": 0.66
+   },
+   {
+    "w": " contra",
+    "s": 0.66,
+    "e": 0.96
+   },
+   {
+    "w": " Ecuador",
+    "s": 0.96,
+    "e": 1.36
+   },
+   {
+    "w": " y",
+    "s": 1.36,
+    "e": 1.64
+   },
+   {
+    "w": " Chile",
+    "s": 1.64,
+    "e": 1.9
+   },
+   {
+    "w": " contra",
+    "s": 1.9,
+    "e": 2.22
+   },
+   {
+    "w": " Paraguay,",
+    "s": 2.22,
+    "e": 2.8
+   },
+   {
+    "w": " casi",
+    "s": 2.96,
+    "e": 3.2
+   },
+   {
+    "w": " parejos.",
+    "s": 3.2,
+    "e": 3.94
+   }
+  ]
+ },
+ {
+  "start": 4.24,
+  "end": 5.26,
+  "text": " Cualquiera puede ganar.",
+  "words": [
+   {
+    "w": " Cualquiera",
+    "s": 4.24,
+    "e": 4.56
+   },
+   {
+    "w": " puede",
+    "s": 4.56,
+    "e": 4.84
+   },
+   {
+    "w": " ganar.",
+    "s": 4.84,
+    "e": 5.26
+   }
+  ]
+ }
+]
