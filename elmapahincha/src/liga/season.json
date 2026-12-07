@@ -1,0 +1,1968 @@
+[
+ [
+  {
+   "h": "Argentina",
+   "a": "Ecuador",
+   "gh": 0,
+   "ga": 0,
+   "we": 0.902,
+   "lh": 1.94,
+   "la": 0.56,
+   "goals": []
+  },
+  {
+   "h": "Paraguay",
+   "a": "Peru",
+   "gh": 2,
+   "ga": 0,
+   "we": 0.832,
+   "lh": 1.83,
+   "la": 0.67,
+   "goals": [
+    [
+     77,
+     "Paraguay"
+    ],
+    [
+     80,
+     "Paraguay"
+    ]
+   ]
+  },
+  {
+   "h": "Colombia",
+   "a": "Venezuela",
+   "gh": 4,
+   "ga": 1,
+   "we": 0.892,
+   "lh": 1.93,
+   "la": 0.57,
+   "goals": [
+    [
+     1,
+     "Colombia"
+    ],
+    [
+     11,
+     "Colombia"
+    ],
+    [
+     15,
+     "Venezuela"
+    ],
+    [
+     31,
+     "Colombia"
+    ],
+    [
+     79,
+     "Colombia"
+    ]
+   ]
+  },
+  {
+   "h": "Uruguay",
+   "a": "Chile",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.812,
+   "lh": 1.8,
+   "la": 0.7,
+   "goals": [
+    [
+     88,
+     "Uruguay"
+    ]
+   ]
+  },
+  {
+   "h": "Brazil",
+   "a": "Bolivia",
+   "gh": 2,
+   "ga": 0,
+   "we": 0.939,
+   "lh": 2.0,
+   "la": 0.5,
+   "goals": [
+    [
+     46,
+     "Brazil"
+    ],
+    [
+     49,
+     "Brazil"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Peru",
+   "a": "Argentina",
+   "gh": 2,
+   "ga": 2,
+   "we": 0.106,
+   "lh": 0.67,
+   "la": 1.83,
+   "goals": [
+    [
+     19,
+     "Peru"
+    ],
+    [
+     59,
+     "Peru"
+    ],
+    [
+     83,
+     "Argentina"
+    ],
+    [
+     91,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Venezuela",
+   "a": "Ecuador",
+   "gh": 1,
+   "ga": 2,
+   "we": 0.436,
+   "lh": 1.2,
+   "la": 1.3,
+   "goals": [
+    [
+     12,
+     "Venezuela"
+    ],
+    [
+     52,
+     "Ecuador"
+    ],
+    [
+     75,
+     "Ecuador"
+    ]
+   ]
+  },
+  {
+   "h": "Chile",
+   "a": "Paraguay",
+   "gh": 2,
+   "ga": 3,
+   "we": 0.457,
+   "lh": 1.23,
+   "la": 1.27,
+   "goals": [
+    [
+     34,
+     "Chile"
+    ],
+    [
+     54,
+     "Paraguay"
+    ],
+    [
+     62,
+     "Paraguay"
+    ],
+    [
+     68,
+     "Chile"
+    ],
+    [
+     73,
+     "Paraguay"
+    ]
+   ]
+  },
+  {
+   "h": "Bolivia",
+   "a": "Colombia",
+   "gh": 1,
+   "ga": 5,
+   "we": 0.169,
+   "lh": 0.77,
+   "la": 1.73,
+   "goals": [
+    [
+     19,
+     "Colombia"
+    ],
+    [
+     55,
+     "Colombia"
+    ],
+    [
+     61,
+     "Colombia"
+    ],
+    [
+     62,
+     "Colombia"
+    ],
+    [
+     80,
+     "Colombia"
+    ],
+    [
+     92,
+     "Bolivia"
+    ]
+   ]
+  },
+  {
+   "h": "Brazil",
+   "a": "Uruguay",
+   "gh": 2,
+   "ga": 2,
+   "we": 0.763,
+   "lh": 1.72,
+   "la": 0.78,
+   "goals": [
+    [
+     33,
+     "Brazil"
+    ],
+    [
+     52,
+     "Uruguay"
+    ],
+    [
+     70,
+     "Brazil"
+    ],
+    [
+     72,
+     "Uruguay"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Argentina",
+   "a": "Venezuela",
+   "gh": 3,
+   "ga": 0,
+   "we": 0.955,
+   "lh": 2.03,
+   "la": 0.47,
+   "goals": [
+    [
+     26,
+     "Argentina"
+    ],
+    [
+     52,
+     "Argentina"
+    ],
+    [
+     56,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Peru",
+   "a": "Chile",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.574,
+   "lh": 1.42,
+   "la": 1.08,
+   "goals": [
+    [
+     84,
+     "Peru"
+    ]
+   ]
+  },
+  {
+   "h": "Ecuador",
+   "a": "Bolivia",
+   "gh": 5,
+   "ga": 1,
+   "we": 0.886,
+   "lh": 1.92,
+   "la": 0.58,
+   "goals": [
+    [
+     5,
+     "Ecuador"
+    ],
+    [
+     38,
+     "Bolivia"
+    ],
+    [
+     56,
+     "Ecuador"
+    ],
+    [
+     64,
+     "Ecuador"
+    ],
+    [
+     72,
+     "Ecuador"
+    ],
+    [
+     85,
+     "Ecuador"
+    ]
+   ]
+  },
+  {
+   "h": "Paraguay",
+   "a": "Brazil",
+   "gh": 2,
+   "ga": 2,
+   "we": 0.461,
+   "lh": 1.24,
+   "la": 1.26,
+   "goals": [
+    [
+     24,
+     "Paraguay"
+    ],
+    [
+     55,
+     "Brazil"
+    ],
+    [
+     58,
+     "Paraguay"
+    ],
+    [
+     62,
+     "Brazil"
+    ]
+   ]
+  },
+  {
+   "h": "Colombia",
+   "a": "Uruguay",
+   "gh": 4,
+   "ga": 1,
+   "we": 0.765,
+   "lh": 1.72,
+   "la": 0.78,
+   "goals": [
+    [
+     1,
+     "Colombia"
+    ],
+    [
+     2,
+     "Colombia"
+    ],
+    [
+     12,
+     "Colombia"
+    ],
+    [
+     58,
+     "Colombia"
+    ],
+    [
+     75,
+     "Uruguay"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Chile",
+   "a": "Argentina",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.135,
+   "lh": 0.72,
+   "la": 1.78,
+   "goals": [
+    [
+     16,
+     "Chile"
+    ],
+    [
+     80,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Bolivia",
+   "a": "Venezuela",
+   "gh": 0,
+   "ga": 1,
+   "we": 0.484,
+   "lh": 1.27,
+   "la": 1.23,
+   "goals": [
+    [
+     82,
+     "Venezuela"
+    ]
+   ]
+  },
+  {
+   "h": "Brazil",
+   "a": "Peru",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.911,
+   "lh": 1.96,
+   "la": 0.54,
+   "goals": [
+    [
+     63,
+     "Brazil"
+    ],
+    [
+     89,
+     "Peru"
+    ]
+   ]
+  },
+  {
+   "h": "Uruguay",
+   "a": "Ecuador",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.661,
+   "lh": 1.56,
+   "la": 0.94,
+   "goals": [
+    [
+     76,
+     "Uruguay"
+    ]
+   ]
+  },
+  {
+   "h": "Colombia",
+   "a": "Paraguay",
+   "gh": 0,
+   "ga": 1,
+   "we": 0.789,
+   "lh": 1.76,
+   "la": 0.74,
+   "goals": [
+    [
+     38,
+     "Paraguay"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Argentina",
+   "a": "Bolivia",
+   "gh": 0,
+   "ga": 1,
+   "we": 0.976,
+   "lh": 2.06,
+   "la": 0.44,
+   "goals": [
+    [
+     76,
+     "Bolivia"
+    ]
+   ]
+  },
+  {
+   "h": "Chile",
+   "a": "Brazil",
+   "gh": 0,
+   "ga": 2,
+   "we": 0.288,
+   "lh": 0.96,
+   "la": 1.54,
+   "goals": [
+    [
+     26,
+     "Brazil"
+    ],
+    [
+     49,
+     "Brazil"
+    ]
+   ]
+  },
+  {
+   "h": "Venezuela",
+   "a": "Uruguay",
+   "gh": 0,
+   "ga": 0,
+   "we": 0.413,
+   "lh": 1.16,
+   "la": 1.34,
+   "goals": []
+  },
+  {
+   "h": "Peru",
+   "a": "Colombia",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.233,
+   "lh": 0.87,
+   "la": 1.63,
+   "goals": [
+    [
+     4,
+     "Colombia"
+    ],
+    [
+     4,
+     "Peru"
+    ]
+   ]
+  },
+  {
+   "h": "Ecuador",
+   "a": "Paraguay",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.651,
+   "lh": 1.54,
+   "la": 0.96,
+   "goals": [
+    [
+     42,
+     "Ecuador"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Brazil",
+   "a": "Argentina",
+   "gh": 2,
+   "ga": 1,
+   "we": 0.406,
+   "lh": 1.15,
+   "la": 1.35,
+   "goals": [
+    [
+     27,
+     "Argentina"
+    ],
+    [
+     67,
+     "Brazil"
+    ],
+    [
+     76,
+     "Brazil"
+    ]
+   ]
+  },
+  {
+   "h": "Uruguay",
+   "a": "Bolivia",
+   "gh": 2,
+   "ga": 1,
+   "we": 0.895,
+   "lh": 1.93,
+   "la": 0.57,
+   "goals": [
+    [
+     5,
+     "Uruguay"
+    ],
+    [
+     26,
+     "Bolivia"
+    ],
+    [
+     52,
+     "Uruguay"
+    ]
+   ]
+  },
+  {
+   "h": "Colombia",
+   "a": "Chile",
+   "gh": 1,
+   "ga": 2,
+   "we": 0.888,
+   "lh": 1.92,
+   "la": 0.58,
+   "goals": [
+    [
+     25,
+     "Chile"
+    ],
+    [
+     62,
+     "Chile"
+    ],
+    [
+     83,
+     "Colombia"
+    ]
+   ]
+  },
+  {
+   "h": "Paraguay",
+   "a": "Venezuela",
+   "gh": 2,
+   "ga": 1,
+   "we": 0.796,
+   "lh": 1.77,
+   "la": 0.73,
+   "goals": [
+    [
+     18,
+     "Paraguay"
+    ],
+    [
+     21,
+     "Venezuela"
+    ],
+    [
+     67,
+     "Paraguay"
+    ]
+   ]
+  },
+  {
+   "h": "Ecuador",
+   "a": "Peru",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.838,
+   "lh": 1.84,
+   "la": 0.66,
+   "goals": [
+    [
+     69,
+     "Ecuador"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Argentina",
+   "a": "Uruguay",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.893,
+   "lh": 1.93,
+   "la": 0.57,
+   "goals": [
+    [
+     45,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Brazil",
+   "a": "Colombia",
+   "gh": 0,
+   "ga": 3,
+   "we": 0.637,
+   "lh": 1.52,
+   "la": 0.98,
+   "goals": [
+    [
+     23,
+     "Colombia"
+    ],
+    [
+     42,
+     "Colombia"
+    ],
+    [
+     67,
+     "Colombia"
+    ]
+   ]
+  },
+  {
+   "h": "Bolivia",
+   "a": "Paraguay",
+   "gh": 1,
+   "ga": 4,
+   "we": 0.299,
+   "lh": 0.98,
+   "la": 1.52,
+   "goals": [
+    [
+     12,
+     "Bolivia"
+    ],
+    [
+     43,
+     "Paraguay"
+    ],
+    [
+     53,
+     "Paraguay"
+    ],
+    [
+     59,
+     "Paraguay"
+    ],
+    [
+     83,
+     "Paraguay"
+    ]
+   ]
+  },
+  {
+   "h": "Chile",
+   "a": "Ecuador",
+   "gh": 3,
+   "ga": 0,
+   "we": 0.446,
+   "lh": 1.21,
+   "la": 1.29,
+   "goals": [
+    [
+     21,
+     "Chile"
+    ],
+    [
+     46,
+     "Chile"
+    ],
+    [
+     72,
+     "Chile"
+    ]
+   ]
+  },
+  {
+   "h": "Venezuela",
+   "a": "Peru",
+   "gh": 2,
+   "ga": 1,
+   "we": 0.692,
+   "lh": 1.61,
+   "la": 0.89,
+   "goals": [
+    [
+     28,
+     "Venezuela"
+    ],
+    [
+     73,
+     "Peru"
+    ],
+    [
+     73,
+     "Venezuela"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Colombia",
+   "a": "Argentina",
+   "gh": 0,
+   "ga": 1,
+   "we": 0.409,
+   "lh": 1.15,
+   "la": 1.35,
+   "goals": [
+    [
+     13,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Paraguay",
+   "a": "Uruguay",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.608,
+   "lh": 1.47,
+   "la": 1.03,
+   "goals": [
+    [
+     8,
+     "Paraguay"
+    ],
+    [
+     46,
+     "Uruguay"
+    ]
+   ]
+  },
+  {
+   "h": "Ecuador",
+   "a": "Brazil",
+   "gh": 1,
+   "ga": 2,
+   "we": 0.473,
+   "lh": 1.26,
+   "la": 1.24,
+   "goals": [
+    [
+     9,
+     "Ecuador"
+    ],
+    [
+     38,
+     "Brazil"
+    ],
+    [
+     41,
+     "Brazil"
+    ]
+   ]
+  },
+  {
+   "h": "Peru",
+   "a": "Bolivia",
+   "gh": 0,
+   "ga": 0,
+   "we": 0.727,
+   "lh": 1.66,
+   "la": 0.84,
+   "goals": []
+  },
+  {
+   "h": "Venezuela",
+   "a": "Chile",
+   "gh": 0,
+   "ga": 2,
+   "we": 0.631,
+   "lh": 1.51,
+   "la": 0.99,
+   "goals": [
+    [
+     2,
+     "Chile"
+    ],
+    [
+     8,
+     "Chile"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Argentina",
+   "a": "Paraguay",
+   "gh": 0,
+   "ga": 0,
+   "we": 0.906,
+   "lh": 1.95,
+   "la": 0.55,
+   "goals": []
+  },
+  {
+   "h": "Colombia",
+   "a": "Ecuador",
+   "gh": 0,
+   "ga": 1,
+   "we": 0.781,
+   "lh": 1.75,
+   "la": 0.75,
+   "goals": [
+    [
+     45,
+     "Ecuador"
+    ]
+   ]
+  },
+  {
+   "h": "Uruguay",
+   "a": "Peru",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.85,
+   "lh": 1.86,
+   "la": 0.64,
+   "goals": [
+    [
+     5,
+     "Uruguay"
+    ],
+    [
+     52,
+     "Peru"
+    ]
+   ]
+  },
+  {
+   "h": "Brazil",
+   "a": "Venezuela",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.89,
+   "lh": 1.92,
+   "la": 0.58,
+   "goals": [
+    [
+     87,
+     "Brazil"
+    ]
+   ]
+  },
+  {
+   "h": "Bolivia",
+   "a": "Chile",
+   "gh": 5,
+   "ga": 2,
+   "we": 0.474,
+   "lh": 1.26,
+   "la": 1.24,
+   "goals": [
+    [
+     4,
+     "Bolivia"
+    ],
+    [
+     16,
+     "Chile"
+    ],
+    [
+     37,
+     "Bolivia"
+    ],
+    [
+     38,
+     "Chile"
+    ],
+    [
+     43,
+     "Bolivia"
+    ],
+    [
+     56,
+     "Bolivia"
+    ],
+    [
+     89,
+     "Bolivia"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Ecuador",
+   "a": "Argentina",
+   "gh": 0,
+   "ga": 2,
+   "we": 0.256,
+   "lh": 0.91,
+   "la": 1.59,
+   "goals": [
+    [
+     26,
+     "Argentina"
+    ],
+    [
+     44,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Peru",
+   "a": "Paraguay",
+   "gh": 2,
+   "ga": 1,
+   "we": 0.39,
+   "lh": 1.12,
+   "la": 1.38,
+   "goals": [
+    [
+     17,
+     "Peru"
+    ],
+    [
+     46,
+     "Paraguay"
+    ],
+    [
+     67,
+     "Peru"
+    ]
+   ]
+  },
+  {
+   "h": "Venezuela",
+   "a": "Colombia",
+   "gh": 2,
+   "ga": 1,
+   "we": 0.278,
+   "lh": 0.94,
+   "la": 1.56,
+   "goals": [
+    [
+     49,
+     "Colombia"
+    ],
+    [
+     50,
+     "Venezuela"
+    ],
+    [
+     54,
+     "Venezuela"
+    ]
+   ]
+  },
+  {
+   "h": "Chile",
+   "a": "Uruguay",
+   "gh": 0,
+   "ga": 1,
+   "we": 0.423,
+   "lh": 1.18,
+   "la": 1.32,
+   "goals": [
+    [
+     17,
+     "Uruguay"
+    ]
+   ]
+  },
+  {
+   "h": "Bolivia",
+   "a": "Brazil",
+   "gh": 0,
+   "ga": 0,
+   "we": 0.17,
+   "lh": 0.77,
+   "la": 1.73,
+   "goals": []
+  }
+ ],
+ [
+  {
+   "h": "Argentina",
+   "a": "Peru",
+   "gh": 5,
+   "ga": 0,
+   "we": 0.964,
+   "lh": 2.04,
+   "la": 0.46,
+   "goals": [
+    [
+     34,
+     "Argentina"
+    ],
+    [
+     41,
+     "Argentina"
+    ],
+    [
+     54,
+     "Argentina"
+    ],
+    [
+     62,
+     "Argentina"
+    ],
+    [
+     70,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Ecuador",
+   "a": "Venezuela",
+   "gh": 0,
+   "ga": 1,
+   "we": 0.804,
+   "lh": 1.79,
+   "la": 0.71,
+   "goals": [
+    [
+     23,
+     "Venezuela"
+    ]
+   ]
+  },
+  {
+   "h": "Paraguay",
+   "a": "Chile",
+   "gh": 4,
+   "ga": 1,
+   "we": 0.79,
+   "lh": 1.76,
+   "la": 0.74,
+   "goals": [
+    [
+     2,
+     "Paraguay"
+    ],
+    [
+     8,
+     "Paraguay"
+    ],
+    [
+     41,
+     "Paraguay"
+    ],
+    [
+     81,
+     "Chile"
+    ],
+    [
+     85,
+     "Paraguay"
+    ]
+   ]
+  },
+  {
+   "h": "Colombia",
+   "a": "Bolivia",
+   "gh": 7,
+   "ga": 2,
+   "we": 0.94,
+   "lh": 2.0,
+   "la": 0.5,
+   "goals": [
+    [
+     26,
+     "Colombia"
+    ],
+    [
+     36,
+     "Colombia"
+    ],
+    [
+     44,
+     "Colombia"
+    ],
+    [
+     46,
+     "Colombia"
+    ],
+    [
+     48,
+     "Colombia"
+    ],
+    [
+     59,
+     "Bolivia"
+    ],
+    [
+     59,
+     "Colombia"
+    ],
+    [
+     71,
+     "Bolivia"
+    ],
+    [
+     82,
+     "Colombia"
+    ]
+   ]
+  },
+  {
+   "h": "Uruguay",
+   "a": "Brazil",
+   "gh": 3,
+   "ga": 0,
+   "we": 0.496,
+   "lh": 1.29,
+   "la": 1.21,
+   "goals": [
+    [
+     20,
+     "Uruguay"
+    ],
+    [
+     53,
+     "Uruguay"
+    ],
+    [
+     63,
+     "Uruguay"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Venezuela",
+   "a": "Argentina",
+   "gh": 4,
+   "ga": 2,
+   "we": 0.13,
+   "lh": 0.71,
+   "la": 1.79,
+   "goals": [
+    [
+     13,
+     "Argentina"
+    ],
+    [
+     18,
+     "Venezuela"
+    ],
+    [
+     34,
+     "Venezuela"
+    ],
+    [
+     48,
+     "Venezuela"
+    ],
+    [
+     70,
+     "Venezuela"
+    ],
+    [
+     92,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Chile",
+   "a": "Peru",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.701,
+   "lh": 1.62,
+   "la": 0.88,
+   "goals": [
+    [
+     90,
+     "Chile"
+    ]
+   ]
+  },
+  {
+   "h": "Bolivia",
+   "a": "Ecuador",
+   "gh": 1,
+   "ga": 3,
+   "we": 0.289,
+   "lh": 0.96,
+   "la": 1.54,
+   "goals": [
+    [
+     21,
+     "Ecuador"
+    ],
+    [
+     66,
+     "Ecuador"
+    ],
+    [
+     83,
+     "Bolivia"
+    ],
+    [
+     85,
+     "Ecuador"
+    ]
+   ]
+  },
+  {
+   "h": "Brazil",
+   "a": "Paraguay",
+   "gh": 0,
+   "ga": 0,
+   "we": 0.787,
+   "lh": 1.76,
+   "la": 0.74,
+   "goals": []
+  },
+  {
+   "h": "Uruguay",
+   "a": "Colombia",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.493,
+   "lh": 1.29,
+   "la": 1.21,
+   "goals": [
+    [
+     25,
+     "Colombia"
+    ],
+    [
+     85,
+     "Uruguay"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Argentina",
+   "a": "Chile",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.953,
+   "lh": 2.02,
+   "la": 0.48,
+   "goals": [
+    [
+     46,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Venezuela",
+   "a": "Bolivia",
+   "gh": 0,
+   "ga": 0,
+   "we": 0.771,
+   "lh": 1.73,
+   "la": 0.77,
+   "goals": []
+  },
+  {
+   "h": "Peru",
+   "a": "Brazil",
+   "gh": 3,
+   "ga": 4,
+   "we": 0.235,
+   "lh": 0.88,
+   "la": 1.62,
+   "goals": [
+    [
+     4,
+     "Brazil"
+    ],
+    [
+     22,
+     "Peru"
+    ],
+    [
+     23,
+     "Brazil"
+    ],
+    [
+     41,
+     "Brazil"
+    ],
+    [
+     67,
+     "Brazil"
+    ],
+    [
+     69,
+     "Peru"
+    ],
+    [
+     93,
+     "Peru"
+    ]
+   ]
+  },
+  {
+   "h": "Ecuador",
+   "a": "Uruguay",
+   "gh": 1,
+   "ga": 3,
+   "we": 0.619,
+   "lh": 1.49,
+   "la": 1.01,
+   "goals": [
+    [
+     1,
+     "Ecuador"
+    ],
+    [
+     9,
+     "Uruguay"
+    ],
+    [
+     48,
+     "Uruguay"
+    ],
+    [
+     48,
+     "Uruguay"
+    ]
+   ]
+  },
+  {
+   "h": "Paraguay",
+   "a": "Colombia",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.458,
+   "lh": 1.23,
+   "la": 1.27,
+   "goals": [
+    [
+     14,
+     "Paraguay"
+    ],
+    [
+     42,
+     "Colombia"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Bolivia",
+   "a": "Argentina",
+   "gh": 0,
+   "ga": 3,
+   "we": 0.073,
+   "lh": 0.62,
+   "la": 1.88,
+   "goals": [
+    [
+     16,
+     "Argentina"
+    ],
+    [
+     45,
+     "Argentina"
+    ],
+    [
+     83,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Brazil",
+   "a": "Chile",
+   "gh": 2,
+   "ga": 0,
+   "we": 0.886,
+   "lh": 1.92,
+   "la": 0.58,
+   "goals": [
+    [
+     46,
+     "Brazil"
+    ],
+    [
+     88,
+     "Brazil"
+    ]
+   ]
+  },
+  {
+   "h": "Uruguay",
+   "a": "Venezuela",
+   "gh": 3,
+   "ga": 3,
+   "we": 0.818,
+   "lh": 1.81,
+   "la": 0.69,
+   "goals": [
+    [
+     22,
+     "Uruguay"
+    ],
+    [
+     29,
+     "Uruguay"
+    ],
+    [
+     42,
+     "Venezuela"
+    ],
+    [
+     56,
+     "Venezuela"
+    ],
+    [
+     65,
+     "Venezuela"
+    ],
+    [
+     85,
+     "Uruguay"
+    ]
+   ]
+  },
+  {
+   "h": "Colombia",
+   "a": "Peru",
+   "gh": 3,
+   "ga": 0,
+   "we": 0.912,
+   "lh": 1.96,
+   "la": 0.54,
+   "goals": [
+    [
+     23,
+     "Colombia"
+    ],
+    [
+     26,
+     "Colombia"
+    ],
+    [
+     41,
+     "Colombia"
+    ]
+   ]
+  },
+  {
+   "h": "Paraguay",
+   "a": "Ecuador",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.629,
+   "lh": 1.51,
+   "la": 0.99,
+   "goals": [
+    [
+     45,
+     "Paraguay"
+    ],
+    [
+     53,
+     "Ecuador"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Argentina",
+   "a": "Brazil",
+   "gh": 2,
+   "ga": 0,
+   "we": 0.822,
+   "lh": 1.82,
+   "la": 0.68,
+   "goals": [
+    [
+     73,
+     "Argentina"
+    ],
+    [
+     85,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Bolivia",
+   "a": "Uruguay",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.271,
+   "lh": 0.93,
+   "la": 1.57,
+   "goals": [
+    [
+     35,
+     "Bolivia"
+    ],
+    [
+     57,
+     "Uruguay"
+    ]
+   ]
+  },
+  {
+   "h": "Chile",
+   "a": "Colombia",
+   "gh": 0,
+   "ga": 1,
+   "we": 0.286,
+   "lh": 0.96,
+   "la": 1.54,
+   "goals": [
+    [
+     43,
+     "Colombia"
+    ]
+   ]
+  },
+  {
+   "h": "Venezuela",
+   "a": "Paraguay",
+   "gh": 2,
+   "ga": 1,
+   "we": 0.447,
+   "lh": 1.22,
+   "la": 1.28,
+   "goals": [
+    [
+     3,
+     "Paraguay"
+    ],
+    [
+     52,
+     "Venezuela"
+    ],
+    [
+     52,
+     "Venezuela"
+    ]
+   ]
+  },
+  {
+   "h": "Peru",
+   "a": "Ecuador",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.379,
+   "lh": 1.11,
+   "la": 1.39,
+   "goals": [
+    [
+     64,
+     "Peru"
+    ],
+    [
+     87,
+     "Ecuador"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Uruguay",
+   "a": "Argentina",
+   "gh": 3,
+   "ga": 1,
+   "we": 0.274,
+   "lh": 0.94,
+   "la": 1.56,
+   "goals": [
+    [
+     8,
+     "Uruguay"
+    ],
+    [
+     43,
+     "Uruguay"
+    ],
+    [
+     52,
+     "Uruguay"
+    ],
+    [
+     93,
+     "Argentina"
+    ]
+   ]
+  },
+  {
+   "h": "Colombia",
+   "a": "Brazil",
+   "gh": 0,
+   "ga": 0,
+   "we": 0.643,
+   "lh": 1.53,
+   "la": 0.97,
+   "goals": []
+  },
+  {
+   "h": "Paraguay",
+   "a": "Bolivia",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.881,
+   "lh": 1.91,
+   "la": 0.59,
+   "goals": [
+    [
+     61,
+     "Paraguay"
+    ],
+    [
+     62,
+     "Bolivia"
+    ]
+   ]
+  },
+  {
+   "h": "Ecuador",
+   "a": "Chile",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.797,
+   "lh": 1.78,
+   "la": 0.72,
+   "goals": [
+    [
+     16,
+     "Ecuador"
+    ]
+   ]
+  },
+  {
+   "h": "Peru",
+   "a": "Venezuela",
+   "gh": 2,
+   "ga": 2,
+   "we": 0.584,
+   "lh": 1.43,
+   "la": 1.07,
+   "goals": [
+    [
+     11,
+     "Venezuela"
+    ],
+    [
+     48,
+     "Venezuela"
+    ],
+    [
+     80,
+     "Peru"
+    ],
+    [
+     81,
+     "Peru"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Argentina",
+   "a": "Colombia",
+   "gh": 1,
+   "ga": 2,
+   "we": 0.82,
+   "lh": 1.81,
+   "la": 0.69,
+   "goals": [
+    [
+     27,
+     "Colombia"
+    ],
+    [
+     29,
+     "Argentina"
+    ],
+    [
+     60,
+     "Colombia"
+    ]
+   ]
+  },
+  {
+   "h": "Uruguay",
+   "a": "Paraguay",
+   "gh": 1,
+   "ga": 0,
+   "we": 0.671,
+   "lh": 1.57,
+   "la": 0.93,
+   "goals": [
+    [
+     73,
+     "Uruguay"
+    ]
+   ]
+  },
+  {
+   "h": "Brazil",
+   "a": "Ecuador",
+   "gh": 2,
+   "ga": 0,
+   "we": 0.779,
+   "lh": 1.75,
+   "la": 0.75,
+   "goals": [
+    [
+     4,
+     "Brazil"
+    ],
+    [
+     35,
+     "Brazil"
+    ]
+   ]
+  },
+  {
+   "h": "Bolivia",
+   "a": "Peru",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.543,
+   "lh": 1.37,
+   "la": 1.13,
+   "goals": [
+    [
+     30,
+     "Bolivia"
+    ],
+    [
+     61,
+     "Peru"
+    ]
+   ]
+  },
+  {
+   "h": "Chile",
+   "a": "Venezuela",
+   "gh": 2,
+   "ga": 1,
+   "we": 0.649,
+   "lh": 1.54,
+   "la": 0.96,
+   "goals": [
+    [
+     5,
+     "Venezuela"
+    ],
+    [
+     33,
+     "Chile"
+    ],
+    [
+     42,
+     "Chile"
+    ]
+   ]
+  }
+ ],
+ [
+  {
+   "h": "Paraguay",
+   "a": "Argentina",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.248,
+   "lh": 0.9,
+   "la": 1.6,
+   "goals": [
+    [
+     26,
+     "Argentina"
+    ],
+    [
+     60,
+     "Paraguay"
+    ]
+   ]
+  },
+  {
+   "h": "Ecuador",
+   "a": "Colombia",
+   "gh": 1,
+   "ga": 1,
+   "we": 0.47,
+   "lh": 1.25,
+   "la": 1.25,
+   "goals": [
+    [
+     7,
+     "Colombia"
+    ],
+    [
+     75,
+     "Ecuador"
+    ]
+   ]
+  },
+  {
+   "h": "Peru",
+   "a": "Uruguay",
+   "gh": 3,
+   "ga": 2,
+   "we": 0.357,
+   "lh": 1.07,
+   "la": 1.43,
+   "goals": [
+    [
+     12,
+     "Peru"
+    ],
+    [
+     62,
+     "Peru"
+    ],
+    [
+     66,
+     "Uruguay"
+    ],
+    [
+     67,
+     "Uruguay"
+    ],
+    [
+     79,
+     "Peru"
+    ]
+   ]
+  },
+  {
+   "h": "Venezuela",
+   "a": "Brazil",
+   "gh": 1,
+   "ga": 2,
+   "we": 0.28,
+   "lh": 0.95,
+   "la": 1.55,
+   "goals": [
+    [
+     23,
+     "Brazil"
+    ],
+    [
+     33,
+     "Brazil"
+    ],
+    [
+     72,
+     "Venezuela"
+    ]
+   ]
+  },
+  {
+   "h": "Chile",
+   "a": "Bolivia",
+   "gh": 7,
+   "ga": 0,
+   "we": 0.778,
+   "lh": 1.75,
+   "la": 0.75,
+   "goals": [
+    [
+     17,
+     "Chile"
+    ],
+    [
+     28,
+     "Chile"
+    ],
+    [
+     35,
+     "Chile"
+    ],
+    [
+     55,
+     "Chile"
+    ],
+    [
+     66,
+     "Chile"
+    ],
+    [
+     66,
+     "Chile"
+    ],
+    [
+     68,
+     "Chile"
+    ]
+   ]
+  }
+ ]
+]

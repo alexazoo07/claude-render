@@ -1,0 +1,762 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "h1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Diez selecciones. Dieciocho jornadas. Una sola copa.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h2",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Remate... al palo! ¡Increíble lo que se perdió Argentina!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Un empate que nadie esperaba...",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h4",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gooool en el minuto ochenta y ocho!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "...un gol en el último suspiro... y un líder que no es Argentina ni Brasil.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Esto es la Liga de Selecciones. Y empieza... ahora.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Las reglas son simples: todos contra todos, ida y vuelta. Tres puntos por victoria, uno por empate.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y cada partido lo decide un ranking Elo calculado con más de cincuenta mil partidos internacionales de la historia. Nada de favoritismos: manda la estadística... y un poquito de suerte.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "p1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Estos son los diez equipos.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "pARG",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "Primeros en el ranking. Esta liga es nuestra, che.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "pCOL",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "Este año la copa se va pa' Colombia, parcero.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "pBRA",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "Cinco estrellas, hermano. Lo demás es decoración.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "pURY",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Somos tres millones y medio... y les ganamos a todos, bo.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "pECU",
+"voice": "DZksvRcjbVkbnIwYVMEQ",
+"text": "Ojo con Ecuador, ¿ah? Nadie nos ve venir.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "pPRY",
+"voice": "rooCDyI2p1wGjgC5O5lH",
+"text": "Garra guaraní, nomás. Acá nadie gana fácil.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "pCHL",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "La generación dorada se fue... pero el corazón sigue, po.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "pVEN",
+"voice": "mAzgmxqK7kiysmDNW3vx",
+"text": "¡Nunca fuimos a un Mundial... pero esta liga sí la ganamos, chamo!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "pPER",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "Perú siempre aparece cuando nadie lo espera, causa.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "pBOL",
+"voice": "w1rsvPqUG3rlqfR8qlTU",
+"text": "Yo juego a tres mil seiscientos metros. Vengan a respirar a La Paz, jóvenes.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "p2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Arranca la jornada uno. Y empezamos fuerte: la favorita, en casa.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a1",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Rueda la pelota en Buenos Aires! Argentina contra Ecuador.",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Según el Elo, Argentina tenía un setenta por ciento de ganar. Ecuador, apenas un diez.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a3",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Argentina toca, toca... ¡remate! ¡Al palo! ¡Uyyy, cómo se salvó Ecuador!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a4",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¿Cómo no entró esa?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a5",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Otra vez Argentina! Cabezazo... ¡y vuela el arquero ecuatoriano! ¡Qué atajada!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a6",
+"voice": "DZksvRcjbVkbnIwYVMEQ",
+"text": "¡Aquí no pasa nadie, ñaño!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a7",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Se juega el descuento... ¡y termina! ¡Cero a cero en Buenos Aires!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a8",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¿Cero a cero? ¿En casa? No puede ser...",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "a9",
+"voice": "DZksvRcjbVkbnIwYVMEQ",
+"text": "Se los dije: nadie nos ve venir.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Mientras tanto, en Barranquilla... Colombia recibía a Venezuela.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c2",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol! ¡Gol de Colombia en el primer minuto! ¡No dio tiempo ni a sentarse!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c3",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Minuto once, y otro más! ¡Dos a cero!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c4",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Pero responde Venezuela! ¡Gol vinotinto!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c5",
+"voice": "mAzgmxqK7kiysmDNW3vx",
+"text": "¡Gooool! ¡Estamos vivos, chamo!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c6",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Y Colombia no perdona! ¡Tres a uno... y en el setenta y nueve, el cuarto!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c7",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "Así se juega en Barranquilla, mi llave.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c8",
+"voice": "mAzgmxqK7kiysmDNW3vx",
+"text": "Bueno... al menos metimos uno.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En Asunción, Paraguay y Perú llegaron al minuto setenta y siete... sin goles.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d2",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Paraguay! ¡Y tres minutos después... otro! ¡Dos a cero!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d3",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "Setenta y siete minutos aguantando... y en tres se nos cae todo.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d4",
+"voice": "rooCDyI2p1wGjgC5O5lH",
+"text": "Garra guaraní, causa. Te lo avisé.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Brasil contra Bolivia: cero a cero al descanso...",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e2",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Y nada más volver, gol de Brasil! ¡Y tres minutos después, el segundo!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e3",
+"voice": "w1rsvPqUG3rlqfR8qlTU",
+"text": "En La Paz no me hacían esto, jovencito...",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "e4",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "Por eso jugamos en Brasil, abuelo.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y el último partido de la jornada: Uruguay contra Chile, en Montevideo.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f2",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Minuto ochenta y cinco... sigue el cero a cero. Chile aguanta, aguanta...",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f3",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "Un puntito, aunque sea un puntito...",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f4",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Centro al área... cabezazo... gooooool! ¡Gol de Uruguay en el minuto ochenta y ocho!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f5",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Garra charrúa. Minuto ochenta y ocho. Como siempre, bo.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f6",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "No... otra vez no...",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y así queda la tabla después de la jornada uno.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuatro equipos con tres puntos... pero por diferencia de goles, el líder es... ¡Colombia!",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t3",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "¡Líderes, parce! ¡Que suene la cumbia!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t4",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¿Quinto? ¿Yo? ¿Detrás de Paraguay?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "t5",
+"voice": "rooCDyI2p1wGjgC5O5lH",
+"text": "Acostumbrate, che.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En la rueda de prensa, Argentina no estaba de humor.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Argentina, ¿está preocupado?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q3",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¿Preocupado? Faltan diecisiete fechas. Tranquilos. Siguiente pregunta.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Bolivia, la semana que viene recibe al líder en La Paz...",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q5",
+"voice": "w1rsvPqUG3rlqfR8qlTU",
+"text": "Que traigan oxígeno. Lo van a necesitar.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En la jornada dos: Bolivia contra el líder, a tres mil seiscientos metros... y un Brasil contra Uruguay que promete fuego.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Quién crees que gana la liga? Déjalo en los comentarios. Y suscríbete para seguir a tu selección... porque la próxima jornada, todo puede cambiar.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}

@@ -1,0 +1,372 @@
+[
+[
+"hook",
+[
+[
+"h1",
+"N",
+"Diez selecciones. Dieciocho jornadas. Una sola copa."
+],
+[
+"h2",
+"R",
+"¡Remate... al palo! ¡Increíble lo que se perdió Argentina!"
+],
+[
+"h3",
+"N",
+"Un empate que nadie esperaba..."
+],
+[
+"h4",
+"R",
+"¡Gooool en el minuto ochenta y ocho!"
+],
+[
+"h5",
+"N",
+"...un gol en el último suspiro... y un líder que no es Argentina ni Brasil."
+],
+[
+"h6",
+"N",
+"Esto es la Liga de Selecciones. Y empieza... ahora."
+]
+]
+],
+[
+"reglas",
+[
+[
+"r1",
+"N",
+"Las reglas son simples: todos contra todos, ida y vuelta. Tres puntos por victoria, uno por empate."
+],
+[
+"r2",
+"N",
+"Y cada partido lo decide un ranking Elo calculado con más de cincuenta mil partidos internacionales de la historia. Nada de favoritismos: manda la estadística... y un poquito de suerte."
+]
+]
+],
+[
+"presenta",
+[
+[
+"p1",
+"N",
+"Estos son los diez equipos."
+],
+[
+"pARG",
+"ARG",
+"Primeros en el ranking. Esta liga es nuestra, che."
+],
+[
+"pCOL",
+"COL",
+"Este año la copa se va pa' Colombia, parcero."
+],
+[
+"pBRA",
+"BRA",
+"Cinco estrellas, hermano. Lo demás es decoración."
+],
+[
+"pURY",
+"URY",
+"Somos tres millones y medio... y les ganamos a todos, bo."
+],
+[
+"pECU",
+"ECU",
+"Ojo con Ecuador, ¿ah? Nadie nos ve venir."
+],
+[
+"pPRY",
+"PRY",
+"Garra guaraní, nomás. Acá nadie gana fácil."
+],
+[
+"pCHL",
+"CHL",
+"La generación dorada se fue... pero el corazón sigue, po."
+],
+[
+"pVEN",
+"VEN",
+"¡Nunca fuimos a un Mundial... pero esta liga sí la ganamos, chamo!"
+],
+[
+"pPER",
+"PER",
+"Perú siempre aparece cuando nadie lo espera, causa."
+],
+[
+"pBOL",
+"BOL",
+"Yo juego a tres mil seiscientos metros. Vengan a respirar a La Paz, jóvenes."
+],
+[
+"p2",
+"N",
+"Arranca la jornada uno. Y empezamos fuerte: la favorita, en casa."
+]
+]
+],
+[
+"m1",
+[
+[
+"a1",
+"R",
+"¡Rueda la pelota en Buenos Aires! Argentina contra Ecuador."
+],
+[
+"a2",
+"N",
+"Según el Elo, Argentina tenía un setenta por ciento de ganar. Ecuador, apenas un diez."
+],
+[
+"a3",
+"R",
+"Argentina toca, toca... ¡remate! ¡Al palo! ¡Uyyy, cómo se salvó Ecuador!"
+],
+[
+"a4",
+"ARG",
+"¿Cómo no entró esa?"
+],
+[
+"a5",
+"R",
+"¡Otra vez Argentina! Cabezazo... ¡y vuela el arquero ecuatoriano! ¡Qué atajada!"
+],
+[
+"a6",
+"ECU",
+"¡Aquí no pasa nadie, ñaño!"
+],
+[
+"a7",
+"R",
+"Se juega el descuento... ¡y termina! ¡Cero a cero en Buenos Aires!"
+],
+[
+"a8",
+"ARG",
+"¿Cero a cero? ¿En casa? No puede ser..."
+],
+[
+"a9",
+"ECU",
+"Se los dije: nadie nos ve venir."
+]
+]
+],
+[
+"m2",
+[
+[
+"c1",
+"N",
+"Mientras tanto, en Barranquilla... Colombia recibía a Venezuela."
+],
+[
+"c2",
+"R",
+"¡Gol! ¡Gol de Colombia en el primer minuto! ¡No dio tiempo ni a sentarse!"
+],
+[
+"c3",
+"R",
+"¡Minuto once, y otro más! ¡Dos a cero!"
+],
+[
+"c4",
+"R",
+"¡Pero responde Venezuela! ¡Gol vinotinto!"
+],
+[
+"c5",
+"VEN",
+"¡Gooool! ¡Estamos vivos, chamo!"
+],
+[
+"c6",
+"R",
+"¡Y Colombia no perdona! ¡Tres a uno... y en el setenta y nueve, el cuarto!"
+],
+[
+"c7",
+"COL",
+"Así se juega en Barranquilla, mi llave."
+],
+[
+"c8",
+"VEN",
+"Bueno... al menos metimos uno."
+]
+]
+],
+[
+"m3",
+[
+[
+"d1",
+"N",
+"En Asunción, Paraguay y Perú llegaron al minuto setenta y siete... sin goles."
+],
+[
+"d2",
+"R",
+"¡Gol de Paraguay! ¡Y tres minutos después... otro! ¡Dos a cero!"
+],
+[
+"d3",
+"PER",
+"Setenta y siete minutos aguantando... y en tres se nos cae todo."
+],
+[
+"d4",
+"PRY",
+"Garra guaraní, causa. Te lo avisé."
+]
+]
+],
+[
+"m4",
+[
+[
+"e1",
+"N",
+"Brasil contra Bolivia: cero a cero al descanso..."
+],
+[
+"e2",
+"R",
+"¡Y nada más volver, gol de Brasil! ¡Y tres minutos después, el segundo!"
+],
+[
+"e3",
+"BOL",
+"En La Paz no me hacían esto, jovencito..."
+],
+[
+"e4",
+"BRA",
+"Por eso jugamos en Brasil, abuelo."
+]
+]
+],
+[
+"m5",
+[
+[
+"f1",
+"N",
+"Y el último partido de la jornada: Uruguay contra Chile, en Montevideo."
+],
+[
+"f2",
+"R",
+"Minuto ochenta y cinco... sigue el cero a cero. Chile aguanta, aguanta..."
+],
+[
+"f3",
+"CHL",
+"Un puntito, aunque sea un puntito..."
+],
+[
+"f4",
+"R",
+"¡Centro al área... cabezazo... gooooool! ¡Gol de Uruguay en el minuto ochenta y ocho!"
+],
+[
+"f5",
+"URY",
+"Garra charrúa. Minuto ochenta y ocho. Como siempre, bo."
+],
+[
+"f6",
+"CHL",
+"No... otra vez no..."
+]
+]
+],
+[
+"tabla",
+[
+[
+"t1",
+"N",
+"Y así queda la tabla después de la jornada uno."
+],
+[
+"t2",
+"N",
+"Cuatro equipos con tres puntos... pero por diferencia de goles, el líder es... ¡Colombia!"
+],
+[
+"t3",
+"COL",
+"¡Líderes, parce! ¡Que suene la cumbia!"
+],
+[
+"t4",
+"ARG",
+"¿Quinto? ¿Yo? ¿Detrás de Paraguay?"
+],
+[
+"t5",
+"PRY",
+"Acostumbrate, che."
+]
+]
+],
+[
+"prensa",
+[
+[
+"q1",
+"N",
+"En la rueda de prensa, Argentina no estaba de humor."
+],
+[
+"q2",
+"N",
+"Argentina, ¿está preocupado?"
+],
+[
+"q3",
+"ARG",
+"¿Preocupado? Faltan diecisiete fechas. Tranquilos. Siguiente pregunta."
+],
+[
+"q4",
+"N",
+"Bolivia, la semana que viene recibe al líder en La Paz..."
+],
+[
+"q5",
+"BOL",
+"Que traigan oxígeno. Lo van a necesitar."
+]
+]
+],
+[
+"cierre",
+[
+[
+"z1",
+"N",
+"En la jornada dos: Bolivia contra el líder, a tres mil seiscientos metros... y un Brasil contra Uruguay que promete fuego."
+],
+[
+"z2",
+"N",
+"¿Quién crees que gana la liga? Déjalo en los comentarios. Y suscríbete para seguir a tu selección... porque la próxima jornada, todo puede cambiar."
+]
+]
+]
+]
