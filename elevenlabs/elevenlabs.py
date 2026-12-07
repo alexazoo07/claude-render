@@ -45,6 +45,13 @@ def list_voices():
 def tts(job_path):
     job = json.load(open(job_path)); model = job.get('model', 'eleven_v3')
     for ln in job['lines']:
+        if ln.get('sfx'):
+            # sound effect from a text prompt (ElevenLabs sound generation)
+            try:
+                audio = raw('/v1/sound-generation', {'text': ln['sfx'], 'duration_seconds': ln.get('dur', 5), 'prompt_influence': ln.get('infl', 0.5)})
+                open(f"{OUT}/{ln['id']}.mp3", 'wb').write(audio); print(ln['id'], 'sfx ok')
+            except Exception as e: print('sfx failed', ln['id'], e)
+            continue
         vs = {'stability': ln.get('stability', 0.4), 'similarity_boost': ln.get('similarity', 0.8), 'style': ln.get('style', 0.6), 'use_speaker_boost': True}
         if model.startswith('eleven_v3') or model.startswith('eleven_v4'): vs = {'stability': ln.get('stability', 0.5)}
         body = {'text': ln['text'], 'model_id': ln.get('model', model), 'voice_settings': vs, 'language_code': ln.get('language', 'es')}

@@ -1,0 +1,13 @@
+{"lines": [
+ {"id": "crowd_loop", "sfx": "Large football stadium crowd ambience at night, constant murmur, distant chanting and drums, no commentary", "dur": 22, "infl": 0.6},
+ {"id": "goal_roar", "sfx": "Huge football stadium crowd erupting in a goal celebration roar, screaming and cheering", "dur": 7, "infl": 0.6},
+ {"id": "near_miss", "sfx": "Football stadium crowd groaning 'ooooh' after a shot hits the post, near miss", "dur": 3, "infl": 0.6},
+ {"id": "whistle_short", "sfx": "Single short sharp referee whistle blow, football", "dur": 1, "infl": 0.7},
+ {"id": "whistle_end", "sfx": "Referee blowing three whistles to end the football match, two short and one long", "dur": 3, "infl": 0.7},
+ {"id": "kick", "sfx": "Single football kick, foot striking a leather ball, close", "dur": 0.6, "infl": 0.7},
+ {"id": "post_hit", "sfx": "Football hitting the metal goal post, loud clang", "dur": 1, "infl": 0.7},
+ {"id": "net", "sfx": "Football hitting the back of the goal net, swish", "dur": 1, "infl": 0.7},
+ {"id": "cam_flash", "sfx": "Press conference camera shutters clicking rapidly with flashes", "dur": 3, "infl": 0.6},
+ {"id": "save_crowd", "sfx": "Stadium crowd applause and cheering after a great goalkeeper save", "dur": 3, "infl": 0.6},
+ {"id": "anthem_horn", "sfx": "Epic stadium horn and drums intro for a football league show, short stinger", "dur": 4, "infl": 0.5}
+]}
