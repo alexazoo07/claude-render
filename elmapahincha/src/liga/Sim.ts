@@ -6,7 +6,7 @@
 export type Team = 'h' | 'a';
 export type Out = 'goal' | 'post' | 'save' | 'wide';
 export type SimEvent = {t: number; team: Team; kind: 'shot' | 'header'; out: Out; side?: number};
-export type SimSpec = {frames: number; seed: number; events: SimEvent[]; start: Team; resets?: {t: number; team: Team}[]; endAt?: number};
+export type SimSpec = {frames: number; seed: number; events: SimEvent[]; start: Team; resets?: {t: number; team: Team; mode?: 'kick' | 'attack'}[]; endAt?: number};
 export type SimOut = {
 	n: number;
 	px: Float32Array; py: Float32Array; pz: Float32Array; // 22 players per frame (0..10 home, 11..21 away)
@@ -58,14 +58,22 @@ export function simulate(spec: SimSpec): SimOut {
 	const evs = [...spec.events].sort((a, b) => a.t - b.t);
 	const resets = [...(spec.resets ?? [])];
 
-	const kickoff = (tm: Team) => {
+	const kickoff = (tm: Team, mode: 'kick' | 'attack' = 'kick') => {
 		for (let i = 0; i < 22; i++) {
 			const t = teamOf(i), k = i % 11; const [ax, ay] = SLOTS[k];
-			const [x, y] = fromAtt(t, Math.min(ax * 0.85, 49), ay);
+			let [x, y] = fromAtt(t, Math.min(ax * 0.85, 49), ay);
+			if (mode === 'attack') {
+				// mid-attack snapshot: attackers pushed up, defenders deep
+				const ax2 = k === 0 ? ax : t === tm ? ax + 24 : ax - 2;
+				const ay2 = k === 0 ? ay : PW / 2 + (ay - PW / 2) * (t === tm ? 1.05 : 0.75);
+				[x, y] = fromAtt(t, clamp(ax2, 2, 88), ay2);
+			}
 			P[i].x = x; P[i].y = y; P[i].vx = 0; P[i].vy = 0; P[i].z = 0;
 		}
-		const c = idx(tm, 9); P[c].x = PL / 2 - (tm === 'h' ? 0.8 : -0.8); P[c].y = PW / 2;
-		ball = {x: PL / 2, y: PW / 2, z: 0}; holder = c; flight = null; loose = -1; holdUntil = 0; celebrate = null; keeperHold = -1; dead = 0;
+		let c = idx(tm, 9);
+		if (mode === 'kick') { P[c].x = PL / 2 - (tm === 'h' ? 0.8 : -0.8); P[c].y = PW / 2; ball = {x: PL / 2, y: PW / 2, z: 0}; }
+		else { c = idx(tm, 8); const [bx, by] = fromAtt(tm, 68, 13); P[c].x = bx; P[c].y = by; ball = {x: bx + (tm === 'h' ? 0.7 : -0.7), y: by, z: 0}; }
+		holder = c; flight = null; loose = -1; holdUntil = 0; celebrate = null; keeperHold = -1; dead = 0;
 	};
 	kickoff(spec.start);
 
@@ -92,7 +100,7 @@ export function simulate(spec: SimSpec): SimOut {
 
 	for (let t = 0; t < N; t++) {
 		// scheduled kick-off resets (hidden by a transition in the video)
-		if (resets.length && t >= resets[0].t) kickoff(resets.shift()!.team);
+		if (resets.length && t >= resets[0].t) { const r = resets.shift()!; kickoff(r.team, r.mode); }
 		const ev = nextEv(t);
 		const ending = spec.endAt !== undefined && t >= spec.endAt;
 		// ---------------- ball
@@ -146,7 +154,6 @@ export function simulate(spec: SimSpec): SimOut {
 		const tc = ev ? ev.t : 1e9;
 		const T6 = tc - 6 * FPS, TA = tc - Math.round(3.2 * FPS), TC = tc - Math.round(1.15 * FPS);
 		if (ev && ev !== stEv) { stEv = ev; stg = 0; shooter = idx(ev.team, 9); }
-		if (process.env.SIMTR && ev && (t % 10 === 0) && t > tc - 400 && t < tc + 120) console.log('tr', t, tc, 'stg', stg, 'hold', holder, 'fl', flight ? flight.kind + '>' + flight.recv : '-', 'loose', loose, 'kh', keeperHold, 'dead', dead);
 		const inChain = !!ev && t >= TA && stg < 4;
 		const mine = (i: number) => ev && i >= 0 && teamOf(i) === ev.team;
 		if (ev && !dead && t >= T6 && stg === 0) {
@@ -333,7 +340,6 @@ export function simulateSync(spec: SimSpec): SimOut {
 			if (err < best) { best = err; bt = want[k].t - d; }
 			if (err <= 2) break;
 		}
-		if (process.env.SIMDBG) console.log("ev", k, best, bt);
 		evs = evs.map((e, j) => (j === k ? {...e, t: bt} : e));
 	}
 	out = simulate({...spec, events: evs});

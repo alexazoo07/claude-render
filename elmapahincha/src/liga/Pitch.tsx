@@ -238,13 +238,17 @@ export const ballWorld = (pl: Play | null, u: number): V3 => {
 	return [x, y, b.z];
 };
 
-export const PlayersLayer: React.FC<{c: PCam; sprites: Sprite[]; ball: V3; home: string; away: string; f: number}> = ({c, sprites, ball, home, away, f}) => {
+export const PlayersLayer: React.FC<{c: PCam; sprites: Sprite[]; ball: V3; home: string; away: string; f: number; spin?: number}> = ({c, sprites, ball, home, away, f, spin}) => {
 	const items: {z: number; el: React.ReactNode}[] = [];
+	const bTop = project(c, [ball[0], ball[1], 0.35 + ball[2]]);
 	sprites.forEach((s, i) => {
 		const base = project(c, [s.x, s.y, 0]);
 		const r = (c.F * 1.15) / base[2];
 		const top = project(c, [s.x, s.y, 1.15 + s.z]);
 		const flag = s.team === 'h' ? home : away;
+		// eyes follow the ball
+		let lx = bTop[0] - top[0], ly = bTop[1] - top[1]; const ll = Math.hypot(lx, ly) || 1; lx /= ll; ly /= ll;
+		const fx = lx >= 0 ? 6 : -6;
 		items.push({
 			z: base[2],
 			el: (
@@ -256,11 +260,11 @@ export const PlayersLayer: React.FC<{c: PCam; sprites: Sprite[]; ball: V3; home:
 						<image href={staticFile(`flags/${flag}.svg`)} x={-70} y={-46} width={140} height={92} preserveAspectRatio="xMidYMid slice" clipPath={`url(#pc${i})`} />
 						{s.gk && <circle r={46} fill="#FFD23F" opacity={0.55} clipPath={`url(#pc${i})`} />}
 						<circle r={46} fill="url(#ballshade)" />
-						<g transform={`translate(${s.team === 'h' ? 6 : -6} -6)`}>
+						<g transform={`translate(${fx} -6)`}>
 							<ellipse cx={-13} cy={0} rx={11} ry={13} fill="#fff" stroke={INK} strokeWidth={4} />
 							<ellipse cx={13} cy={0} rx={11} ry={13} fill="#fff" stroke={INK} strokeWidth={4} />
-							<circle cx={-13 + (s.team === 'h' ? 4 : -4)} cy={1} r={5} fill={INK} />
-							<circle cx={13 + (s.team === 'h' ? 4 : -4)} cy={1} r={5} fill={INK} />
+							<circle cx={-13 + lx * 5} cy={1 + ly * 6} r={5} fill={INK} />
+							<circle cx={13 + lx * 5} cy={1 + ly * 6} r={5} fill={INK} />
 						</g>
 					</g>
 				</g>
@@ -275,7 +279,7 @@ export const PlayersLayer: React.FC<{c: PCam; sprites: Sprite[]; ball: V3; home:
 		el: (
 			<g key="ball">
 				<ellipse cx={bp[0]} cy={bp[1]} rx={br} ry={br * 0.35} fill="#000" opacity={0.35} />
-				<g transform={`translate(${bt[0]} ${bt[1]}) rotate(${f * 12}) scale(${br / 10})`}>
+				<g transform={`translate(${bt[0]} ${bt[1]}) rotate(${spin ?? f * 12}) scale(${br / 10})`}>
 					<circle r={10} fill="#fff" stroke={INK} strokeWidth={2.2} />
 					<path d="M0 -4 L3.8 -1.2 L2.4 3.2 L-2.4 3.2 L-3.8 -1.2 Z" fill={INK} />
 					<path d="M0 -4 V-9.5 M3.8 -1.2 L9 -3 M2.4 3.2 L5.6 8 M-2.4 3.2 L-5.6 8 M-3.8 -1.2 L-9 -3" stroke={INK} strokeWidth={1.4} />
