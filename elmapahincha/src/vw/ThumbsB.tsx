@@ -476,3 +476,63 @@ export const T38e: React.FC = () => (
 		<LatBot t="LATINOAMÉRICA" />
 	</LatBase>
 );
+
+// ======================= 44 · NUNCA LE HAN GANADO A ARGENTINA
+const A44 = {k: 'ARG', rivals: ['CRI', 'CHE', 'IRL', 'KOR', 'EGY', 'AUT'], region: ['ARG', 'CHL', 'URY', 'PRY'], z: 1.05, mw: 520, mh: 900};
+const B44: React.FC<{children: React.ReactNode; dz?: number; dx?: number}> = ({children, dz = 1, dx = 0}) => (
+	<Base>
+		<Map cam={camOn(A44.region, A44.z * dz, dx)} mood="scared" dark={0.2} big={[]} />
+		<Vig o={0.5} />
+		{children}
+	</Base>
+);
+const ARGC = '#6CB4EE';
+export const T44a: React.FC = () => (
+	<B44 dx={-60}>
+		<Hero k="ARG" x={520} y={560} mw={A44.mw} mh={A44.mh} mood="smug" rot={-4} />
+		{A44.rivals.slice(0, 3).map((k, i) => <Ball key={k} k={k} d={250 - i * 20} x={1250 + (i % 2) * 280} y={330 + i * 230} mood="scared" look={[-0.6, 0]} rot={(i - 1) * 6} />)}
+		<TT parts={[['NUNCA', RED], [' LE HAN GANADO']]} size={118} sw={SW} style={{top: 18}} />
+		<TT parts={[['A '], ['ARGENTINA', ARGC]]} size={140} sw={SW} style={{top: 905}} />
+	</B44>
+);
+export const T44b: React.FC = () => (
+	<B44 dx={-100}>
+		<Hero k="ARG" x={480} y={580} mw={A44.mw * 0.95} mh={A44.mh * 0.95} mood="happy" rot={-3} />
+		<BigNum n="48" sub="SELECCIONES" x={1380} y={540} col="#3DB86B" />
+		<TT parts={[['NUNCA LE HAN GANADO A']]} size={104} sw={SW} style={{top: 18}} />
+		<TT parts={[['ARGENTINA', ARGC]]} size={150} sw={SW} style={{top: 900}} />
+	</B44>
+);
+export const T44c: React.FC = () => (
+	<B44 dz={0.85}>
+		<Hero k="ARG" x={500} y={580} mw={A44.mw * 0.9} mh={A44.mh * 0.9} m="shock" rot={-5} />
+		<Ball k="BRA" d={480} x={1430} y={560} mood="smug" look={[-0.6, 0.1]} rot={6} />
+		<VS x={960} y={560} />
+		<TT parts={[['LA BESTIA NEGRA DE']]} size={112} sw={SW} style={{top: 18}} />
+		<TT parts={[['ARGENTINA', ARGC]]} size={150} sw={SW} style={{top: 900}} />
+	</B44>
+);
+export const T44d: React.FC = () => (
+	<B44 dz={1.1}>
+		<Sparkles seed={7} n={14} />
+		{A44.rivals.map((k, i) => { const a = (i / A44.rivals.length) * Math.PI * 2; return <Ball key={k} k={k} d={190} x={960 + Math.cos(a) * 640} y={545 + Math.sin(a) * 250} mood="scared" look={[-Math.cos(a) * 0.6, -Math.sin(a) * 0.4]} />; })}
+		<Hero k="ARG" x={960} y={560} mw={A44.mw * 0.75} mh={A44.mh * 0.75} mood="smug" rot={0} />
+		<TT parts={[['48 SELECCIONES', '#3DB86B'], [' NUNCA']]} size={104} sw={SW} style={{top: 18}} />
+		<TT parts={[['LE HAN GANADO A '], ['ARGENTINA', ARGC]]} size={96} sw={SW} style={{top: 930}} />
+	</B44>
+);
+export const T44e: React.FC = () => (
+	<B44 dx={80}>
+		<Hero k="ARG" x={1420} y={570} mw={A44.mw} mh={A44.mh} mood="smug" rot={4} />
+		<div style={{position: 'absolute', left: 120, top: 250, display: 'grid', gridTemplateColumns: 'repeat(3, 210px)', gap: 30}}>
+			{A44.rivals.map((k) => (
+				<div key={k} style={{position: 'relative', width: 210, height: 210}}>
+					<Ball k={k} d={190} x={105} y={105} mood="scared" />
+					<svg width={210} height={210} style={{position: 'absolute', inset: 0}}><circle cx={105} cy={105} r={98} fill="none" stroke="#E8394A" strokeWidth={14} /><path d="M40 170 L170 40" stroke="#E8394A" strokeWidth={14} /></svg>
+				</div>
+			))}
+		</div>
+		<TT parts={[['NUNCA PUDIERON CON']]} size={116} sw={SW} style={{top: 18}} />
+		<TT parts={[['ARGENTINA', ARGC]]} size={150} sw={SW} style={{top: 900}} />
+	</B44>
+);
