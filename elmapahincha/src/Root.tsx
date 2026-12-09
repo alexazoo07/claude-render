@@ -43,6 +43,7 @@ import {Video40, V40_TOTAL} from './v40/Video40';
 import {Video41, V41_TOTAL} from './v41/Video41';
 import {Video42, V42_TOTAL} from './v42/Video42';
 import {Video43, V43_TOTAL} from './v43/Video43';
+import {Video44, V44_TOTAL} from './v44/Video44';
 import {Short1 as CXShort1, SH1_TOTAL} from './sh/Short1';
 import {Short2V, Short2_TOTAL} from './sh/Short2';
 import {Short3V, Short3_TOTAL} from './sh/Short3';
@@ -223,6 +224,7 @@ t	<Composition id="V23" component={Video23} durationInFrames={V23_TOTAL} fps={60
 			<Composition id="V41" component={Video41} durationInFrames={V41_TOTAL} fps={60} width={1920} height={1080} />
 			<Composition id="V42" component={Video42} durationInFrames={V42_TOTAL} fps={60} width={1920} height={1080} />
 			<Composition id="V43" component={Video43} durationInFrames={V43_TOTAL} fps={60} width={1920} height={1080} />
+			<Composition id="V44" component={Video44} durationInFrames={V44_TOTAL} fps={60} width={1920} height={1080} />
 			<Composition id="CX1" component={CXShort1} durationInFrames={SH1_TOTAL} fps={60} width={1080} height={1920} />
 			<Composition id="CX2" component={Short2V} durationInFrames={Short2_TOTAL} fps={60} width={1080} height={1920} />
 			<Composition id="CX3" component={Short3V} durationInFrames={Short3_TOTAL} fps={60} width={1080} height={1920} />

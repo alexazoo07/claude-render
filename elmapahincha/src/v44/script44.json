@@ -1,0 +1,568 @@
+{
+ "script": [
+  {
+   "kind": "focus",
+   "k": "BRA",
+   "region": "SUDAMÉRICA",
+   "tab": "EL GRAN CLÁSICO",
+   "dato": "106 partidos: Brasil gana 41, Argentina 40 y 25 empates. Pero la final de la Copa América 2021, en el Maracaná, fue argentina (0-1)",
+   "nar": "El gran clásico: ciento seis partidos. Brasil gana cuarenta y uno, Argentina cuarenta, y hay veinticinco empates. Es la única de Sudamérica que le gana más de lo que pierde. Aunque la final de la Copa América 2021, en el Maracaná, fue argentina.",
+   "voice": "BR",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Te gano por uno, hermano!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Y la final del Maracaná fue mía!"
+    }
+   ],
+   "id": "N_BRA"
+  },
+  {
+   "kind": "focus",
+   "k": "URY",
+   "region": "SUDAMÉRICA",
+   "tab": "EL RIVAL DE SIEMPRE",
+   "dato": "184 partidos, más que contra nadie. Uruguay gana 55 y Argentina 85. El último, en noviembre de 2026: 1-2 en Buenos Aires",
+   "nar": "El rival de siempre: ciento ochenta y cuatro partidos, más que contra nadie. Uruguay le ha ganado cincuenta y cinco, el último hace nada, dos a uno en Buenos Aires. Pero Argentina gana ochenta y cinco.",
+   "voice": "UY",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Te gané hace un mes!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Y yo te gano 85 a 55!"
+    }
+   ],
+   "id": "N_URY"
+  },
+  {
+   "kind": "focus",
+   "k": "CHL",
+   "region": "SUDAMÉRICA",
+   "tab": "LA ROJA",
+   "dato": "Solo 6 victorias en 91 partidos. Ganó las finales de la Copa América 2015 y 2016, pero en los penaltis (cuentan como empate)",
+   "nar": "Chile solo le ha ganado seis de noventa y un partidos. Pero le ganó las dos finales que más le dolieron: las Copas América de 2015 y 2016. Las dos en los penaltis, así que aquí cuentan como empate.",
+   "voice": "CL",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Te gané dos finales seguidas!"
+    },
+    {
+     "who": "hero",
+     "text": "¡En los penaltis no cuenta, che!"
+    }
+   ],
+   "id": "N_CHL"
+  },
+  {
+   "kind": "group",
+   "region": "SUDAMÉRICA",
+   "title": "EL RESTO DE SUDAMÉRICA",
+   "keys": [
+    "PRY",
+    "PER",
+    "COL",
+    "ECU",
+    "BOL",
+    "VEN"
+   ],
+   "nar": "El resto de Sudamérica, igual: todas le han ganado alguna vez. Colombia le metió cinco en el Monumental en 1993, y Bolivia, seis en La Paz en 2009.",
+   "say": "¡Pero yo les gano a todas!",
+   "id": "G0"
+  },
+  {
+   "kind": "focus",
+   "k": "CRI",
+   "region": "NORTEAMÉRICA",
+   "tab": "LOS TICOS",
+   "dato": "8 partidos y ninguna victoria. Lo más cerca: 4-3 en 1956. Y en noviembre de 2026 perdió 7-0 en Córdoba",
+   "nar": "Costa Rica ha jugado ocho veces contra Argentina y nunca le ha ganado. Estuvo cerca en 1956, cuando perdió cuatro a tres. Pero en noviembre de 2026, en Córdoba, se llevó siete.",
+   "voice": "LAT",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Algún día te voy a ganar!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Siete en Córdoba, pibe!"
+    }
+   ],
+   "id": "N_CRI"
+  },
+  {
+   "kind": "focus",
+   "k": "MEX",
+   "region": "NORTEAMÉRICA",
+   "tab": "EL TRI",
+   "dato": "Solo 4 victorias en 31 partidos. Argentina le eliminó en los Mundiales de 2006 y 2010, y le ganó 2-0 en Catar 2022",
+   "nar": "México sí sabe lo que es ganarle: cuatro veces en treinta y un partidos. Pero Argentina lo eliminó en los Mundiales de 2006 y 2010, y también le ganó en Catar.",
+   "voice": "MX",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡En la Copa América 2004 te gané!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Y yo te eché de dos Mundiales!"
+    }
+   ],
+   "id": "N_MEX"
+  },
+  {
+   "kind": "focus",
+   "k": "CAN",
+   "region": "NORTEAMÉRICA",
+   "tab": "EL VECINO DEL NORTE",
+   "dato": "3 partidos, 3 derrotas y ningún gol. Dos fueron en la Copa América 2024: el partido inaugural y la semifinal",
+   "nar": "Canadá: tres partidos, tres derrotas, y ni un solo gol. Dos de ellas en la Copa América 2024: en el partido inaugural y en la semifinal.",
+   "voice": "US",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Ni un gol te he marcado!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Ni lo vas a marcar!"
+    }
+   ],
+   "id": "N_CAN"
+  },
+  {
+   "kind": "group",
+   "region": "NORTEAMÉRICA",
+   "title": "EL RESTO DE NORTEAMÉRICA",
+   "keys": [
+    "USA",
+    "JAM",
+    "HND",
+    "PAN",
+    "SLV",
+    "GTM",
+    "HTI"
+   ],
+   "nar": "En el resto de Norteamérica, solo Estados Unidos le ha ganado alguna vez. Jamaica, Honduras, Panamá, El Salvador, Guatemala y Haití: ni una victoria.",
+   "say": "¡A Jamaica le metí cinco en el 98!",
+   "id": "G1"
+  },
+  {
+   "kind": "group",
+   "region": "NORTEAMÉRICA",
+   "title": "UN PARTIDO Y A CASA",
+   "keys": [
+    "TTO",
+    "NIC",
+    "CUW",
+    "PRI"
+   ],
+   "nar": "Y otras cuatro solo jugaron una vez contra Argentina, y la perdieron: Trinidad y Tobago, Nicaragua, Curazao y Puerto Rico.",
+   "say": "¡Uno y a casa!",
+   "id": "G2"
+  },
+  {
+   "kind": "cta",
+   "region": "EUROPA",
+   "left": "Ahora, Europa",
+   "nar": "Si te está gustando el vídeo, suscríbete y activa la campanita. Ahora, Europa.",
+   "id": "C0"
+  },
+  {
+   "kind": "focus",
+   "k": "CHE",
+   "region": "EUROPA",
+   "tab": "LA DE LOS ALPES",
+   "dato": "8 partidos sin ganar. Argentina la eliminó en Brasil 2014 (gol de Di María en la prórroga) y en los cuartos de 2026 (3-1)",
+   "nar": "Suiza: ocho partidos y ninguna victoria. Argentina la ha eliminado de dos Mundiales: en Brasil 2014, con un gol de Di María en la prórroga, y en los cuartos de final de 2026.",
+   "voice": "DE",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡En Berna te empaté!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Y te eché de dos Mundiales!"
+    }
+   ],
+   "id": "N_CHE"
+  },
+  {
+   "kind": "focus",
+   "k": "IRL",
+   "region": "EUROPA",
+   "tab": "LOS VERDES",
+   "dato": "5 partidos, todos en Dublín: 4 derrotas, 1 empate y ningún gol a favor",
+   "nar": "Irlanda jugó cinco veces contra Argentina, todas en Dublín. Resultado: cuatro derrotas, un empate, y ni un solo gol a favor.",
+   "voice": "AU",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Un empate en Dublín, eh!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Ni un golcito, amigo!"
+    }
+   ],
+   "id": "N_IRL"
+  },
+  {
+   "kind": "focus",
+   "k": "ENG",
+   "region": "EUROPA",
+   "tab": "LOS INVENTORES",
+   "dato": "Inglaterra gana 6 y Argentina 4. Pero suyas son las que se recuerdan: el 2-1 de México 86 y la semifinal del Mundial 2026",
+   "nar": "Inglaterra sí le gana: seis victorias por cuatro. Pero los partidos que se recuerdan son argentinos: el dos a uno de México 86, el de la mano de Dios, y la semifinal del Mundial 2026.",
+   "voice": "US",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Te gano seis a cuatro!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Pero las que importan son mías!"
+    }
+   ],
+   "id": "N_ENG"
+  },
+  {
+   "kind": "focus",
+   "k": "ESP",
+   "region": "EUROPA",
+   "tab": "LA CAMPEONA DEL MUNDO",
+   "dato": "España gana 7 y Argentina 6. La última, la que más duele: la final del Mundial 2026, 1-0 en Nueva Jersey",
+   "nar": "España le ha ganado siete veces y ha perdido seis. Y la última es la que más duele: la final del Mundial 2026, uno a cero en Nueva Jersey.",
+   "voice": "ES",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡La final de 2026 fue mía!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Yo ya tengo tres estrellas!"
+    }
+   ],
+   "id": "N_ESP"
+  },
+  {
+   "kind": "focus",
+   "k": "DEU",
+   "region": "EUROPA",
+   "tab": "LA MÁQUINA",
+   "dato": "Alemania le ganó 7 de 23, entre ellas las finales de Italia 90 y Brasil 2014. Argentina ganó la de México 86 (3-2)",
+   "nar": "Alemania le ganó siete veces, entre ellas dos finales del Mundial: Italia 90 y Brasil 2014. Pero Argentina ganó la de México 86, tres a dos.",
+   "voice": "DE",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Dos finales del Mundial!"
+    },
+    {
+     "who": "hero",
+     "text": "¡La del 86 fue mía!"
+    }
+   ],
+   "id": "N_DEU"
+  },
+  {
+   "kind": "focus",
+   "k": "FRA",
+   "region": "EUROPA",
+   "tab": "LES BLEUS",
+   "dato": "Francia ganó 3 de 13, como el 4-3 de Rusia 2018. La final de Catar 2022 acabó 3-3 y Argentina ganó en los penaltis",
+   "nar": "Francia le ganó tres de trece. La más famosa, el cuatro a tres de Rusia 2018. Pero la final de Catar 2022 terminó tres a tres, y Argentina ganó en los penaltis.",
+   "voice": "FR",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡En Rusia te metí cuatro!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Y en Catar levanté la Copa!"
+    }
+   ],
+   "id": "N_FRA"
+  },
+  {
+   "kind": "group",
+   "region": "EUROPA",
+   "title": "TAMPOCO LE HAN GANADO",
+   "keys": [
+    "GRC",
+    "ISL",
+    "WLS",
+    "BIH",
+    "AUT"
+   ],
+   "nar": "Más europeas que nunca le han ganado: Grecia, Islandia, Gales, Bosnia, y Austria, que perdió dos a cero en el Mundial 2026.",
+   "say": "¡Islandia solo me empató!",
+   "id": "G3"
+  },
+  {
+   "kind": "group",
+   "region": "EUROPA",
+   "title": "UN PARTIDO Y NINGUNA VICTORIA",
+   "keys": [
+    "NIR",
+    "ALB",
+    "SVN",
+    "EST",
+    "BLR",
+    "LTU"
+   ],
+   "nar": "Y seis más que solo se cruzaron una vez con Argentina: Irlanda del Norte, Albania, Eslovenia, Estonia, Bielorrusia y Lituania. Las dos últimas, al menos, empataron.",
+   "say": "¡Dos empates y cuatro palizas!",
+   "id": "G4"
+  },
+  {
+   "kind": "group",
+   "region": "EUROPA",
+   "title": "LAS QUE SÍ LE HAN GANADO",
+   "keys": [
+    "ITA",
+    "NLD",
+    "NOR",
+    "DNK",
+    "SWE",
+    "PRT",
+    "POL",
+    "RUS"
+   ],
+   "nar": "Y las que sí le han ganado. Italia y Países Bajos le ganan más de lo que pierden. Y Noruega y Dinamarca jugaron dos veces y nunca perdieron.",
+   "say": "¡Noruega, quiero la revancha!",
+   "id": "G5"
+  },
+  {
+   "kind": "group",
+   "region": "EUROPA",
+   "title": "EL RESTO DE EUROPA",
+   "keys": [
+    "HRV",
+    "BEL",
+    "SRB",
+    "BGR",
+    "HUN",
+    "ROU",
+    "SCT",
+    "ISR"
+   ],
+   "nar": "El resto de Europa le ha ganado alguna vez, pero pierde más. Croacia le metió tres en Rusia 2018, y Argentina se lo devolvió en la semifinal de Catar.",
+   "say": "¡Tres a cero en Catar!",
+   "id": "G6"
+  },
+  {
+   "kind": "cta",
+   "region": "ASIA Y OCEANÍA",
+   "left": "Quedan Asia, Oceanía y África",
+   "nar": "Suscríbete si aún no lo has hecho. Quedan Asia, Oceanía y África.",
+   "id": "C1"
+  },
+  {
+   "kind": "focus",
+   "k": "SAU",
+   "region": "ASIA Y OCEANÍA",
+   "tab": "EL GOLPE DE 2022",
+   "dato": "Solo le ha ganado una vez, pero qué vez: 2-1 en el debut de Catar 2022. Argentina acabó campeona",
+   "nar": "Arabia Saudí le ha ganado una sola vez, pero qué vez: el dos a uno del debut en Catar 2022. Argentina terminó ese Mundial levantando la copa.",
+   "voice": "IN",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Te gané en Catar!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Y acabé campeón!"
+    }
+   ],
+   "id": "N_SAU"
+  },
+  {
+   "kind": "focus",
+   "k": "KOR",
+   "region": "ASIA Y OCEANÍA",
+   "tab": "LOS GUERREROS TAEGUK",
+   "dato": "3 partidos, 3 derrotas. En Sudáfrica 2010 perdió 4-1, con triplete de Higuaín",
+   "nar": "Corea del Sur: tres partidos, tres derrotas. En Sudáfrica 2010 cayó cuatro a uno, con triplete de Higuaín.",
+   "voice": "JP",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Te marqué en dos Mundiales!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Y yo te metí ocho goles!"
+    }
+   ],
+   "id": "N_KOR"
+  },
+  {
+   "kind": "group",
+   "region": "ASIA Y OCEANÍA",
+   "title": "ORIENTE MEDIO E INDIA",
+   "keys": [
+    "IRN",
+    "QAT",
+    "JOR",
+    "ARE",
+    "IRQ",
+    "IND"
+   ],
+   "nar": "Irán estuvo a punto en Brasil 2014: aguantó hasta el minuto noventa y uno, cuando marcó Messi. Ni Irán, ni Catar, ni Jordania, ni Emiratos, ni Irak, ni la India le han ganado nunca.",
+   "say": "¡Messi en el 91!",
+   "id": "G7"
+  },
+  {
+   "kind": "group",
+   "region": "ASIA Y OCEANÍA",
+   "title": "GOLEADAS DE GIRA",
+   "keys": [
+    "HKG",
+    "SGP",
+    "IDN"
+   ],
+   "nar": "En sus giras por Asia, Argentina le metió siete a Hong Kong, seis a Singapur y dos a Indonesia.",
+   "say": "¡Siete a Hong Kong!",
+   "id": "G8"
+  },
+  {
+   "kind": "group",
+   "region": "ASIA Y OCEANÍA",
+   "title": "LAS QUE SÍ LE HAN GANADO",
+   "keys": [
+    "JPN",
+    "AUS",
+    "CHN"
+   ],
+   "nar": "Y en Asia y Oceanía, solo tres le han ganado alguna vez: Japón, Australia y China, que ganó el único partido, en 1984.",
+   "say": "¡China, me debes una!",
+   "id": "G9"
+  },
+  {
+   "kind": "focus",
+   "k": "CMR",
+   "region": "ÁFRICA",
+   "tab": "LOS LEONES INDOMABLES",
+   "dato": "Nunca ha perdido contra Argentina: 1 victoria y 1 empate. En el partido inaugural de Italia 90 ganó 1-0 con nueve jugadores",
+   "nar": "Camerún nunca ha perdido contra Argentina. En el partido inaugural de Italia 90 le ganó uno a cero, terminando con nueve jugadores.",
+   "voice": "NG",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Nunca me has ganado!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Ese partido no lo olvido!"
+    }
+   ],
+   "id": "N_CMR"
+  },
+  {
+   "kind": "focus",
+   "k": "EGY",
+   "region": "ÁFRICA",
+   "tab": "LOS FARAONES",
+   "dato": "3 partidos, 3 derrotas. En los octavos del Mundial 2026 le marcó dos, pero perdió 3-2 en Atlanta",
+   "nar": "Egipto: tres partidos, tres derrotas. En los octavos del Mundial 2026 llegó a marcarle dos, pero perdió tres a dos.",
+   "voice": "IN",
+   "lines": [
+    {
+     "who": "opp",
+     "text": "¡Te marqué dos en Atlanta!"
+    },
+    {
+     "who": "hero",
+     "text": "¡Y yo tres!"
+    }
+   ],
+   "id": "N_EGY"
+  },
+  {
+   "kind": "group",
+   "region": "ÁFRICA",
+   "title": "TAMPOCO LE HAN GANADO",
+   "keys": [
+    "MAR",
+    "CIV",
+    "DZA",
+    "GHA",
+    "TUN",
+    "LBY"
+   ],
+   "nar": "Marruecos, Costa de Marfil, Argelia, Ghana, Túnez y Libia: ninguna le ha ganado nunca.",
+   "say": "¡Seis de seis!",
+   "id": "G10"
+  },
+  {
+   "kind": "group",
+   "region": "ÁFRICA",
+   "title": "LAS QUE CAYERON EN 2026",
+   "keys": [
+    "MRT",
+    "ZMB",
+    "CPV",
+    "BFA",
+    "BEN",
+    "AGO"
+   ],
+   "nar": "Solo en 2026 cayeron cinco más: Mauritania, Zambia, Cabo Verde en el Mundial, Burkina Faso y Benín. Y Angola, que lo intentó dos veces.",
+   "say": "¡Siete a Burkina Faso!",
+   "id": "G11"
+  },
+  {
+   "kind": "group",
+   "region": "ÁFRICA",
+   "title": "LAS QUE SÍ LE HAN GANADO",
+   "keys": [
+    "NGA",
+    "ZAF"
+   ],
+   "nar": "Solo Nigeria y Sudáfrica le han ganado en África. Nigeria, dos veces, pero en los Mundiales siempre pierde: cinco de cinco.",
+   "say": "¡En el Mundial, siempre yo!",
+   "id": "G12"
+  }
+ ],
+ "tease": [
+  {
+   "k": "CHE",
+   "tag": "LA DE LOS ALPES",
+   "p": "8 PARTIDOS"
+  },
+  {
+   "k": "CRI",
+   "tag": "Y EL ÚLTIMO, 7-0",
+   "p": "8 PARTIDOS"
+  },
+  {
+   "k": "IRL",
+   "tag": "NI UN SOLO GOL",
+   "p": "5 PARTIDOS"
+  }
+ ],
+ "finSay": "¡Brasil, el próximo es mío!",
+ "hook": {
+  "H0": "Argentina tiene tres Mundiales y dieciséis Copas América. Pero hoy no vamos a ver a quién le gana, sino quién no ha podido ganarle nunca. ¿Cuántas selecciones crees que son?",
+  "H1": "Suiza: ocho partidos contra Argentina. Cero victorias.",
+  "H2": "Costa Rica: ocho partidos. Cero victorias. Y el último lo perdió siete a cero.",
+  "H3": "Irlanda: cinco partidos, y ni un solo gol.",
+  "H4": "En total, cuarenta y ocho selecciones nunca le han ganado a Argentina. ¿Sabes cuáles? Quédate hasta el final.",
+  "L0": "Así lo medimos: todos los partidos de la selección argentina absoluta, hasta noviembre de 2026. Los penaltis cuentan como empate. En verde, las que nunca le han ganado. En morado, las que alguna vez le ganaron, pero pierden más. En naranja, las igualadas. Y en rojo, su bestia negra: las que le ganan más de lo que pierden. Empezamos por casa: Sudamérica."
+ },
+ "end": {
+  "F0": "Y este es el mapa final. Cuarenta y ocho selecciones nunca le han ganado a Argentina. Veintisiete sí le han ganado alguna vez, pero pierden más. Dos están igualadas. Y solo nueve le ganan más de lo que pierden, con Brasil a la cabeza.",
+  "O0": "¿Qué selección quieres en el próximo vídeo? Déjalo en los comentarios, y suscríbete."
+ }
+}
