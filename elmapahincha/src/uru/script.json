@@ -70,6 +70,46 @@
 ]
 ],
 [
+"historia",
+[
+[
+"x1",
+"N",
+"Y no sería la primera vez que Uruguay conquista Europa. En mil novecientos veinticuatro viajó a París para los Juegos Olímpicos... y ganó el oro."
+],
+[
+"x2",
+"N",
+"Cuatro años después, repitió en Ámsterdam. Y en mil novecientos treinta, organizó y ganó el primer Mundial de la historia."
+],
+[
+"x3",
+"N",
+"De esos años viene la vuelta olímpica: los uruguayos fueron los primeros en dar la vuelta al campo para saludar al público."
+],
+[
+"x4",
+"URY",
+"La vuelta olímpica la inventé yo. Que no se olviden."
+],
+[
+"x5",
+"N",
+"Por eso la camiseta celeste lleva cuatro estrellas: dos por los Mundiales... y dos por los oros olímpicos, que la FIFA organizaba como campeonatos mundiales."
+],
+[
+"x6",
+"ENG",
+"¿Cuatro estrellas? Yo cuento dos."
+],
+[
+"x7",
+"URY",
+"Contá mejor, inglés."
+]
+]
+],
+[
 "sorteo",
 [
 [
@@ -168,6 +208,11 @@
 "Tranquilo, Uruguay. Esto se acaba rápido."
 ],
 [
+"o2b",
+"URY",
+"¿Haaland? Acá tenemos garra charrúa, bo."
+],
+[
 "o3",
 "R",
 "¡Gol de Noruega! ¡Se adelanta Noruega!"
@@ -218,6 +263,11 @@
 "Esto no es Rusia, francés."
 ],
 [
+"q3b",
+"R",
+"¡Remata Francia... y ataja el arquero uruguayo! ¡Qué atajada!"
+],
+[
 "q4",
 "R",
 "¡Gol de Uruguay! ¡Uno a cero!"
@@ -253,6 +303,11 @@
 "Esta vez no, Uruguay. Esta vez es nuestra."
 ],
 [
+"i3b",
+"URY",
+"Natal, dos mil catorce. ¿Te acordás?"
+],
+[
 "i4",
 "R",
 "¡Gol de Uruguay!"
@@ -281,6 +336,11 @@
 "f1",
 "N",
 "Nueve de julio de dos mil veintiocho. Final de la Eurocopa en Wembley. Uruguay contra Inglaterra... en su casa."
+],
+[
+"f1b",
+"N",
+"Noventa mil personas en Wembley... y casi todas con Inglaterra."
 ],
 [
 "f2",
@@ -321,6 +381,11 @@
 "f9",
 "R",
 "¡Tres a tres! ¡Esto es una locura!"
+],
+[
+"f9b",
+"ENG",
+"¡Vamos, Inglaterra! ¡Todavía podemos!"
 ],
 [
 "f10",
@@ -366,6 +431,16 @@
 "c5",
 "BRA",
 "Bueno... cinco Mundiales siguen siendo cinco."
+],
+[
+"c5b",
+"N",
+"Y en Montevideo, la fiesta sería en el Estadio Centenario, donde Uruguay ganó la final del primer Mundial de la historia."
+],
+[
+"c5c",
+"URY",
+"¡Que se prepare el Centenario!"
 ],
 [
 "c6",
