@@ -1,0 +1,870 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "h1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cinco de julio de dos mil veintiséis. Estadio Azteca. México contra Inglaterra, octavos de final del Mundial.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h2",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Inglaterra! ¡Tres a dos!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h3",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Otra vez el quinto partido... otra vez.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero... ¿y si ese día México hubiera ganado? ¿Y si hubiera llegado hasta el final?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Según el Elo, desde ahí México tenía menos de un cuatro por ciento de opciones de ser campeón. Hoy, lo hacemos realidad.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h6",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Ahora sí se va a armar!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Primero, lo que pasó de verdad. México jugaba su tercer Mundial en casa... y empezó como nunca.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dos a cero a Sudáfrica, uno a cero a Corea del Sur y tres a cero a Chequia: nueve puntos de nueve, y ni un gol en contra. Algo que México nunca había hecho.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r3",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Nueve de nueve, carnal! ¡Este es nuestro año!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En dieciseisavos, dos a cero a Ecuador: su primera victoria en una eliminatoria mundialista en cuarenta años.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r5",
+"voice": "DZksvRcjbVkbnIwYVMEQ",
+"text": "Bueno, ya, no hace falta recordarlo.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en octavos llegó Inglaterra. Tres a dos en el Azteca. México, eliminado... otra vez en octavos.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r7",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Desde mil novecientos noventa y cuatro, México ha caído en octavos en ocho de sus nueve Mundiales. Bulgaria, Alemania, Estados Unidos, Argentina dos veces, Países Bajos, Brasil... e Inglaterra.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r8",
+"voice": "9F4C8ztpNUmXkdDDbz3J",
+"text": "Lo de dos mil dos lo recuerdo con mucho cariño, ¿eh?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r9",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Nadie te preguntó, güey.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "r10",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En México, a esto le llaman la maldición del quinto partido.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "w1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero hoy vamos a rebobinar... y a cambiar la historia.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1a",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Octavos de final. Mismo día, mismo estadio. El Elo le da a México un cuarenta y dos por ciento de ganar en los noventa minutos.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1b",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "Tranquilos, chicos. Esto es un trámite.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1c",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¿Un trámite? Estás en el Azteca, güey.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1d",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Rueda la pelota en el Azteca! ¡El estadio es una caldera!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1e",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Inglaterra! ¡Se adelantan los ingleses!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1f",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "No, no, no... otra vez no.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1g",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de México! ¡Empata el Tri! ¡El Azteca se viene abajo!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1h",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Golazo de México! ¡Dos a uno!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1i",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Empata Inglaterra! Dos a dos... esto es un drama.",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1j",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Minuto ochenta y nueve... centro al área... ¡cabezazo! ¡Gol, gol, gol de México! ¡Tres a dos!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1k",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Se rompió la maldición! ¡Cuartos de final!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1l",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "Esto... no estaba en el guion.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "m1m",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Por primera vez desde mil novecientos ochenta y seis, México está en cuartos de final.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuartos de final, en Miami. El rival: la Noruega de Haaland, la gran sorpresa del torneo.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n2",
+"voice": "0cheeVA5B3Cv6DGq65cT",
+"text": "Yo solo vine a meter goles. Muchos goles.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n3",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Noruega! ¡Haaland, cómo no!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n4",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Empata México! ¡Uno a uno en Miami!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Noventa minutos, prórroga... y nada. Todo se decide en los penaltis.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n6",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Lo para el portero mexicano! ¡Lo para!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n7",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Último penalti para México... ¡gol! ¡México a semifinales!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n8",
+"voice": "0cheeVA5B3Cv6DGq65cT",
+"text": "¿Penaltis? Esto no es justo...",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "n9",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Semifinal, mamá! ¡Semifinal!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Semifinal en Atlanta. Enfrente, Argentina: la campeona del mundo de dos mil veintidós... y la bestia negra de México.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En treinta y un partidos, México solo le ha ganado cuatro. Y Argentina lo eliminó de los Mundiales de dos mil seis y dos mil diez.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s3",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¿Otra vez vos? Ya te eliminé dos veces, che.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s4",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Sí... pero ya no estamos en octavos.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s5",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Argentina! ¡Uno a cero!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s6",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Empata México! ¡Uno a uno! ¡Esto está vivo!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s7",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Minuto noventa y dos... remate... ¡gol! ¡Gol de México! ¡México está en la final del Mundial!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s8",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "No puede ser... ¡que revisen el VAR!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s9",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡A la final! ¡A la final!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Diecinueve de julio. Final del Mundial en Nueva Jersey. México contra España, la campeona de Europa.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f2",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "Venga, que sea rapidito, que tenemos la fiesta preparada en Madrid.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f3",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "La fiesta va a ser en el Zócalo, compadre.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Para México sería su octavo partido del torneo. Nunca había jugado más de cinco en un Mundial.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f5",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Noventa minutos... ¡cero a cero! ¡Nos vamos a la prórroga!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f6",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Minuto ciento dieciséis... ¡gol! ¡Gol de México! ¡Gol de México!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f7",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Se acabó! ¡México es campeón del mundo! ¡México campeón del mundo!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f8",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Somos campeones! ¡Somos campeones del mundo!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f9",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "Bueno... por lo menos tenemos la Eurocopa.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y ahora... ¿qué habría pasado después?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Primero: México sería el noveno campeón del mundo de la historia. Hasta hoy, solo ocho selecciones lo han conseguido.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y sería el primero de la CONCACAF. Todos los Mundiales se los han repartido Europa y Sudamérica.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c4",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "Bienvenido al club, amigo. Nosotros tenemos cinco.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En la Ciudad de México, la fiesta sería en el Ángel de la Independencia, donde la afición celebra cada gran triunfo del Tri.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c6",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Que nadie trabaje mañana! ¡Es una orden!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c7",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En Estados Unidos, donde se jugaron setenta y ocho de los ciento cuatro partidos, la cosa sería muy distinta.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c8",
+"voice": "9F4C8ztpNUmXkdDDbz3J",
+"text": "Organizo el Mundial... ¿y lo gana mi vecino? ¿En mi casa?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c9",
+"voice": "AQkGeuTY47dqKKfZBMOO",
+"text": "Mira el lado bueno: al menos la final fue en tu país.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c10",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Con esas cuatro victorias, el Elo de México se dispararía hasta meterse entre las cinco mejores selecciones del mundo.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c11",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y al Mundial de dos mil treinta, en España, Portugal y Marruecos, México llegaría como vigente campeón.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c12",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "Allí te espero, campeón. Y en mi casa.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c13",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y la maldición del quinto partido... pasaría a ser solo una leyenda.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero eso solo pasó en nuestra simulación. En la realidad, el Mundial fue para España, que le ganó la final a Argentina en la prórroga.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Qué selección quieres ver campeona en el próximo vídeo? Déjalo en los comentarios.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}
