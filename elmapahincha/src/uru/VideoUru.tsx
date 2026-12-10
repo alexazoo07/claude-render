@@ -41,19 +41,20 @@ type Who = 'N' | 'R' | K;
 type Line = {id: string; who: Who; text: string; at: number; dur: number};
 type Seg = {t: string; st: number; len: number; lines: Line[]};
 const SCR = SCRIPT as unknown as [string, [string, Who, string][]][];
-const PRE: Record<string, number> = {hook: 0.6, datos: 0.6, sorteo: 0.6, grupo: 0.8, octavos: 0.8, cuartos: 0.8, semi: 0.8, final: 0.8, cons: 0.6, cierre: 0.6};
+const PRE: Record<string, number> = {hook: 0.6, datos: 0.6, historia: 0.6, sorteo: 0.6, grupo: 0.8, octavos: 0.8, cuartos: 0.8, semi: 0.8, final: 0.8, cons: 0.6, cierre: 0.6};
 const GAP: Record<string, number> = {
 	h1: 0.4, h2: 0.4, h3: 0.4, h4: 0.4, h5: 0.8,
 	d1: 0.5, d2: 0.3, d3: 0.5, d4: 0.3, d5: 0.5, d6: 0.3, d7: 0.6,
+	x1: 0.4, x2: 0.5, x3: 0.3, x4: 0.6, x5: 0.3, x6: 0.2, x7: 0.6,
 	s1: 0.5, s2: 0.6, s3: 0.3, s4: 0.2, s5: 0.6,
-	g1: 3.0, g2: 2.4, g3: 2.6, g4: 0.3, g5: 0.2, g6: 0.8, g7: 3.6, g8: 0.4, g9: 0.4, g10: 0.8,
-	o1: 0.3, o2: 3.2, o3: 2.8, o4: 2.8, o5: 2.8, o6: 1.0, o7: 0.3, o8: 0.8,
-	q1: 0.3, q2: 0.2, q3: 3.6, q4: 3.0, q5: 0.4, q6: 0.6,
-	i1: 0.3, i2: 0.3, i3: 3.4, i4: 2.6, i5: 2.8, i6: 0.4, i7: 0.6,
-	f1: 0.3, f2: 0.2, f3: 3.4, f4: 2.6, f5: 2.6, f6: 2.6, f7: 2.6, f8: 2.6, f9: 3.4, f10: 0.4, f11: 0.4, f12: 0.6,
-	c1: 0.3, c2: 0.3, c3: 0.3, c4: 0.2, c5: 0.6, c6: 0.3, c7: 0.4,
+	g1: 3.4, g2: 2.8, g3: 2.8, g4a: 2.4, g4: 0.3, g5: 0.2, g6: 0.8, g7: 3.6, g8: 0.4, g9: 0.4, g10: 0.8,
+	o1: 0.3, o2: 0.3, o2b: 3.2, o3: 3.0, o4: 3.0, o5: 3.0, o6: 1.0, o7: 0.3, o8: 0.8,
+	q1: 0.3, q2: 0.2, q3: 0.3, q3b: 3.4, q4: 3.2, q5: 0.4, q6: 0.6,
+	i1: 0.3, i2: 0.3, i3: 0.3, i3b: 3.4, i4: 3.0, i5: 3.0, i6: 0.4, i7: 0.6,
+	f1: 0.3, f1b: 0.3, f2: 0.2, f3: 3.4, f4: 2.8, f5: 2.8, f6: 2.8, f7: 2.8, f8: 2.8, f9: 0.3, f9b: 3.0, f10: 0.4, f11: 0.4, f12: 0.6,
+	c1: 0.3, c2: 0.3, c3: 0.3, c4: 0.2, c5: 0.6, c5b: 0.3, c5c: 0.8, c6: 0.3, c7: 0.4,
 };
-const TAIL: Record<string, number> = {hook: 1.2, datos: 0.6, sorteo: 0.6, grupo: 0.8, octavos: 0.8, cuartos: 1.4, semi: 1.4, final: 1.2, cons: 1.2, cierre: 5.0};
+const TAIL: Record<string, number> = {hook: 1.2, datos: 0.6, historia: 0.6, sorteo: 0.6, grupo: 0.8, octavos: 0.8, cuartos: 1.4, semi: 1.4, final: 1.2, cons: 1.2, cierre: 5.0};
 const SEGS: Seg[] = [];
 let T = 0;
 for (const [t, ls] of SCR) {
@@ -77,7 +78,8 @@ const at = (id: string, frac: number) => LS(id) + F(vd(id) * frac);
 const nrm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9ñ]/g, '');
 const atw = (id: string, word: string, frac: number, end = false, nth = 0) => {
 	const w = (WT as unknown as Record<string, [string, number, number][]>)[id];
-	if (w) { const q = w.filter((x) => nrm(x[0]).includes(word)); if (q[nth]) return LS(id) + F(end ? q[nth][2] : q[nth][1]); }
+	const alt: Record<string, string> = {uno: '1', dos: '2', tres: '3', cuatro: '4'};
+	if (w) { const q = w.filter((x) => nrm(x[0]).includes(word) || (alt[word] !== undefined && nrm(x[0]) === alt[word])); if (q[nth]) return LS(id) + F(end ? q[nth][2] : q[nth][1]); }
 	return at(id, frac);
 };
 const pin = (f: number, a: number, d = 12) => backOut((f - a) / d);
@@ -134,16 +136,16 @@ const montage = (key: string, seg: string, h: K, a: K, K0: number, seed: number,
 let MG1: MatchDef, MG2: MatchDef, MO: MatchDef, MQ: MatchDef, MS: MatchDef, MF: MatchDef;
 {
 	MG1 = montage('g1', 'grupo', 'ESP', 'URY', LS('g1') + F(0.4), 11, 'h', [
-		{id: 'g2', w: 'gol', fr: 0.05, team: 'h'}, {id: 'g3', w: 'otro', fr: 0.05, team: 'h'}, {id: 'g4', w: 'tres', fr: 0.05, team: 'h', kind: 'header'}, {id: 'g4', w: 'cuatro', fr: 0.55, team: 'h'},
+		{id: 'g2', w: 'gol', fr: 0.05, team: 'h'}, {id: 'g3', w: 'otro', fr: 0.05, team: 'h'}, {id: 'g4a', w: 'tres', fr: 0.05, team: 'h', kind: 'header'}, {id: 'g4', w: 'cuatro', fr: 0.25, team: 'h'},
 	], [14, 31, 58, 61], LE('g4') + F(0.2), LS('g7') - 20);
 	MG2 = montage('g2', 'grupo', 'URY', 'SCT', LS('g7') + F(vd('g7') * 0.55), 12, 'h', [{id: 'g8', w: 'gol', fr: 0.3, team: 'h', kind: 'header'}], [90], LS('g9') - F(0.1), undefined, [1, 1], 'attack');
-	MO = montage('o', 'octavos', 'URY', 'NOR', LE('o2') - F(1.6), 21, 'a', [
+	MO = montage('o', 'octavos', 'URY', 'NOR', LS('o2b') - F(0.4), 21, 'a', [
 		{id: 'o3', w: 'gol', fr: 0.05, team: 'a'}, {id: 'o4', w: 'empata', fr: 0.05, team: 'h'}, {id: 'o5', w: 'gol', fr: 0.05, team: 'h', kind: 'header'}, {id: 'o6', w: 'tercero', fr: 0.15, team: 'h'},
 	], [12, 40, 67, 84], LS('o7') - F(0.3));
-	MQ = montage('q', 'cuartos', 'URY', 'FRA', LE('q3') - F(2.2), 31, 'a', [
+	MQ = montage('q', 'cuartos', 'URY', 'FRA', LS('q2') - F(0.6), 31, 'a', [
 		{id: 'q4', w: 'gol', fr: 0.05, team: 'h'}, {id: 'q5', w: 'segundo', fr: 0.05, team: 'h', kind: 'header'},
-	], [35, 78], LS('q6') - F(0.1), undefined, undefined, undefined, [{t: LS('q3') - F(0.4), team: 'a', kind: 'shot', out: 'save', side: 1}]);
-	MS = montage('s', 'semi', 'URY', 'ITA', LE('i3') - F(2.4), 41, 'a', [
+	], [35, 78], LS('q6') - F(0.1), undefined, undefined, undefined, [{t: atw('q3b', 'ataja', 0.55), team: 'a', kind: 'shot', out: 'save', side: 1}]);
+	MS = montage('s', 'semi', 'URY', 'ITA', LS('i3b') - F(0.4), 41, 'a', [
 		{id: 'i4', w: 'gol', fr: 0.05, team: 'h'}, {id: 'i5', w: 'otro', fr: 0.05, team: 'h', kind: 'header'}, {id: 'i6', w: 'tres', fr: 0.05, team: 'h'},
 	], [27, 55, 81], LS('i7') - F(0.1));
 	MF = montage('f', 'final', 'URY', 'ENG', LE('f3') - F(2.4), 51, 'a', [
@@ -465,6 +467,51 @@ const DatosScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	return <>{out}</>;
 };
 
+
+// ------------------------------------------------------------------ HISTORIA
+const histCam = (f: number): WCam => {
+	if (f < at('x2', 0.45)) return {x: 1960, y: 400, z: 2.6};
+	if (f < LS('x3') - 6) return {x: 1500, y: 1200, z: 1.0};
+	return {x: 1700, y: 800, z: 0.8};
+};
+const Shirt: React.FC<{p: number}> = ({p}) => (
+	<svg width={520} height={520} viewBox="0 0 200 200" style={{transform: `scale(${p})`, overflow: 'visible'}}>
+		<path d="M60 30 L40 38 L10 70 L32 96 L48 84 L48 180 L152 180 L152 84 L168 96 L190 70 L160 38 L140 30 Q100 52 60 30 Z" fill={CEL} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+		<path d="M80 34 Q100 46 120 34" fill="none" stroke={INK} strokeWidth={5} />
+		<circle cx={128} cy={88} r={12} fill="#fff" stroke={INK} strokeWidth={4} />
+		{[0, 1, 2, 3].map((i) => <text key={i} x={104 + i * 13} y={70} fontSize={16} fill={YEL} stroke={INK} strokeWidth={1.5}>★</text>)}
+	</svg>
+);
+const HistUI: React.FC<{f: number; s: Seg; cam: WCam}> = ({f, s, cam}) => {
+	const out: React.ReactNode[] = [];
+	if (f < LS('x3') - 6) {
+		const pins: [string, [number, number], string, number, string][] = [['par', [1930, 400], 'PARÍS 1924', at('x1', 0.55), '🥇'], ['ams', [1960, 345], 'ÁMSTERDAM 1928', at('x2', 0.05), '🥇'], ['mvd', [1352, 1410], 'MONTEVIDEO 1930', at('x2', 0.55), '🏆']];
+		pins.forEach(([k, xy, t, a, ic]) => { const [x, y] = toScreen(cam, xy[0], xy[1]); out.push(<div key={k} style={{position: 'absolute', left: x, top: y - 50}}><Chip p={pin(f, a)} bg={k === 'mvd' ? YEL : CREAM} size={40}>{ic} {t}</Chip></div>); });
+	} else if (f < LS('x5') - 6) {
+		// the first "vuelta olímpica"
+		out.push(<AbsoluteFill key="d" style={{background: 'rgba(6,14,34,0.55)'}} />);
+		out.push(<div key="ov" style={{position: 'absolute', left: 360, top: 260, width: 1200, height: 560, borderRadius: 280, background: '#2E8B3E', border: `10px solid #fff`, boxShadow: `0 0 0 8px ${INK}`}} />);
+		out.push(<div key="ov2" style={{position: 'absolute', left: 480, top: 360, width: 960, height: 360, borderRadius: 180, border: '6px dashed rgba(255,255,255,0.7)'}} />);
+		for (let i = 0; i < 7; i++) {
+			const a = (f - LS('x3')) * 0.012 + i * 0.32;
+			const x = 960 + Math.cos(a) * 560, y = 540 + Math.sin(a) * 240 - Math.abs(Math.sin(f / 6 + i)) * 14;
+			out.push(<div key={'r' + i} style={{position: 'absolute', left: x, top: y, transform: 'translate(-50%,-50%)'}}><BallI k="URY" d={110} mood="happy" look={[-Math.sin(a), Math.cos(a)]} blink={blinkAt(f, i)} /></div>);
+		}
+		out.push(<Title key="t" text={<>LA <span style={{color: YEL}}>VUELTA OLÍMPICA</span></>} size={90} p={pin(f, LS('x3'), 14)} style={{top: 40}} />);
+		out.push(<div key="c" style={{position: 'absolute', left: 960, top: 540}}><Chip p={pin(f, at('x3', 0.4))} bg={CREAM} size={44}>PARÍS · 1924</Chip></div>);
+	} else {
+		out.push(<AbsoluteFill key="d" style={{background: 'rgba(6,14,34,0.55)'}} />);
+		out.push(<div key="sh" style={{position: 'absolute', left: 960, top: 520, transform: 'translate(-50%,-50%)'}}><Shirt p={pin(f, LS('x5'), 14)} /></div>);
+		([['1930', 'MUNDIAL', 0.3], ['1950', 'MUNDIAL', 0.38], ['1924', 'JJOO', 0.55], ['1928', 'JJOO', 0.63]] as [string, string, number][]).forEach(([y, t, fr], i) => out.push(<div key={y} style={{position: 'absolute', left: i < 2 ? 470 : 1450, top: 380 + (i % 2) * 170}}><Chip p={pin(f, at('x5', fr))} bg={i < 2 ? YEL : CREAM} size={46}>★ {y} · {t}</Chip></div>));
+		out.push(<ReactCam key="e" f={f} k="ENG" side="r" mood="smug" ids={['x6']} />);
+		out.push(<ReactCam key="u2" f={f} k="URY" side="l" mood="angry" ids={['x7']} />);
+	}
+	out.push(<ReactCam key="u" f={f} k="URY" side="l" mood="smug" ids={['x4']} />);
+	out.push(<NarrCap key="nc" f={f} ids={['x1', 'x2']} top={1010} />);
+	void s;
+	return <>{out}</>;
+};
+
 // ------------------------------------------------------------------ SORTEO (map of the hosts + draw)
 const GROUPS: [string, string[]][] = [['A', ['CHE', 'ITA', 'GRC', 'UKR']], ['B', ['ESP', 'URY', 'HUN', 'SCT']], ['C', ['BEL', 'NOR', 'HRV', 'IRL']], ['D', ['ENG', 'DNK', 'AUT', 'BIH']], ['E', ['PRT', 'DEU', 'SVN', 'NIR']], ['F', ['FRA', 'NLD', 'SWE', 'TUR']]];
 const SorteoUI: React.FC<{f: number; s: Seg; cam: WCam}> = ({f, s, cam}) => {
@@ -565,14 +612,14 @@ const OctScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			</>
 		);
 	}
-	return <KoScene f={f} s={s} M={MO} stage={0} ids={{intro: 'o1', prob: [32, 27, 41], venue: 'OCTAVOS DE FINAL'}} win="¡A CUARTOS!" react={<ReactCam f={f} k="NOR" side="r" mood="smug" ids={['o2']} />} />;
+	return <KoScene f={f} s={s} M={MO} stage={0} ids={{intro: 'o1', prob: [32, 27, 41], venue: 'OCTAVOS DE FINAL'}} win="¡A CUARTOS!" react={<><ReactCam f={f} k="NOR" side="r" mood="smug" ids={['o2']} /><ReactCam f={f} k="URY" side="l" mood="angry" ids={['o2b']} /></>} />;
 };
 const CuaScene: React.FC<{f: number; s: Seg}> = ({f, s}) => (
 	<KoScene f={f} s={s} M={MQ} stage={1} ids={{intro: 'q1', prob: [20, 25, 55], venue: 'GLASGOW · HAMPDEN PARK'}} win="¡A SEMIFINALES!" react={<><ReactCam f={f} k="FRA" side="r" mood={(id) => (id === 'q6' ? 'sad' : 'smug')} ids={['q2', 'q6']} /><ReactCam f={f} k="URY" side="l" mood="angry" ids={['q3']} /></>} />
 );
 const SemiScene: React.FC<{f: number; s: Seg}> = ({f, s}) => (
 	<>
-		<KoScene f={f} s={s} M={MS} stage={2} ids={{intro: 'i1', prob: [33, 27, 41], venue: 'LONDRES · WEMBLEY'}} win="¡A LA FINAL!" react={<ReactCam f={f} k="ITA" side="r" mood={(id) => (id === 'i7' ? 'sad' : 'cool')} ids={['i3', 'i7']} />} />
+		<KoScene f={f} s={s} M={MS} stage={2} ids={{intro: 'i1', prob: [33, 27, 41], venue: 'LONDRES · WEMBLEY'}} win="¡A LA FINAL!" react={<><ReactCam f={f} k="ITA" side="r" mood={(id) => (id === 'i7' ? 'sad' : 'cool')} ids={['i3', 'i7']} /><ReactCam f={f} k="URY" side="l" mood="smug" ids={['i3b']} /></>} />
 		{f >= LS('i2') - 6 && f < LE('i2') + 20 && <ResultCard x={960} y={560} p={pin(f, at('i2', 0.4)) * pout(f, LE('i2') + 8)} h="ITA" a="URY" sc="0-1" tag="MUNDIAL 2014 · NATAL" s={1.2} />}
 		<NarrCap f={f} ids={['i2']} top={1000} />
 	</>
@@ -609,17 +656,25 @@ const FinalScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 	}
 	return (
 		<>
-			<KoScene f={f} s={s} M={MF} stage={3} ids={{intro: 'f1', prob: [14, 22, 64], venue: 'LONDRES · WEMBLEY · FINAL'}} win="¡CAMPEÓN!" react={<><VsCard f={f} h="URY" a="ENG" from={LS('f2')} to={LE('f3')} /><ReactCam f={f} k="ENG" side="r" mood="angry" ids={['f2']} /><ReactCam f={f} k="URY" side="l" mood="smug" ids={['f3']} /></>} />
+			<KoScene f={f} s={s} M={MF} stage={3} ids={{intro: 'f1', prob: [14, 22, 64], venue: 'LONDRES · WEMBLEY · FINAL'}} win="¡CAMPEÓN!" react={<><VsCard f={f} h="URY" a="ENG" from={LS('f2')} to={LE('f3')} /><ReactCam f={f} k="ENG" side="r" mood={(id) => (id === 'f9b' ? 'worried' : 'angry')} ids={['f2', 'f9b']} /><ReactCam f={f} k="URY" side="l" mood="smug" ids={['f3']} /></>} />
 			{f >= MF.end && <Confetti u={f - MF.end} x={960} y={360} n={100} seed={14} />}
+			<NarrCap f={f} ids={['f1b']} top={560} />
 		</>
 	);
 };
 
 // ------------------------------------------------------------------ CONSECUENCIAS
-const consCam = (f: number): WCam => (f < LS('c4') - 10 ? {x: 1960, y: 420, z: 2.3} : {x: 1500, y: 900, z: 0.8});
+const consCam = (f: number): WCam => (f >= LS('c5b') - 10 && f < LS('c6') - 6 ? {x: 1430, y: 1390, z: 5.0} : f < LS('c4') - 10 ? {x: 1960, y: 420, z: 2.3} : {x: 1500, y: 900, z: 0.8});
 const ConsUI: React.FC<{f: number; s: Seg; cam: WCam}> = ({f, s, cam}) => {
 	const out: React.ReactNode[] = [];
-	if (f < LS('c6') - 6) {
+	if (f >= LS('c5b') - 10 && f < LS('c6') - 6) {
+		out.push(<Fireworks key="fw" f={f} from={LS('c5b')} n={16} />);
+		const [x, y] = toScreen(cam, 1352, 1405);
+		out.push(<div key="c" style={{position: 'absolute', left: x + 60, top: y - 160}}><Chip p={pin(f, LS('c5b') + 10) * 1.2} bg={CREAM} size={40}>🏟️ ESTADIO CENTENARIO · MONTEVIDEO</Chip></div>);
+		out.push(<div key="b" style={{position: 'absolute', left: 1500, top: 640, transform: `translate(-50%,-50%) scale(${pin(f, at('c5b', 0.4))})`}}><div style={{position: 'relative'}}><BallI k="URY" d={260} mood="happy" look={[-0.4, -0.2]} blink={blinkAt(f, 3)} /><div style={{position: 'absolute', left: 90, top: -110}}><Trophy d={90} /></div></div></div>);
+		out.push(<ReactCam key="u" f={f} k="URY" side="l" mood="happy" ids={['c5c']} />);
+		out.push(<NarrCap key="nc2" f={f} ids={['c5b']} top={1010} />);
+	} else if (f < LS('c6') - 6) {
 		if (f < LS('c3') - 6) {
 			out.push(<Title key="t" text={<>¿Y DESPUÉS?</>} size={100} p={pin(f, LS('c1'), 14) * pout(f, LS('c2') - 10)} style={{top: 40}} />);
 			out.push(<div key="b" style={{position: 'absolute', left: 1500, top: 560, transform: `translate(-50%,-50%) scale(${pin(f, LS('c2'))})`}}><div style={{position: 'relative'}}><BallI k="URY" d={260} mood="happy" look={[-0.4, 0]} blink={blinkAt(f, 2)} /><div style={{position: 'absolute', left: 90, top: -110}}><Trophy d={90} /></div></div></div>);
@@ -680,6 +735,7 @@ const camTarget = (f: number): WCam => {
 	const s = SEGS[segAt(f)];
 	if (s.t === 'hook') return f < LS('h3') - 6 ? {x: 1300, y: 1250, z: 1.1} : {x: 1700, y: 800, z: 0.72};
 	if (s.t === 'datos') return {x: 1960, y: 460, z: 1.6};
+	if (s.t === 'historia') return histCam(f);
 	if (s.t === 'sorteo') return f < LS('s2') - 6 ? {x: 1880, y: 330, z: 4.2} : {x: 1960, y: 420, z: 1.9};
 	if (s.t === 'cons') return consCam(f);
 	return {x: 1700, y: 760, z: 0.75};
@@ -689,7 +745,7 @@ const CAM: WCam[] = [];
 	let x = 0, y = 0, z = 0, x2 = 0, y2 = 0, z2 = 0, prev = '';
 	for (let f = 0; f < TOTAL; f++) {
 		const tg = camTarget(f);
-		const sg = SEGS[segAt(f)].t + (SEGS[segAt(f)].t === 'hook' ? (f < LS('h3') - 6 ? 'a' : 'b') : '');
+		const sg = SEGS[segAt(f)].t + (SEGS[segAt(f)].t === 'hook' ? (f < LS('h3') - 6 ? 'a' : 'b') : '') + (SEGS[segAt(f)].t === 'cons' && f >= LS('c5b') - 10 && f < LS('c6') - 6 ? 'c' : '');
 		if (sg !== prev) { x = x2 = tg.x; y = y2 = tg.y; z = z2 = Math.log(tg.z); prev = sg; }
 		const a = 0.05;
 		x += (tg.x - x) * a; y += (tg.y - y) * a; z += (Math.log(tg.z) - z) * a;
@@ -702,7 +758,9 @@ const EU_TEAMS = ['ESP', 'ENG', 'FRA', 'PRT', 'BEL', 'CHE', 'DEU', 'NLD', 'NOR',
 const ISO2: Record<string, string> = {ESP: 'es', ENG: 'gb-eng', FRA: 'fr', PRT: 'pt', BEL: 'be', CHE: 'ch', DEU: 'de', NLD: 'nl', NOR: 'no', ITA: 'it', DNK: 'dk', HRV: 'hr', AUT: 'at', GRC: 'gr', SWE: 'se', SVN: 'si', HUN: 'hu', TUR: 'tr', IRL: 'ie', SCT: 'gb-sct', NIR: 'gb-nir', UKR: 'ua', BIH: 'ba', WLS: 'gb-wls', URY: 'uy'};
 const mapFills = (f: number, t: string): Record<string, Fill> => {
 	const fl: Record<string, Fill> = {};
-	if (t === 'hook') fl.URY = {color: BEIGE, flag: 'uy', lift: 1};
+	if (t === 'hook' || t === 'historia') fl.URY = {color: BEIGE, flag: 'uy', lift: 1};
+	if (t === 'historia') { fl.FRA = {color: BEIGE, flag: 'fr', lift: f < at('x2', 0.05) ? 1 : 0}; fl.NLD = {color: BEIGE, flag: 'nl', lift: f >= at('x2', 0.05) && f < at('x2', 0.45) ? 1 : 0}; }
+	if (t === 'cons' && f >= LS('c5b') - 10 && f < LS('c6') - 6) fl.URY = {color: BEIGE, flag: 'uy', lift: 1};
 	if (t === 'datos' || t === 'cons') { for (const k of EU_TEAMS) fl[k] = {color: BEIGE, flag: ISO2[k], flagOp: 0.6}; }
 	if (t === 'sorteo') { for (const k of ['ENG', 'SCT', 'WLS', 'IRL']) fl[k] = {color: BEIGE, flag: ISO2[k], lift: 1}; }
 	if (t === 'cierre') { for (const k of EU_TEAMS) fl[k] = {color: BEIGE, flag: ISO2[k]}; fl.URY = {color: BEIGE, flag: 'uy', lift: 1}; }
@@ -716,6 +774,7 @@ export const VideoUru: React.FC = () => {
 	let body: React.ReactNode = null;
 	if (s.t === 'hook') body = map(<HookScene f={f} s={s} cam={cam} />);
 	if (s.t === 'datos') body = map(<DatosScene f={f} s={s} />);
+	if (s.t === 'historia') body = map(<HistUI f={f} s={s} cam={cam} />);
 	if (s.t === 'sorteo') body = map(<SorteoUI f={f} s={s} cam={cam} />);
 	if (s.t === 'grupo') body = <GrupoScene f={f} s={s} />;
 	if (s.t === 'octavos') body = <OctScene f={f} s={s} />;
@@ -731,6 +790,8 @@ export const VideoUru: React.FC = () => {
 			{SEGS.slice(1).map((q) => <Wipe key={q.t} u={f - q.st} />)}
 			{s.t === 'hook' && <Wipe u={f - (LS('h3') - 6)} />}
 			{s.t === 'datos' && <><Wipe u={f - (LS('d4') - 6)} /><Wipe u={f - (LS('d6') - 6)} /></>}
+			{s.t === 'historia' && <><Wipe u={f - (LS('x3') - 6)} /><Wipe u={f - (LS('x5') - 6)} /></>}
+			{s.t === 'cons' && <><Wipe u={f - (LS('c5b') - 10)} /><Wipe u={f - (LS('c6') - 6)} /></>}
 			{s.t === 'grupo' && <Wipe u={f - (LS('g7') - 6)} />}
 			{s.t === 'octavos' && <Wipe u={f - (LS('o7') - 6)} />}
 			{s.t === 'final' && <Wipe u={f - (LE('f10') + 20)} />}
