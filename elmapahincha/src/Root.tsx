@@ -25,6 +25,7 @@ import {VideoSel, TOTAL as VSEL_TOTAL} from './sel/VideoSel';
 import {VideoSal, TOTAL as VSAL_TOTAL} from './sal/VideoSal';
 import {VideoAbr, TOTAL as VABR_TOTAL} from './abr/VideoAbr';
 import {VideoLiga, TOTAL as VLIGA_TOTAL} from './liga/VideoLiga';
+import {VideoCol, VCOL_TOTAL} from './col/VideoCol';
 import {ArtTest} from './v9/ArtTest';
 import {T9a, T9b, T9c, T9d, T9e} from './v9/Thumbs9';
 import {Video9, V9_TOTAL} from './v9/Video9';
@@ -306,6 +307,7 @@ t	<Composition id="V23" component={Video23} durationInFrames={V23_TOTAL} fps={60
 		<Composition id="VSAL" component={VideoSal} durationInFrames={VSAL_TOTAL} fps={60} width={1920} height={1080} />
 		<Composition id="VABR" component={VideoAbr} durationInFrames={VABR_TOTAL} fps={60} width={1920} height={1080} />
 		<Composition id="VLIGA" component={VideoLiga} durationInFrames={VLIGA_TOTAL} fps={60} width={1920} height={1080} />
+		<Composition id="VCOL" component={VideoCol} durationInFrames={VCOL_TOTAL} fps={60} width={1920} height={1080} />
 		<Still id="ArtTest" component={ArtTest} width={1920} height={1080} />
 	</>
 );
