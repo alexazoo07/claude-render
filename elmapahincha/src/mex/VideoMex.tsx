@@ -42,17 +42,17 @@ type Seg = {t: string; st: number; len: number; lines: Line[]};
 const SCR = SCRIPT as unknown as [string, [string, Who, string][]][];
 const PRE: Record<string, number> = {hook: 0.6, real: 0.6, rewind: 0.4, m1: 0.8, m2: 0.6, m3: 0.6, m4: 0.6, cons: 0.6, cierre: 0.6};
 const GAP: Record<string, number> = {
-	h1: 0.5, h2: 0.6, h3: 0.7, h4: 0.4, h5: 0.6, h6: 0.6,
-	r1: 0.4, r2: 0.3, r3: 0.4, r4: 0.3, r5: 0.4, r6: 0.4, r7: 0.3, r8: 0.2, r9: 0.4, r10: 0.6,
+	h1: 0.9, h2: 0.6, h3: 0.7, h4: 0.4, h5: 0.6, h6: 0.6,
+	r1: 0.4, r2: 0.8, r3: 0.4, r4: 0.3, r5: 0.4, r6: 0.4, r7: 1.0, r8: 0.2, r9: 0.4, r10: 0.6,
 	w1: 2.6,
-	m1a: 0.4, m1b: 0.2, m1c: 0.6, m1d: 3.2, m1e: 0.3, m1f: 2.8, m1g: 2.8, m1h: 2.8, m1i: 3.4, m1j: 0.3, m1k: 0.2, m1l: 0.3,
-	n1: 0.3, n2: 3.0, n3: 2.8, n4: 1.4, n5: 10.6, n6: 8.0, n7: 0.6, n8: 0.2,
-	s1: 0.3, s2: 0.3, s3: 0.2, s4: 3.0, s5: 2.8, s6: 3.4, s7: 0.4, s8: 0.2,
-	f1: 0.3, f2: 0.2, f3: 1.6, f4: 3.2, f5: 2.8, f6: 0.4, f7: 0.4, f8: 0.4,
-	c1: 0.4, c2: 0.3, c3: 0.2, c4: 0.5, c5: 0.2, c6: 0.6, c7: 0.2, c8: 0.2, c9: 0.6, c10: 0.6, c11: 0.2, c12: 0.5,
+	m1a: 0.4, m1b: 0.2, m1c: 0.6, m1d: 0.4, m1d2: 2.6, m1e: 0.3, m1f: 2.8, m1g: 2.8, m1h: 0.2, m1h2: 2.8, m1i: 3.4, m1j: 0.3, m1k: 0.2, m1l: 0.3, m1m: 0.3, m1n: 0.6,
+	n1: 0.3, n2: 0.3, n2b: 3.4, n3: 2.8, n4: 0.4, n4b: 5.0, n5: 10.6, n6: 8.0, n7: 0.6, n8: 0.2,
+	s1: 0.3, s2: 0.3, s3: 0.2, s4: 4.6, s5: 2.8, s6: 0.3, s6b: 3.4, s7: 0.4, s8: 0.2,
+	f1: 0.3, f2: 0.2, f3: 1.6, f4: 0.4, f4b: 0.8, f4c: 3.0, f5: 0.3, f5b: 3.6, f6: 0.4, f7: 0.4, f8: 0.4,
+	c1: 0.4, c2: 0.3, c3: 0.2, c3b: 0.3, c4: 0.5, c5: 0.2, c6: 1.4, c7: 0.2, c8: 0.2, c9: 0.6, c10: 0.3, c10b: 0.6, c11: 0.2, c12: 0.5, c13: 0.6,
 	z1: 0.5,
 };
-const TAIL: Record<string, number> = {hook: 1.6, real: 0.6, rewind: 0.6, m1: 1.4, m2: 1.4, m3: 1.4, m4: 1.4, cons: 1.2, cierre: 4.0};
+const TAIL: Record<string, number> = {hook: 1.6, real: 0.8, rewind: 0.6, m1: 1.4, m2: 1.8, m3: 1.8, m4: 1.4, cons: 1.6, cierre: 4.0};
 const SEGS: Seg[] = [];
 let T = 0;
 for (const [t, ls] of SCR) {
@@ -105,7 +105,7 @@ const minuteAt = (M: MatchDef, f: number) => {
 const minLabel = (M: MatchDef, f: number) => {
 	if (f >= M.end) return 'FINAL';
 	const m = Math.floor(minuteAt(M, f)) + 1;
-	return m > 120 ? `120+${m - 120}'` : m > 90 && M.seg !== 'm4' ? `90+${m - 90}'` : `${m}'`;
+	return m > 120 ? `120+${m - 120}'` : m > 90 && M.seg !== 'm4' && M.seg !== 'm2' ? `90+${m - 90}'` : `${m}'`;
 };
 const goalFrames = (M: MatchDef) => M.S.goals.map((g) => ({f: M.st0 + g.t, team: g.team}));
 const scoreAt = (M: MatchDef, f: number): [number, number] => { let h = 0, a = 0; for (const g of goalFrames(M)) if (g.f + 6 <= f) { if (g.team === 'h') h++; else a++; } return [h, a]; };
@@ -115,7 +115,7 @@ let M1: MatchDef, M2: MatchDef, M3: MatchDef, M4: MatchDef;
 {
 	const K0 = LS('m1d') - F(0.3);
 	const g1 = sh('m1e', 'gol', 0.05), g2 = sh('m1g', 'gol', 0.05), g3 = sh('m1h', 'golazo', 0.05), g4 = sh('m1i', 'empata', 0.05), g5 = sh('m1j', 'gol', 0.6);
-	const r1 = LE('m1f') + F(0.3), r2 = LE('m1g') + F(0.4), r3 = LE('m1h') + F(0.4), r4 = LE('m1i') + F(0.4);
+	const r1 = LE('m1f') + F(0.3), r2 = LE('m1g') + F(0.4), r3 = LE('m1h2') + F(0.4), r4 = LE('m1i') + F(0.4);
 	const end = LS('m1k') - F(0.2);
 	M1 = mkMatch('m1', 'MEX', 'ENG', K0, 101, 'h', [
 		{t: g1, team: 'a', kind: 'shot', out: 'goal', side: 1}, {t: g2, team: 'h', kind: 'shot', out: 'goal', side: -1},
@@ -131,12 +131,12 @@ let M1: MatchDef, M2: MatchDef, M3: MatchDef, M4: MatchDef;
 	const end = LS('n5') - F(0.3);
 	M2 = mkMatch('m2', 'MEX', 'NOR', K0, 202, 'a', [
 		{t: g1, team: 'a', kind: 'shot', out: 'goal', side: -1}, {t: g2, team: 'h', kind: 'header', out: 'goal', side: 1},
-	], [{t: r1, team: 'h', mode: 'attack'}], [[K0, 0], [g1, 33], [r1 - 1, 34], [r1, 69], [g2, 69.6], [end, 120]], end, LS('n5') + 20);
+	], [{t: r1, team: 'h', mode: 'attack'}], [[K0, 0], [g1, 33], [r1 - 1, 34], [r1, 69], [g2, 69.6], [LS('n4b'), 90], [end, 120]], end, LS('n5') + 20);
 }
 {
 	const K0 = LE('s4') - F(0.6);
 	const g1 = sh('s5', 'gol', 0.05), g2 = sh('s6', 'empata', 0.05), g3 = sh('s7', 'gol', 0.62);
-	const r1 = LE('s5') + F(0.4), r2 = LE('s6') + F(0.4);
+	const r1 = LE('s5') + F(0.4), r2 = LE('s6b') + F(0.4);
 	const end = LS('s8') - F(0.2);
 	M3 = mkMatch('m3', 'MEX', 'ARG', K0, 303, 'a', [
 		{t: g1, team: 'a', kind: 'shot', out: 'goal', side: 1}, {t: g2, team: 'h', kind: 'shot', out: 'goal', side: -1}, {t: g3, team: 'h', kind: 'shot', out: 'goal', side: 1},
@@ -144,8 +144,8 @@ let M1: MatchDef, M2: MatchDef, M3: MatchDef, M4: MatchDef;
 }
 {
 	const K0 = LE('f3') + F(0.1);
-	const post = LS('f4') + F(vd('f4') * 0.6), sv = LS('f4') + F(vd('f4') + 2.0);
-	const et = LE('f5') + F(0.4);
+	const post = atw('f4b', 'palo', 0.3), sv = atw('f4c', 'saca', 0.7);
+	const et = LE('f5b') + F(0.3);
 	const g1 = sh('f6', 'gol', 0.45);
 	const end = sh('f7', 'acabo', 0.1);
 	M4 = mkMatch('m4', 'MEX', 'ESP', K0, 404, 'a', [
@@ -539,8 +539,10 @@ const M1Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			<ProbPanel f={f} a0={at('m1a', 0.5)} b0={LE('m1a') + 10} h="MEX" a="ENG" v={[42, 27, 31]} />
 			<VsCard f={f} h="MEX" a="ENG" from={LS('m1b')} to={LE('m1c')} />
 			<ReactCam f={f} k="MEX" side="l" mood={(id) => (id === 'm1f' ? 'worried' : id === 'm1c' ? 'smug' : 'happy')} ids={['m1c', 'm1f', 'm1k']} />
-			<ReactCam f={f} k="ENG" side="r" mood={(id) => (id === 'm1l' ? 'shock' : 'smug')} ids={['m1b', 'm1l']} />
-			<NarrCap f={f} ids={['m1m']} top={420} />
+			<ReactCam f={f} k="ENG" side="r" mood={(id) => (id === 'm1l' ? 'shock' : id === 'm1h2' ? 'worried' : 'smug')} ids={['m1b', 'm1h2', 'm1l']} />
+			<NarrCap f={f} ids={['m1m', 'm1n']} top={420} />
+			{f >= LS('m1n') - 6 && f < LE('m1n') + 20 && <ResultCard x={600} y={700} p={pin(f, at('m1n', 0.62)) * pout(f, LE('m1n') + 8)} h="MEX" a="ITA" sc="1-4" tag="CUARTOS · MÉXICO 1970" />}
+			{f >= LS('m1n') - 6 && f < LE('m1n') + 20 && <ResultCard x={1320} y={700} p={pin(f, at('m1n', 0.8)) * pout(f, LE('m1n') + 8)} h="MEX" a="DEU" sc="0-0 (p)" tag="CUARTOS · MÉXICO 1986" />}
 			{f >= M.end && <div style={{position: 'absolute', left: 960, top: 300, transform: 'translate(-50%,-50%)'}}><Stamp text="¡A CUARTOS!" col={GREEN} p={pin(f, M.end)} size={84} rot={-4} /></div>}
 			<Relator f={f} />
 			<AltBadge f={f} />
@@ -603,6 +605,7 @@ const M2Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			<Wipe u={f - (LS('n5') + F(vd('n5') * 0.55))} />
 			{f >= win && <><Confetti u={f - win} x={960} y={420} n={100} seed={9} /><div style={{position: 'absolute', left: 960, top: 560, transform: 'translate(-50%,-50%)'}}><Stamp text="¡MÉXICO A SEMIFINALES!" col={GREEN} p={pin(f, win + 10)} size={86} rot={-4} /></div></>}
 			<ReactCam f={f} k="NOR" side="r" mood={(id) => (id === 'n8' ? 'sad' : 'cool')} ids={['n2', 'n8']} />
+			{!pens && <ReactCam f={f} k="MEX" side="l" mood="smug" ids={['n2b']} />}
 			<ReactCam f={f} k="MEX" side="l" mood="happy" ids={['n9']} />
 			<NarrCap f={f} ids={['n5']} top={540} />
 			<Relator f={f} />
@@ -625,7 +628,7 @@ const M3Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 				</div>
 			)}
 			<ProbPanel f={f} a0={LE('s2') + 20} b0={LE('s4')} h="MEX" a="ARG" v={[22, 25, 53]} top={330} />
-			<ReactCam f={f} k="ARG" side="r" mood={(id) => (id === 's8' ? 'angry' : 'smug')} ids={['s3', 's8']} />
+			<ReactCam f={f} k="ARG" side="r" mood={(id) => (id === 's8' ? 'angry' : id === 's6b' ? 'worried' : 'smug')} ids={['s3', 's6b', 's8']} />
 			<ReactCam f={f} k="MEX" side="l" mood={(id) => (id === 's9' ? 'happy' : 'cool')} ids={['s4', 's9']} />
 			<NarrCap f={f} ids={['s1']} top={540} />
 			{f >= M.end && <div style={{position: 'absolute', left: 960, top: 300, transform: 'translate(-50%,-50%)'}}><Stamp text="¡A LA FINAL!" col={GREEN} p={pin(f, M.end)} size={84} rot={-4} /></div>}
@@ -672,7 +675,7 @@ const M4Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			<Road f={f} stage={3} a={LS('f1') - 4} b={LE('f1') + 10} />
 			<VsCard f={f} h="MEX" a="ESP" from={LS('f2')} to={LE('f3')} />
 			<ReactCam f={f} k="ESP" side="r" mood="smug" ids={['f2']} />
-			<ReactCam f={f} k="MEX" side="l" mood="cool" ids={['f3']} />
+			<ReactCam f={f} k="MEX" side="l" mood={(id) => (id === 'f5b' ? 'worried' : 'cool')} ids={['f3', 'f5b']} />
 			<NarrCap f={f} ids={['f1', 'f4']} top={560} />
 			{f >= M.end && <><Confetti u={f - M.end} x={960} y={360} n={100} seed={14} /><div style={{position: 'absolute', left: 960, top: 360, transform: 'translate(-50%,-50%)'}}><Stamp text="¡CAMPEÓN DEL MUNDO!" col={GREEN} p={pin(f, M.end + 6)} size={96} rot={-4} /></div></>}
 			<Relator f={f} />
@@ -709,6 +712,7 @@ const ConsMapUI: React.FC<{f: number; cam: WCam}> = ({f, cam}) => {
 			out.push(<div key="cn" style={{position: 'absolute', left: 960, top: 245}}><Chip p={pin(f, LS('c3') + 20)} bg={CREAM} size={26}>MUNDIALES GANADOS POR CONFEDERACIÓN (CON MÉXICO CAMPEÓN EN 2026)</Chip></div>);
 		}
 		out.push(<ReactCam key="br" f={f} k="BRA" side="r" mood="cool" ids={['c4']} />);
+		out.push(<ReactCam key="ar" f={f} k="ARG" side="l" mood="shock" ids={['c3b']} />);
 		out.push(<NarrCap key="nc" f={f} ids={['c1', 'c2']} top={1000} />);
 	}
 	if (p === 'usa') {
@@ -781,6 +785,7 @@ const EloRank: React.FC<{f: number}> = ({f}) => {
 					</div>
 				);
 			})}
+			<ReactCam f={f} k="MEX" side="r" mood="smug" ids={['c10b']} y={800} d={220} />
 			<div style={{position: 'absolute', left: 960, top: 1020}}><Chip p={pin(f, LS('c10') + 20)} bg="#0A1A3D" col="#fff" size={24}>Elo calculado con todos los partidos internacionales · México con las 4 victorias de la línea alternativa</Chip></div>
 		</>
 	);

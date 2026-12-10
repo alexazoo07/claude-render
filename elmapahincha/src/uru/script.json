@@ -1,0 +1,397 @@
+[
+[
+"hook",
+[
+[
+"h1",
+"N",
+"Dos Mundiales. Quince Copas América. Y dos oros olímpicos... ganados en Europa."
+],
+[
+"h2",
+"URY",
+"Sudamérica ya me queda chica, bo."
+],
+[
+"h3",
+"N",
+"¿Y si Uruguay jugara la Eurocopa? ¿Qué pasaría si se metiera en la Euro de dos mil veintiocho contra las mejores selecciones de Europa?"
+],
+[
+"h4",
+"ENG",
+"¿Un sudamericano en nuestra Eurocopa? ¿Y encima en nuestra casa?"
+],
+[
+"h5",
+"N",
+"Hicimos diez mil simulaciones... y una de ellas terminó en Wembley."
+]
+]
+],
+[
+"datos",
+[
+[
+"d1",
+"N",
+"Primero: ¿qué tal se le da Europa a Uruguay? Contra selecciones europeas lleva ciento cincuenta y tres partidos: cincuenta y cinco victorias, treinta y nueve empates y cincuenta y nueve derrotas."
+],
+[
+"d2",
+"N",
+"Casi un empate perfecto. Hasta en goles: doscientos seis a favor y doscientos cuatro en contra."
+],
+[
+"d3",
+"URY",
+"¿Vieron? Les gano en goles."
+],
+[
+"d4",
+"N",
+"A Inglaterra le ha ganado cinco de doce partidos. A Italia, cuatro de once. Pero a España... nunca. Cinco empates y seis derrotas."
+],
+[
+"d5",
+"ESP",
+"Lo siento, charrúa. Conmigo, no."
+],
+[
+"d6",
+"N",
+"Y en el ranking Elo, Uruguay sería la duodécima selección de Europa: justo por detrás de Dinamarca y por delante de Croacia."
+],
+[
+"d7",
+"URY",
+"¿Duodécimo? Con eso me alcanza y me sobra."
+]
+]
+],
+[
+"sorteo",
+[
+[
+"s1",
+"N",
+"Las reglas: la Eurocopa de dos mil veintiocho, en Inglaterra, Escocia, Gales e Irlanda. Veinticuatro selecciones: las veintitrés mejores de Europa según el Elo... y Uruguay."
+],
+[
+"s2",
+"N",
+"Seis grupos de cuatro. Pasan los dos primeros y los cuatro mejores terceros. Y cada partido se simula con el Elo de cada selección."
+],
+[
+"s3",
+"N",
+"El sorteo mete a Uruguay en el grupo B... con España, Hungría y Escocia."
+],
+[
+"s4",
+"SCT",
+"¿Uruguay? ¿Y eso dónde queda?"
+],
+[
+"s5",
+"URY",
+"Dónde queda, dice... Ya te vas a enterar."
+]
+]
+],
+[
+"grupo",
+[
+[
+"g1",
+"N",
+"Primer partido: España contra Uruguay. La campeona del mundo contra la bicampeona."
+],
+[
+"g2",
+"R",
+"¡Gol de España!"
+],
+[
+"g3",
+"R",
+"¡Otro de España! ¡Dos a cero!"
+],
+[
+"g4",
+"R",
+"¡Tres... y cuatro! ¡Paliza de España!"
+],
+[
+"g5",
+"ESP",
+"Bienvenido a Europa, chaval."
+],
+[
+"g6",
+"URY",
+"Esto recién empieza..."
+],
+[
+"g7",
+"N",
+"Segundo partido: uno a uno contra Hungría. Y Uruguay se lo juega todo contra Escocia."
+],
+[
+"g8",
+"R",
+"Último minuto... ¡gol! ¡Gol de Uruguay! ¡Dos a uno!"
+],
+[
+"g9",
+"SCT",
+"Vale... ahora ya sé dónde queda Uruguay."
+],
+[
+"g10",
+"N",
+"Uruguay pasa segunda de su grupo, con cuatro puntos. España, primera."
+]
+]
+],
+[
+"octavos",
+[
+[
+"o1",
+"N",
+"Octavos de final contra Noruega... y contra Haaland."
+],
+[
+"o2",
+"NOR",
+"Tranquilo, Uruguay. Esto se acaba rápido."
+],
+[
+"o3",
+"R",
+"¡Gol de Noruega! ¡Se adelanta Noruega!"
+],
+[
+"o4",
+"R",
+"¡Empata Uruguay! ¡Empata la Celeste!"
+],
+[
+"o5",
+"R",
+"¡Gol de Uruguay! ¡Dos a uno!"
+],
+[
+"o6",
+"R",
+"¡Y el tercero! ¡Tres a uno! ¡Uruguay a cuartos!"
+],
+[
+"o7",
+"N",
+"Y mientras tanto, la gran sorpresa: Italia elimina en los penaltis a España, la campeona del mundo."
+],
+[
+"o8",
+"ESP",
+"No... no puede ser."
+]
+]
+],
+[
+"cuartos",
+[
+[
+"q1",
+"N",
+"Cuartos de final en Glasgow. Enfrente, Francia: la que eliminó a Uruguay en el Mundial de dos mil dieciocho."
+],
+[
+"q2",
+"FRA",
+"¿Otra vez tú? Ya te gané en Rusia."
+],
+[
+"q3",
+"URY",
+"Esto no es Rusia, francés."
+],
+[
+"q4",
+"R",
+"¡Gol de Uruguay! ¡Uno a cero!"
+],
+[
+"q5",
+"R",
+"¡Segundo de Uruguay! ¡Dos a cero! ¡Venganza celeste!"
+],
+[
+"q6",
+"FRA",
+"No es posible..."
+]
+]
+],
+[
+"semi",
+[
+[
+"i1",
+"N",
+"Semifinal en Wembley, contra la Italia que acaba de eliminar a España."
+],
+[
+"i2",
+"N",
+"En el Mundial de dos mil catorce se jugaron la clasificación en Natal: ganó Uruguay, uno a cero."
+],
+[
+"i3",
+"ITA",
+"Esta vez no, Uruguay. Esta vez es nuestra."
+],
+[
+"i4",
+"R",
+"¡Gol de Uruguay!"
+],
+[
+"i5",
+"R",
+"¡Otro más! ¡Dos a cero!"
+],
+[
+"i6",
+"R",
+"¡Tres a cero! ¡Uruguay está en la final de la Eurocopa!"
+],
+[
+"i7",
+"ITA",
+"Mamma mia..."
+]
+]
+],
+[
+"final",
+[
+[
+"f1",
+"N",
+"Nueve de julio de dos mil veintiocho. Final de la Eurocopa en Wembley. Uruguay contra Inglaterra... en su casa."
+],
+[
+"f2",
+"ENG",
+"Llevamos desde mil novecientos sesenta y seis sin ganar nada. Hoy no nos lo quitas."
+],
+[
+"f3",
+"URY",
+"En el Mundial de dos mil catorce te gané, ¿te acordás?"
+],
+[
+"f4",
+"R",
+"¡Gol de Inglaterra! ¡Wembley explota!"
+],
+[
+"f5",
+"R",
+"¡Empata Uruguay! ¡Uno a uno!"
+],
+[
+"f6",
+"R",
+"¡Gol de Uruguay! ¡Dos a uno!"
+],
+[
+"f7",
+"R",
+"¡Empata Inglaterra! ¡Dos a dos!"
+],
+[
+"f8",
+"R",
+"¡Tres a dos para Uruguay!"
+],
+[
+"f9",
+"R",
+"¡Tres a tres! ¡Esto es una locura!"
+],
+[
+"f10",
+"R",
+"Minuto noventa... ¡gol! ¡Gol de Uruguay! ¡Cuatro a tres! ¡Uruguay, campeón de Europa!"
+],
+[
+"f11",
+"URY",
+"¡Campeón de América... y campeón de Europa!"
+],
+[
+"f12",
+"ENG",
+"Sesenta y dos años esperando... y viene un uruguayo a Wembley."
+]
+]
+],
+[
+"cons",
+[
+[
+"c1",
+"N",
+"¿Y qué pasaría después?"
+],
+[
+"c2",
+"N",
+"Uruguay sería la primera selección de fuera de Europa en ganar la Eurocopa. Y el país más pequeño en ganarla: tiene menos de tres millones y medio de habitantes."
+],
+[
+"c3",
+"N",
+"Y sería la única selección del mundo con Mundial, Copa América y Eurocopa."
+],
+[
+"c4",
+"ARG",
+"¿Y ahora qué? ¿Le hacemos un monumento?"
+],
+[
+"c5",
+"BRA",
+"Bueno... cinco Mundiales siguen siendo cinco."
+],
+[
+"c6",
+"N",
+"Pero, ¿cuántas veces pasaría esto de verdad? En diez mil simulaciones, Uruguay pasa de grupos un setenta y siete por ciento de las veces... y gana la Euro solo en un uno coma siete por ciento."
+],
+[
+"c7",
+"N",
+"Las grandes favoritas serían España, con un treinta y dos por ciento, e Inglaterra, con un veinticuatro."
+],
+[
+"c8",
+"URY",
+"Uno coma siete por ciento... A mí me alcanza con uno."
+]
+]
+],
+[
+"cierre",
+[
+[
+"z1",
+"N",
+"¿Qué selección de otro continente quieres meter en la Eurocopa en el próximo vídeo? Déjalo en los comentarios."
+]
+]
+]
+]

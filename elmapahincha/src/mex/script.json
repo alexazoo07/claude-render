@@ -123,6 +123,11 @@
 "¡Rueda la pelota en el Azteca! ¡El estadio es una caldera!"
 ],
 [
+"m1d2",
+"R",
+"México aprieta desde el inicio... Inglaterra espera atrás, buscando la contra."
+],
+[
 "m1e",
 "R",
 "¡Gol de Inglaterra! ¡Se adelantan los ingleses!"
@@ -141,6 +146,11 @@
 "m1h",
 "R",
 "¡Golazo de México! ¡Dos a uno!"
+],
+[
+"m1h2",
+"ENG",
+"Calma, calma... todavía queda mucho partido."
 ],
 [
 "m1i",
@@ -166,6 +176,11 @@
 "m1m",
 "N",
 "Por primera vez desde mil novecientos ochenta y seis, México está en cuartos de final."
+],
+[
+"m1n",
+"N",
+"Las dos únicas veces que había llegado tan lejos, en mil novecientos setenta y en mil novecientos ochenta y seis, jugaba en casa... y cayó contra Italia y contra Alemania."
 ]
 ]
 ],
@@ -183,6 +198,11 @@
 "Yo solo vine a meter goles. Muchos goles."
 ],
 [
+"n2b",
+"MEX",
+"Tranquilo, grandote. Aquí también tenemos portero."
+],
+[
 "n3",
 "R",
 "¡Gol de Noruega! ¡Haaland, cómo no!"
@@ -191,6 +211,11 @@
 "n4",
 "R",
 "¡Empata México! ¡Uno a uno en Miami!"
+],
+[
+"n4b",
+"R",
+"¡Prórroga en Miami! ¡Nadie se rinde!"
 ],
 [
 "n5",
@@ -253,6 +278,11 @@
 "¡Empata México! ¡Uno a uno! ¡Esto está vivo!"
 ],
 [
+"s6b",
+"ARG",
+"Tranquilos, muchachos, que esto lo damos vuelta."
+],
+[
 "s7",
 "R",
 "Minuto noventa y dos... remate... ¡gol! ¡Gol de México! ¡México está en la final del Mundial!"
@@ -293,9 +323,24 @@
 "Para México sería su octavo partido del torneo. Nunca había jugado más de cinco en un Mundial."
 ],
 [
+"f4b",
+"R",
+"¡Uy, al palo! ¡Casi marca España!"
+],
+[
+"f4c",
+"R",
+"¡Cabezazo de México... y la saca el portero español!"
+],
+[
 "f5",
 "R",
 "Noventa minutos... ¡cero a cero! ¡Nos vamos a la prórroga!"
+],
+[
+"f5b",
+"MEX",
+"Treinta minutos más... ¡aguanten, aguanten!"
 ],
 [
 "f6",
@@ -338,6 +383,11 @@
 "Y sería el primero de la CONCACAF. Todos los Mundiales se los han repartido Europa y Sudamérica."
 ],
 [
+"c3b",
+"ARG",
+"¿La CONCACAF campeona del mundo? Lo que hay que ver..."
+],
+[
 "c4",
 "BRA",
 "Bienvenido al club, amigo. Nosotros tenemos cinco."
@@ -371,6 +421,11 @@
 "c10",
 "N",
 "Con esas cuatro victorias, el Elo de México se dispararía hasta meterse entre las cinco mejores selecciones del mundo."
+],
+[
+"c10b",
+"MEX",
+"¿Entre los cinco mejores del mundo? Ya era hora."
 ],
 [
 "c11",

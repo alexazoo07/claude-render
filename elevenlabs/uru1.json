@@ -1,0 +1,834 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "h1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Dos Mundiales. Quince Copas América. Y dos oros olímpicos... ganados en Europa.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h2",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Sudamérica ya me queda chica, bo.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y si Uruguay jugara la Eurocopa? ¿Qué pasaría si se metiera en la Euro de dos mil veintiocho contra las mejores selecciones de Europa?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h4",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "¿Un sudamericano en nuestra Eurocopa? ¿Y encima en nuestra casa?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "h5",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Hicimos diez mil simulaciones... y una de ellas terminó en Wembley.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Primero: ¿qué tal se le da Europa a Uruguay? Contra selecciones europeas lleva ciento cincuenta y tres partidos: cincuenta y cinco victorias, treinta y nueve empates y cincuenta y nueve derrotas.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Casi un empate perfecto. Hasta en goles: doscientos seis a favor y doscientos cuatro en contra.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d3",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "¿Vieron? Les gano en goles.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d4",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "A Inglaterra le ha ganado cinco de doce partidos. A Italia, cuatro de once. Pero a España... nunca. Cinco empates y seis derrotas.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d5",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "Lo siento, charrúa. Conmigo, no.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y en el ranking Elo, Uruguay sería la duodécima selección de Europa: justo por detrás de Dinamarca y por delante de Croacia.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "d7",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "¿Duodécimo? Con eso me alcanza y me sobra.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Las reglas: la Eurocopa de dos mil veintiocho, en Inglaterra, Escocia, Gales e Irlanda. Veinticuatro selecciones: las veintitrés mejores de Europa según el Elo... y Uruguay.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Seis grupos de cuatro. Pasan los dos primeros y los cuatro mejores terceros. Y cada partido se simula con el Elo de cada selección.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "El sorteo mete a Uruguay en el grupo B... con España, Hungría y Escocia.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s4",
+"voice": "6X3rSPfxjGvtcD9GxQcW",
+"text": "¿Uruguay? ¿Y eso dónde queda?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "s5",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Dónde queda, dice... Ya te vas a enterar.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Primer partido: España contra Uruguay. La campeona del mundo contra la bicampeona.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g2",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de España!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g3",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Otro de España! ¡Dos a cero!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g4",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Tres... y cuatro! ¡Paliza de España!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g5",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "Bienvenido a Europa, chaval.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g6",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Esto recién empieza...",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g7",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Segundo partido: uno a uno contra Hungría. Y Uruguay se lo juega todo contra Escocia.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g8",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Último minuto... ¡gol! ¡Gol de Uruguay! ¡Dos a uno!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g9",
+"voice": "6X3rSPfxjGvtcD9GxQcW",
+"text": "Vale... ahora ya sé dónde queda Uruguay.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "g10",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uruguay pasa segunda de su grupo, con cuatro puntos. España, primera.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "o1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Octavos de final contra Noruega... y contra Haaland.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "o2",
+"voice": "0cheeVA5B3Cv6DGq65cT",
+"text": "Tranquilo, Uruguay. Esto se acaba rápido.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "o3",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Noruega! ¡Se adelanta Noruega!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "o4",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Empata Uruguay! ¡Empata la Celeste!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "o5",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Uruguay! ¡Dos a uno!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "o6",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Y el tercero! ¡Tres a uno! ¡Uruguay a cuartos!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "o7",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y mientras tanto, la gran sorpresa: Italia elimina en los penaltis a España, la campeona del mundo.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "o8",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "No... no puede ser.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Cuartos de final en Glasgow. Enfrente, Francia: la que eliminó a Uruguay en el Mundial de dos mil dieciocho.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q2",
+"voice": "wF7p6L9pwDvZVDoqbRiE",
+"text": "¿Otra vez tú? Ya te gané en Rusia.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q3",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Esto no es Rusia, francés.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q4",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Uruguay! ¡Uno a cero!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q5",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Segundo de Uruguay! ¡Dos a cero! ¡Venganza celeste!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "q6",
+"voice": "wF7p6L9pwDvZVDoqbRiE",
+"text": "No es posible...",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Semifinal en Wembley, contra la Italia que acaba de eliminar a España.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "En el Mundial de dos mil catorce se jugaron la clasificación en Natal: ganó Uruguay, uno a cero.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i3",
+"voice": "rkete3wyUhPTNZKpj30r",
+"text": "Esta vez no, Uruguay. Esta vez es nuestra.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i4",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Uruguay!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i5",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Otro más! ¡Dos a cero!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i6",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Tres a cero! ¡Uruguay está en la final de la Eurocopa!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "i7",
+"voice": "rkete3wyUhPTNZKpj30r",
+"text": "Mamma mia...",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Nueve de julio de dos mil veintiocho. Final de la Eurocopa en Wembley. Uruguay contra Inglaterra... en su casa.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f2",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "Llevamos desde mil novecientos sesenta y seis sin ganar nada. Hoy no nos lo quitas.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f3",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "En el Mundial de dos mil catorce te gané, ¿te acordás?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f4",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Inglaterra! ¡Wembley explota!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f5",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Empata Uruguay! ¡Uno a uno!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f6",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Gol de Uruguay! ¡Dos a uno!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f7",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Empata Inglaterra! ¡Dos a dos!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f8",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Tres a dos para Uruguay!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f9",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Tres a tres! ¡Esto es una locura!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f10",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "Minuto noventa... ¡gol! ¡Gol de Uruguay! ¡Cuatro a tres! ¡Uruguay, campeón de Europa!",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.7,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f11",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "¡Campeón de América... y campeón de Europa!",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "f12",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "Sesenta y dos años esperando... y viene un uruguayo a Wembley.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Y qué pasaría después?",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c2",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Uruguay sería la primera selección de fuera de Europa en ganar la Eurocopa. Y el país más pequeño en ganarla: tiene menos de tres millones y medio de habitantes.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c3",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Y sería la única selección del mundo con Mundial, Copa América y Eurocopa.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c4",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¿Y ahora qué? ¿Le hacemos un monumento?",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c5",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "Bueno... cinco Mundiales siguen siendo cinco.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c6",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Pero, ¿cuántas veces pasaría esto de verdad? En diez mil simulaciones, Uruguay pasa de grupos un setenta y siete por ciento de las veces... y gana la Euro solo en un uno coma siete por ciento.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c7",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "Las grandes favoritas serían España, con un treinta y dos por ciento, e Inglaterra, con un veinticuatro.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "c8",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Uno coma siete por ciento... A mí me alcanza con uno.",
+"stability": 0.35,
+"similarity": 0.8,
+"style": 0.55,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "z1",
+"voice": "gpMzl7dbkfC9dIxAqQZT",
+"text": "¿Qué selección de otro continente quieres meter en la Eurocopa en el próximo vídeo? Déjalo en los comentarios.",
+"stability": 0.45,
+"similarity": 0.8,
+"style": 0.3,
+"language": "es",
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}
