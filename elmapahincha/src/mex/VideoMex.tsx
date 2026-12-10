@@ -540,9 +540,9 @@ const M1Scene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 			<VsCard f={f} h="MEX" a="ENG" from={LS('m1b')} to={LE('m1c')} />
 			<ReactCam f={f} k="MEX" side="l" mood={(id) => (id === 'm1f' ? 'worried' : id === 'm1c' ? 'smug' : 'happy')} ids={['m1c', 'm1f', 'm1k']} />
 			<ReactCam f={f} k="ENG" side="r" mood={(id) => (id === 'm1l' ? 'shock' : id === 'm1h2' ? 'worried' : 'smug')} ids={['m1b', 'm1h2', 'm1l']} />
-			<NarrCap f={f} ids={['m1m', 'm1n']} top={420} />
-			{f >= LS('m1n') - 6 && f < LE('m1n') + 20 && <ResultCard x={600} y={700} p={pin(f, at('m1n', 0.62)) * pout(f, LE('m1n') + 8)} h="MEX" a="ITA" sc="1-4" tag="CUARTOS · MÉXICO 1970" />}
-			{f >= LS('m1n') - 6 && f < LE('m1n') + 20 && <ResultCard x={1320} y={700} p={pin(f, at('m1n', 0.8)) * pout(f, LE('m1n') + 8)} h="MEX" a="DEU" sc="0-0 (p)" tag="CUARTOS · MÉXICO 1986" />}
+			<NarrCap f={f} ids={['m1m', 'm1n']} top={560} />
+			{f >= LS('m1n') - 6 && f < LE('m1n') + 20 && <ResultCard x={600} y={800} p={pin(f, at('m1n', 0.62)) * pout(f, LE('m1n') + 8)} h="MEX" a="ITA" sc="1-4" tag="CUARTOS · MÉXICO 1970" />}
+			{f >= LS('m1n') - 6 && f < LE('m1n') + 20 && <ResultCard x={1320} y={800} p={pin(f, at('m1n', 0.8)) * pout(f, LE('m1n') + 8)} h="MEX" a="DEU" sc="0-0 (p)" tag="CUARTOS · MÉXICO 1986" />}
 			{f >= M.end && <div style={{position: 'absolute', left: 960, top: 300, transform: 'translate(-50%,-50%)'}}><Stamp text="¡A CUARTOS!" col={GREEN} p={pin(f, M.end)} size={84} rot={-4} /></div>}
 			<Relator f={f} />
 			<AltBadge f={f} />
@@ -691,7 +691,7 @@ const consCam = (f: number): WCam => {
 	const p = consPart(f);
 	if (p === 'usa') { const [x, y] = C_('USA'); return {x: x - 60, y: y + 60, z: 1.7}; }
 	if (p === 'y2030') { const [x, y] = C_('ESP'); return {x: x - 220, y: y + 70, z: 3.0}; }
-	return {x: 1700, y: 900, z: 0.62 + 0.03 * clamp01((f - segOf('cons').st) / 600)};
+	return {x: 1480, y: 820, z: 0.88 + 0.04 * clamp01((f - segOf('cons').st) / 600)};
 };
 const ConsMapUI: React.FC<{f: number; cam: WCam}> = ({f, cam}) => {
 	const out: React.ReactNode[] = [];
@@ -706,7 +706,7 @@ const ConsMapUI: React.FC<{f: number; cam: WCam}> = ({f, cam}) => {
 			const rows: [string, string, number][] = [['EUROPA', '#3B6FD8', 12], ['SUDAMÉRICA', '#E8B500', 10], ['CONCACAF', GREEN, 1]];
 			out.push(
 				<div key="conf" style={{position: 'absolute', left: 960, top: 150, transform: `translate(-50%,-50%) scale(${pin(f, LS('c3'))})`, display: 'flex', gap: 20}}>
-					{rows.map(([n, c, v], i) => <div key={n} style={{padding: '10px 26px', background: c, border: `6px solid ${INK}`, borderRadius: 20, fontFamily: LILITA, fontSize: 44, color: '#fff', textShadow: `0 4px 0 ${INK}`, transform: `scale(${i === 2 ? 1.12 + 0.04 * Math.sin(f / 7) : 1})`}}>{n} · {v}</div>)}
+					{rows.map(([n, c, v], i) => <div key={n} style={{padding: '10px 26px', background: c, border: `6px solid ${INK}`, borderRadius: 20, fontFamily: LILITA, fontSize: 44, color: '#fff', textShadow: `0 4px 0 ${INK}`, whiteSpace: 'nowrap', transform: `scale(${i === 2 ? 1.12 + 0.04 * Math.sin(f / 7) : 1})`}}>{n} · {v}</div>)}
 				</div>,
 			);
 			out.push(<div key="cn" style={{position: 'absolute', left: 960, top: 245}}><Chip p={pin(f, LS('c3') + 20)} bg={CREAM} size={26}>MUNDIALES GANADOS POR CONFEDERACIÓN (CON MÉXICO CAMPEÓN EN 2026)</Chip></div>);

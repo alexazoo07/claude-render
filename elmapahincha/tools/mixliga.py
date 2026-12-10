@@ -1,6 +1,6 @@
 # mixer for the ban video: python3 tools/mix198.py out/cues_198.json out/a198.wav [maxSeconds]
 # voices (public/voliga/<id>.wav) on top, sfx, music very low with ducking under voices
-import json, sys, numpy as np, scipy.io.wavfile as wf, scipy.signal as ss
+import os, json, sys, numpy as np, scipy.io.wavfile as wf, scipy.signal as ss
 C = json.load(open(sys.argv[1])); out = sys.argv[2]
 FPS = 60; SR = 48000
 total = C['total'] / FPS
