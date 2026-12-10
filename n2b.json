@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.36,
+  "text": " Tranquilo grandote, aquí también tenemos portero.",
+  "words": [
+   {
+    "w": " Tranquilo",
+    "s": 0.0,
+    "e": 0.5
+   },
+   {
+    "w": " grandote,",
+    "s": 0.5,
+    "e": 1.38
+   },
+   {
+    "w": " aquí",
+    "s": 2.24,
+    "e": 2.34
+   },
+   {
+    "w": " también",
+    "s": 2.34,
+    "e": 2.58
+   },
+   {
+    "w": " tenemos",
+    "s": 2.58,
+    "e": 2.84
+   },
+   {
+    "w": " portero.",
+    "s": 2.84,
+    "e": 3.36
+   }
+  ]
+ }
+]

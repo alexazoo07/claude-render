@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.38,
+  "text": " Calma, calma. Todavía queda mucho partido.",
+  "words": [
+   {
+    "w": " Calma,",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": " calma.",
+    "s": 0.68,
+    "e": 0.94
+   },
+   {
+    "w": " Todavía",
+    "s": 1.08,
+    "e": 1.44
+   },
+   {
+    "w": " queda",
+    "s": 1.44,
+    "e": 1.7
+   },
+   {
+    "w": " mucho",
+    "s": 1.7,
+    "e": 1.98
+   },
+   {
+    "w": " partido.",
+    "s": 1.98,
+    "e": 2.38
+   }
+  ]
+ }
+]

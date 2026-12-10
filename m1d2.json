@@ -1,0 +1,64 @@
+[
+ {
+  "start": 0.0,
+  "end": 6.98,
+  "text": " México aprieta desde el inicio, Inglaterra espera atrás, buscando la contra.",
+  "words": [
+   {
+    "w": " México",
+    "s": 0.0,
+    "e": 0.58
+   },
+   {
+    "w": " aprieta",
+    "s": 0.58,
+    "e": 1.14
+   },
+   {
+    "w": " desde",
+    "s": 1.14,
+    "e": 1.44
+   },
+   {
+    "w": " el",
+    "s": 1.44,
+    "e": 1.62
+   },
+   {
+    "w": " inicio,",
+    "s": 1.62,
+    "e": 2.62
+   },
+   {
+    "w": " Inglaterra",
+    "s": 2.98,
+    "e": 3.58
+   },
+   {
+    "w": " espera",
+    "s": 3.58,
+    "e": 4.1
+   },
+   {
+    "w": " atrás,",
+    "s": 4.1,
+    "e": 4.92
+   },
+   {
+    "w": " buscando",
+    "s": 5.5,
+    "e": 6.16
+   },
+   {
+    "w": " la",
+    "s": 6.16,
+    "e": 6.46
+   },
+   {
+    "w": " contra.",
+    "s": 6.46,
+    "e": 6.98
+   }
+  ]
+ }
+]

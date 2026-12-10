@@ -1,0 +1,44 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.44,
+  "text": " Tranquilos muchachos, que esto lo damos vuelta.",
+  "words": [
+   {
+    "w": " Tranquilos",
+    "s": 0.0,
+    "e": 0.66
+   },
+   {
+    "w": " muchachos,",
+    "s": 0.66,
+    "e": 1.3
+   },
+   {
+    "w": " que",
+    "s": 1.46,
+    "e": 1.56
+   },
+   {
+    "w": " esto",
+    "s": 1.56,
+    "e": 1.68
+   },
+   {
+    "w": " lo",
+    "s": 1.68,
+    "e": 1.9
+   },
+   {
+    "w": " damos",
+    "s": 1.9,
+    "e": 2.1
+   },
+   {
+    "w": " vuelta.",
+    "s": 2.1,
+    "e": 2.44
+   }
+  ]
+ }
+]
