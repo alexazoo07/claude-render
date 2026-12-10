@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.26,
+  "text": " Somos campeones, somos campeones del mundo.",
+  "words": [
+   {
+    "w": " Somos",
+    "s": 0.0,
+    "e": 0.42
+   },
+   {
+    "w": " campeones,",
+    "s": 0.42,
+    "e": 1.08
+   },
+   {
+    "w": " somos",
+    "s": 1.32,
+    "e": 1.5
+   },
+   {
+    "w": " campeones",
+    "s": 1.5,
+    "e": 1.86
+   },
+   {
+    "w": " del",
+    "s": 1.86,
+    "e": 2.04
+   },
+   {
+    "w": " mundo.",
+    "s": 2.04,
+    "e": 2.26
+   }
+  ]
+ }
+]

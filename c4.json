@@ -1,0 +1,44 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.78,
+  "text": " Bienvenido al club, amigo. Nosotros tenemos cinco.",
+  "words": [
+   {
+    "w": " Bienvenido",
+    "s": 0.0,
+    "e": 0.64
+   },
+   {
+    "w": " al",
+    "s": 0.64,
+    "e": 0.74
+   },
+   {
+    "w": " club,",
+    "s": 0.74,
+    "e": 1.0
+   },
+   {
+    "w": " amigo.",
+    "s": 1.24,
+    "e": 1.38
+   },
+   {
+    "w": " Nosotros",
+    "s": 1.66,
+    "e": 2.02
+   },
+   {
+    "w": " tenemos",
+    "s": 2.02,
+    "e": 2.4
+   },
+   {
+    "w": " cinco.",
+    "s": 2.4,
+    "e": 2.78
+   }
+  ]
+ }
+]

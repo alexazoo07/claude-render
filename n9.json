@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.32,
+  "text": " Semifinal, mamá, semifinal.",
+  "words": [
+   {
+    "w": " Semifinal,",
+    "s": 0.0,
+    "e": 0.52
+   },
+   {
+    "w": " mamá,",
+    "s": 0.64,
+    "e": 0.84
+   },
+   {
+    "w": " semifinal.",
+    "s": 1.0,
+    "e": 1.32
+   }
+  ]
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "start": 0.0,
+  "end": 6.32,
+  "text": " Con esas cuatro victorias, el elo de México se dispararía hasta meterse entre las cinco mejores selecciones del mundo.",
+  "words": [
+   {
+    "w": " Con",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": " esas",
+    "s": 0.24,
+    "e": 0.5
+   },
+   {
+    "w": " cuatro",
+    "s": 0.5,
+    "e": 0.78
+   },
+   {
+    "w": " victorias,",
+    "s": 0.78,
+    "e": 1.52
+   },
+   {
+    "w": " el",
+    "s": 1.8,
+    "e": 1.9
+   },
+   {
+    "w": " elo",
+    "s": 1.9,
+    "e": 2.08
+   },
+   {
+    "w": " de",
+    "s": 2.08,
+    "e": 2.28
+   },
+   {
+    "w": " México",
+    "s": 2.28,
+    "e": 2.54
+   },
+   {
+    "w": " se",
+    "s": 2.54,
+    "e": 2.84
+   },
+   {
+    "w": " dispararía",
+    "s": 2.84,
+    "e": 3.34
+   },
+   {
+    "w": " hasta",
+    "s": 3.34,
+    "e": 3.6
+   },
+   {
+    "w": " meterse",
+    "s": 3.6,
+    "e": 4.12
+   },
+   {
+    "w": " entre",
+    "s": 4.12,
+    "e": 4.3
+   },
+   {
+    "w": " las",
+    "s": 4.3,
+    "e": 4.56
+   },
+   {
+    "w": " cinco",
+    "s": 4.56,
+    "e": 4.9
+   },
+   {
+    "w": " mejores",
+    "s": 4.9,
+    "e": 5.26
+   },
+   {
+    "w": " selecciones",
+    "s": 5.26,
+    "e": 5.84
+   },
+   {
+    "w": " del",
+    "s": 5.84,
+    "e": 6.1
+   },
+   {
+    "w": " mundo.",
+    "s": 6.1,
+    "e": 6.32
+   }
+  ]
+ }
+]

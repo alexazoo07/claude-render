@@ -1,0 +1,46 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.6,
+  "text": " ¡Golde Inglaterra!",
+  "words": [
+   {
+    "w": " ¡Golde",
+    "s": 0.0,
+    "e": 0.58
+   },
+   {
+    "w": " Inglaterra!",
+    "s": 0.58,
+    "e": 1.6
+   }
+  ]
+ },
+ {
+  "start": 2.46,
+  "end": 4.18,
+  "text": " ¡Se adelantan los ingleses!",
+  "words": [
+   {
+    "w": " ¡Se",
+    "s": 2.46,
+    "e": 2.7
+   },
+   {
+    "w": " adelantan",
+    "s": 2.7,
+    "e": 3.26
+   },
+   {
+    "w": " los",
+    "s": 3.26,
+    "e": 3.56
+   },
+   {
+    "w": " ingleses!",
+    "s": 3.56,
+    "e": 4.18
+   }
+  ]
+ }
+]
