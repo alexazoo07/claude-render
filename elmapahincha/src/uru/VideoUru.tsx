@@ -41,21 +41,21 @@ type Who = 'N' | 'R' | K;
 type Line = {id: string; who: Who; text: string; at: number; dur: number};
 type Seg = {t: string; st: number; len: number; lines: Line[]};
 const SCR = SCRIPT as unknown as [string, [string, Who, string][]][];
-const PRE: Record<string, number> = {hook: 0.6, datos: 0.6, historia: 0.6, sorteo: 0.6, grupo: 0.8, octavos: 0.8, cuartos: 0.8, semi: 0.8, final: 0.8, cons: 0.6, cierre: 0.6};
+const PRE: Record<string, number> = {hook: 0.6, datos: 0.6, historia: 1.2, sorteo: 0.6, grupo: 0.8, octavos: 0.8, cuartos: 0.8, semi: 0.8, final: 0.8, cons: 0.6, cierre: 0.6};
 const GAP: Record<string, number> = {
-	h1: 0.4, h2: 0.4, h3: 0.4, h4: 0.4, h5: 0.8,
-	d1: 0.5, d2: 0.3, d3: 0.5, d4: 0.3, d5: 0.5, d6: 0.3, d7: 0.6,
-	x1: 0.4, x2: 0.5, x3: 0.3, x4: 0.6, x5: 0.3, x6: 0.2, x7: 0.6,
-	s1: 0.5, s2: 0.6, s3: 0.3, s4: 0.2, s5: 0.6,
-	g1: 3.4, g2: 2.8, g3: 2.8, g4a: 2.4, g4: 0.3, g5: 0.2, g6: 0.8, g7: 3.6, g8: 0.4, g9: 0.4, g10: 0.8,
-	o1: 0.3, o2: 0.3, o2b: 3.2, o3: 3.0, o4: 3.0, o5: 3.0, o6: 1.0, o7: 0.3, o8: 0.8,
-	q1: 0.3, q2: 0.2, q3: 0.3, q3b: 3.4, q4: 3.2, q5: 0.4, q6: 0.6,
-	i1: 0.3, i2: 0.3, i3: 0.3, i3b: 3.4, i4: 3.0, i5: 3.0, i6: 0.4, i7: 0.6,
-	f1: 0.3, f1b: 0.3, f2: 0.2, f3: 3.4, f4: 2.8, f5: 2.8, f6: 2.8, f7: 2.8, f8: 2.8, f9: 0.3, f9b: 3.0, f10: 0.4, f11: 0.4, f12: 0.6,
-	c1: 0.3, c2: 0.3, c3: 0.3, c4: 0.2, c5: 0.6, c5b: 0.3, c5c: 0.8, c6: 0.3, c7: 0.4,
+	h1: 0.4, h2: 0.4, h3: 0.4, h4: 0.4, h5: 1.6,
+	d1: 0.5, d2: 0.3, d3: 0.5, d4: 0.3, d5: 0.5, d6: 0.3, d7: 1.2,
+	x1: 0.4, x2: 0.5, x3: 0.3, x4: 0.6, x5: 0.3, x6: 0.2, x7: 1.2,
+	s1: 0.5, s2: 0.6, s3: 0.3, s4: 0.2, s5: 1.2,
+	g1: 4.0, g2: 2.8, g3: 2.8, g4a: 2.4, g4: 0.3, g5: 0.2, g6: 1.4, g7: 3.6, g8: 0.4, g9: 0.4, g10: 2.0,
+	o1: 0.3, o2: 0.3, o2b: 3.2, o3: 3.0, o4: 3.0, o5: 3.0, o6: 2.0, o7: 0.3, o8: 1.4,
+	q1: 0.3, q2: 0.2, q3: 0.3, q3b: 3.4, q4: 3.2, q5: 0.4, q6: 1.2,
+	i1: 0.3, i2: 0.3, i3: 0.3, i3b: 3.4, i4: 3.0, i5: 3.0, i6: 0.4, i7: 1.2,
+	f1: 0.3, f1b: 0.3, f2: 0.2, f3: 3.4, f4: 2.8, f5: 2.8, f6: 2.8, f7: 2.8, f8: 2.8, f9: 0.3, f9b: 3.0, f10: 0.4, f11: 1.0, f12: 2.0,
+	c1: 0.3, c2: 0.3, c3: 0.3, c4: 0.2, c5: 0.6, c5b: 0.3, c5c: 0.8, c5d: 0.3, c5e: 0.8, c6: 0.3, c7: 0.8,
 };
-const TAIL: Record<string, number> = {hook: 1.2, datos: 0.6, historia: 0.6, sorteo: 0.6, grupo: 0.8, octavos: 0.8, cuartos: 1.4, semi: 1.4, final: 1.2, cons: 1.2, cierre: 5.0};
-const SEGS: Seg[] = [];
+const TAIL: Record<string, number> = {hook: 2.0, datos: 0.6, historia: 1.2, sorteo: 0.6, grupo: 0.8, octavos: 0.8, cuartos: 1.4, semi: 1.4, final: 2.0, cons: 2.0, cierre: 8.5};
+export const SEGS: Seg[] = [];
 let T = 0;
 for (const [t, ls] of SCR) {
 	let a = PRE[t] ?? 0.5;
@@ -243,7 +243,8 @@ const NarrCap: React.FC<{f: number; ids: string[]; top?: number}> = ({f, ids, to
 	if (!l || l.who !== 'N' || !ids.includes(l.id)) return null;
 	const u = f - LS(l.id), D = F(l.dur);
 	const p = backOut(u / 12) * (1 - easeInOut((u - D - 4) / 10));
-	return <div style={{position: 'absolute', left: 960, top, transform: `translate(-50%,-50%) scale(${p})`, maxWidth: 1400, padding: '12px 30px', background: 'rgba(10,26,61,0.92)', border: `5px solid ${INK}`, borderRadius: 18, boxShadow: '0 7px 0 rgba(0,0,0,0.35)', fontFamily: LILITA, fontSize: 40, color: '#fff', textAlign: 'center', lineHeight: 1.15}}>{l.text}</div>;
+	const bot = top > 900; // abajo: anclar por abajo pa q no se corte
+	return <div style={{position: 'absolute', left: 960, top: bot ? 1050 : top, transform: `translate(-50%,${bot ? '-100%' : '-50%'}) scale(${p})`, transformOrigin: bot ? '50% 100%' : '50% 50%', maxWidth: 1400, padding: '12px 30px', background: 'rgba(10,26,61,0.92)', border: `5px solid ${INK}`, borderRadius: 18, boxShadow: '0 7px 0 rgba(0,0,0,0.35)', fontFamily: LILITA, fontSize: l.text.length > 120 ? 34 : 40, color: '#fff', textAlign: 'center', lineHeight: 1.15}}>{l.text}</div>;
 };
 const ReactCam: React.FC<{f: number; k: K; side: 'l' | 'r'; mood: FaceMood | ((id: string) => FaceMood); ids: string[]; y?: number; d?: number}> = ({f, k, side, mood, ids, y = 820, d = 250}) => {
 	const act = ids.map((id) => [LS(id), LE(id), id] as const).find(([a, b]) => f >= a - 12 && f < b + 30);
@@ -384,7 +385,7 @@ const HookScene: React.FC<{f: number; s: Seg; cam: WCam}> = ({f, s, cam}) => {
 	if (f < LS('h3') - 6) {
 		out.push(<AbsoluteFill key="dim" style={{background: 'rgba(6,14,34,0.55)'}} />);
 		out.push(<div key="b" style={{position: 'absolute', left: 480, top: 580, transform: `translate(-50%,-50%) scale(${pin(f, s.st + 4, 14)})`}}><BallI k="URY" d={420} mood={f >= LS('h2') ? 'smug' : 'cool'} talk={talkOf(f, 'URY')} look={[0.5, -0.1]} blink={blinkAt(f, 1)} /></div>);
-		const cards: [React.ReactNode, string, number][] = [[<><Trophy d={70} /><Trophy d={70} /></>, '2 MUNDIALES', 0.05], [<BigText t="15" x={0} y={0} s={80} p={1} c={YEL} />, 'COPAS AMÉRICA', 0.32], [<><span style={{fontSize: 70}}>🥇</span><span style={{fontSize: 70}}>🥇</span></>, 'OROS OLÍMPICOS · 1924 Y 1928', 0.62]];
+		const cards: [React.ReactNode, string, number][] = [[<><Trophy d={70} /><Trophy d={70} /></>, '2 MUNDIALES', 0.05], [<span style={{fontFamily: LILITA, fontSize: 80, color: YEL, WebkitTextStroke: `6px ${INK}`, paintOrder: 'stroke fill', lineHeight: 1}}>15</span>, 'COPAS AMÉRICA', 0.32], [<><span style={{fontSize: 70}}>🥇</span><span style={{fontSize: 70}}>🥇</span></>, 'OROS OLÍMPICOS · 1924 Y 1928', 0.62]];
 		cards.forEach(([icon, lab, fr], i) => out.push(
 			<div key={i} style={{position: 'absolute', left: 1290, top: 250 + i * 250, transform: `translate(-50%,-50%) scale(${pin(f, at('h1', fr))})`, display: 'flex', alignItems: 'center', gap: 24, width: 820, padding: '18px 30px', background: CREAM, border: `7px solid ${INK}`, borderRadius: 28, boxShadow: '0 10px 0 rgba(0,0,0,0.4)'}}>
 				<div style={{width: 170, height: 110, display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative'}}>{icon}</div>
@@ -451,7 +452,7 @@ const DatosScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 		EU_ELO.forEach(([c, v], i) => {
 			const ury = c === 'URY';
 			out.push(
-				<div key={c} style={{position: 'absolute', left: 1150, top: 120 + i * 64, transform: `translate(-50%,-50%) translateX(${(1 - easeOut((k - i * 4) / 14)) * 1300}px) scale(${ury ? 1.08 + 0.03 * Math.sin(f / 7) : 1})`, width: 860, height: 56, display: 'flex', alignItems: 'center', gap: 14, padding: '0 16px', background: ury ? CEL : CREAM, border: `5px solid ${INK}`, borderRadius: 14, zIndex: ury ? 3 : 1}}>
+				<div key={c} style={{position: 'absolute', left: 1150, top: 150 + i * 52, transform: `translate(-50%,-50%) translateX(${(1 - easeOut((k - i * 4) / 14)) * 1300}px) scale(${ury ? 1.08 + 0.03 * Math.sin(f / 7) : 1})`, width: 860, height: 45, display: 'flex', alignItems: 'center', gap: 14, padding: '0 16px', background: ury ? CEL : CREAM, border: `5px solid ${INK}`, borderRadius: 14, zIndex: ury ? 3 : 1}}>
 					<span style={{fontFamily: LILITA, fontSize: 34, width: 50, color: INK}}>{i + 1}</span>
 					<BallI k={c} d={44} mood={ury ? 'happy' : 'neutral'} />
 					<div style={{flex: 1, height: 22, background: '#E6DCC6', border: `3px solid ${INK}`, borderRadius: 8, overflow: 'hidden'}}><div style={{width: `${((v - 1800) / 560) * 100}%`, height: '100%', background: ury ? NAVY : '#8FA6C9'}} /></div>
@@ -459,7 +460,7 @@ const DatosScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 				</div>,
 			);
 		});
-		out.push(<div key="t" style={{position: 'absolute', left: 420, top: 120}}><Chip p={pin(f, LS('d6'))} bg={NAVY} col="#fff" size={40}>RANKING ELO · EUROPA + URUGUAY</Chip></div>);
+		out.push(<div key="t" style={{position: 'absolute', left: 1150, top: 70, transform: 'translateX(-50%)'}}><Chip p={pin(f, LS('d6'))} bg={NAVY} col="#fff" size={40}>RANKING ELO · EUROPA + URUGUAY</Chip></div>);
 		out.push(<ReactCam key="u" f={f} k="URY" side="l" mood="smug" ids={['d7']} />);
 	}
 	out.push(<ReactCam key="u3" f={f} k="URY" side="l" mood="smug" ids={['d3']} />);
@@ -664,10 +665,16 @@ const FinalScene: React.FC<{f: number; s: Seg}> = ({f, s}) => {
 };
 
 // ------------------------------------------------------------------ CONSECUENCIAS
-const consCam = (f: number): WCam => (f >= LS('c5b') - 10 && f < LS('c6') - 6 ? {x: 1430, y: 1390, z: 5.0} : f < LS('c4') - 10 ? {x: 1960, y: 420, z: 2.3} : {x: 1500, y: 900, z: 0.8});
+const consCam = (f: number): WCam => (f >= LS('c5b') - 10 && f < LS('c5d') - 6 ? {x: 1430, y: 1390, z: 5.0} : f < LS('c4') - 10 ? {x: 1960, y: 420, z: 2.3} : {x: 1500, y: 900, z: 0.8});
 const ConsUI: React.FC<{f: number; s: Seg; cam: WCam}> = ({f, s, cam}) => {
 	const out: React.ReactNode[] = [];
-	if (f >= LS('c5b') - 10 && f < LS('c6') - 6) {
+	if (f >= LS('c5d') - 6 && f < LS('c6') - 6) {
+		out.push(<AbsoluteFill key="d" style={{background: 'rgba(6,14,34,0.6)'}} />);
+		const v = Math.round(lerp(1968, 2130, easeInOut(clamp01((f - at('c5d', 0.35)) / 80))));
+		out.push(<div key="e" style={{position: 'absolute', left: 960, top: 420, transform: `translate(-50%,-50%) scale(${pin(f, LS('c5d'))})`, padding: '20px 44px', background: CREAM, border: `7px solid ${INK}`, borderRadius: 30, textAlign: 'center', boxShadow: '0 12px 0 rgba(0,0,0,0.4)'}}><div style={{fontFamily: LILITA, fontSize: 44, color: INK}}>ELO DE URUGUAY</div><div style={{fontFamily: LILITA, fontSize: 150, color: v > 2100 ? GREEN : INK, lineHeight: 1}}>{v}</div><div style={{fontFamily: RUBIK, fontWeight: 800, fontSize: 26, color: '#6B6255'}}>ANTES: 1968</div></div>);
+		out.push(<div key="t5" style={{position: 'absolute', left: 960, top: 700}}><Chip p={pin(f, at('c5d', 0.7))} bg={YEL} size={50}>TOP 5 DEL MUNDO</Chip></div>);
+		out.push(<ReactCam key="a" f={f} k="ARG" side="r" mood="smug" ids={['c5e']} />);
+	} else if (f >= LS('c5b') - 10 && f < LS('c5d') - 6) {
 		out.push(<Fireworks key="fw" f={f} from={LS('c5b')} n={16} />);
 		const [x, y] = toScreen(cam, 1352, 1405);
 		out.push(<div key="c" style={{position: 'absolute', left: x + 60, top: y - 160}}><Chip p={pin(f, LS('c5b') + 10) * 1.2} bg={CREAM} size={40}>🏟️ ESTADIO CENTENARIO · MONTEVIDEO</Chip></div>);
@@ -745,7 +752,7 @@ const CAM: WCam[] = [];
 	let x = 0, y = 0, z = 0, x2 = 0, y2 = 0, z2 = 0, prev = '';
 	for (let f = 0; f < TOTAL; f++) {
 		const tg = camTarget(f);
-		const sg = SEGS[segAt(f)].t + (SEGS[segAt(f)].t === 'hook' ? (f < LS('h3') - 6 ? 'a' : 'b') : '') + (SEGS[segAt(f)].t === 'cons' && f >= LS('c5b') - 10 && f < LS('c6') - 6 ? 'c' : '');
+		const sg = SEGS[segAt(f)].t + (SEGS[segAt(f)].t === 'hook' ? (f < LS('h3') - 6 ? 'a' : 'b') : '') + (SEGS[segAt(f)].t === 'cons' && f >= LS('c5b') - 10 && f < LS('c5d') - 6 ? 'c' : '');
 		if (sg !== prev) { x = x2 = tg.x; y = y2 = tg.y; z = z2 = Math.log(tg.z); prev = sg; }
 		const a = 0.05;
 		x += (tg.x - x) * a; y += (tg.y - y) * a; z += (Math.log(tg.z) - z) * a;
@@ -760,7 +767,7 @@ const mapFills = (f: number, t: string): Record<string, Fill> => {
 	const fl: Record<string, Fill> = {};
 	if (t === 'hook' || t === 'historia') fl.URY = {color: BEIGE, flag: 'uy', lift: 1};
 	if (t === 'historia') { fl.FRA = {color: BEIGE, flag: 'fr', lift: f < at('x2', 0.05) ? 1 : 0}; fl.NLD = {color: BEIGE, flag: 'nl', lift: f >= at('x2', 0.05) && f < at('x2', 0.45) ? 1 : 0}; }
-	if (t === 'cons' && f >= LS('c5b') - 10 && f < LS('c6') - 6) fl.URY = {color: BEIGE, flag: 'uy', lift: 1};
+	if (t === 'cons' && f >= LS('c5b') - 10 && f < LS('c5d') - 6) fl.URY = {color: BEIGE, flag: 'uy', lift: 1};
 	if (t === 'datos' || t === 'cons') { for (const k of EU_TEAMS) fl[k] = {color: BEIGE, flag: ISO2[k], flagOp: 0.6}; }
 	if (t === 'sorteo') { for (const k of ['ENG', 'SCT', 'WLS', 'IRL']) fl[k] = {color: BEIGE, flag: ISO2[k], lift: 1}; }
 	if (t === 'cierre') { for (const k of EU_TEAMS) fl[k] = {color: BEIGE, flag: ISO2[k]}; fl.URY = {color: BEIGE, flag: 'uy', lift: 1}; }
@@ -791,7 +798,7 @@ export const VideoUru: React.FC = () => {
 			{s.t === 'hook' && <Wipe u={f - (LS('h3') - 6)} />}
 			{s.t === 'datos' && <><Wipe u={f - (LS('d4') - 6)} /><Wipe u={f - (LS('d6') - 6)} /></>}
 			{s.t === 'historia' && <><Wipe u={f - (LS('x3') - 6)} /><Wipe u={f - (LS('x5') - 6)} /></>}
-			{s.t === 'cons' && <><Wipe u={f - (LS('c5b') - 10)} /><Wipe u={f - (LS('c6') - 6)} /></>}
+			{s.t === 'cons' && <><Wipe u={f - (LS('c5b') - 10)} /><Wipe u={f - (LS('c5d') - 6)} /><Wipe u={f - (LS('c6') - 6)} /></>}
 			{s.t === 'grupo' && <Wipe u={f - (LS('g7') - 6)} />}
 			{s.t === 'octavos' && <Wipe u={f - (LS('o7') - 6)} />}
 			{s.t === 'final' && <Wipe u={f - (LE('f10') + 20)} />}

@@ -53,7 +53,7 @@ const GAP: Record<string, number> = {
 	z1: 0.5,
 };
 const TAIL: Record<string, number> = {hook: 1.6, real: 0.8, rewind: 0.6, m1: 1.4, m2: 1.8, m3: 1.8, m4: 1.4, cons: 1.6, cierre: 5.5};
-const SEGS: Seg[] = [];
+export const SEGS: Seg[] = [];
 let T = 0;
 for (const [t, ls] of SCR) {
 	let a = PRE[t] ?? 0.5;
