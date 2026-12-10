@@ -47,7 +47,7 @@ for f, name, vol in C['sfx']:
     if t >= total or t < 0: continue
     i = int(t * SR)
     if name.startswith('VO:'):
-        x = load(f'public/voliga/{name[3:]}.wav'); x = x / (np.abs(x).max() + 1e-6) * 0.9
+        x = load(f"public/{os.environ.get('VODIR','voliga')}/{name[3:]}.wav"); x = x / (np.abs(x).max() + 1e-6) * 0.9
         m = min(len(x), N - i); voice[i:i + m] += x[:m]
     else:
         x = load(path(name)); m = min(len(x), N - i); sfx[i:i + m] += x[:m] * vol
