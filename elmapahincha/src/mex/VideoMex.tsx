@@ -43,16 +43,16 @@ const SCR = SCRIPT as unknown as [string, [string, Who, string][]][];
 const PRE: Record<string, number> = {hook: 0.6, real: 0.6, rewind: 0.4, m1: 0.8, m2: 0.6, m3: 0.6, m4: 0.6, cons: 0.6, cierre: 0.6};
 const GAP: Record<string, number> = {
 	h1: 0.9, h2: 0.6, h3: 0.7, h4: 0.4, h5: 0.6, h6: 0.6,
-	r1: 0.4, r2: 0.8, r3: 0.4, r4: 0.3, r5: 0.4, r6: 0.4, r7: 1.0, r8: 0.2, r9: 0.4, r10: 0.6,
+	r1: 0.4, r2: 0.8, r3: 0.4, r4: 0.3, r5: 0.4, r6: 0.4, r7: 1.0, r8: 0.2, r9: 0.4, r10: 1.2,
 	w1: 2.6,
 	m1a: 0.4, m1b: 0.2, m1c: 0.6, m1d: 0.4, m1d2: 2.6, m1e: 0.3, m1f: 2.8, m1g: 2.8, m1h: 0.2, m1h2: 2.8, m1i: 3.4, m1j: 0.3, m1k: 0.2, m1l: 0.3, m1m: 0.3, m1n: 0.6,
 	n1: 0.3, n2: 0.3, n2b: 3.4, n3: 2.8, n4: 0.4, n4b: 5.0, n5: 10.6, n6: 8.0, n7: 0.6, n8: 0.2,
 	s1: 0.3, s2: 0.3, s3: 0.2, s4: 4.6, s5: 2.8, s6: 0.3, s6b: 3.4, s7: 0.4, s8: 0.2,
-	f1: 0.3, f2: 0.2, f3: 1.6, f4: 0.4, f4b: 0.8, f4c: 3.0, f5: 0.3, f5b: 3.6, f6: 0.4, f7: 0.4, f8: 0.4,
-	c1: 0.4, c2: 0.3, c3: 0.2, c3b: 0.3, c4: 0.5, c5: 0.2, c6: 1.4, c7: 0.2, c8: 0.2, c9: 0.6, c10: 0.3, c10b: 0.6, c11: 0.2, c12: 0.5, c13: 0.6,
+	f1: 0.3, f2: 0.2, f3: 1.6, f4: 0.4, f4b: 0.8, f4c: 3.0, f5: 0.3, f5b: 3.6, f6: 0.4, f7: 0.4, f8: 1.2,
+	c1: 0.4, c2: 0.3, c3: 0.2, c3b: 0.3, c4: 0.5, c5: 0.2, c6: 1.4, c7: 0.2, c8: 0.2, c9: 0.6, c10: 0.3, c10b: 0.6, c11: 0.2, c12: 0.5, c13: 1.2,
 	z1: 0.5,
 };
-const TAIL: Record<string, number> = {hook: 1.6, real: 0.8, rewind: 0.6, m1: 1.4, m2: 1.8, m3: 1.8, m4: 1.4, cons: 1.6, cierre: 4.0};
+const TAIL: Record<string, number> = {hook: 1.6, real: 0.8, rewind: 0.6, m1: 1.4, m2: 1.8, m3: 1.8, m4: 1.4, cons: 1.6, cierre: 5.5};
 const SEGS: Seg[] = [];
 let T = 0;
 for (const [t, ls] of SCR) {
