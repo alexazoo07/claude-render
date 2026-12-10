@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.36,
+  "text": " Bueno, cinco mundiales siguen siendo cinco.",
+  "words": [
+   {
+    "w": " Bueno,",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": " cinco",
+    "s": 0.74,
+    "e": 0.92
+   },
+   {
+    "w": " mundiales",
+    "s": 0.92,
+    "e": 1.42
+   },
+   {
+    "w": " siguen",
+    "s": 1.42,
+    "e": 1.74
+   },
+   {
+    "w": " siendo",
+    "s": 1.74,
+    "e": 1.98
+   },
+   {
+    "w": " cinco.",
+    "s": 1.98,
+    "e": 2.36
+   }
+  ]
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.44,
+  "text": " Primer partido, España contra Uruguay, la campeona del mundo contra la bicampeona.",
+  "words": [
+   {
+    "w": " Primer",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": " partido,",
+    "s": 0.44,
+    "e": 0.94
+   },
+   {
+    "w": " España",
+    "s": 1.26,
+    "e": 1.4
+   },
+   {
+    "w": " contra",
+    "s": 1.4,
+    "e": 1.72
+   },
+   {
+    "w": " Uruguay,",
+    "s": 1.72,
+    "e": 2.24
+   },
+   {
+    "w": " la",
+    "s": 2.38,
+    "e": 2.48
+   },
+   {
+    "w": " campeona",
+    "s": 2.48,
+    "e": 2.86
+   },
+   {
+    "w": " del",
+    "s": 2.86,
+    "e": 3.02
+   },
+   {
+    "w": " mundo",
+    "s": 3.02,
+    "e": 3.28
+   },
+   {
+    "w": " contra",
+    "s": 3.28,
+    "e": 3.58
+   },
+   {
+    "w": " la",
+    "s": 3.58,
+    "e": 3.78
+   },
+   {
+    "w": " bicampeona.",
+    "s": 3.78,
+    "e": 4.44
+   }
+  ]
+ }
+]

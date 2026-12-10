@@ -1,0 +1,49 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.98,
+  "text": " Octavos de final contra Noruega y contra Haaland.",
+  "words": [
+   {
+    "w": " Octavos",
+    "s": 0.0,
+    "e": 0.52
+   },
+   {
+    "w": " de",
+    "s": 0.52,
+    "e": 0.68
+   },
+   {
+    "w": " final",
+    "s": 0.68,
+    "e": 0.86
+   },
+   {
+    "w": " contra",
+    "s": 0.86,
+    "e": 1.2
+   },
+   {
+    "w": " Noruega",
+    "s": 1.2,
+    "e": 1.88
+   },
+   {
+    "w": " y",
+    "s": 1.88,
+    "e": 2.22
+   },
+   {
+    "w": " contra",
+    "s": 2.22,
+    "e": 2.6
+   },
+   {
+    "w": " Haaland.",
+    "s": 2.6,
+    "e": 2.98
+   }
+  ]
+ }
+]

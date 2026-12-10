@@ -1,0 +1,138 @@
+[
+ {
+  "start": 0.0,
+  "end": 6.18,
+  "text": " Las reglas. La Eurocopa de 2028 en Inglaterra, Escocia, Gales e Irlanda.",
+  "words": [
+   {
+    "w": " Las",
+    "s": 0.0,
+    "e": 0.38
+   },
+   {
+    "w": " reglas.",
+    "s": 0.38,
+    "e": 0.92
+   },
+   {
+    "w": " La",
+    "s": 1.22,
+    "e": 1.44
+   },
+   {
+    "w": " Eurocopa",
+    "s": 1.44,
+    "e": 2.0
+   },
+   {
+    "w": " de",
+    "s": 2.0,
+    "e": 2.24
+   },
+   {
+    "w": " 2028",
+    "s": 2.24,
+    "e": 3.14
+   },
+   {
+    "w": " en",
+    "s": 3.14,
+    "e": 3.44
+   },
+   {
+    "w": " Inglaterra,",
+    "s": 3.44,
+    "e": 4.02
+   },
+   {
+    "w": " Escocia,",
+    "s": 4.18,
+    "e": 4.6
+   },
+   {
+    "w": " Gales",
+    "s": 4.8,
+    "e": 5.0
+   },
+   {
+    "w": " e",
+    "s": 5.0,
+    "e": 5.28
+   },
+   {
+    "w": " Irlanda.",
+    "s": 5.28,
+    "e": 6.18
+   }
+  ]
+ },
+ {
+  "start": 6.4,
+  "end": 10.1,
+  "text": " Veinticuatro selecciones. Las veintitrés mejores de Europa según el elo.",
+  "words": [
+   {
+    "w": " Veinticuatro",
+    "s": 6.4,
+    "e": 6.9
+   },
+   {
+    "w": " selecciones.",
+    "s": 6.9,
+    "e": 7.48
+   },
+   {
+    "w": " Las",
+    "s": 7.72,
+    "e": 7.88
+   },
+   {
+    "w": " veintitrés",
+    "s": 7.88,
+    "e": 8.48
+   },
+   {
+    "w": " mejores",
+    "s": 8.48,
+    "e": 8.78
+   },
+   {
+    "w": " de",
+    "s": 8.78,
+    "e": 9.06
+   },
+   {
+    "w": " Europa",
+    "s": 9.06,
+    "e": 9.32
+   },
+   {
+    "w": " según",
+    "s": 9.32,
+    "e": 9.64
+   },
+   {
+    "w": " el",
+    "s": 9.64,
+    "e": 9.88
+   },
+   {
+    "w": " elo.",
+    "s": 9.88,
+    "e": 10.1
+   }
+  ]
+ },
+ {
+  "start": 10.5,
+  "end": 10.98,
+  "text": " Uruguay.",
+  "words": [
+   {
+    "w": " Uruguay.",
+    "s": 10.5,
+    "e": 10.98
+   }
+  ]
+ }
+]

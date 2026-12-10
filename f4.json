@@ -1,0 +1,34 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.22,
+  "text": " Gold de Inglaterra, Wembley explota.",
+  "words": [
+   {
+    "w": " Gold",
+    "s": 0.0,
+    "e": 0.46
+   },
+   {
+    "w": " de",
+    "s": 0.46,
+    "e": 0.68
+   },
+   {
+    "w": " Inglaterra,",
+    "s": 0.68,
+    "e": 1.28
+   },
+   {
+    "w": " Wembley",
+    "s": 1.46,
+    "e": 1.9
+   },
+   {
+    "w": " explota.",
+    "s": 1.9,
+    "e": 2.22
+   }
+  ]
+ }
+]

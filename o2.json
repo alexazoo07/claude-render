@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.02,
+  "text": " Tranquilo Uruguay, esto se acaba rápido.",
+  "words": [
+   {
+    "w": " Tranquilo",
+    "s": 0.0,
+    "e": 0.54
+   },
+   {
+    "w": " Uruguay,",
+    "s": 0.54,
+    "e": 1.06
+   },
+   {
+    "w": " esto",
+    "s": 1.32,
+    "e": 1.36
+   },
+   {
+    "w": " se",
+    "s": 1.36,
+    "e": 1.5
+   },
+   {
+    "w": " acaba",
+    "s": 1.5,
+    "e": 1.68
+   },
+   {
+    "w": " rápido.",
+    "s": 1.68,
+    "e": 2.02
+   }
+  ]
+ }
+]
