@@ -1,1 +1,1 @@
-{"project": "cabe", "mode": "script", "args": "cabe_prep.py", "id": "cabe-prep-2"}
+{"project": "cabe", "mode": "script", "args": "voices.py qt/voices_cabe.json cabe1", "id": "cabe-v1"}
