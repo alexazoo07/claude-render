@@ -1,0 +1,545 @@
+{
+"model": "sonic-3",
+"lines": [
+{
+"id": "000_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Seize pays ont pris une chambre ce soir...",
+"language": "fr"
+},
+{
+"id": "001_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Un SEUL repartira.",
+"language": "fr"
+},
+{
+"id": "002_BR",
+"voice": "d9f4af15-c402-4f50-bbda-d8823d028d6a",
+"text": "Une nuit d'hôtel gratuite ! Buffet, piscine, spa... j'en suis !",
+"language": "fr"
+},
+{
+"id": "003_MX",
+"voice": "ce74c4da-4aee-435d-bc6d-81d1a9367e12",
+"text": "Mec, le panneau dit 'Hôtel Hollow'. Avec des chauves-souris. Des vraies.",
+"language": "fr"
+},
+{
+"id": "004_IN",
+"voice": "4877b818-c7fe-4c89-b1cf-eadf8e23da72",
+"text": "Cinq étoiles dans les avis. Tous publiés à trois heures du matin.",
+"language": "fr"
+},
+{
+"id": "005_US",
+"voice": "80e11491-2d8a-4361-ac61-c4f3e0a4f7e7",
+"text": "Détendez-vous. Les fantômes n'existent pas. Et s'ils existent, je les attaque en justice.",
+"language": "fr"
+},
+{
+"id": "006_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Bienvenue à l'Hôtel Hollow. Je suis votre concierge.",
+"language": "fr"
+},
+{
+"id": "007_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Les règles sont simples. Survivez jusqu'à l'aube... et le million de dollars est à vous.",
+"language": "fr"
+},
+{
+"id": "008_GB",
+"voice": "ef191366-f52f-447a-a398-ed8c0f2943a1",
+"text": "D'accord. Et c'est quoi, le piège ?",
+"language": "fr"
+},
+{
+"id": "009_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Les autres clients. Ils sont ici... depuis très longtemps.",
+"language": "fr"
+},
+{
+"id": "010_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Première règle du hall : pas un seul bruit. Ils dorment.",
+"language": "fr"
+},
+{
+"id": "011_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Traversez jusqu'à l'escalier. En silence.",
+"language": "fr"
+},
+{
+"id": "012_MX",
+"voice": "ce74c4da-4aee-435d-bc6d-81d1a9367e12",
+"text": "Ok. Mode ninja. Je suis le vent.",
+"language": "fr"
+},
+{
+"id": "013_AR",
+"voice": "f44c64fe-5030-4325-ac04-1d63b74861a9",
+"text": "Les gars. Les gars. Petite question. C'est qui le meilleur joueur de l'histoire ?",
+"language": "fr"
+},
+{
+"id": "014_BR",
+"voice": "d9f4af15-c402-4f50-bbda-d8823d028d6a",
+"text": "Commence pas. Pas ici.",
+"language": "fr"
+},
+{
+"id": "015_AR",
+"voice": "f44c64fe-5030-4325-ac04-1d63b74861a9",
+"text": "MESSI ! C'EST MESSI !",
+"language": "fr"
+},
+{
+"id": "016_AR",
+"voice": "f44c64fe-5030-4325-ac04-1d63b74861a9",
+"text": "Attends— non non non non—",
+"language": "fr"
+},
+{
+"id": "017_ES",
+"voice": "cc4276e6-1ebc-429a-8c7d-930993d51abc",
+"text": "Le sol vient de manger l'Argentine.",
+"language": "fr"
+},
+{
+"id": "018_AU",
+"voice": "382109c0-5c85-4fd1-9d94-b3ec07a4486b",
+"text": "Personne ne bouge. Personne ne respire. Je gère.",
+"language": "fr"
+},
+{
+"id": "019_AU",
+"voice": "382109c0-5c85-4fd1-9d94-b3ec07a4486b",
+"text": "...pourquoi il y a une sonnette juste là.",
+"language": "fr"
+},
+{
+"id": "020_AU",
+"voice": "382109c0-5c85-4fd1-9d94-b3ec07a4486b",
+"text": "C'était pas moi ! C'était la sonnette !",
+"language": "fr"
+},
+{
+"id": "021_BR",
+"voice": "d9f4af15-c402-4f50-bbda-d8823d028d6a",
+"text": "Presque... presque...",
+"language": "fr"
+},
+{
+"id": "022_BR",
+"voice": "d9f4af15-c402-4f50-bbda-d8823d028d6a",
+"text": "Oh non. Ma mère m'appelle.",
+"language": "fr"
+},
+{
+"id": "023_BR",
+"voice": "d9f4af15-c402-4f50-bbda-d8823d028d6a",
+"text": "Pas maintenant, maman ! PAS MAINTENANT !",
+"language": "fr"
+},
+{
+"id": "024_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Il reste treize clients. Veuillez monter au deuxième étage.",
+"language": "fr"
+},
+{
+"id": "025_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Treize portes. Treize clients. Chacun choisit une chambre pour la nuit.",
+"language": "fr"
+},
+{
+"id": "026_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Dix chambres sont sûres. Trois chambres... sont déjà occupées.",
+"language": "fr"
+},
+{
+"id": "027_DE",
+"voice": "5def377d-908b-4540-8bd7-3c968fcae351",
+"text": "Treize portes, trois mauvaises. Vingt-trois pour cent de risque. Acceptable.",
+"language": "fr"
+},
+{
+"id": "028_MX",
+"voice": "ce74c4da-4aee-435d-bc6d-81d1a9367e12",
+"text": "Je prends la sept. Le sept porte bonheur. Hein ? Hein ?!",
+"language": "fr"
+},
+{
+"id": "029_CL",
+"voice": "ab636c8b-9960-4fb3-bb0c-b7b655fb9745",
+"text": "Celle-là sent les cookies de mamie ! Facile.",
+"language": "fr"
+},
+{
+"id": "030_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Ouvrez vos portes.",
+"language": "fr"
+},
+{
+"id": "031_CL",
+"voice": "ab636c8b-9960-4fb3-bb0c-b7b655fb9745",
+"text": "Mamie... ? T'es pas ma mamie !",
+"language": "fr"
+},
+{
+"id": "032_PT",
+"voice": "9d216805-e52e-4b1e-966a-6447df592a5d",
+"text": "La mienne est parfaite ! Grand lit, vue sur la mer, un petit rideau qui bouge tout seul...",
+"language": "fr"
+},
+{
+"id": "033_PT",
+"voice": "9d216805-e52e-4b1e-966a-6447df592a5d",
+"text": "...tout seul. TOUT SEUL !",
+"language": "fr"
+},
+{
+"id": "034_ID",
+"voice": "f5e6c270-2aa9-463f-b48b-579a39284ce2",
+"text": "La mienne, c'est juste... un mur ?",
+"language": "fr"
+},
+{
+"id": "035_ID",
+"voice": "f5e6c270-2aa9-463f-b48b-579a39284ce2",
+"text": "Le mur me sourit.",
+"language": "fr"
+},
+{
+"id": "036_MX",
+"voice": "ce74c4da-4aee-435d-bc6d-81d1a9367e12",
+"text": "La sept est vide ! Je t'aime, numéro sept !",
+"language": "fr"
+},
+{
+"id": "037_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Il reste dix clients. Le petit-déjeuner est annulé. Suivez-moi dans la galerie des glaces.",
+"language": "fr"
+},
+{
+"id": "038_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Quand les bougies s'éteignent, ne bougez pas. Votre reflet va essayer de vous faire bouger.",
+"language": "fr"
+},
+{
+"id": "039_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Celui qui bouge... reste dans le miroir. Pour toujours.",
+"language": "fr"
+},
+{
+"id": "040_FR",
+"voice": "57c90262-e4a1-4496-b256-98e3a92d8d82",
+"text": "Enfin un défi pour moi. Je pourrais me regarder toute la nuit.",
+"language": "fr"
+},
+{
+"id": "041_IE",
+"voice": "fbc431c6-7d79-4ef5-b1bb-aab9f579c690",
+"text": "Le mien vient de me faire un clin d'œil. Moi, j'ai rien fait.",
+"language": "fr"
+},
+{
+"id": "042_FR",
+"voice": "57c90262-e4a1-4496-b256-98e3a92d8d82",
+"text": "Hm. Mes cheveux. Une toute petite retouche...",
+"language": "fr"
+},
+{
+"id": "043_FR",
+"voice": "57c90262-e4a1-4496-b256-98e3a92d8d82",
+"text": "Non ! Pas les cheveux ! Tout sauf les cheveux !",
+"language": "fr"
+},
+{
+"id": "044_CA",
+"voice": "c6ccfe32-6bee-484a-a8a2-7a51bee93f99",
+"text": "Pardon, miroir. Pardon. Je bouge pas. Pardon de te fixer.",
+"language": "fr"
+},
+{
+"id": "045_CA",
+"voice": "c6ccfe32-6bee-484a-a8a2-7a51bee93f99",
+"text": "Oh, t'as fait tomber ton bonnet ? Attends, je te le ramasse—",
+"language": "fr"
+},
+{
+"id": "046_CA",
+"voice": "c6ccfe32-6bee-484a-a8a2-7a51bee93f99",
+"text": "Pardon ! PARDON !",
+"language": "fr"
+},
+{
+"id": "047_DE",
+"voice": "5def377d-908b-4540-8bd7-3c968fcae351",
+"text": "Le Canada était trop poli pour survivre. Une tragédie.",
+"language": "fr"
+},
+{
+"id": "048_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Il reste huit clients. Le dîner est servi.",
+"language": "fr"
+},
+{
+"id": "049_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Mangez tout ce qu'il y a dans votre assiette. L'un de ces plats est maudit.",
+"language": "fr"
+},
+{
+"id": "050_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Refusez de manger... et la malédiction vous trouvera quand même.",
+"language": "fr"
+},
+{
+"id": "051_ES",
+"voice": "cc4276e6-1ebc-429a-8c7d-930993d51abc",
+"text": "Une paella ! Bon, cet hôtel est un tout petit peu moins nul.",
+"language": "fr"
+},
+{
+"id": "052_IT",
+"voice": "8f1e9d27-96ff-405e-9213-7432a784ac0b",
+"text": "De l'ananas. Sur une pizza. Devant moi.",
+"language": "fr"
+},
+{
+"id": "053_IT",
+"voice": "8f1e9d27-96ff-405e-9213-7432a784ac0b",
+"text": "Je préfère devenir une statue que manger ça !",
+"language": "fr"
+},
+{
+"id": "054_IT",
+"voice": "8f1e9d27-96ff-405e-9213-7432a784ac0b",
+"text": "C'était une façon de parler !",
+"language": "fr"
+},
+{
+"id": "055_GB",
+"voice": "ef191366-f52f-447a-a398-ed8c0f2943a1",
+"text": "Du thé. Enfin, une malédiction civilisée.",
+"language": "fr"
+},
+{
+"id": "056_GB",
+"voice": "ef191366-f52f-447a-a398-ed8c0f2943a1",
+"text": "Oh. C'est... une sensation plutôt lourde.",
+"language": "fr"
+},
+{
+"id": "057_MX",
+"voice": "ce74c4da-4aee-435d-bc6d-81d1a9367e12",
+"text": "Des tacos ! Personne touche à mes tacos. Malédiction ou pas.",
+"language": "fr"
+},
+{
+"id": "058_US",
+"voice": "80e11491-2d8a-4361-ac61-c4f3e0a4f7e7",
+"text": "Un burger de la taille de ma tête. Enfin un hôtel qui me comprend.",
+"language": "fr"
+},
+{
+"id": "059_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Il reste six clients. Maintenant... la chaufferie.",
+"language": "fr"
+},
+{
+"id": "060_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Cachez-vous. Le portier de nuit arrive. Il compte jusqu'à dix.",
+"language": "fr"
+},
+{
+"id": "061_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Trois d'entre vous... il les trouvera.",
+"language": "fr"
+},
+{
+"id": "062_US",
+"voice": "80e11491-2d8a-4361-ac61-c4f3e0a4f7e7",
+"text": "Derrière le tuyau. Cachette parfaite. Totalement invisible.",
+"language": "fr"
+},
+{
+"id": "063_DE",
+"voice": "5def377d-908b-4540-8bd7-3c968fcae351",
+"text": "Les États-Unis, le tuyau fait cette largeur. Toi, tu fais celle-là.",
+"language": "fr"
+},
+{
+"id": "064_IE",
+"voice": "fbc431c6-7d79-4ef5-b1bb-aab9f579c690",
+"text": "Je me cache dans le tonneau. Ça sent la maison, pour être honnête.",
+"language": "fr"
+},
+{
+"id": "065_ES",
+"voice": "cc4276e6-1ebc-429a-8c7d-930993d51abc",
+"text": "Sous la couverture. Si je m'endors, réveillez-moi pour la finale.",
+"language": "fr"
+},
+{
+"id": "066_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Un... deux... trois...",
+"language": "fr"
+},
+{
+"id": "067_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Huit... neuf... dix. Prêts ou pas...",
+"language": "fr"
+},
+{
+"id": "068_US",
+"voice": "80e11491-2d8a-4361-ac61-c4f3e0a4f7e7",
+"text": "Il me voit pas. Je suis un tuyau. Je suis un tuyau.",
+"language": "fr"
+},
+{
+"id": "069_US",
+"voice": "80e11491-2d8a-4361-ac61-c4f3e0a4f7e7",
+"text": "Je suis pas un tuyau ! Je suis PAS un tuyau !",
+"language": "fr"
+},
+{
+"id": "070_IE",
+"voice": "fbc431c6-7d79-4ef5-b1bb-aab9f579c690",
+"text": "Oh, la nuit est longue et le tonneau tout chaud...",
+"language": "fr"
+},
+{
+"id": "071_IE",
+"voice": "fbc431c6-7d79-4ef5-b1bb-aab9f579c690",
+"text": "...je chantais à voix haute, c'est ça ?",
+"language": "fr"
+},
+{
+"id": "072_ES",
+"voice": "cc4276e6-1ebc-429a-8c7d-930993d51abc",
+"text": "Mmm... encore cinq minutes...",
+"language": "fr"
+},
+{
+"id": "073_IN",
+"voice": "4877b818-c7fe-4c89-b1cf-eadf8e23da72",
+"text": "L'Espagne. L'Espagne ! Tu ronfles plus fort que la chaudière !",
+"language": "fr"
+},
+{
+"id": "074_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Il reste trois clients. Le soleil se lève dans soixante secondes.",
+"language": "fr"
+},
+{
+"id": "075_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Atteignez la lumière sur le toit. Tous les clients de l'hôtel... sont derrière vous.",
+"language": "fr"
+},
+{
+"id": "076_DE",
+"voice": "5def377d-908b-4540-8bd7-3c968fcae351",
+"text": "J'ai calculé l'itinéraire le plus rapide. Suivez-moi !",
+"language": "fr"
+},
+{
+"id": "077_IN",
+"voice": "4877b818-c7fe-4c89-b1cf-eadf8e23da72",
+"text": "L'Allemagne, ton itinéraire passe par la chambre des fantômes.",
+"language": "fr"
+},
+{
+"id": "078_DE",
+"voice": "5def377d-908b-4540-8bd7-3c968fcae351",
+"text": "C'était pas sur la carte !",
+"language": "fr"
+},
+{
+"id": "079_MX",
+"voice": "ce74c4da-4aee-435d-bc6d-81d1a9367e12",
+"text": "Cours, cours, cours ! Te retourne pas !",
+"language": "fr"
+},
+{
+"id": "080_IN",
+"voice": "4877b818-c7fe-4c89-b1cf-eadf8e23da72",
+"text": "La porte ! Le Mexique, la porte est coincée !",
+"language": "fr"
+},
+{
+"id": "081_IN",
+"voice": "4877b818-c7fe-4c89-b1cf-eadf8e23da72",
+"text": "Vas-y ! Je les retiens !",
+"language": "fr"
+},
+{
+"id": "082_MX",
+"voice": "ce74c4da-4aee-435d-bc6d-81d1a9367e12",
+"text": "L'Inde, non ! C'était toi le plus malin !",
+"language": "fr"
+},
+{
+"id": "083_IN",
+"voice": "4877b818-c7fe-4c89-b1cf-eadf8e23da72",
+"text": "C'est pour ça que je sais que tu vas y arriver. Cours !",
+"language": "fr"
+},
+{
+"id": "084_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Le soleil s'est levé. La nuit est finie.",
+"language": "fr"
+},
+{
+"id": "085_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Le Mexique. Tu as survécu à l'Hôtel Hollow.",
+"language": "fr"
+},
+{
+"id": "086_MX",
+"voice": "ce74c4da-4aee-435d-bc6d-81d1a9367e12",
+"text": "J'AI GAGNÉ ! Je suis millionnaire ! Maman, je suis millionnaire !",
+"language": "fr"
+},
+{
+"id": "087_HOST",
+"voice": "7345dfa5-ee04-44d2-abf4-29262b880ab4",
+"text": "Bien sûr. Le départ est à midi... en l'an trois mille.",
+"language": "fr"
+},
+{
+"id": "088_MX",
+"voice": "ce74c4da-4aee-435d-bc6d-81d1a9367e12",
+"text": "...quoi ?",
+"language": "fr"
+},
+{
+"id": "089_NARR",
+"voice": "93c98a2b-7d15-4f7b-8236-294b1e02b1c0",
+"text": "Qui aurait dû gagner ? Dis-le-moi en commentaire.",
+"language": "fr"
+}
+]
+}

@@ -1,0 +1,636 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "000_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[whispering] Dieciséis países se registraron esta noche...",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "001_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Solo UNO va a salir.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "002_BR",
+"voice": "HS7W0ly7cmPolP5WMyz9",
+"text": "[excited] ¡Noche de hotel gratis! Bufé, piscina, spa... ¡yo me apunto!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "003_MX",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[nervous] Güey, el letrero dice 'Hotel Hollow'. Con murciélagos. Murciélagos de verdad.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "004_IN",
+"voice": "NDcVpQJv7Naa7ZKrqtEk",
+"text": "[serious] Cinco estrellas en las reseñas. Todas publicadas a las tres de la mañana.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "005_US",
+"voice": "nZDJE2daaH0meWHbWbxh",
+"text": "[cocky] Tranquilos. Los fantasmas no existen. Y si existen, los demando.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "006_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Bienvenidos al Hotel Hollow. Yo soy su conserje.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "007_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Las reglas son simples. Sobrevivan hasta el amanecer... y el millón de dólares es suyo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "008_GB",
+"voice": "1p905cdbJ1e1JQxhFTGJ",
+"text": "[serious] Ajá. ¿Y cuál es la trampa?",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "009_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Los otros huéspedes. Llevan aquí... muchísimo tiempo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "010_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Primera regla del vestíbulo: ni un solo ruido. Ellos están durmiendo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "011_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Crucen hasta la escalera. En silencio.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "012_MX",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[whispering] Okey. Modo ninja. Soy el viento.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "013_AR",
+"voice": "AYsCmpDhPcHnzDaY1aUt",
+"text": "[whispering] Chicos. Chicos. Pregunta rápida. ¿Quién es el mejor jugador de la historia?",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "014_BR",
+"voice": "HS7W0ly7cmPolP5WMyz9",
+"text": "[whispering] No empieces. Aquí no.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "015_AR",
+"voice": "AYsCmpDhPcHnzDaY1aUt",
+"text": "[shouting] ¡MESSI! ¡ES MESSI!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "016_AR",
+"voice": "AYsCmpDhPcHnzDaY1aUt",
+"text": "[scared] Espera— no no no no—",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "017_ES",
+"voice": "IS9ukcVx7FF1JjqjC96I",
+"text": "[whispering] El suelo se acaba de comer a Argentina.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "018_AU",
+"voice": "AFeri81UgDbBRjkBlTZ7",
+"text": "[whispering] Nadie se mueva. Nadie respire. Yo me encargo.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "019_AU",
+"voice": "AFeri81UgDbBRjkBlTZ7",
+"text": "[whispering] ...¿por qué hay una campana justo aquí?",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "020_AU",
+"voice": "AFeri81UgDbBRjkBlTZ7",
+"text": "[panicked] ¡No fui yo! ¡Fue la campana!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "021_BR",
+"voice": "HS7W0ly7cmPolP5WMyz9",
+"text": "[whispering] Ya casi... ya casi...",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "022_BR",
+"voice": "HS7W0ly7cmPolP5WMyz9",
+"text": "[whispering] Ay no. Me está llamando mi mamá.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "023_BR",
+"voice": "HS7W0ly7cmPolP5WMyz9",
+"text": "[crying] ¡Ahora no, mamá! ¡AHORA NO!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "024_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Quedan trece huéspedes. Por favor, pasen al segundo piso.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "025_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Trece puertas. Trece huéspedes. Cada uno elige una habitación para pasar la noche.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "026_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Diez habitaciones son seguras. Tres habitaciones... ya están ocupadas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "027_DE",
+"voice": "dlGxemPxFMTY7iXagmOj",
+"text": "[serious] Trece puertas, tres malas. Veintitrés por ciento de probabilidad. Aceptable.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "028_MX",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[nervous] Yo agarro la siete. El siete es de suerte. ¿Verdad? ¡¿Verdad?!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "029_CL",
+"voice": "Tm8bVnJtlhPQUOb8KzSd",
+"text": "[excited] ¡Esta huele a galletas de la abuela! Fácil.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "030_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Abran sus puertas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "031_CL",
+"voice": "Tm8bVnJtlhPQUOb8KzSd",
+"text": "[scared] ¿Abuela...? ¡Tú no eres mi abuela!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "032_PT",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[excited] ¡La mía es perfecta! Cama grande, vista al mar, una cortinita que se mueve sola...",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "033_PT",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[screaming] ...sola. ¡SOLA!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "034_ID",
+"voice": "6SsnyXR5jQuiqQTyhK2q",
+"text": "[confused] La mía es solo... ¿una pared?",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "035_ID",
+"voice": "6SsnyXR5jQuiqQTyhK2q",
+"text": "[scared] La pared me está sonriendo.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "036_MX",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[relieved] ¡La siete está vacía! ¡Te amo, número siete!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "037_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Quedan diez huéspedes. El desayuno queda cancelado. Síganme al salón de los espejos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "038_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Cuando se apaguen las velas, no se muevan. Su reflejo intentará que se muevan.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "039_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] El que se mueva... se queda en el espejo. Para siempre.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "040_FR",
+"voice": "BgSuJ0Hy2FCBCixYWq4c",
+"text": "[flirty] Por fin un reto para mí. Podría mirarme toda la noche.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "041_IE",
+"voice": "r3iAb8WkyAi3ZFxWKM1K",
+"text": "[nervous] El mío me acaba de guiñar el ojo. Yo no guiñé.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "042_FR",
+"voice": "BgSuJ0Hy2FCBCixYWq4c",
+"text": "[flirty] Mmm. Mi pelo. Un retoquito nada más...",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "043_FR",
+"voice": "BgSuJ0Hy2FCBCixYWq4c",
+"text": "[shouting] ¡Non! ¡El pelo no! ¡Todo menos el pelo!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "044_CA",
+"voice": "htFfPSZGJwjBv1CL0aMD",
+"text": "[nervous] Perdón, espejo. Perdón. No me muevo. Perdón por mirarte.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "045_CA",
+"voice": "htFfPSZGJwjBv1CL0aMD",
+"text": "[polite] Ay, ¿se te cayó el gorro? Toma, déjame recogértelo—",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "046_CA",
+"voice": "htFfPSZGJwjBv1CL0aMD",
+"text": "[screaming] ¡Perdón! ¡PERDÓN!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "047_DE",
+"voice": "dlGxemPxFMTY7iXagmOj",
+"text": "[serious] Canadá era demasiado educado para sobrevivir. Una tragedia.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "048_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Quedan ocho huéspedes. La cena está servida.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "049_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Cómanse todo lo del plato. Uno de estos platos está maldito.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "050_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Si se niegan a comer... la maldición los encuentra igual.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "051_ES",
+"voice": "IS9ukcVx7FF1JjqjC96I",
+"text": "[excited] ¡Paella! Vale, este hotel es un poquito menos malo.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "052_IT",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[outraged] Piña. En una pizza. Delante de mí.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "053_IT",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[shouting] ¡Prefiero ser una estatua antes que comer esto!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "054_IT",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[shocked] ¡Era una forma de hablar!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "055_GB",
+"voice": "1p905cdbJ1e1JQxhFTGJ",
+"text": "[calm] Té. Por fin, una maldición civilizada.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "056_GB",
+"voice": "1p905cdbJ1e1JQxhFTGJ",
+"text": "[calm] Oh. Qué... sensación tan pesada.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "057_MX",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[excited] ¡Tacos! Nadie toque mis tacos. Con maldición o sin maldición.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "058_US",
+"voice": "nZDJE2daaH0meWHbWbxh",
+"text": "[cocky] Una hamburguesa del tamaño de mi cabeza. Por fin este hotel me entiende.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "059_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Quedan seis huéspedes. Ahora... el cuarto de calderas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "060_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Escóndanse. Viene el portero de noche. Cuenta hasta diez.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "061_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] A tres de ustedes... los va a encontrar.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "062_US",
+"voice": "nZDJE2daaH0meWHbWbxh",
+"text": "[cocky] Detrás del tubo. Escondite perfecto. Totalmente invisible.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "063_DE",
+"voice": "dlGxemPxFMTY7iXagmOj",
+"text": "[deadpan] Estados Unidos, el tubo es así de flaco. Tú eres así de ancho.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "064_IE",
+"voice": "r3iAb8WkyAi3ZFxWKM1K",
+"text": "[whispering] Yo me escondo en el barril. Huele a casa, la verdad.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "065_ES",
+"voice": "IS9ukcVx7FF1JjqjC96I",
+"text": "[sleepy] Debajo de la manta. Si me duermo, me despiertan para la final.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "066_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[whispering] Uno... dos... tres...",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "067_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[whispering] Ocho... nueve... diez. Listos o no...",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "068_US",
+"voice": "nZDJE2daaH0meWHbWbxh",
+"text": "[whispering] No me ve. Soy un tubo. Soy un tubo.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "069_US",
+"voice": "nZDJE2daaH0meWHbWbxh",
+"text": "[screaming] ¡No soy un tubo! ¡NO soy un tubo!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "070_IE",
+"voice": "r3iAb8WkyAi3ZFxWKM1K",
+"text": "[singing] Ay, la noche es larga y el barril calentito...",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "071_IE",
+"voice": "r3iAb8WkyAi3ZFxWKM1K",
+"text": "[shocked] ...estaba cantando en voz alta, ¿verdad?",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "072_ES",
+"voice": "IS9ukcVx7FF1JjqjC96I",
+"text": "[snoring] Mmm... cinco minutitos más...",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "073_IN",
+"voice": "NDcVpQJv7Naa7ZKrqtEk",
+"text": "[whispering] España. ¡España! ¡Tus ronquidos suenan más que la caldera!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "074_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Quedan tres huéspedes. El sol sale en sesenta segundos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "075_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Lleguen a la luz del tejado. Todos los huéspedes del hotel... van detrás de ustedes.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "076_DE",
+"voice": "dlGxemPxFMTY7iXagmOj",
+"text": "[determined] Calculé la ruta más rápida. ¡Síganme!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "077_IN",
+"voice": "NDcVpQJv7Naa7ZKrqtEk",
+"text": "[serious] Alemania, tu ruta pasa por el cuarto de los fantasmas.",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "078_DE",
+"voice": "dlGxemPxFMTY7iXagmOj",
+"text": "[shouting] ¡Eso no estaba en el mapa!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "079_MX",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[screaming] ¡Corre, corre, corre! ¡No mires atrás!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "080_IN",
+"voice": "NDcVpQJv7Naa7ZKrqtEk",
+"text": "[out of breath] ¡La puerta! ¡México, la puerta está atascada!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "081_IN",
+"voice": "NDcVpQJv7Naa7ZKrqtEk",
+"text": "[determined] ¡Ve! ¡Yo los detengo!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "082_MX",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[crying] ¡India, no! ¡Tú eras el listo!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "083_IN",
+"voice": "NDcVpQJv7Naa7ZKrqtEk",
+"text": "[calm] Por eso sé que lo vas a lograr. ¡Corre!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "084_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] El sol ha salido. La noche terminó.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "085_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] México. Sobreviviste al Hotel Hollow.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "086_MX",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[excited] ¡GANÉ! ¡Soy millonario! ¡Mamá, soy millonario!",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "087_HOST",
+"voice": "w7IU2bIH6xHcyfkUUWi3",
+"text": "[cold] Por supuesto. El check-out es al mediodía... del año tres mil.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "088_MX",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[shocked] ...¿qué?",
+"language": "es",
+"stability": 0.35
+},
+{
+"id": "089_NARR",
+"voice": "uCQe5kObQIjtylU0HL3m",
+"text": "[calm] ¿Quién debió ganar? Dímelo en los comentarios.",
+"language": "es",
+"stability": 0.5
+}
+]
+}
