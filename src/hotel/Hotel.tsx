@@ -361,9 +361,9 @@ const World: React.FC<{t: number; sc: any; cam: any}> = ({t, sc, cam}) => {
       {fates.filter((f: any) => f.k === 'poof').map((f: any, i: number) => {const u = (t - f.t0) / (f.t1 - f.t0);
         return <g key={'p' + i} opacity={1 - u}>{Array.from({length: 9}).map((_, k) => {const a = k / 9 * Math.PI * 2; return <circle key={k} cx={f.x + Math.cos(a) * 90 * eout(u)} cy={f.y + Math.sin(a) * 60 * eout(u)} r={40 * (1 - u * 0.4)} fill={f.col || (k % 2 ? '#ece8f6' : '#cfc8e0')} stroke="#5b5470" strokeWidth={3} />;})}</g>;})}
       {fates.filter((f: any) => f.k === 'confetti').map((f: any, i: number) => {const u = t - f.t0;
-        return <g key={'c' + i}>{Array.from({length: 80}).map((_, k) => {const a = hash(k) * Math.PI * 2; const v = 300 + hash(k + 3) * 500;
+        return <g key={'c' + i}>{Array.from({length: 140}).map((_, k) => {const a = hash(k + f.x) * Math.PI * 2; const v = 400 + hash(k + 3) * 700;
           const x = f.x + Math.cos(a) * v * u * 0.8; const y = f.y - Math.abs(Math.sin(a)) * v * u + 520 * u * u;
-          return <rect key={k} x={x} y={y} width={14} height={8} fill={['#ff4d4d', '#ffd23f', '#3cc8ff', '#5fe06a', '#c86bff'][k % 5]} transform={`rotate(${u * 400 + k * 40} ${x} ${y})`} opacity={clamp((f.t1 - t) / 0.6)} />;})}</g>;})}
+          return <rect key={k} x={x} y={y} width={22} height={12} fill={['#ff4d4d', '#ffd23f', '#3cc8ff', '#5fe06a', '#c86bff'][k % 5]} transform={`rotate(${u * 400 + k * 40} ${x} ${y})`} opacity={clamp((f.t1 - t) / 0.6)} />;})}</g>;})}
       <Concierge t={t} />
     </g>
   );
@@ -411,8 +411,8 @@ const HUD: React.FC<{t: number}> = ({t}) => {
 
 // cortina de humo morado para tapar los cortes (nunca negro)
 const Wipe: React.FC<{t: number}> = ({t}) => {
-  const w = D.wipes.find((v: number) => t >= v - 0.45 && t < v + 0.45); if (w === undefined) return null;
-  const u = (t - (w - 0.45)) / 0.9; const k = Math.sin(clamp(u) * Math.PI);
+  const w = D.wipes.find((v: number) => t >= v - 0.3 && t < v + 0.3); if (w === undefined) return null;
+  const u = (t - (w - 0.3)) / 0.6; const k = Math.sin(clamp(u) * Math.PI) * 0.82;
   return <g opacity={k}>{Array.from({length: 14}).map((_, i) => <circle key={i} cx={hash(i) * W} cy={hash(i + 9) * H} r={260 + 340 * k} fill={i % 2 ? '#3c1a5b' : '#5a2a82'} />)}</g>;
 };
 
