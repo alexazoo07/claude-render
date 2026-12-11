@@ -95,7 +95,7 @@ def cameo(i, t, who):
 for ri, (tag, name, lines, isos) in enumerate(RD):
     rl = lines_for(['r', ri]); t0, t1, w = say(rl[0], clock + 0.2) if rl else (clock, clock + 2, [])
     R = {'tag': tag, 'name': name, 'card_lines': lines, 't0': t0 - 0.25, 'card_dur': max(2.3, t1 - t0 + 0.7), 'items': []}
-    clock = t1 + 0.35; k = 0
+    clock = max(t1 + 0.35, R['t0'] + R['card_dur'] + 0.15); k = 0
     fast = tag == 'RONDA FINAL'
     for j, (iso, kind, cum) in enumerate(classify(isos)):
         it = {'iso': iso, 'kind': kind, 't_in': clock}
