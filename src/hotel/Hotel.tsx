@@ -36,6 +36,9 @@ const camAt = (t: number) => {
   for (const s of D.shake) {
     if (t >= s[0] && t < s[0] + s[1]) {const k = 1 - (t - s[0]) / s[1]; x += Math.sin(t * 71) * s[2] * k; y += Math.cos(t * 63) * s[2] * k;}
   }
+  // la camara nunca ensena fuera del fondo
+  const sw = sceneAt(t).w; z = Math.max(1, z);
+  x = clamp(x, W / 2 / z, sw - W / 2 / z); y = clamp(y, H / 2 / z, H - H / 2 / z);
   return {x, y, z};
 };
 
@@ -157,7 +160,9 @@ const Door: React.FC<{d: any; t: number}> = ({d, t}) => {
   const ang = d.slam && t >= d.slam ? (1 - sl) * eout(o) : eout(o);
   const x = d.x - DOORW / 2, y = d.y - DOORH;
   const inner = () => {
-    if (d.kind === 'safe') return <g><rect x={x} y={y} width={DOORW} height={DOORH} fill="#ffcf7a" /><rect x={x + 20} y={y + 210} width={150} height={60} rx={10} fill="#c0392b" stroke="#111" strokeWidth={4} /><rect x={x + 30} y={y + 195} width={50} height={22} rx={8} fill="#fff" stroke="#111" strokeWidth={3} /></g>;
+    if (d.kind === 'safe') return <g><rect x={x} y={y} width={DOORW} height={DOORH} fill="#f6c177" /><rect x={x} y={y + 230} width={DOORW} height={100} fill="#b5651d" />
+      <circle cx={x + 150} cy={y + 70} r={26} fill="#fff3b0" stroke="#111" strokeWidth={4} /><rect x={x + 144} y={y + 96} width={12} height={60} fill="#6d4c41" />
+      <rect x={x + 14} y={y + 200} width={120} height={70} rx={10} fill="#e9e3ff" stroke="#111" strokeWidth={4} /><rect x={x + 14} y={y + 225} width={120} height={45} rx={8} fill="#7b2cbf" stroke="#111" strokeWidth={4} /><rect x={x + 22} y={y + 205} width={40} height={18} rx={7} fill="#fff" stroke="#111" strokeWidth={3} /></g>;
     if (d.kind === 'granny') return <g><rect x={x} y={y} width={DOORW} height={DOORH} fill="#1a0f22" /><Ghost x={d.x} y={y + 170} s={0.95} t={t} seed={7} boo={clamp((t - d.open - 0.6) / 0.3)} arms={clamp((t - d.open - 0.6) / 0.4)} tint="#e8ffe4" />
       <path d={`M${d.x - 52} ${y + 96} Q${d.x} ${y + 40} ${d.x + 52} ${y + 96} Q${d.x + 40} ${y + 70} ${d.x} ${y + 72} Q${d.x - 40} ${y + 70} ${d.x - 52} ${y + 96} Z`} fill="#dcdcdc" stroke="#111" strokeWidth={4} />
       <circle cx={d.x} cy={y + 62} r={20} fill="#dcdcdc" stroke="#111" strokeWidth={4} /></g>;
@@ -196,20 +201,19 @@ const Mirror: React.FC<{m: any; t: number; sc: any}> = ({m, t, sc}) => {
   if (ref && t < outT(ref) + 0.2) {
     const lag = m.lag && t >= m.lag[0] && t < m.lag[1] ? 0.5 : 0.0;
     const b = ballAt(ref, t - lag);
-    refl = <g transform={`translate(${m.x} ${m.y + m.h * 0.18}) scale(-0.78 0.78)`} opacity={0.72}>
-      <g transform={`translate(${-(b.x - m.x) * 0.3 - 48} -60)`}><Ball3 c={ref} r={48} t={t} mood={m.wink && t >= m.wink[0] && t < m.wink[1] ? 'smug' : moodAt(ref, t - lag)} blink={m.wink && t >= m.wink[0] && t < m.wink[1]} seed={m.i + 50} /></g></g>;
+    refl = <g transform={`translate(${m.x - (b.x - m.x) * 0.4} ${m.y + m.h * 0.2}) scale(-0.9 0.9)`} opacity={0.8}>
+      <g transform={`translate(-108 -114)`}><Ball3 c={ref} r={72} t={t} mood={m.wink && t >= m.wink[0] && t < m.wink[1] ? 'smug' : moodAt(ref, t - lag)} blink={m.wink && t >= m.wink[0] && t < m.wink[1]} seed={m.i + 50} /></g></g>;
   }
   return <g>
-    <defs><clipPath id={id}><ellipse cx={m.x} cy={m.y} rx={m.w / 2} ry={m.h / 2} /></clipPath>
+    <defs><clipPath id={id}><rect x={m.x - m.w / 2} y={m.y - m.h / 2} width={m.w} height={m.h} rx={8} /></clipPath>
       <linearGradient id={id + 'g'} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#5c6f91" /><stop offset="0.5" stopColor="#273248" /><stop offset="1" stopColor="#151b2a" /></linearGradient></defs>
-    <ellipse cx={m.x} cy={m.y} rx={m.w / 2 + 26} ry={m.h / 2 + 26} fill="#c9a227" stroke="#111" strokeWidth={7} />
-    <ellipse cx={m.x} cy={m.y} rx={m.w / 2 + 10} ry={m.h / 2 + 10} fill="#8a6d12" stroke="#111" strokeWidth={4} />
+    <rect x={m.x - m.w / 2 - 6} y={m.y - m.h / 2 - 6} width={m.w + 12} height={m.h + 12} rx={10} fill="none" stroke="#e0b030" strokeWidth={5} />
     <g clipPath={`url(#${id})`}>
       <rect x={m.x - m.w} y={m.y - m.h} width={m.w * 2} height={m.h * 2} fill={`url(#${id}g)`} />
       {refl}
       {trapped && (() => {const u = t - trapped.t0; const bang = Math.sin(u * 18) * clamp(u - 0.8) * 6;
-        return <g transform={`translate(${m.x + bang} ${m.y + 20}) scale(${0.85})`} style={{filter: 'saturate(0.55) brightness(0.85) hue-rotate(190deg)'}}>
-          <g transform="translate(-72 -76)"><Ball3 c={trapped.c} r={48} t={t} mood={u < 0.8 ? 'shock' : (u % 3 < 1.6 ? 'cry' : 'panic')} talk={u > 0.8 ? Math.abs(Math.sin(u * 9)) * 0.7 : 0} seed={m.i} /></g></g>;})()}
+        return <g transform={`translate(${m.x + bang} ${m.y + 40}) scale(0.9)`} style={{filter: 'saturate(0.6) brightness(0.9)'}}>
+          <g transform="translate(-108 -114)"><Ball3 c={trapped.c} r={72} t={t} mood={u < 0.8 ? 'shock' : (u % 3 < 1.6 ? 'cry' : 'panic')} talk={u > 0.8 ? Math.abs(Math.sin(u * 9)) * 0.7 : 0} seed={m.i} /></g></g>;})()}
       <path d={`M${m.x - m.w / 2} ${m.y - m.h / 3} L${m.x + m.w / 2} ${m.y - m.h} L${m.x + m.w / 2} ${m.y - m.h + 50} L${m.x - m.w / 2} ${m.y - m.h / 3 + 70} Z`} fill="#fff" opacity={0.16} />
       {dark && <rect x={m.x - m.w} y={m.y - m.h} width={m.w * 2} height={m.h * 2} fill="#000" opacity={0.25} />}
     </g>
@@ -351,12 +355,16 @@ const World: React.FC<{t: number; sc: any; cam: any}> = ({t, sc, cam}) => {
       {fates.filter((f: any) => f.k === 'ghost').map((f: any, i: number) => {
         const u = (t - f.t0) / (f.t1 - f.t0); const p = f.path; let k = 0; while (k < p.length - 2 && p[k + 1][0] <= u) k++;
         const a = p[k], b = p[k + 1]; const e = ease((u - a[0]) / Math.max(0.001, b[0] - a[0]));
-        return <Ghost key={'g' + i} x={lerp(a[1], b[1], e)} y={lerp(a[2], b[2], e)} s={f.s} t={t} seed={i * 3 + f.t0} boo={f.boo ? clamp((u - f.boo) * 6) : 0} arms={f.arms || 0} tint={f.tint || '#f4f1ff'} op={f.op || 0.9} flip={f.flip} />;
+        const fo = clamp((f.t1 - t) / 0.5);
+        return <Ghost key={'g' + i} x={lerp(a[1], b[1], e)} y={lerp(a[2], b[2], e)} s={f.s} t={t} seed={i * 3 + f.t0} boo={f.boo ? clamp((u - f.boo) * 6) : 0} arms={f.arms || 0} tint={f.tint || '#f4f1ff'} op={(f.op || 0.9) * fo * clamp((t - f.t0) / 0.3)} flip={f.flip} />;
       })}
       {fates.filter((f: any) => f.k === 'poof').map((f: any, i: number) => {const u = (t - f.t0) / (f.t1 - f.t0);
-        return <g key={'p' + i} opacity={1 - u}>{Array.from({length: 9}).map((_, k) => {const a = k / 9 * Math.PI * 2; return <circle key={k} cx={f.x + Math.cos(a) * 90 * eout(u)} cy={f.y + Math.sin(a) * 60 * eout(u)} r={34 * (1 - u * 0.5)} fill={f.col || '#b69cff'} stroke="#111" strokeWidth={4} />;})}</g>;})}
+        return <g key={'p' + i} opacity={1 - u}>{Array.from({length: 9}).map((_, k) => {const a = k / 9 * Math.PI * 2; return <circle key={k} cx={f.x + Math.cos(a) * 90 * eout(u)} cy={f.y + Math.sin(a) * 60 * eout(u)} r={40 * (1 - u * 0.4)} fill={f.col || (k % 2 ? '#ece8f6' : '#cfc8e0')} stroke="#5b5470" strokeWidth={3} />;})}</g>;})}
+      {fates.filter((f: any) => f.k === 'confetti').map((f: any, i: number) => {const u = t - f.t0;
+        return <g key={'c' + i}>{Array.from({length: 80}).map((_, k) => {const a = hash(k) * Math.PI * 2; const v = 300 + hash(k + 3) * 500;
+          const x = f.x + Math.cos(a) * v * u * 0.8; const y = f.y - Math.abs(Math.sin(a)) * v * u + 520 * u * u;
+          return <rect key={k} x={x} y={y} width={14} height={8} fill={['#ff4d4d', '#ffd23f', '#3cc8ff', '#5fe06a', '#c86bff'][k % 5]} transform={`rotate(${u * 400 + k * 40} ${x} ${y})`} opacity={clamp((f.t1 - t) / 0.6)} />;})}</g>;})}
       <Concierge t={t} />
-      {line && line.who !== 'HOST' && line.who !== 'NARR' && spk && spk.vis && <Bubble x={spk.x} y={spk.y - spk.r * 1.05} line={line} t={t} />}
     </g>
   );
 };
@@ -367,7 +375,9 @@ const BgFX: React.FC<{t: number; sc: any}> = ({t, sc}) => {
   if (sc.kind === 'ext') return <g>
     {Array.from({length: 120}).map((_, k) => {const x = (hash(k) * sc.w * 1.2 + t * 260) % (sc.w + 100) - 50; const y = (hash(k + 7) * H + t * 1500) % (H + 60) - 30;
       return <path key={k} d={`M${x} ${y} l-10 34`} stroke="#bcd" strokeWidth={2.4} opacity={0.5} />;})}{fog}</g>;
-  if (sc.kind === 'roof') {const k = clamp((t - (D.extra.sunrise || 0)) / 8); return <g><circle cx={sc.w * 0.72} cy={760 - k * 260} r={130} fill="#ffd166" opacity={0.25 + k * 0.6} /><circle cx={sc.w * 0.72} cy={760 - k * 260} r={260} fill="#ffb627" opacity={0.12 + k * 0.2} /></g>;}
+  if (sc.kind === 'roof') {const k = clamp((t - (D.extra.sunrise || 0)) / 8); return <g><defs><radialGradient id="sun"><stop offset="0" stopColor="#fff4c2" stopOpacity={1} /><stop offset="0.25" stopColor="#ffd166" stopOpacity={0.9} /><stop offset="1" stopColor="#ff8c42" stopOpacity={0} /></radialGradient></defs>
+      <circle cx={1640} cy={690 - k * 190} r={140 + k * 220} fill="url(#sun)" opacity={k} />
+      <rect x={0} y={0} width={sc.w} height={H} fill="#ffb26b" opacity={k * 0.18} /></g>;}
   return fog;
 };
 
@@ -426,6 +436,10 @@ export const HotelVideo: React.FC = () => {
           <linearGradient id="nightbar" x1="0" x2="1"><stop offset="0" stopColor="#5a2a82" /><stop offset="1" stopColor="#ffb627" /></linearGradient>
         </defs>
         <g style={{filter: sc.tint || undefined}}><World t={t} sc={sc} cam={cam} /></g>
+        {(() => {const line = lineAt(t); if (!line || line.who === 'HOST' || line.who === 'NARR' || hk) return null;
+          let x = 0, y = 0;
+          if (line.ax !== undefined) {x = line.ax; y = line.ay;} else {const b = ballAt(line.who, t); if (!b.vis) return null; x = b.x; y = b.y - b.r * 1.05;}
+          return <Bubble x={(x - cam.x) * cam.z + W / 2} y={(y - cam.y) * cam.z + H / 2} line={line} t={t} />;})()}
         {dark && <rect x={0} y={0} width={W} height={H} fill="#05000c" opacity={0.62 * clamp((t - dark.t) / 0.3) * clamp((dark.t + dark.d - t) / 0.3)} />}
         <rect x={0} y={0} width={W} height={H} fill="url(#vig)" />
         {fl.map((e: any, i: number) => {const u = (vt - e.t) / (e.d || 0.5); const k = e.k === 'lightning' ? (u < 0.15 ? 1 : u < 0.3 ? 0.2 : u < 0.4 ? 0.8 : 1 - u) : 1 - u;
