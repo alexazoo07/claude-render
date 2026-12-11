@@ -1,0 +1,1802 @@
+{
+ "UgBBYS2sOqTuMpoF3BR0": {
+  "name": "Mark - Natural Conversations",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 4481241,
+  "usage_character_count_1y": 18391375755,
+  "descriptive": "casual"
+ },
+ "OYTbf65OHHFELVut7v2H": {
+  "name": "Hope - Natural, Clear and Calm",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 235919,
+  "usage_character_count_1y": 8825280168,
+  "descriptive": "crisp"
+ },
+ "uYXf8XasLslADfZ2MB4u": {
+  "name": "Hope - Bubbly, Gossipy and Girly",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 290549,
+  "usage_character_count_1y": 6321864451,
+  "descriptive": "casual"
+ },
+ "g6xIsTj2HwM6VR4iXFCw": {
+  "name": "Jessica Anne Bogart - Chatty and Friendly",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 329816,
+  "usage_character_count_1y": 6163421612,
+  "descriptive": "crisp"
+ },
+ "o2zd9K5QOO7ppTb04Lx0": {
+  "name": "Gabriel Ripley - Facetious, Quick-Spoken",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 3378,
+  "usage_character_count_1y": 5906869041,
+  "descriptive": "upbeat"
+ },
+ "SF9uvIlY93SJRMdV5jeP": {
+  "name": "Andrew Griffin - Football Commentator",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 93708,
+  "usage_character_count_1y": 5470907388,
+  "descriptive": "calm"
+ },
+ "6VrKLjZfyBIk9AEmnZBI": {
+  "name": "Zara – Efficient Recovery Agent",
+  "accent": "indian",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 3329,
+  "usage_character_count_1y": 4786521629,
+  "descriptive": "confident"
+ },
+ "1SM7GgM6IMuvQlz2BwM3": {
+  "name": "Mark - Casual, Relaxed and Light",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 1120801,
+  "usage_character_count_1y": 4609024341,
+  "descriptive": "casual"
+ },
+ "s3TPKV1kjDlVtZbl4Ksh": {
+  "name": "Adam - Engaging, Friendly and Bright",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 845151,
+  "usage_character_count_1y": 4414083965,
+  "descriptive": "confident"
+ },
+ "r1KmysJdVYZjJCm4mL3b": {
+  "name": "Jessica - Playful, Bright, Warm",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 2854711,
+  "usage_character_count_1y": 4298796721,
+  "descriptive": "upbeat"
+ },
+ "3eIAPRQVsX0VrSFmqoTf": {
+  "name": "Chrissy - Animated, Rapid and Inviting",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 4856,
+  "usage_character_count_1y": 4068433243,
+  "descriptive": "pleasant"
+ },
+ "Fahco4VZzobUeiPqni1S": {
+  "name": "Archer - Conversational",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 337917,
+  "usage_character_count_1y": 3755141647,
+  "descriptive": "calm"
+ },
+ "yM93hbw8Qtvdma2wCnJG": {
+  "name": "Ivanna - Young, Versatile and Casual",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 102842,
+  "usage_character_count_1y": 3727545923,
+  "descriptive": "casual"
+ },
+ "7EzWGsX10sAS4c9m9cPf": {
+  "name": "Jack John - Conversational and Upbeat",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 385508,
+  "usage_character_count_1y": 3485986322,
+  "descriptive": "professional"
+ },
+ "kdmDKE6EkgrWrrykO9Qt": {
+  "name": "Alexandra - Conversational and Natural",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 318943,
+  "usage_character_count_1y": 2995508157,
+  "descriptive": "casual"
+ },
+ "c6SfcYrb2t09NHXiT80T": {
+  "name": "Jarnathan - Confident and Versatile",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 357738,
+  "usage_character_count_1y": 2611448556,
+  "descriptive": "confident"
+ },
+ "Gubgw9l4dtIoQA9YZHgx": {
+  "name": "Brian - Deep, Resonant and Comforting",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 766103,
+  "usage_character_count_1y": 2503018530,
+  "descriptive": "confident"
+ },
+ "P7x743VjyZEOihNNygQ9": {
+  "name": "Dakota - Engaging and Steady",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 46784,
+  "usage_character_count_1y": 2487764414,
+  "descriptive": "pleasant"
+ },
+ "O4cGUVdAocn0z4EpQ9yF": {
+  "name": "Sami Real - Confident and Conversational",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 11834,
+  "usage_character_count_1y": 2283340420,
+  "descriptive": "sassy"
+ },
+ "BIvP0GN1cAtSRTxNHnWS": {
+  "name": "Ellen - Serious, Direct and Confident",
+  "accent": "german",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 338486,
+  "usage_character_count_1y": 2200399165,
+  "descriptive": "casual"
+ },
+ "zGjIP4SZlMnY9m93k97r": {
+  "name": "Hope - Clear, Relatable and Charismatic",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 191622,
+  "usage_character_count_1y": 2188986753,
+  "descriptive": "confident"
+ },
+ "MnUw1cSnpiLoLhpd3Hqp": {
+  "name": "Heather Rey - Rushed and Friendly",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 9540,
+  "usage_character_count_1y": 2049325912,
+  "descriptive": "upbeat"
+ },
+ "d3MFdIuCfbAIwiu7jC4a": {
+  "name": "Anya",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 48986,
+  "usage_character_count_1y": 2047958553,
+  "descriptive": "casual"
+ },
+ "ZoiZ8fuDWInAcwPXaVeq": {
+  "name": "Josh - Warm, Smooth and Steady",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 86551,
+  "usage_character_count_1y": 2033526781,
+  "descriptive": "casual"
+ },
+ "EST9Ui6982FZPSi7gCHi": {
+  "name": "Elise - Warm, Natural and Engaging",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 333052,
+  "usage_character_count_1y": 1788974051,
+  "descriptive": "pleasant"
+ },
+ "dMyQqiVXTU80dDl2eNK8": {
+  "name": "Eryn - Friendly, Wholesome and Rich",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 17144,
+  "usage_character_count_1y": 1725229567,
+  "descriptive": "casual"
+ },
+ "lcMyyd2HUfFzxdCaC4Ta": {
+  "name": "Lucy - Fresh & Casual",
+  "accent": "british",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 94197,
+  "usage_character_count_1y": 1723710121,
+  "descriptive": "casual"
+ },
+ "3liN8q8YoeB9Hk6AboKe": {
+  "name": "Lauren - Friendly Customer Care Agent",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 8540,
+  "usage_character_count_1y": 1655666232,
+  "descriptive": "upbeat"
+ },
+ "DODLEQrClDo8wCz460ld": {
+  "name": "Lauren - Friendly, Comforting and Soft",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 770072,
+  "usage_character_count_1y": 1544375722,
+  "descriptive": "pleasant"
+ },
+ "MzqUf1HbJ8UmQ0wUsx2p": {
+  "name": "Katie X – Clear British Customer Support",
+  "accent": "british",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 59123,
+  "usage_character_count_1y": 1460944391,
+  "descriptive": "professional"
+ },
+ "7YaUDeaStRuoYg3FKsmU": {
+  "name": "Callie - Playful, Inviting and Friendly",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 47942,
+  "usage_character_count_1y": 1457516335,
+  "descriptive": "cute"
+ },
+ "BVA1oNX6xZt6o7QaUwxr": {
+  "name": "Dr. Kendall",
+  "accent": "us southern",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 4120,
+  "usage_character_count_1y": 1406133484,
+  "descriptive": "casual"
+ },
+ "ys3XeJJA4ArWMhRpcX1D": {
+  "name": "Jess ",
+  "accent": "australian",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 19334,
+  "usage_character_count_1y": 1353677232,
+  "descriptive": "casual"
+ },
+ "90ipbRoKi4CpHXvKVtl0": {
+  "name": "Anika - Customer Care Agent",
+  "accent": "indian",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 57842,
+  "usage_character_count_1y": 1331584722,
+  "descriptive": "professional"
+ },
+ "2iAXJEMO2o0PqUHzvZwQ": {
+  "name": "Ranbir - Neutral and Clean",
+  "accent": "indian",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 10995,
+  "usage_character_count_1y": 1262508764,
+  "descriptive": "confident"
+ },
+ "56bWURjYFHyYyVf490Dp": {
+  "name": "Emma",
+  "accent": "australian",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 144022,
+  "usage_character_count_1y": 1256014960,
+  "descriptive": "neutral"
+ },
+ "aEO01A4wXwd1O8GPgGlF": {
+  "name": "Arabella",
+  "accent": "australian",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 222954,
+  "usage_character_count_1y": 1238745262,
+  "descriptive": "raspy"
+ },
+ "aGkVQvWUZi16EH8aZJvT": {
+  "name": "Steve - Australian Male ",
+  "accent": "australian",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 17870,
+  "usage_character_count_1y": 1203207380,
+  "descriptive": "casual"
+ },
+ "kdnRe2koJdOK4Ovxn2DI": {
+  "name": "Eryn - Genuine, Friendly and Natural",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 44401,
+  "usage_character_count_1y": 1160537483,
+  "descriptive": "casual"
+ },
+ "H8bdWZHK2OgZwTN7ponr": {
+  "name": "Saavi - Warm Financial Advisor",
+  "accent": "indian",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 10349,
+  "usage_character_count_1y": 1100717817,
+  "descriptive": "pleasant"
+ },
+ "PoHUWWWMHFrA8z7Q88pu": {
+  "name": "Miranda - Sweet, Bubbly and Feminine",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 86534,
+  "usage_character_count_1y": 1091733030,
+  "descriptive": "cute"
+ },
+ "MmQVkVZnQ0dUbfWzcW6f": {
+  "name": "Zara - Elegant and Smooth",
+  "accent": "indian",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 8709,
+  "usage_character_count_1y": 1042666740,
+  "descriptive": "classy"
+ },
+ "S2fYVrVpl5QYHVJ1LkgT": {
+  "name": "Daisy Mae - Wise and Matter-of-Factly",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 4357,
+  "usage_character_count_1y": 1031410575,
+  "descriptive": "casual"
+ },
+ "gOkFV1JMCt0G0n9xmBwV": {
+  "name": "W.L. Oxley",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 146679,
+  "usage_character_count_1y": 1014040433,
+  "descriptive": "professional"
+ },
+ "wvk9Caj0nEx4l3I9LaR6": {
+  "name": "Liz - Educational and Expressive",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 6372,
+  "usage_character_count_1y": 987493663,
+  "descriptive": "confident"
+ },
+ "ftDdhfYtmfGP0tFlBYA1": {
+  "name": "Alisha - Soft and Engaging",
+  "accent": "indian",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 28472,
+  "usage_character_count_1y": 951300628,
+  "descriptive": "gentle"
+ },
+ "XcXEQzuLXRU9RcfWzEJt": {
+  "name": "Veda Sky - Natural, Mindful and Caring",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 80323,
+  "usage_character_count_1y": 918748344,
+  "descriptive": "crisp"
+ },
+ "DMyrgzQFny3JI1Y1paM5": {
+  "name": "Donovan - Articulate, Strong and Deep",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 477268,
+  "usage_character_count_1y": 890466724,
+  "descriptive": "confident"
+ },
+ "L0Dsvb3SLTyegXwtm47J": {
+  "name": "Archer",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 102847,
+  "usage_character_count_1y": 888550590,
+  "descriptive": "calm"
+ },
+ "BZgkqPqms7Kj9ulSkVzn": {
+  "name": "Eve - Authentic, Energetic and Happy",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 211847,
+  "usage_character_count_1y": 887514098,
+  "descriptive": "upbeat"
+ },
+ "X03mvPuTfprif8QBAVeJ": {
+  "name": "Christina - Natural and Conversational",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 38821,
+  "usage_character_count_1y": 887051123,
+  "descriptive": "casual"
+ },
+ "EaBs7G1VibMrNAuz2Na7": {
+  "name": "Monika Sogam - Natural Conversations",
+  "accent": "indian",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 37060,
+  "usage_character_count_1y": 878854990,
+  "descriptive": "casual"
+ },
+ "TgnhEILA8UwUqIMi20rp": {
+  "name": "Jenna - Warm, Relatable and Articulate",
+  "accent": "canadian",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 31538,
+  "usage_character_count_1y": 866356872,
+  "descriptive": "pleasant"
+ },
+ "2UMI2FME0FFUFMlUoRER": {
+  "name": "Hugh - Natural Conversational Agent",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 14422,
+  "usage_character_count_1y": 833662968,
+  "descriptive": "professional"
+ },
+ "C3x1TEM7scV4p2AXJyrp": {
+  "name": "Zuri - Casual, Calm and Clear",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 10250,
+  "usage_character_count_1y": 832958329,
+  "descriptive": "calm"
+ },
+ "3gsg3cxXyFLcGIfNbM6C": {
+  "name": "Raju - Authentic and Relatable",
+  "accent": "indian",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 69244,
+  "usage_character_count_1y": 804725600,
+  "descriptive": "professional"
+ },
+ "OluJZCsIVfyg64DC1NPq": {
+  "name": "Kailey - Sales with Sass",
+  "accent": "australian",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 4755,
+  "usage_character_count_1y": 804352767,
+  "descriptive": "confident"
+ },
+ "DXFkLCBUTmvXpp2QwZjA": {
+  "name": "Eryn - Friendly, AI Assistant, Customer Service, American Female Voice",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 83009,
+  "usage_character_count_1y": 800385663,
+  "descriptive": "pleasant"
+ },
+ "gJx1vCzNCD1EQHT212Ls": {
+  "name": "Ava - Eager, Helpful and Understanding",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "conversational",
+  "cloned_by_count": 141186,
+  "usage_character_count_1y": 799590139,
+  "descriptive": "professional"
+ },
+ "sB7vwSCyX0tQmU24cW2C": {
+  "name": "Jon - Natural Authority (Agent / Assistant)",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "conversational",
+  "cloned_by_count": 271043,
+  "usage_character_count_1y": 792008862,
+  "descriptive": "professional"
+ },
+ "6OzrBCQf8cjERkYgzSg8": {
+  "name": "Young Jamal",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 259961,
+  "usage_character_count_1y": 19732258937,
+  "descriptive": "chill"
+ },
+ "kPzsL2i3teMYv0FxEYQ6": {
+  "name": "Brittney - Social Media Voice - Fun, Youthful & Informative",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 1134296,
+  "usage_character_count_1y": 17367032673,
+  "descriptive": "upbeat"
+ },
+ "tnSpp4vdxKPjI9w0GnoV": {
+  "name": "Hope - upbeat and clear",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 1585022,
+  "usage_character_count_1y": 11112623117,
+  "descriptive": "upbeat"
+ },
+ "jqcCZkN6Knx8BJ5TBdYR": {
+  "name": "Zara - The Warm, Real-World Conversationalist",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 361413,
+  "usage_character_count_1y": 8186450828,
+  "descriptive": "confident"
+ },
+ "19STyYD15bswVz51nqLf": {
+  "name": "Samara X - Smooth Classy British",
+  "accent": "british",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 262142,
+  "usage_character_count_1y": 5199465112,
+  "descriptive": "calm"
+ },
+ "eXpIbVcVbLo8ZJQDlDnl": {
+  "name": "Siren - Natural realistic conversational voice",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 404274,
+  "usage_character_count_1y": 4040502123,
+  "descriptive": "chill"
+ },
+ "2zRM7PkgwBPiau2jvVXc": {
+  "name": "Monika Sogam - Deep and Natural",
+  "accent": "indian",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 314245,
+  "usage_character_count_1y": 2967313176,
+  "descriptive": "pleasant"
+ },
+ "15CVCzDByBinCIoCblXo": {
+  "name": "Lucan Rook  - Energetic Male",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 399806,
+  "usage_character_count_1y": 2932949409,
+  "descriptive": "crisp"
+ },
+ "8DzKSPdgEQPaK5vKG0Rs": {
+  "name": "Vanessa - Beach Girl",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 170391,
+  "usage_character_count_1y": 1001479601,
+  "descriptive": "cute"
+ },
+ "6u6JbqKdaQy89ENzLSju": {
+  "name": "Brielle - Podcast girl extremely natural",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 158757,
+  "usage_character_count_1y": 927372346,
+  "descriptive": "chill"
+ },
+ "q0IMILNRPxOgtBTS4taI": {
+  "name": "Drew - Casual, Curious & Fun",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 219488,
+  "usage_character_count_1y": 644455714,
+  "descriptive": "upbeat"
+ },
+ "XiPS9cXxAVbaIWtGDHDh": {
+  "name": "Brittney - Young, Peppy Female - Social Media, How To's, Explainers",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 212059,
+  "usage_character_count_1y": 631603834,
+  "descriptive": "cute"
+ },
+ "7H4vk4UjjbKDZiGTgH8K": {
+  "name": "DellaRayne - Smooth and Assertive",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 3900,
+  "usage_character_count_1y": 594695897,
+  "descriptive": "confident"
+ },
+ "VCgLBmBjldJmfphyB8sZ": {
+  "name": "Liam - Viral Short-Form Storyteller",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 223275,
+  "usage_character_count_1y": 552229373,
+  "descriptive": "hyped"
+ },
+ "yr43K8H5LoTp6S1QFSGg": {
+  "name": "Matt",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 92279,
+  "usage_character_count_1y": 494576789,
+  "descriptive": "neutral"
+ },
+ "WTUK291rZZ9CLPCiFTfh": {
+  "name": "Mark",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 247850,
+  "usage_character_count_1y": 486292704,
+  "descriptive": "wise"
+ },
+ "lnieQLGTodpbhjpZtg1k": {
+  "name": "Professor Bill",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 261384,
+  "usage_character_count_1y": 417572460,
+  "descriptive": "calm"
+ },
+ "84Fal4DSXWfp7nJ8emqQ": {
+  "name": "Motivational Coach - Leader",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 164259,
+  "usage_character_count_1y": 416095125,
+  "descriptive": "deep"
+ },
+ "RXtWW6etvimS8QJ5nhVk": {
+  "name": "Fiona - chill, natural & Real",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 35262,
+  "usage_character_count_1y": 363393760,
+  "descriptive": "chill"
+ },
+ "y0s2ExEMuum3muUnA6Zd": {
+  "name": "Marcus - Bright, Upbeat and Clear",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 84896,
+  "usage_character_count_1y": 360891131,
+  "descriptive": "upbeat"
+ },
+ "2mltbVQP21Fq8XgIfRQJ": {
+  "name": "Axell - Energetic YouTube Personality",
+  "accent": "british",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 73204,
+  "usage_character_count_1y": 360379698,
+  "descriptive": "excited"
+ },
+ "sx8pHRzXdQfuUYPGFK7X": {
+  "name": "Anna",
+  "accent": "australian",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 3695,
+  "usage_character_count_1y": 350059941,
+  "descriptive": "chill"
+ },
+ "wkqe33083YLBV35we7yB": {
+  "name": "River - Charismatic & Upbeat",
+  "accent": "african american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 6732,
+  "usage_character_count_1y": 345110640,
+  "descriptive": "upbeat"
+ },
+ "x8xv0H8Ako6Iw3cKXLoC": {
+  "name": "Haven Sands",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 93943,
+  "usage_character_count_1y": 299936793,
+  "descriptive": "upbeat"
+ },
+ "QAmlwgbPtjxpk7u98Qs9": {
+  "name": "Adam - Compelling",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 177738,
+  "usage_character_count_1y": 298093774,
+  "descriptive": "confident"
+ },
+ "ecp3DWciuUyW7BYM7II1": {
+  "name": "Anika - Sweet and Lively",
+  "accent": "indian",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 269514,
+  "usage_character_count_1y": 289696014,
+  "descriptive": "upbeat"
+ },
+ "nwj0s2LU9bDWRKND5yzA": {
+  "name": "Bunty - Energetic, Expressive and Fun",
+  "accent": "indian",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 227847,
+  "usage_character_count_1y": 284469350,
+  "descriptive": "modulated"
+ },
+ "Xkem7o24n3aQyiwIXNeT": {
+  "name": "Kendra",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 10935,
+  "usage_character_count_1y": 281085758,
+  "descriptive": "casual"
+ },
+ "YI5bDiiDOYHHb2eLadHv": {
+  "name": "Storm Styles - Dark, Suspenseful",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 7784,
+  "usage_character_count_1y": 261232947,
+  "descriptive": "deep"
+ },
+ "TtRFBnwQdH1k01vR0hMz": {
+  "name": "Arthur - Energetic American Male Narrator",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 47441,
+  "usage_character_count_1y": 253613252,
+  "descriptive": "excited"
+ },
+ "FSZ4QLofSALZxepAyq63": {
+  "name": "Liam - Energetic, Social Media Creator",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 14886,
+  "usage_character_count_1y": 252371062,
+  "descriptive": "confident"
+ },
+ "iBo5PWT1qLiEyqhM7TrG": {
+  "name": "Liberty X - Transatlantic Global Narration",
+  "accent": "british",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 51164,
+  "usage_character_count_1y": 230475889,
+  "descriptive": "confident"
+ },
+ "6EW6z8IiJRtePnNUNPKW": {
+  "name": "Bill Oxley - English, Clear & Understandable",
+  "accent": "american",
+  "gender": "male",
+  "age": "old",
+  "use_case": "social_media",
+  "cloned_by_count": 99051,
+  "usage_character_count_1y": 228508100,
+  "descriptive": "calm"
+ },
+ "3WqHLnw80rOZqJzW9YRB": {
+  "name": "Daniel - Radio news host",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 66611,
+  "usage_character_count_1y": 225353093,
+  "descriptive": "classy"
+ },
+ "kmSVBPu7loj4ayNinwWM": {
+  "name": "Archie - Social Media Narrator",
+  "accent": "british",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 96267,
+  "usage_character_count_1y": 225048062,
+  "descriptive": "upbeat"
+ },
+ "RolvCZ4e0AkAR2dzyTx0": {
+  "name": "Christopher - optimistic storyteller",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 67106,
+  "usage_character_count_1y": 223165179,
+  "descriptive": "casual"
+ },
+ "4zVVKJJRwoOAAeUwtCQ1": {
+  "name": "Aiden - The Everyday Guy",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 36503,
+  "usage_character_count_1y": 212239570,
+  "descriptive": "excited"
+ },
+ "UaYTS0wayjmO9KD1LR4R": {
+  "name": "Asher - Confident, Charismatic & Playful",
+  "accent": "british",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 116510,
+  "usage_character_count_1y": 203294987,
+  "descriptive": "confident"
+ },
+ "tvWD4i07Hg5L4uEvbxYV": {
+  "name": "Mary - Friendly, Calm, and Clear",
+  "accent": "spanish",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 10853,
+  "usage_character_count_1y": 194435507,
+  "descriptive": "pleasant"
+ },
+ "K7W7zLWeGoxU9YqWoB7A": {
+  "name": "Rachel - Social Media Narrator",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 174369,
+  "usage_character_count_1y": 192443546,
+  "descriptive": "casual"
+ },
+ "rPMkKgdwgIwqv4fXgR6N": {
+  "name": "Tyler – Clear US YouTube Creator Voice",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 112038,
+  "usage_character_count_1y": 187418796,
+  "descriptive": "upbeat"
+ },
+ "fDeOZu1sNd7qahm2fV4k": {
+  "name": "Luna - bubbly BFF bright cheery storytime gossip voice for YouTube ",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 50291,
+  "usage_character_count_1y": 178569831,
+  "descriptive": "chill"
+ },
+ "fIGaHjfrR8KmMy0vGEVJ": {
+  "name": "Larry - High-Energy Social Media Voice for Reels & Shorts",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 110464,
+  "usage_character_count_1y": 165914906,
+  "descriptive": "pleasant"
+ },
+ "sfJopaWaOtauCD3HKX6Q": {
+  "name": "Arthur – Casual Conversational American Male Narrator",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 26926,
+  "usage_character_count_1y": 160137510,
+  "descriptive": "casual"
+ },
+ "mhgBlD8CmCSdwLDOIJpA": {
+  "name": "Pulse – Social Media News, Trending Stories, Viral Headlines Voice",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 69764,
+  "usage_character_count_1y": 158349675,
+  "descriptive": "hyped"
+ },
+ "qxePw1S1QmBgjlU3GIy5": {
+  "name": "Older Joe - Calm Authoritative Narrator",
+  "accent": "british",
+  "gender": "male",
+  "age": "old",
+  "use_case": "social_media",
+  "cloned_by_count": 18606,
+  "usage_character_count_1y": 158004322,
+  "descriptive": "classy"
+ },
+ "vChnJZ1Cu89g2XXumPfT": {
+  "name": "Lara - Natural, Relatable & Engaging",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 65338,
+  "usage_character_count_1y": 153097497,
+  "descriptive": "casual"
+ },
+ "D9Thk1W7FRMgiOhy3zVI": {
+  "name": "Aaron - Monotone tech narrator",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 41155,
+  "usage_character_count_1y": 152947301,
+  "descriptive": "professional"
+ },
+ "S9NKLs1GeSTKzXd9D0Lf": {
+  "name": "Haley Maven - Social Media Bestie",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 40977,
+  "usage_character_count_1y": 141965003,
+  "descriptive": "upbeat"
+ },
+ "PGoKnSD4gKn2aS99wOR2": {
+  "name": "Brian S. - Viral Social Media Narration",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle-aged",
+  "use_case": "social_media",
+  "cloned_by_count": 98299,
+  "usage_character_count_1y": 140056744,
+  "descriptive": "confident"
+ },
+ "EQu48Nbp4OqDxsnYh27f": {
+  "name": "Lucy - Engaging News Reporter",
+  "accent": "british",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 49470,
+  "usage_character_count_1y": 138900444,
+  "descriptive": "professional"
+ },
+ "eBvoGh8YGJn1xokno71w": {
+  "name": "Halley",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 43516,
+  "usage_character_count_1y": 135316869,
+  "descriptive": "upbeat"
+ },
+ "BAdH0bMfq6VleQGLXj38": {
+  "name": "Tessa - Influencer Girl",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 119041,
+  "usage_character_count_1y": 126090226,
+  "descriptive": "upbeat"
+ },
+ "hfqsl1OMbiWsgPpht3el": {
+  "name": "Kai - Clean, Modern, Global",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 46918,
+  "usage_character_count_1y": 125258368,
+  "descriptive": "confident"
+ },
+ "dSByRdUbTGloB7TFA1qD": {
+  "name": "Jon - Catalyst",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 42229,
+  "usage_character_count_1y": 106315092,
+  "descriptive": "confident"
+ },
+ "h2dQOVyUfIDqY2whPOMo": {
+  "name": "Nayva for Hot Topics Social Media - fun, clear, sarcastic energy",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 29936,
+  "usage_character_count_1y": 100737721,
+  "descriptive": "confident"
+ },
+ "WrPknjKhmIXkCONEtG3j": {
+  "name": "Nick",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 48654,
+  "usage_character_count_1y": 98123947,
+  "descriptive": "chill"
+ },
+ "0i0eaL5A0pznTa4q5uxk": {
+  "name": "Nayva for Social Media, e-Learning, Nonfiction How-To, and Corporate Training",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "social_media",
+  "cloned_by_count": 28794,
+  "usage_character_count_1y": 97436887,
+  "descriptive": "pleasant"
+ },
+ "JZ3e95uoTACVf6tXaaEi": {
+  "name": "Johnny - Upbeat Professional American Male",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 18667,
+  "usage_character_count_1y": 97125937,
+  "descriptive": "excited"
+ },
+ "zd1c6qDiwPV3b24VZtor": {
+  "name": "Crystal - Casual conversationalist.",
+  "accent": "south african",
+  "gender": "female",
+  "age": "young",
+  "use_case": "social_media",
+  "cloned_by_count": 4702,
+  "usage_character_count_1y": 94426338,
+  "descriptive": "casual"
+ },
+ "NOpBlnGInO9m6vDvFkFC": {
+  "name": "Spuds Oxley - Grandpa ",
+  "accent": "american",
+  "gender": "male",
+  "age": "old",
+  "use_case": "narrative_story",
+  "cloned_by_count": 3123462,
+  "usage_character_count_1y": 5542694221,
+  "descriptive": "gentle"
+ },
+ "EkK5I93UQWFDigLMpZcX": {
+  "name": "James - Husky, Engaging and Bold",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 2105809,
+  "usage_character_count_1y": 4616271257,
+  "descriptive": "deep"
+ },
+ "wBXNqKUATyqu0RtYt25i": {
+  "name": "Adam - Radio Announcer",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 1694185,
+  "usage_character_count_1y": 3383118537,
+  "descriptive": "deep"
+ },
+ "uju3wxzG5OhpWcoi3SMy": {
+  "name": "Michael C. Vincent - Confident, Expressive",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 1613520,
+  "usage_character_count_1y": 4183244608,
+  "descriptive": "confident"
+ },
+ "NFG5qt843uXKj4pFvR7C": {
+  "name": "Adam Stone - Smooth, Deep and Relaxed",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 1573294,
+  "usage_character_count_1y": 2340934649,
+  "descriptive": "meditative"
+ },
+ "ZthjuvLPty3kTMaNKVKb": {
+  "name": "Peter",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 1444446,
+  "usage_character_count_1y": 3363364715,
+  "descriptive": "confident"
+ },
+ "G17SuINrv2H9FC6nvetn": {
+  "name": "Christopher - Gentle and Trustworthy",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 1390771,
+  "usage_character_count_1y": 4566683368,
+  "descriptive": "calm"
+ },
+ "Z3R5wn05IrDiVCyEkUrK": {
+  "name": "Arabella - Mysterious and Emotive",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "narrative_story",
+  "cloned_by_count": 1095069,
+  "usage_character_count_1y": 2863940938,
+  "descriptive": "gentle"
+ },
+ "lxYfHSkYm1EzQzGhdbfc": {
+  "name": "Jessica Anne Bogart - A VO Professional; now cloned!",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 982848,
+  "usage_character_count_1y": 3044171294,
+  "descriptive": "calm"
+ },
+ "MFZUKuGQUsGJPQjTS4wC": {
+  "name": "Jon - Warm & Grounded Storyteller",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 873996,
+  "usage_character_count_1y": 7334552221,
+  "descriptive": "calm"
+ },
+ "alFofuDn3cOwyoz1i44T": {
+  "name": "Dallin - Positive, Inspiring and Clear",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 841132,
+  "usage_character_count_1y": 2226898731,
+  "descriptive": "calm"
+ },
+ "wyWA56cQNU2KqUW4eCsI": {
+  "name": "Clyde - Full, Diplomatic and Inviting",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 799322,
+  "usage_character_count_1y": 1745121580,
+  "descriptive": "deep"
+ },
+ "NNl6r8mD7vthiJatiJt1": {
+  "name": "Bradford - Expressive and Articulate",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 777922,
+  "usage_character_count_1y": 3313359209,
+  "descriptive": "calm"
+ },
+ "iiidtqDt9FBdT1vfBluA": {
+  "name": "Bill L. Oxley",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 766092,
+  "usage_character_count_1y": 1616985334,
+  "descriptive": "professional"
+ },
+ "EiNlNiXeDU1pqqOPrYMO": {
+  "name": "John Doe - Deep",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 752750,
+  "usage_character_count_1y": 531432208,
+  "descriptive": "deep"
+ },
+ "e5WNhrdI30aXpS2RSGm1": {
+  "name": "Ian Cartwell - Suspense and Mystery",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 710615,
+  "usage_character_count_1y": 1090199482,
+  "descriptive": "modulated"
+ },
+ "kqVT88a5QfII1HNAEPTJ": {
+  "name": "Declan Sage - Wise and Captivating",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 689306,
+  "usage_character_count_1y": 1347039065,
+  "descriptive": "deep"
+ },
+ "j9jfwdrw7BRfcR43Qohk": {
+  "name": "Frederick Surrey - Smooth and Velvety",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 685732,
+  "usage_character_count_1y": 2121686734,
+  "descriptive": "calm"
+ },
+ "auq43ws1oslv0tO4BDa7": {
+  "name": "Adam Stone - Smooth and Relaxed",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 631817,
+  "usage_character_count_1y": 1030880339,
+  "descriptive": "deep"
+ },
+ "bfGb7JTLUnZebZRiFYyq": {
+  "name": "Adam - Distinct, Deep and Engaging",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 628668,
+  "usage_character_count_1y": 1153115718,
+  "descriptive": "deep"
+ },
+ "dtSEyYGNJqjrtBArPCVZ": {
+  "name": "Titan - Deep, Bold, and Powerful",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "narrative_story",
+  "cloned_by_count": 603027,
+  "usage_character_count_1y": 1221001931,
+  "descriptive": "intense"
+ },
+ "XjLkpWUlnhS8i7gGz3lZ": {
+  "name": "David Castlemore - Newsreader and Educator",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 569671,
+  "usage_character_count_1y": 1662887504,
+  "descriptive": "formal"
+ },
+ "dPah2VEoifKnZT37774q": {
+  "name": "Knox Dark - Serious, Deep, and Steady",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 543756,
+  "usage_character_count_1y": 813396392,
+  "descriptive": "serious"
+ },
+ "RILOU7YmBhvwJGDGjNmP": {
+  "name": "Jane - Professional Audiobook Reader",
+  "accent": "british",
+  "gender": "female",
+  "age": "old",
+  "use_case": "narrative_story",
+  "cloned_by_count": 541789,
+  "usage_character_count_1y": 1558535542,
+  "descriptive": "professional"
+ },
+ "ZF6FPAbjXT4488VcRRnw": {
+  "name": "Amelia - Enthusiastic and Expressive",
+  "accent": "british",
+  "gender": "female",
+  "age": "young",
+  "use_case": "narrative_story",
+  "cloned_by_count": 513715,
+  "usage_character_count_1y": 4943189697,
+  "descriptive": "upbeat"
+ },
+ "wAGzRVkxKEs8La0lmdrE": {
+  "name": "Sully - Mature, Deep and Intriguing",
+  "accent": "american",
+  "gender": "male",
+  "age": "old",
+  "use_case": "narrative_story",
+  "cloned_by_count": 495388,
+  "usage_character_count_1y": 1681488132,
+  "descriptive": "deep"
+ },
+ "gUABw7pXQjhjt0kNFBTF": {
+  "name": "Andrew - Smooth, Smart and Clear",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 480993,
+  "usage_character_count_1y": 2400146365,
+  "descriptive": "calm"
+ },
+ "yj30vwTGJxSHezdAGsv9": {
+  "name": "Jessa - Easygoing and Effortless",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "narrative_story",
+  "cloned_by_count": 477215,
+  "usage_character_count_1y": 4003752604,
+  "descriptive": "casual"
+ },
+ "pVnrL6sighQX7hVz89cp": {
+  "name": "Henry - Deep, Professional, and Soothing",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 464288,
+  "usage_character_count_1y": 736211549,
+  "descriptive": "professional"
+ },
+ "GUDYcgRAONiI1nXDcNQQ": {
+  "name": "Milo - Calm, Soothing and Meditative",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 455341,
+  "usage_character_count_1y": 978834494,
+  "descriptive": "relaxed"
+ },
+ "L1aJrPa7pLJEyYlh3Ilq": {
+  "name": "Oliver - Clean, British and Steady",
+  "accent": "british",
+  "gender": "male",
+  "age": "old",
+  "use_case": "narrative_story",
+  "cloned_by_count": 442999,
+  "usage_character_count_1y": 440681743,
+  "descriptive": "mature"
+ },
+ "fCxG8OHm4STbIsWe4aT9": {
+  "name": "Harrison Gale -  Smooth, Rich and Deep",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 429506,
+  "usage_character_count_1y": 427462908,
+  "descriptive": "deep"
+ },
+ "7fbQ7yJuEo56rYjrYaEh": {
+  "name": "John Doe - Gravely, Deep, and Engaging",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 402036,
+  "usage_character_count_1y": 520092391,
+  "descriptive": "calm"
+ },
+ "nzFihrBIvB34imQBuxub": {
+  "name": "Josh - Teacher for Kids",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "narrative_story",
+  "cloned_by_count": 398365,
+  "usage_character_count_1y": 942998308,
+  "descriptive": "pleasant"
+ },
+ "n1PvBOwxb8X6m7tahp2h": {
+  "name": "Michael C. Vincent - Suspenseful Storyteller",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 387254,
+  "usage_character_count_1y": 992136382,
+  "descriptive": "serious"
+ },
+ "HIGUfNOdjuWQwwapnTRW": {
+  "name": "Chuck Miller - Deep, Raspy, American",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 369936,
+  "usage_character_count_1y": 619322554,
+  "descriptive": "raspy"
+ },
+ "7p1Ofvcwsv7UBPoFNcpI": {
+  "name": "Julian - Deep, Rich and Mature",
+  "accent": "british",
+  "gender": "male",
+  "age": "old",
+  "use_case": "narrative_story",
+  "cloned_by_count": 360850,
+  "usage_character_count_1y": 558680842,
+  "descriptive": "mature"
+ },
+ "Dslrhjl3ZpzrctukrQSN": {
+  "name": "Hey Its Brad - Clear Narrator for Documentary",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 360575,
+  "usage_character_count_1y": 985977636,
+  "descriptive": "casual"
+ },
+ "KoVIHoyLDrQyd4pGalbs": {
+  "name": "Autumn Veil - Warm and Reflective",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 358394,
+  "usage_character_count_1y": 609613243,
+  "descriptive": "calm"
+ },
+ "LruHrtVF6PSyGItzMNHS": {
+  "name": "Benjamin - Deep, Warm, Calming",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 347702,
+  "usage_character_count_1y": 395543943,
+  "descriptive": "relaxed"
+ },
+ "6FiCmD8eY5VyjOdG5Zjk": {
+  "name": "Adam - Deep English Story Voice",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 336083,
+  "usage_character_count_1y": 868474573,
+  "descriptive": "calm"
+ },
+ "AeRdCCKzvd23BpJoofzx": {
+  "name": "Nathaniel - Engaging, British and Calm",
+  "accent": "british",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 332558,
+  "usage_character_count_1y": 1015283738,
+  "descriptive": "calm"
+ },
+ "asDeXBMC8hUkhqqL7agO": {
+  "name": "David - Deep, Mature, and Smooth",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 329477,
+  "usage_character_count_1y": 662784570,
+  "descriptive": "deep"
+ },
+ "tZssYepgGaQmegsMEXjK": {
+  "name": "True - Crime & Horror Narrator",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 329208,
+  "usage_character_count_1y": 619554326,
+  "descriptive": "serious"
+ },
+ "pjcYQlDFKMbcOUp6F5GD": {
+  "name": "Brittney - Relaxing, Calm and Meditative",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "narrative_story",
+  "cloned_by_count": 323100,
+  "usage_character_count_1y": 539359717,
+  "descriptive": "calm"
+ },
+ "wevlkhfRsG0ND2D2pQHq": {
+  "name": "Hank - Natural Conversation",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 313043,
+  "usage_character_count_1y": 355325000,
+  "descriptive": "confident"
+ },
+ "T5cu6IU92Krx4mh43osx": {
+  "name": "Bill Oxley - Mature American Male",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 306407,
+  "usage_character_count_1y": 734870783,
+  "descriptive": "relaxed"
+ },
+ "rU18Fk3uSDhmg5Xh41o4": {
+  "name": "Ryan Kurk - Pleasant and Smooth",
+  "accent": "american",
+  "gender": "male",
+  "age": "young",
+  "use_case": "narrative_story",
+  "cloned_by_count": 302941,
+  "usage_character_count_1y": 1186316337,
+  "descriptive": "pleasant"
+ },
+ "qAZH0aMXY8tw1QufPN0D": {
+  "name": "Flint - Deep, Raspy, and Warm",
+  "accent": "american",
+  "gender": "male",
+  "age": "old",
+  "use_case": "narrative_story",
+  "cloned_by_count": 296733,
+  "usage_character_count_1y": 580025072,
+  "descriptive": "husky"
+ },
+ "8Es4wFxsDlHBmFWAOWRS": {
+  "name": "William Shanks - Rich and Deep",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 293328,
+  "usage_character_count_1y": 1267264067,
+  "descriptive": ""
+ },
+ "qSeXEcewz7tA0Q0qk9fH": {
+  "name": "Victoria - Warm, Trustworthy, and Relatable",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 288165,
+  "usage_character_count_1y": 1042627373,
+  "descriptive": "professional"
+ },
+ "cCYjmrGZaI86GUJ7F2Nn": {
+  "name": "David - Audiobook & Documentary",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 287330,
+  "usage_character_count_1y": 451647423,
+  "descriptive": "serious"
+ },
+ "YXpFCvM1S3JbWEJhoskW": {
+  "name": "Wyatt- Wise Rustic Cowboy",
+  "accent": "american",
+  "gender": "male",
+  "age": "old",
+  "use_case": "narrative_story",
+  "cloned_by_count": 274487,
+  "usage_character_count_1y": 274587878,
+  "descriptive": "wise"
+ },
+ "5l5f8iK3YPeGga21rQIX": {
+  "name": "Adeline - Feminine and Conversational",
+  "accent": "american",
+  "gender": "female",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 274100,
+  "usage_character_count_1y": 679566924,
+  "descriptive": ""
+ },
+ "8Ln42OXYupYsag45MAUy": {
+  "name": "Jay Wayne - Wise University Professor",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 270626,
+  "usage_character_count_1y": 777034050,
+  "descriptive": "professional"
+ },
+ "6xPz2opT0y5qtoRh1U1Y": {
+  "name": "Christian - Serious TV Host",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 263964,
+  "usage_character_count_1y": 571719411,
+  "descriptive": "confident"
+ },
+ "C1npRmjB19a6yNkEucvx": {
+  "name": "Arthur – Clear & Engaging American Male Audiobook Narrator",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 259126,
+  "usage_character_count_1y": 591496305,
+  "descriptive": "confident"
+ },
+ "iCrDUkL56s3C8sCRl7wb": {
+  "name": "Hope - Poetic, Romantic and Captivating",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "narrative_story",
+  "cloned_by_count": 248705,
+  "usage_character_count_1y": 575091147,
+  "descriptive": "calm"
+ },
+ "ryn3WBvkCsp4dPZksMIf": {
+  "name": "Brian Overturf",
+  "accent": "american",
+  "gender": "male",
+  "age": "middle_aged",
+  "use_case": "narrative_story",
+  "cloned_by_count": 246942,
+  "usage_character_count_1y": 313959844,
+  "descriptive": "professional"
+ },
+ "uIZsnBL0YK1S5j69bAih": {
+  "name": "Samantha - Emotional, Soft and Intimate",
+  "accent": "american",
+  "gender": "female",
+  "age": "young",
+  "use_case": "narrative_story",
+  "cloned_by_count": 246578,
+  "usage_character_count_1y": 299692806,
+  "descriptive": "relaxed"
+ }
+}
