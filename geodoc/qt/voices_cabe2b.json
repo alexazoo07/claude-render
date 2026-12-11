@@ -1,0 +1,270 @@
+{
+"model": "eleven_multilingual_v2",
+"plain": true,
+"lines": [
+{
+"id": "c3_6__0",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Baréin, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_6__1",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Baréin, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_6__2",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Baréin, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_6__3",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Baréin, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_4__0",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Ruanda, también entra,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_4__1",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Ruanda, también entra,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_4__2",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Ruanda, también entra,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_4__3",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Ruanda, también entra,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_5__0",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Burúndi, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_5__1",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Burúndi, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_5__2",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Burúndi, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_5__3",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Burúndi, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_6__0",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Yibúti, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_6__1",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Yibúti, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_6__2",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Yibúti, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_6__3",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Yibúti, también,",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_5__0",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Las islas Fíyi, también.",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_5__1",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Las islas Fíyi, también.",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_5__2",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Las islas Fíyi, también.",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_5__3",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Las islas Fíyi, también.",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_45__0",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Las islas Fíyi, Eslovenia...",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_45__1",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Las islas Fíyi, Eslovenia...",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_45__2",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Las islas Fíyi, Eslovenia...",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_45__3",
+"voice": "iP95p4xoKVk53GoZ742B",
+"name": "Chris",
+"text": "Las islas Fíyi, Eslovenia...",
+"stability": 0.32,
+"similarity": 0.8,
+"style": 0.45,
+"language": "es",
+"strict": false
+}
+]
+}
