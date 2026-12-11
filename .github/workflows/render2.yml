@@ -111,7 +111,7 @@ jobs:
                 rr=0; npx remotion render build $COMP $f --frames=$p-$q --muted --concurrency=4 --scale=${SCALE:-1} --crf=18 --x264-preset=veryfast --jpeg-quality=92 --log=error ${GL:+--gl=$GL --timeout=300000} && rr=1
               fi
               if [ $rr = 1 ]; then
-                n=$(npx remotion ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $f | tr -d '\r')
+                n=$(npx remotion ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $f | tr -cd '0-9')
                 if [ "$n" = "$(( q - p + 1 ))" ]; then ok=1; break; fi
                 echo "::warning::$f tiene $n fotogramas, se repite"
               fi
@@ -122,7 +122,7 @@ jobs:
             echo "trozo $p-$q ok"
           done
           npx remotion ffmpeg -v error -f concat -safe 0 -i parts/list.txt -c copy seg.mp4
-          n=$(npx remotion ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 seg.mp4 | tr -d '\r')
+          n=$(npx remotion ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 seg.mp4 | tr -cd '0-9')
           [ "$n" = "$(( E - S + 1 ))" ] || { echo "::error::el tramo tiene $n fotogramas"; exit 1; }
           # cifrado: solo quien tiene la clave privada puede abrir el vídeo
           openssl rand -hex 32 > k.txt
