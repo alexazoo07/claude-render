@@ -36,8 +36,8 @@ BLUE = (0.16, 0.40, 0.85); RED = (0.89, 0.20, 0.22); GREEN = (0.22, 0.70, 0.25);
 INK = (0.08, 0.08, 0.1)
 # ---------------------------------------------------------------- utilidades
 def _sc(cr, x, y):
-    if abs(x) < 1e-4: x = 1e-4 if x >= 0 else -1e-4
-    if abs(y) < 1e-4: y = 1e-4 if y >= 0 else -1e-4
+    if abs(x) < 0.03: x = 0.03 if x >= 0 else -0.03
+    if abs(y) < 0.03: y = 0.03 if y >= 0 else -0.03
     cr.scale(x, y)
 def cl(x, a=0., b=1.): return a if x < a else b if x > b else x
 def sm(x): x = cl(x); return x * x * (3 - 2 * x)
