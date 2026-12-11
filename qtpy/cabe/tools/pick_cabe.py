@@ -35,7 +35,10 @@ for lid, L in S.items():
         try: sc += 0.015 * min(6, (_st(a.astype('float64')) or {'sd_st': 0})['sd_st'])   # premia la entonacion
         except Exception: pass
         if best is None or sc > best[0]: best = (sc, p, txt, sim)
-    a = trim(load(best[1], SR))
+    if L.get('who', 'narr') == 'narr':   # el faraon va acelerado x1,18 (como en la skill)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', best[1], '-af', 'atempo=1.18', '/tmp/_fast.wav'])
+        a = trim(load('/tmp/_fast.wav', SR))
+    else: a = trim(load(best[1], SR))
     with wave.open(P + f'voice/{lid}.wav', 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(a, -1, 1) * 32767).astype('<i2').tobytes())
     a16 = load(P + f'voice/{lid}.wav', 16000)
