@@ -59,6 +59,12 @@ def check(job_path):
         except Exception as e: r['tts'] = str(e)[:120]
         res[vid] = r; print(vid, r)
     json.dump(res, open(f'{OUT}/check.json', 'w'), indent=1)
+def usage(job_path=None):
+    # saldo de créditos (no gasta nada)
+    sub = req('GET', '/v1/user/subscription')
+    u = {k: sub.get(k) for k in ['tier', 'character_count', 'character_limit', 'next_character_count_reset_unix']}
+    print('USAGE', json.dumps(u)); json.dump(u, open(f'{OUT}/usage.json', 'w'))
+    if job_path: check(job_path)
 def addv(job_path):
     for o, vid, name in json.load(open(job_path))['add']:
         try: print(vid, req('POST', f'/v1/voices/add/{o}/{vid}', {'new_name': name[:40]}))
@@ -124,4 +130,4 @@ if __name__ == '__main__':
     if not KEY: sys.exit('ELEVENLABS_API_KEY secret missing')
     print('key length', len(KEY))
     m = sys.argv[1]
-    {'list': lambda: list_voices(), 'check': lambda: check(sys.argv[2]), 'add': lambda: addv(sys.argv[2])}.get(m, lambda: tts(sys.argv[2]))()
+    {'list': lambda: list_voices(), 'check': lambda: check(sys.argv[2]), 'add': lambda: addv(sys.argv[2]), 'usage': lambda: usage(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else None)}.get(m, lambda: tts(sys.argv[2]))()
