@@ -42,6 +42,27 @@ def list_voices():
     except Exception as e: print('models err', e)
     try: print('subscription', req('GET', '/v1/user/subscription').get('tier'))
     except Exception: pass
+
+def check(job_path):
+    # para cada voice_id: ¿existe en la cuenta?, ¿está en la biblioteca (dueño)?, ¿funciona TTS directo?
+    ids = json.load(open(job_path))['voices']; res = {}
+    for vid in ids:
+        r = {}
+        try: r['get'] = req('GET', f'/v1/voices/{vid}').get('name')
+        except Exception as e: r['get'] = None
+        try:
+            sv = req('GET', f'/v1/shared-voices?page_size=5&search={vid}').get('voices', [])
+            r['shared'] = [(x.get('public_owner_id'), x.get('voice_id'), x.get('name')) for x in sv if x.get('voice_id') == vid]
+        except Exception as e: r['shared'] = str(e)[:80]
+        try:
+            raw(f'/v1/text-to-speech/{vid}?output_format=mp3_22050_32', {'text': 'Hi.', 'model_id': 'eleven_flash_v2_5'}); r['tts'] = True
+        except Exception as e: r['tts'] = str(e)[:120]
+        res[vid] = r; print(vid, r)
+    json.dump(res, open(f'{OUT}/check.json', 'w'), indent=1)
+def addv(job_path):
+    for o, vid, name in json.load(open(job_path))['add']:
+        try: print(vid, req('POST', f'/v1/voices/add/{o}/{vid}', {'new_name': name[:40]}))
+        except Exception as e: print('add fail', vid, e)
 def tts(job_path):
     job = json.load(open(job_path)); model = job.get('model', 'eleven_v3')
     for ln in job['lines']:
@@ -102,4 +123,5 @@ def tts(job_path):
 if __name__ == '__main__':
     if not KEY: sys.exit('ELEVENLABS_API_KEY secret missing')
     print('key length', len(KEY))
-    list_voices() if sys.argv[1] == 'list' else tts(sys.argv[2])
+    m = sys.argv[1]
+    {'list': lambda: list_voices(), 'check': lambda: check(sys.argv[2]), 'add': lambda: addv(sys.argv[2])}.get(m, lambda: tts(sys.argv[2]))()
