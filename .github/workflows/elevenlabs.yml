@@ -5,6 +5,7 @@ on:
       mode: {description: 'list | tts', required: true, default: 'list'}
       job: {description: 'path of job json (tts mode)', required: false, default: ''}
       tag: {description: 'output folder name', required: true, default: 'voices'}
+      cuenta: {description: 'Cuenta de ElevenLabs: 2 = nueva (ELEVENLABS_API_KEY_2), 1 = vieja', required: false, default: '2'}
 permissions:
   contents: write
 jobs:
@@ -14,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: ElevenLabs
         env:
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ inputs.cuenta == '1' && secrets.ELEVENLABS_API_KEY || secrets.ELEVENLABS_API_KEY_2 }}
         run: python3 elevenlabs/elevenlabs.py ${{ inputs.mode }} ${{ inputs.job }}
       - name: Push result to branch elevenlabs-out
         run: |
