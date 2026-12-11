@@ -42,7 +42,7 @@ jobs:
         working-directory: geodoc
         env: {PEXELS_API_KEY: "${{ secrets.PEXELS_API_KEY }}", PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}"}
         run: |
-          if [ "${{ needs.cfg.outputs.mode }}" = script ]; then export ELEVENLABS_API_KEY="${{ secrets.ELEVENLABS_API_KEY }}"; pip install -q scipy && python3 -I tools/cloud/${{ needs.cfg.outputs.args }};
+          if [ "${{ needs.cfg.outputs.mode }}" = script ]; then export ELEVENLABS_API_KEY="${{ secrets.ELEVENLABS_API_KEY }}"; if grep -q '"cuenta": *"2"' job.json; then export ELEVENLABS_API_KEY="${{ secrets.ELEVENLABS_API_KEY_2 }}"; echo "cuenta 2"; fi; pip install -q scipy && python3 -I tools/cloud/${{ needs.cfg.outputs.args }};
           elif [ "${{ needs.cfg.outputs.mode }}" = discover ]; then python3 -I tools/assets/discover.py public/work/${{ needs.cfg.outputs.project }} --per 6 ${{ needs.cfg.outputs.args }};
           else python3 -I tools/assets/fetch.py public/work/${{ needs.cfg.outputs.project }} ${{ needs.cfg.outputs.args }}; fi
       - name: commit
