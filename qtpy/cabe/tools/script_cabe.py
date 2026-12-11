@@ -1,7 +1,8 @@
 """guion del video (narrador + cameos) -> data/script.json + trabajos de voz pa la nube"""
 import json
 P = '/home/claude/cabe/'
-NARR = 'Nh2zY9kknu6z4pZy6FhD'; NARR_OWN = 'e9a6840c69b79812b77ea81fa11d55aaf80dcf1938fa0137bf7f514f67f75c99'   # David Martin (castellano, el mas clonado)
+NARR = 'iP95p4xoKVk53GoZ742B'  # Chris (premade, ingles americano, conversacional) hablando en español; antes David Martin
+NARR_OLD = 'Nh2zY9kknu6z4pZy6FhD'; NARR_OWN = 'e9a6840c69b79812b77ea81fa11d55aaf80dcf1938fa0137bf7f514f67f75c99'   # David Martin (castellano, el mas clonado)
 JOHNNY = ('HMCmDsbKeaSZp5LMOYKR', 'f0e1fd536a9dca30b2f54eb12423d3f545648a33acff0582990f2bbac8678833')       # voz de la cara de españa
 MEXV = ('qRUgOhnxGASxirG4fKjv', '7c2a80aa98da239bbf29009bf72c194b3717bf9971f3613e7c914c76db7f3bca')
 LUIZ = ('BtpRfPpxFVRP0vhn1qSr', None); MARCEL = ('I1T6PEfqPxl45yKRN4aS', None); LORD = ('erjfZbWOeOlXoejyglLN', None)
@@ -47,16 +48,16 @@ N = [
  ('c3_3', ('c', 3, 3), 'Israel: casi noventa y nueve.'),
  ('c3_4', ('c', 3, 4), 'Catar, el del Mundial... no cabe.'),
  ('c3_5', ('c', 3, 5), 'Pero Singapur, una ciudad entera, sí.'),
- ('c3_6', ('c', 3, 6), 'Baréin,'),
+ ('c3_6', ('c', 3, 6), 'Baréin, también,'),
  ('c3_7', ('c', 3, 7), 'y Maldivas: noventa y nueve coma dos por ciento.'),
  ('r4', ('r', 4), 'Ronda cinco: África.'),
  ('c4_0', ('c', 4, 0), 'Argelia, el país más grande de África: casi cinco Españas. No cabe.'),
  ('c4_1', ('c', 4, 1), 'Túnez, entra.'),
  ('c4_2', ('c', 4, 2), 'Senegal también: setenta y uno por ciento.'),
  ('c4_3', ('c', 4, 3), 'Guinea Ecuatorial, el único país de África donde se habla español.'),
- ('c4_4', ('c', 4, 4), 'Ruanda,'),
- ('c4_5', ('c', 4, 5), 'Burundi,'),
- ('c4_6', ('c', 4, 6), 'Yibuti,'),
+ ('c4_4', ('c', 4, 4), 'Ruanda, también entra,'),
+ ('c4_5', ('c', 4, 5), 'Burúndi, también,'),
+ ('c4_6', ('c', 4, 6), 'Yibúti, también,'),
  ('c4_7', ('c', 4, 7), 'y Lesoto, un país entero rodeado por Sudáfrica. Noventa y ocho por ciento.'),
  ('c4_8', ('c', 4, 8), '¿Gambia? Por solo mil cuatrocientos kilómetros cuadrados... no cabe.'),
  ('c4_9', ('c', 4, 9), 'Cabo Verde, sí.'),
@@ -66,7 +67,7 @@ N = [
  ('c5_2', ('c', 5, 2), 'Irlanda: ochenta y siete por ciento.'),
  ('c5_3', ('c', 5, 3), 'Sri Lanka... no cabe, ¡por poco más de tres mil kilómetros cuadrados!'),
  ('c5_4', ('c', 5, 4), 'Taiwán, sí.'),
- ('c5_5', ('c', 5, 5), 'Fiyi, también.'),
+ ('c5_5', ('c', 5, 5), 'Las islas Fíyi, también.'),
  ('c5_6', ('c', 5, 6), 'Jamaica... ¡otra vez por los pelos! No cabe.'),
  ('c5_7', ('c', 5, 7), 'Y Chipre cierra la ronda: ¡noventa y nueve coma nueve siete por ciento! Quedan ciento cincuenta y nueve kilómetros cuadrados.'),
  ('r6', ('r', 6), 'Ronda final: del más pequeño al más grande. ¿Hasta dónde llegamos?'),
@@ -79,7 +80,7 @@ N = [
  ('c6_34', ('c', 6, 34), 'Líbano, Kosovo, Jamaica.'),
  ('c6_38', ('c', 6, 38), 'Catar, que antes no cabía, ahora entra de sobra.'),
  ('c6_41', ('c', 6, 41), 'Cuarenta y dos países, y solo un veintinueve por ciento. Y tú, ¿cuántos dijiste?'),
- ('c6_45', ('c', 6, 45), 'Fiyi, Eslovenia...'),
+ ('c6_45', ('c', 6, 45), 'Las islas Fíyi, Eslovenia...'),
  ('c6_47', ('c', 6, 47), 'Con El Salvador, pasamos de la mitad.'),
  ('c6_50', ('c', 6, 50), 'Yibuti, Macedonia del Norte...'),
  ('c6_52', ('c', 6, 52), 'Ruanda, el país de las mil colinas: setenta y cuatro por ciento.'),
@@ -111,14 +112,14 @@ json.dump({'lines': lines, 'order': [x[0] for x in N] + [x[0] for x in K]}, open
 # trabajos de voz
 job = {'model': 'eleven_multilingual_v2', 'plain': True, 'lines': []}
 for i, a, txt in N:
-    for k in range(2):
-        job['lines'].append({'id': f'{i}__{k}', 'voice': NARR, 'owner': NARR_OWN if (i == 'h1' and k == 0) else None, 'name': 'David Martin', 'text': txt,
-                             'stability': 0.42, 'similarity': 0.8, 'style': 0.3, 'language': 'es', 'strict': False})
-for i, a, show, tts, v, who, lang in K:
+    for k in range(3):
+        job['lines'].append({'id': f'{i}__{k}', 'voice': NARR, 'owner': None, 'name': 'Chris', 'text': txt,
+                             'stability': 0.32, 'similarity': 0.8, 'style': 0.45, 'language': 'es', 'strict': False})
+for i, a, show, tts, v, who, lang in []:   # cameos: se quedan las tomas de antes
     for k in range(2):
         job['lines'].append({'id': f'{i}__{k}', 'voice': v[0], 'owner': v[1] if k == 0 else None, 'name': i, 'text': tts,
                              'stability': 0.35, 'similarity': 0.8, 'style': 0.55, 'language': lang, 'strict': False})
 for l in job['lines']:
     if l['owner'] is None: l.pop('owner')
-json.dump(job, open('/home/claude/claude-render/geodoc/qt/voices_cabe.json', 'w'), ensure_ascii=False, indent=0)
+json.dump(job, open('/home/claude/claude-render/geodoc/qt/voices_cabe2.json', 'w'), ensure_ascii=False, indent=0)
 print(len(job['lines']), 'tomas,', sum(len(l['text']) for l in job['lines']), 'caracteres')

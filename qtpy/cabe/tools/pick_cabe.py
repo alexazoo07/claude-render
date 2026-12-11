@@ -17,19 +17,23 @@ def trim(a):
     env = np.convolve(np.abs(a), np.ones(480) / 480, 'same'); idx = np.where(env > 10 ** (-42 / 20))[0]
     if not len(idx): return a
     return a[max(0, idx[0] - int(0.03 * SR)): min(len(a), idx[-1] + int(0.08 * SR))]
-words, rep = {}, {}
+words = json.load(open(P + 'out/words.json')) if os.path.exists(P + 'out/words.json') else {}
+rep = {}
+import sys as _s; _s.path.insert(0, P + 'tools'); from voz_stats import stats as _st
 for lid, L in S.items():
     takes = sorted(glob.glob(f'{SRC}/{lid}__*.mp3'))
-    if not takes: print('FALTA', lid); continue
+    if not takes: continue   # cameos: se quedan como estaban
     best = None
     for p in takes:
         a = load(p, 16000)
         lang = L.get('lang', 'es')
-        segs, info = m.transcribe(a, language=lang if lang in ('es', 'pt', 'fr') else None, beam_size=2)
+        segs, info = m.transcribe(a, language=lang if lang in ('es', 'pt', 'fr') else None, beam_size=1)
         txt = ' '.join(s.text for s in segs)
         sim = difflib.SequenceMatcher(None, norm(L.get('tts', L['text'])), norm(txt)).ratio()
         d = len(a) / 16000
         sc = sim - 0.02 * max(0, d - (0.4 + len(L.get('tts', L['text'])) * 0.075))   # castiga tomas lentas
+        try: sc += 0.015 * min(6, (_st(a.astype('float64')) or {'sd_st': 0})['sd_st'])   # premia la entonacion
+        except Exception: pass
         if best is None or sc > best[0]: best = (sc, p, txt, sim)
     a = trim(load(best[1], SR))
     with wave.open(P + f'voice/{lid}.wav', 'wb') as w:
