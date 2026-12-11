@@ -1,0 +1,137 @@
+{
+"model": "eleven_v4",
+"lines": [
+{
+"id": "thunder",
+"sfx": "Loud cracking thunder clap close by, then rumbling, cinematic",
+"dur": 4,
+"infl": 0.55
+},
+{
+"id": "rain",
+"sfx": "Steady heavy rain falling at night outside an old building, loopable ambience",
+"dur": 8,
+"infl": 0.55
+},
+{
+"id": "creak",
+"sfx": "Old wooden door slowly creaking open, haunted house",
+"dur": 2.5,
+"infl": 0.55
+},
+{
+"id": "slam",
+"sfx": "Heavy wooden door slamming shut hard, echo in a hallway",
+"dur": 1.5,
+"infl": 0.55
+},
+{
+"id": "bell",
+"sfx": "Single ding of a brass hotel reception desk bell, clear and bright",
+"dur": 1.5,
+"infl": 0.55
+},
+{
+"id": "phone",
+"sfx": "Smartphone ringing with a cheerful upbeat ringtone melody, loud in a quiet room",
+"dur": 3,
+"infl": 0.55
+},
+{
+"id": "ghost",
+"sfx": "Spooky ghostly whoosh with a low eerie moan, cartoon haunted house",
+"dur": 2.5,
+"infl": 0.55
+},
+{
+"id": "grab",
+"sfx": "Cartoon ghost hands grabbing, quick spooky swoosh with a muffled thud",
+"dur": 1.2,
+"infl": 0.55
+},
+{
+"id": "slurp",
+"sfx": "Cartoon character being sucked down into the floor, gooey slurp and plop",
+"dur": 1.5,
+"infl": 0.55
+},
+{
+"id": "mirror",
+"sfx": "Magical glassy shimmer whoosh, someone pulled into a mirror, glass ring",
+"dur": 2,
+"infl": 0.55
+},
+{
+"id": "stone",
+"sfx": "Stone crackling and hardening, rock grinding, cartoon petrify effect",
+"dur": 2,
+"infl": 0.55
+},
+{
+"id": "eat",
+"sfx": "Cartoon character eating quickly, crunchy munching and a gulp",
+"dur": 1.5,
+"infl": 0.55
+},
+{
+"id": "candles",
+"sfx": "Several candles blown out by a sudden gust of wind, whoosh then silence",
+"dur": 2,
+"infl": 0.55
+},
+{
+"id": "lid",
+"sfx": "Wooden barrel lid popping off, cartoon pop and wooden clatter",
+"dur": 1,
+"infl": 0.55
+},
+{
+"id": "cloth",
+"sfx": "Blanket pulled off quickly, fabric whoosh",
+"dur": 1,
+"infl": 0.55
+},
+{
+"id": "horde",
+"sfx": "Crowd of cartoon ghosts wailing and moaning, rushing towards the camera",
+"dur": 5,
+"infl": 0.55
+},
+{
+"id": "poof",
+"sfx": "Cartoon magic poof puff of smoke with a sparkle",
+"dur": 1,
+"infl": 0.55
+},
+{
+"id": "sunrise",
+"sfx": "Bright magical choir swell with shimmering chimes, sunrise reveal, triumphant",
+"dur": 4,
+"infl": 0.55
+},
+{
+"id": "cheer",
+"sfx": "Short triumphant cartoon victory fanfare with horns",
+"dur": 3,
+"infl": 0.55
+},
+{
+"id": "sting",
+"sfx": "Comedic ominous orchestral sting, dun dun dunnn",
+"dur": 2.5,
+"infl": 0.55
+},
+{
+"id": "out",
+"sfx": "Dramatic deep hit with a reversed whoosh, elimination stinger",
+"dur": 1.5,
+"infl": 0.55
+},
+{
+"id": "chomp",
+"sfx": "Cartoon wall chomping, big bite with a gulp",
+"dur": 1.2,
+"infl": 0.55
+}
+]
+}
