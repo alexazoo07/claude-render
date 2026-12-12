@@ -113,7 +113,7 @@ const TopTitle: React.FC<{f: number; a: number; b: number; l1: string; l2?: stri
 
 // ---------- bocadillo ----------
 const Bubble: React.FC<{f: number; id: string; x: number; y: number; side?: 1 | -1}> = ({f, id, x, y, side = 1}) => {
-	const a = st(id) - 4, b = en(id) + 40;
+	const a = st(id) - 4, b = en(id) + 14;
 	const p = pop(f, a, 12) * fade(f, a, b, 8);
 	if (p <= 0) return null;
 	const text = T[id].text.replace(/\[[^\]]*\]\s*/g, '');
