@@ -133,7 +133,6 @@ export const Headdress: React.FC<IP> = (p) => (
 export const Cape: React.FC<IP & {wave: number}> = ({wave, ...p}) => (
 	<G {...p}><path d={`M-34 -34 L34 -34 Q${60 + wave * 8} 30 ${74 + wave * 10} 92 Q${20 + wave * 6} ${104 + wave * 4} 0 96 Q${-20 - wave * 6} ${104 - wave * 4} ${-74 - wave * 10} 92 Q${-60 - wave * 8} 30 -34 -34Z`} fill="#ee4646" stroke={INK} strokeWidth={6} strokeLinejoin="round" /><path d="M-30 -30 H30" stroke="#FFD23F" strokeWidth={10} strokeLinecap="round" /></G>
 );
-);
 export const Shades: React.FC<IP> = (p) => (
 	<G {...p}><path d="M-60 -6 H60" stroke={INK} strokeWidth={7} /><rect x={-58} y={-10} width={48} height={30} rx={12} fill={INK} /><rect x={10} y={-10} width={48} height={30} rx={12} fill={INK} /><path d="M-48 -2 l14 0" stroke="#fff" strokeWidth={5} strokeLinecap="round" /></G>
 );
