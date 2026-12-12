@@ -472,6 +472,8 @@ def draw_nocabe_overlay(cr, cam, t, it):
 def hud(cr, t, r, dim=0.):
     if r is None: return
     A = cl((t - r['t0'] - 0.6) / 0.4) if r.get('show_hud', True) else 0
+    ri = ROUNDS.index(r)
+    if ri + 1 < len(ROUNDS): A *= cl((ROUNDS[ri + 1]['t0'] - 0.05 - t) / 0.45)   # se va suave antes de la ronda siguiente
     if A <= 0: return
     # arriba izquierda: ronda
     lab = r['tag']; nm = r['name']
