@@ -1,0 +1,427 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.26,
+  "text": " Estados Unidos tiene Mattel, Hasbro y Fisher Price.",
+  "words": [
+   {
+    "w": " Estados",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": " Unidos",
+    "s": 0.48,
+    "e": 0.78
+   },
+   {
+    "w": " tiene",
+    "s": 0.78,
+    "e": 1.06
+   },
+   {
+    "w": " Mattel,",
+    "s": 1.06,
+    "e": 1.6
+   },
+   {
+    "w": " Hasbro",
+    "s": 1.86,
+    "e": 2.2
+   },
+   {
+    "w": " y",
+    "s": 2.2,
+    "e": 2.46
+   },
+   {
+    "w": " Fisher",
+    "s": 2.46,
+    "e": 2.76
+   },
+   {
+    "w": " Price.",
+    "s": 2.76,
+    "e": 3.26
+   }
+  ]
+ },
+ {
+  "start": 3.62,
+  "end": 5.04,
+  "text": " Canadá tiene Spin Master.",
+  "words": [
+   {
+    "w": " Canadá",
+    "s": 3.62,
+    "e": 3.96
+   },
+   {
+    "w": " tiene",
+    "s": 3.96,
+    "e": 4.26
+   },
+   {
+    "w": " Spin",
+    "s": 4.26,
+    "e": 4.54
+   },
+   {
+    "w": " Master.",
+    "s": 4.54,
+    "e": 5.04
+   }
+  ]
+ },
+ {
+  "start": 5.4,
+  "end": 6.92,
+  "text": " México tiene Mi Alegria.",
+  "words": [
+   {
+    "w": " México",
+    "s": 5.4,
+    "e": 5.74
+   },
+   {
+    "w": " tiene",
+    "s": 5.74,
+    "e": 6.12
+   },
+   {
+    "w": " Mi",
+    "s": 6.12,
+    "e": 6.38
+   },
+   {
+    "w": " Alegria.",
+    "s": 6.38,
+    "e": 6.92
+   }
+  ]
+ },
+ {
+  "start": 7.38,
+  "end": 8.62,
+  "text": " Brasil tiene Estrela.",
+  "words": [
+   {
+    "w": " Brasil",
+    "s": 7.38,
+    "e": 7.64
+   },
+   {
+    "w": " tiene",
+    "s": 7.64,
+    "e": 8.02
+   },
+   {
+    "w": " Estrela.",
+    "s": 8.02,
+    "e": 8.62
+   }
+  ]
+ },
+ {
+  "start": 8.98,
+  "end": 10.18,
+  "text": " España tiene Famosa.",
+  "words": [
+   {
+    "w": " España",
+    "s": 8.98,
+    "e": 9.22
+   },
+   {
+    "w": " tiene",
+    "s": 9.22,
+    "e": 9.56
+   },
+   {
+    "w": " Famosa.",
+    "s": 9.56,
+    "e": 10.18
+   }
+  ]
+ },
+ {
+  "start": 10.44,
+  "end": 11.6,
+  "text": " Francia tiene Smoby.",
+  "words": [
+   {
+    "w": " Francia",
+    "s": 10.44,
+    "e": 10.8
+   },
+   {
+    "w": " tiene",
+    "s": 10.8,
+    "e": 11.1
+   },
+   {
+    "w": " Smoby.",
+    "s": 11.1,
+    "e": 11.6
+   }
+  ]
+ },
+ {
+  "start": 12.06,
+  "end": 13.52,
+  "text": " Reino Unido tiene Meccano.",
+  "words": [
+   {
+    "w": " Reino",
+    "s": 12.06,
+    "e": 12.26
+   },
+   {
+    "w": " Unido",
+    "s": 12.26,
+    "e": 12.56
+   },
+   {
+    "w": " tiene",
+    "s": 12.56,
+    "e": 12.84
+   },
+   {
+    "w": " Meccano.",
+    "s": 12.84,
+    "e": 13.52
+   }
+  ]
+ },
+ {
+  "start": 13.76,
+  "end": 15.14,
+  "text": " Italia tiene Clementoni.",
+  "words": [
+   {
+    "w": " Italia",
+    "s": 13.76,
+    "e": 14.08
+   },
+   {
+    "w": " tiene",
+    "s": 14.08,
+    "e": 14.46
+   },
+   {
+    "w": " Clementoni.",
+    "s": 14.46,
+    "e": 15.14
+   }
+  ]
+ },
+ {
+  "start": 15.54,
+  "end": 17.8,
+  "text": " Alemania tiene Playmobil y Ravensburger.",
+  "words": [
+   {
+    "w": " Alemania",
+    "s": 15.54,
+    "e": 15.88
+   },
+   {
+    "w": " tiene",
+    "s": 15.88,
+    "e": 16.24
+   },
+   {
+    "w": " Playmobil",
+    "s": 16.24,
+    "e": 16.82
+   },
+   {
+    "w": " y",
+    "s": 16.82,
+    "e": 17.12
+   },
+   {
+    "w": " Ravensburger.",
+    "s": 17.12,
+    "e": 17.8
+   }
+  ]
+ },
+ {
+  "start": 18.2,
+  "end": 19.38,
+  "text": " Dinamarca tiene Lego.",
+  "words": [
+   {
+    "w": " Dinamarca",
+    "s": 18.2,
+    "e": 18.74
+   },
+   {
+    "w": " tiene",
+    "s": 18.74,
+    "e": 19.04
+   },
+   {
+    "w": " Lego.",
+    "s": 19.04,
+    "e": 19.38
+   }
+  ]
+ },
+ {
+  "start": 19.74,
+  "end": 20.78,
+  "text": " Suecia tiene Brio.",
+  "words": [
+   {
+    "w": " Suecia",
+    "s": 19.74,
+    "e": 20.14
+   },
+   {
+    "w": " tiene",
+    "s": 20.14,
+    "e": 20.46
+   },
+   {
+    "w": " Brio.",
+    "s": 20.46,
+    "e": 20.78
+   }
+  ]
+ },
+ {
+  "start": 21.24,
+  "end": 22.86,
+  "text": " Hungría tiene el Cubo de Rubik.",
+  "words": [
+   {
+    "w": " Hungría",
+    "s": 21.24,
+    "e": 21.6
+   },
+   {
+    "w": " tiene",
+    "s": 21.6,
+    "e": 21.82
+   },
+   {
+    "w": " el",
+    "s": 21.82,
+    "e": 22.14
+   },
+   {
+    "w": " Cubo",
+    "s": 22.14,
+    "e": 22.36
+   },
+   {
+    "w": " de",
+    "s": 22.36,
+    "e": 22.52
+   },
+   {
+    "w": " Rubik.",
+    "s": 22.52,
+    "e": 22.86
+   }
+  ]
+ },
+ {
+  "start": 23.24,
+  "end": 24.5,
+  "text": " China tiene Pop Mart.",
+  "words": [
+   {
+    "w": " China",
+    "s": 23.24,
+    "e": 23.56
+   },
+   {
+    "w": " tiene",
+    "s": 23.56,
+    "e": 23.9
+   },
+   {
+    "w": " Pop",
+    "s": 23.9,
+    "e": 24.2
+   },
+   {
+    "w": " Mart.",
+    "s": 24.2,
+    "e": 24.5
+   }
+  ]
+ },
+ {
+  "start": 24.88,
+  "end": 27.44,
+  "text": " Japón tiene Bandai y Takara Tomy.",
+  "words": [
+   {
+    "w": " Japón",
+    "s": 24.88,
+    "e": 25.3
+   },
+   {
+    "w": " tiene",
+    "s": 25.3,
+    "e": 25.6
+   },
+   {
+    "w": " Bandai",
+    "s": 25.6,
+    "e": 26.22
+   },
+   {
+    "w": " y",
+    "s": 26.22,
+    "e": 26.46
+   },
+   {
+    "w": " Takara",
+    "s": 26.46,
+    "e": 26.94
+   },
+   {
+    "w": " Tomy.",
+    "s": 26.94,
+    "e": 27.44
+   }
+  ]
+ },
+ {
+  "start": 27.44,
+  "end": 29.3,
+  "text": " Y Australia tiene Moose Toys.",
+  "words": [
+   {
+    "w": " Y",
+    "s": 27.44,
+    "e": 27.76
+   },
+   {
+    "w": " Australia",
+    "s": 27.76,
+    "e": 28.24
+   },
+   {
+    "w": " tiene",
+    "s": 28.24,
+    "e": 28.64
+   },
+   {
+    "w": " Moose",
+    "s": 28.64,
+    "e": 29.02
+   },
+   {
+    "w": " Toys.",
+    "s": 29.02,
+    "e": 29.3
+   }
+  ]
+ }
+]
