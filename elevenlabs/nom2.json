@@ -1,0 +1,717 @@
+{
+ "model": "eleven_v4",
+ "full_audio": true,
+ "lines": [
+  {
+   "id": "c1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Justo al lado está Chile. Y aquí nadie se pone de acuerdo.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "c2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Una teoría dice que viene del aimara «chilli»: donde se acaba la tierra. Otra, del quechua «chiri», que significa frío.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "c3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Así que si gana la segunda... Chile sería un cubito de hielo de cuatro mil kilómetros.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "c4",
+   "voice": "ClNifCEVq1smkl4M3aTk",
+   "text": "[tiritando] ¡Brrr! ¡Se me congelaron hasta las empanadas!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "c5",
+   "voice": "jbWMqMKDKL7X0v1DXTHH",
+   "text": "[riendo] ¡Jajaja, abrigate, che!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "u1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Cruzamos el Río de la Plata hasta Uruguay. Su nombre viene del guaraní.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "u2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "La versión más bonita, la del poeta Juan Zorrilla de San Martín, dice que significa «río de los pájaros pintados».",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "u3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Y si fuera verdad... Uruguay estaría lleno de pájaros de todos los colores.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "u4",
+   "voice": "5da4nOCHLuswM3TyAUSo",
+   "text": "[contento] ¡Ta, qué lindo! Pero me están dejando todo pintado, bo.",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "p1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Subimos a Paraguay, otro nombre guaraní con varias teorías.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "p2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Hay quien dice que es el río de los payaguás, un pueblo indígena. Pero el jesuita Antonio Ruiz de Montoya lo tradujo como «río coronado».",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "p3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Y un río con corona... merece un país con corona.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "p4",
+   "voice": "rooCDyI2p1wGjgC5O5lH",
+   "text": "[orgulloso] ¡Ahora sí! ¡Soy el rey de Sudamérica!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "p5",
+   "voice": "6SWw02PF6uT1nNAXGqB8",
+   "text": "[burlón] ¿Rey? ¿Rey de qué, si no tienes ni playa?",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "b1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Al lado está Bolivia, y este es fácil: lleva el nombre de Simón Bolívar, el Libertador.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "b2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "De hecho, al principio se iba a llamar «República Bolívar». Hasta que alguien dijo: si de Rómulo viene Roma, de Bolívar viene Bolivia.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "b3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Así que si Bolivia fuera lo que dice su nombre... sería el mismísimo Bolívar.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "b4",
+   "voice": "w1rsvPqUG3rlqfR8qlTU",
+   "text": "[solemne] ¡Libertad! ...Y una salteñita, por favor.",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "e1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Seguimos hacia Perú. Y lo curioso es que su nombre... ni siquiera viene de Perú.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "e2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Viene de Birú, un cacique que vivía en Panamá. Los españoles que bajaban desde allí llamaron Birú a todas las tierras del sur... y acabó siendo Perú.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "e3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Así que si Perú fuera lo que dice su nombre... estaría en Panamá.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "e4",
+   "voice": "rf1sPkRymUVJ1nQTuNAm",
+   "text": "[confundido] ¿Y yo qué hago aquí? ¡Mi ceviche se quedó en Lima, pues!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "q1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Ecuador es el más literal de todos: se llama así porque lo cruza la línea del ecuador.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "q2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Una parte del país está en el hemisferio norte... y la otra, en el sur.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "q3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Si fuera lo que dice su nombre, sería solo eso: una línea gigante dándole la vuelta al mundo.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "q4",
+   "voice": "DZksvRcjbVkbnIwYVMEQ",
+   "text": "[pensativo] Oiga, ¿entonces el verano me toca en junio o en diciembre?",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "o1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Colombia homenajea a Cristóbal Colón. El detalle es que Colón... nunca pisó Colombia.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "o2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Llegó a Venezuela, a Panamá, a Honduras... pero a Colombia, nunca.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "o3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Si fuera lo que dice su nombre, Colombia estaría rodeada de carabelas... buscando a Colón.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "o4",
+   "voice": "FA1FBP9TKxnBiw45fHmS",
+   "text": "[ofendido] ¡Me puso el nombre y ni una visita, parce!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "r1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Bajamos a Brasil. Su nombre viene de un árbol: el palo brasil, con una madera tan roja que parecía una brasa.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "r2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Los portugueses lo talaron tanto, que el árbol terminó dándole nombre al país entero.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "r3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Así que si Brasil fuera lo que dice su nombre... sería una brasa gigante.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "r4",
+   "voice": "6SWw02PF6uT1nNAXGqB8",
+   "text": "[asustado] ¡Ai, ai, ai, que me quemo! ¡Traigan agua!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "r5",
+   "voice": "mAzgmxqK7kiysmDNW3vx",
+   "text": "[riendo] ¡Tranquilo, que yo tengo de sobra, pana!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "cta",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Por cierto, si te está gustando el viaje, suscríbete: todavía nos quedan once países.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "n1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Saltamos a Centroamérica. Panamá significa, según la versión más popular, «abundancia de peces y mariposas».",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "n2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Y si fuera verdad... habría peces saltando en sus dos océanos y mariposas por todas partes.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "n3",
+   "voice": "iLBKOC6fii4qTYKJeaHK",
+   "text": "[contento] ¡Bienvenidos al canal más bonito del mundo, mi hermano!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "k1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Al lado, Costa Rica. En mil quinientos dos, Colón vio a los indígenas con adornos de oro y pensó: esta costa es rica.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "k2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Así que si fuera lo que dice su nombre... toda su costa sería de oro.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "k3",
+   "voice": "4rOzDieCbHQQyo9tzqZv",
+   "text": "[feliz] ¡Pura vida! ¡Y ahora, puro oro!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "k4",
+   "voice": "jbWMqMKDKL7X0v1DXTHH",
+   "text": "[celoso] ¡Ey, que el brillo era mío!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "i1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Nicaragua es una mezcla: Nicarao, el cacique que gobernaba la zona... y agua, por sus enormes lagos.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "i2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "O sea, que si fuera lo que dice su nombre... sería un cacique dándose un baño en un lago gigante.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "i3",
+   "voice": "gYGgQoUerVKyZkkHX9tY",
+   "text": "[relajado] Pues mire, no se está nada mal aquí.",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "d1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Y llegamos a Honduras. Cuenta la historia que Colón, tras escapar de una tormenta en aguas muy profundas, dijo: gracias a Dios que hemos salido de estas honduras.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "d2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Honduras, en el español de la época, significaba profundidades. Así que si fuera lo que dice su nombre...",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "d3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "...se hundiría hasta el fondo del mar.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "d4",
+   "voice": "N9oBfGvJMOhmjRantK3L",
+   "text": "[asustado] ¡Auxilio! ¡Que alguien me saque de aquí!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "s1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Por suerte, al lado vive alguien con el nombre perfecto: El Salvador, en honor a Jesucristo, el Salvador del Mundo.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "s2",
+   "voice": "7QXA3lh7d25G1SzsIJdv",
+   "text": "[heroico] ¡Tranquilo, vecino! ¡Aquí llega el Salvador!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "s3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Y sí: el país más pequeño de Centroamérica, rescatando a su vecino.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "s4",
+   "voice": "N9oBfGvJMOhmjRantK3L",
+   "text": "[aliviado] ¡Gracias, hermano! Te debo una baleada.",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "g1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Guatemala viene del náhuatl «Quauhtlemallan», que significa «lugar de muchos árboles».",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "g2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Y si fuera lo que dice su nombre... sería directamente una selva gigante.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "g3",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[orgulloso] ¡Qué chilero! ¡Puro bosque, mano!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "m1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Subimos a México. Su nombre viene de los mexicas, y una de las teorías más bonitas dice que significa «en el ombligo de la luna».",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "m2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Viene del náhuatl: metztli, luna... y xictli, ombligo.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "m3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Así que si México fuera lo que dice su nombre... estaría justo en el centro de la luna.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "m4",
+   "voice": "qKiF0EEU7wtRm1G2mLMh",
+   "text": "[emocionado] ¡Órale! ¡Y desde aquí arriba se ve todo, güey!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "x1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Ahora, el Caribe. Cuba es un nombre taíno, de los pueblos que vivían allí antes de que llegara Colón.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "x2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "La teoría más aceptada dice que significa «tierra fértil»: un lugar donde todo lo que siembras, crece.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "x3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Si fuera lo que dice su nombre... Cuba sería una granja gigante en mitad del mar.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "x4",
+   "voice": "hsPqKgfWI5YayyFu0nuN",
+   "text": "[contento] ¡Asere, aquí crece hasta lo que no siembras!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "y1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "República Dominicana toma el nombre de su capital, Santo Domingo, dedicada a santo Domingo de Guzmán.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "y2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Pero claro... si fuera lo que dice su nombre, sería domingo todos los días del año.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "y3",
+   "voice": "64iVJ7QB471BXdqed0KJ",
+   "text": "[relajado] ¡Eso! Hamaca, playa y merengue, ¡de lunes a lunes!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "w1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Puerto Rico tiene la historia más loca. Colón llamó a la isla San Juan Bautista, y Puerto Rico era el nombre de su ciudad principal.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "w2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Con los años, los nombres se intercambiaron: la isla pasó a ser Puerto Rico... y la ciudad, San Juan.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "w3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Y si fuera lo que dice su nombre, sería un puerto lleno de tesoros.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "w4",
+   "voice": "uc1bP8ode9kpUoLa3zdR",
+   "text": "[presumido] ¡Wepa! ¡Aquí atracan hasta los barcos piratas!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "z1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Y para terminar, cruzamos el océano hasta el país que les dio el idioma a todos estos: España.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "z2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Su nombre viene de Hispania. Y según una teoría muy famosa, los fenicios la llamaron «i-shpanim»: la tierra de los damanes.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "z3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Los damanes son unos animalitos que se parecen a los conejos... por eso se suele traducir como «tierra de conejos».",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "z4",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Y si España fuera lo que dice su nombre...",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  },
+  {
+   "id": "z5",
+   "voice": "j1FA2WmkBpQd2hSw1caE",
+   "text": "[agobiado] ¡Tíos, que hay conejos hasta en la paella!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "z6",
+   "voice": "jbWMqMKDKL7X0v1DXTHH",
+   "text": "[riendo] ¡Jajaja, qué lindo, gallego!",
+   "stability": 0.0,
+   "fallback": [
+    "qKiF0EEU7wtRm1G2mLMh"
+   ]
+  },
+  {
+   "id": "end",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "¿Y tu país? ¿Qué sería si fuera lo que dice su nombre? Te leo en los comentarios.",
+   "stability": 0.5,
+   "fallback": [
+    "gpMzl7dbkfC9dIxAqQZT"
+   ]
+  }
+ ]
+}
