@@ -331,8 +331,10 @@ def face(cr, x, y, sz, t, look=(0, 0), mood='happy', a=1., blink_seed=0.):
         cr.set_source_rgba(0.35, 0.05, 0.08, a); cr.fill_preserve(); cr.set_source_rgba(*INK, a); cr.stroke()
 # ---------------------------------------------------------------- dibujo del anfitrion (españa)
 def draw_host(cr, cam, t, r, fade_flags=1.):
-    cr.save(); cam.mat(cr)
     rings = host_rings()
+    # todo lo de dentro (banderas y rejilla) recortado a la silueta de españa
+    cr.save(); cr.save(); cam.mat(cr); cr.set_fill_rule(cairo.FILL_RULE_EVEN_ODD); path_rings(cr, rings); cr.restore(); cr.clip()
+    cr.save(); cam.mat(cr)
     cr.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
     path_rings(cr, [rings[i] for i in range(len(rings))]); cr.set_source_rgb(*GR_F); cr.fill()
     # celdas llenas (por pais con su bandera)
@@ -366,6 +368,7 @@ def draw_host(cr, cam, t, r, fade_flags=1.):
     for i in range(NH): hex_path(cr, HC[i, 0], HC[i, 1], HR)
     cr.restore()
     cr.set_line_width(max(1.0, HR * cam.s * 0.13)); cr.set_source_rgba(0.04, 0.30, 0.03, 0.6); cr.stroke()
+    cr.restore()   # quita el recorte
     # contorno
     cr.save(); cam.mat(cr); path_rings(cr, rings); cr.restore()
     cr.set_line_width(3.2); cr.set_source_rgb(*GR_O); cr.set_line_join(cairo.LINE_JOIN_ROUND); cr.stroke()
@@ -438,11 +441,12 @@ def draw_items(cr, cam, t, r):
             a = cl(ap * 1.5) * (1 - sm((t - it['t_fly1'] + 0.3) / 0.6))
             if a > 0.01:
                 bb = draw_country_at(cr, cam, it['iso'], cx, cy, sc, a, ghost=0.55 * sm(gone))
-                if bb[2] - bb[0] < 40 and bb[3] - bb[1] < 40:
-                    ball(cr, (bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2, it['iso'], t, a * (1 - sm(gone * 1.4)), sc)
+                apx = GEO[it['iso']]['locarea'] * (KLOC * cam.s * sc) ** 2
+                if apx < 1600 or (bb[2] - bb[0] < 40 and bb[3] - bb[1] < 40):
+                    ball(cr, *cam.p(cx, cy), it['iso'], t, cl(ap * 1.5) * (1 - sm((t - it['t_fly1'] + 0.35) / 0.4)), sc)
                 # caritas en el pais (si tiene tamaño)
                 pw = bb[2] - bb[0]
-                if pw > 70 and gone < 0.5:
+                if pw > 70 and gone < 0.5 and GEO[it['iso']]['locarea'] * (KLOC * cam.s * sc) ** 2 >= 1600:
                     fx, fy = cam.p(cx, cy); face(cr, fx, fy, min(70, pw * 0.22), t, look=(1, 0), mood='happy', a=a * (1 - gone * 2), blink_seed=0.3)
             # particulas en vuelo
             for i in range(n):
