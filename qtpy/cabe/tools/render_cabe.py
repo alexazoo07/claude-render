@@ -201,49 +201,49 @@ def cam_keys():
     """lista de (t, (cx,cy,s)) con la camara; entre keys se interpola suave"""
     return PL['_camkeys']
 def build_cam():
-    K = []
+    """camara: objetivo por tramos (encuadre de cada momento) suavizado con un filtro gaussiano
+    -> nunca hay tirones: posicion, zoom y velocidad siempre continuos"""
     I = PL['intro']
-    world = frame_box(-120, -10, 90, 75, mt=0.05, mb=0.05)
     eu = frame_box(-30, 20, 30, 62, mt=0.3, mb=0.02)
     host = frame_box(HB[0] - 12.5, HB[1], HB[2], HB[3], ml=0.02, mr=0.03, mt=0.17, mb=0.14)
     PL['_host'] = host
-    K += [(0, eu), (I['t_zoom'], eu), (I['t_zoom'] + 2.2, host)]
+    segs = [(-1, I['t_zoom'] + 0.3, eu)]          # (t0, t1, encuadre); el ultimo que empieza manda
     for r in ROUNDS:
         for it in r['items']:
             lb = loc_box(it['iso']); w, h = lb[2] - lb[0], lb[3] - lb[1]
             if it['kind'] == 'fit':
-                # sitio a la izquierda de españa
                 cx = HB[0] - 4.6 - w / 2; cy = HCY - 0.6
                 it['place'] = (cx, cy)
                 bx = (min(HB[0], cx - w / 2) - 0.5, min(HB[1], cy - h / 2) - .3, HB[2] + .3, max(HB[3], cy + h / 2) + .3)
                 c = frame_box(bx[0], bx[1], bx[2], bx[3], ml=0.03, mr=0.03, mt=0.17, mb=0.14)
-                if c[2] > host[2]: c = host
-                K += [(it['t_in'] - 0.6, host if c is host else K[-1][1]), (it['t_in'], c), (it['t_fly1'] - 0.2, c), (it['t_fly1'] + 0.5, host)]
+                if c[2] < host[2]: segs.append((it['t_in'] - 0.3, it['t_fly1'] + 0.1, c))
             else:
                 it['place'] = (HCX + .3, HCY)
                 cx, cy = it['place']
                 x0 = min(HB[0], cx - w / 2); x1 = max(HB[2], cx + w / 2); y0 = min(HB[1], cy - h / 2); y1 = max(HB[3], cy + h / 2)
                 c = frame_box(x0, y0, x1, y1, ml=0.08, mr=0.08, mt=0.3, mb=0.08)
                 if c[2] > host[2] * 0.92: c = (c[0], c[1], host[2] * 0.92)
-                K += [(it['t_in'] - 0.4, host), (it['t_in'] + 0.9, c), (it['t_no1'] - 0.3, c), (it['t_no1'] + 0.7, host)]
+                segs.append((it['t_in'] + 0.2, it['t_no1'] - 0.1, c))
     F = PL['final']
-    K += [(F['t_answer'] - 0.5, host), (F['t_answer'] + 1.5, frame_box(HB[0] - 2, HB[1] - 1, HB[2] + 2, HB[3] + 1, mt=0.08, mb=0.08))]
-    K.sort(key=lambda k: k[0])
-    PL['_camkeys'] = K
+    segs.append((F['t_answer'] - 0.2, 1e9, frame_box(HB[0] - 2, HB[1] - 1, HB[2] + 2, HB[3] + 1, mt=0.08, mb=0.08)))
+    PL['_segs'] = segs
+    fps = 60; n = int((PL['dur'] + 2) * fps) + 1
+    T = np.arange(n) / fps
+    tgt = np.zeros((n, 3))
+    tgt[:] = (host[0], host[1], math.log(host[2]))
+    for t0, t1, c in sorted(segs, key=lambda q: q[0]):
+        m = (T >= t0) & (T < t1); tgt[m] = (c[0], c[1], math.log(c[2]))
+    # gaussiano (sigma 0,5 s) con bordes replicados
+    sig = 0.5 * fps; R_ = int(sig * 3.5); k = np.exp(-0.5 * (np.arange(-R_, R_ + 1) / sig) ** 2); k /= k.sum()
+    pad = np.concatenate([np.repeat(tgt[:1], R_, 0), tgt, np.repeat(tgt[-1:], R_, 0)])
+    sm_ = np.stack([np.convolve(pad[:, j], k, 'valid') for j in range(3)], 1)
+    PL['_camtraj'] = sm_
 def cam_at(t):
-    K = PL['_camkeys']
-    if t <= K[0][0]: c = K[0][1]
-    elif t >= K[-1][0]: c = K[-1][1]
-    else:
-        for i in range(len(K) - 1):
-            if K[i][0] <= t <= K[i + 1][0]:
-                a, b = K[i][1], K[i + 1][1]; u = smt((t - K[i][0]) / max(1e-6, K[i + 1][0] - K[i][0]))
-                # zoom en log
-                ls = math.log(a[2]) * (1 - u) + math.log(b[2]) * u
-                c = (a[0] * (1 - u) + b[0] * u, a[1] * (1 - u) + b[1] * u, math.exp(ls)); break
+    tr = PL['_camtraj']; f = cl(t * 60, 0, len(tr) - 1.001); i = int(f); u = f - i
+    c = tr[i] * (1 - u) + tr[i + 1] * u
     # respiracion lenta de la camara pa que nunca este quieta
     br = 1 + 0.012 * math.sin(t * 0.35)
-    return Cam(c[0] + 0.15 * math.sin(t * 0.21), c[1] + 0.1 * math.cos(t * 0.17), c[2] * br)
+    return Cam(c[0] + 0.15 * math.sin(t * 0.21), c[1] + 0.1 * math.cos(t * 0.17), math.exp(c[2]) * br)
 build_cam()
 # ---------------------------------------------------------------- particulas
 def particles(it):
@@ -381,13 +381,18 @@ def free_center(t, r):
     return c, max(0.38, math.sqrt(f))
 _fc = {}
 def face_pos(t):
-    """suavizado de la posicion de la cara (muestreo hacia atras)"""
-    r = round_at(t); acc = np.zeros(2); sacc = 0; wsum = 0
-    for k in range(6):
-        tt = t - k * 0.12; rr = round_at(tt)
-        c, s = free_center(tt, rr) if rr is r else free_center(t, r)
-        w = 1 / (1 + k); acc += c * w; sacc += s * w; wsum += w
-    return acc / wsum, sacc / wsum
+    """posicion y tamaño de la cara: precalculado y suavizado (gaussiano 0,45 s) -> sin saltos"""
+    if 'tr' not in _fc:
+        fps = 30; n = int((PL['dur'] + 2) * fps) + 1; T = np.arange(n) / fps
+        raw = np.zeros((n, 3))
+        for i, tt in enumerate(T):
+            c, sz = free_center(tt, round_at(tt)); raw[i] = (c[0], c[1], sz)
+        sig = 0.45 * fps; R_ = int(sig * 3.5); k = np.exp(-0.5 * (np.arange(-R_, R_ + 1) / sig) ** 2); k /= k.sum()
+        pad = np.concatenate([np.repeat(raw[:1], R_, 0), raw, np.repeat(raw[-1:], R_, 0)])
+        _fc['tr'] = np.stack([np.convolve(pad[:, j], k, 'valid') for j in range(3)], 1)
+    tr = _fc['tr']; f = cl(t * 30, 0, len(tr) - 1.001); i = int(f); u = f - i
+    v = tr[i] * (1 - u) + tr[i + 1] * u
+    return v[:2], v[2]
 # ---------------------------------------------------------------- pais entrante
 def draw_country_at(cr, cam, a3, cx, cy, scale=1., a=1., shadow=True, outline=(1, 1, 1), ghost=0.):
     rings = loc_rings(a3, cam.s * scale)

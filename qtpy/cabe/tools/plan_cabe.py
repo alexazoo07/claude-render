@@ -163,7 +163,7 @@ def pc(ri, j): return fmt1(sum(CO[x['iso']]['area'] for x in plan['rounds'][ri][
 def fmt1(x): return f'{x:.1f}'.replace('.', ',')
 badge_after(1, 3, f'¡4 PAÍSES · {pc(1, 3)} % LLENO!', 'g')
 badge_after(2, 7, f'¡{pc(2, 7)} % LLENO!', 'y')
-badge_after(3, 1, '¡JAPÓN SOLO YA OCUPA 3/4!', 'g')
+badge_after(3, 1, '¡SOLO JAPÓN YA OCUPA 3/4!', 'g')
 def over(ri, j):
     its = plan['rounds'][ri]['items']; c = sum(CO[x['iso']]['area'] for x in its[:j] if x['kind'] == 'fit')
     return f"{CO[its[j]['iso']]['area'] - (A - c):,.0f}".replace(',', '.')
@@ -172,5 +172,12 @@ rf = plan['rounds'][-1]['items']
 half = next(j for j, it in enumerate(rf) if it['kind'] == 'fit' and sum(CO[x['iso']]['area'] for x in rf[:j + 1]) > A / 2)
 badge_after(7, half, '¡MITAD LLENA!', 'g')
 badge_after(6, 6, '¡99,7 % LLENO!', 'y')
+# los carteles no se pisan con el pais siguiente
+allin = sorted(it['t_in'] for r in plan['rounds'] for it in r['items'])
+for b in plan['badges']:
+    nx = next((t for t in allin if t > b['t0'] + 0.2), 1e9)
+    b['t1'] = max(b['t0'] + 1.3, min(b['t1'], nx + 0.3))
+# la tarjeta de españa no aparece hasta que se ha ido el titulo
+plan['intro']['t_info'] = max(plan['intro']['t_info'], plan['intro']['t_title_end'] + 0.45)
 json.dump(plan, open(P + 'data/plan.json', 'w'), ensure_ascii=False)
 print('dur', round(plan['dur'], 1), 'final n', n, 'regs', regs)
