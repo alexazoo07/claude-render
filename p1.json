@@ -1,0 +1,54 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.36,
+  "text": " Subimos a Paraguay, otro nombre guaraní con varias teorías.",
+  "words": [
+   {
+    "w": " Subimos",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": " a",
+    "s": 0.48,
+    "e": 0.68
+   },
+   {
+    "w": " Paraguay,",
+    "s": 0.68,
+    "e": 1.26
+   },
+   {
+    "w": " otro",
+    "s": 1.56,
+    "e": 1.64
+   },
+   {
+    "w": " nombre",
+    "s": 1.64,
+    "e": 1.88
+   },
+   {
+    "w": " guaraní",
+    "s": 1.88,
+    "e": 2.34
+   },
+   {
+    "w": " con",
+    "s": 2.34,
+    "e": 2.6
+   },
+   {
+    "w": " varias",
+    "s": 2.6,
+    "e": 2.92
+   },
+   {
+    "w": " teorías.",
+    "s": 2.92,
+    "e": 3.36
+   }
+  ]
+ }
+]

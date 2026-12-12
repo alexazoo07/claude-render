@@ -1,0 +1,89 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.62,
+  "text": " República Dominicana toma el nombre de su capital, Santo Domingo, dedicada a Santo Domingo de Guzmán.",
+  "words": [
+   {
+    "w": " República",
+    "s": 0.0,
+    "e": 0.54
+   },
+   {
+    "w": " Dominicana",
+    "s": 0.54,
+    "e": 1.1
+   },
+   {
+    "w": " toma",
+    "s": 1.1,
+    "e": 1.36
+   },
+   {
+    "w": " el",
+    "s": 1.36,
+    "e": 1.54
+   },
+   {
+    "w": " nombre",
+    "s": 1.54,
+    "e": 1.74
+   },
+   {
+    "w": " de",
+    "s": 1.74,
+    "e": 1.92
+   },
+   {
+    "w": " su",
+    "s": 1.92,
+    "e": 2.02
+   },
+   {
+    "w": " capital,",
+    "s": 2.02,
+    "e": 2.4
+   },
+   {
+    "w": " Santo",
+    "s": 2.86,
+    "e": 3.02
+   },
+   {
+    "w": " Domingo,",
+    "s": 3.02,
+    "e": 3.66
+   },
+   {
+    "w": " dedicada",
+    "s": 3.88,
+    "e": 4.22
+   },
+   {
+    "w": " a",
+    "s": 4.22,
+    "e": 4.52
+   },
+   {
+    "w": " Santo",
+    "s": 4.52,
+    "e": 4.74
+   },
+   {
+    "w": " Domingo",
+    "s": 4.74,
+    "e": 5.14
+   },
+   {
+    "w": " de",
+    "s": 5.14,
+    "e": 5.24
+   },
+   {
+    "w": " Guzmán.",
+    "s": 5.24,
+    "e": 5.62
+   }
+  ]
+ }
+]

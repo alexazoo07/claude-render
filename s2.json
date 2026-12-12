@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.86,
+  "text": " Tranquilo vecino, aquí llega el salvador.",
+  "words": [
+   {
+    "w": " Tranquilo",
+    "s": 0.0,
+    "e": 0.6
+   },
+   {
+    "w": " vecino,",
+    "s": 0.6,
+    "e": 1.26
+   },
+   {
+    "w": " aquí",
+    "s": 1.64,
+    "e": 1.82
+   },
+   {
+    "w": " llega",
+    "s": 1.82,
+    "e": 2.18
+   },
+   {
+    "w": " el",
+    "s": 2.18,
+    "e": 2.42
+   },
+   {
+    "w": " salvador.",
+    "s": 2.42,
+    "e": 2.86
+   }
+  ]
+ }
+]
