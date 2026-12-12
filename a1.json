@@ -1,0 +1,76 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.16,
+  "text": " Empezamos por el sur.",
+  "words": [
+   {
+    "w": " Empezamos",
+    "s": 0.0,
+    "e": 0.54
+   },
+   {
+    "w": " por",
+    "s": 0.54,
+    "e": 0.74
+   },
+   {
+    "w": " el",
+    "s": 0.74,
+    "e": 0.88
+   },
+   {
+    "w": " sur.",
+    "s": 0.88,
+    "e": 1.16
+   }
+  ]
+ },
+ {
+  "start": 1.7,
+  "end": 4.84,
+  "text": " Argentina viene del latín argentum, que significa plata.",
+  "words": [
+   {
+    "w": " Argentina",
+    "s": 1.7,
+    "e": 1.98
+   },
+   {
+    "w": " viene",
+    "s": 1.98,
+    "e": 2.26
+   },
+   {
+    "w": " del",
+    "s": 2.26,
+    "e": 2.48
+   },
+   {
+    "w": " latín",
+    "s": 2.48,
+    "e": 2.9
+   },
+   {
+    "w": " argentum,",
+    "s": 2.9,
+    "e": 3.62
+   },
+   {
+    "w": " que",
+    "s": 3.8,
+    "e": 3.9
+   },
+   {
+    "w": " significa",
+    "s": 3.9,
+    "e": 4.44
+   },
+   {
+    "w": " plata.",
+    "s": 4.44,
+    "e": 4.84
+   }
+  ]
+ }
+]

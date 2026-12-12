@@ -1,0 +1,64 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.74,
+  "text": " les recordaron a Venecia y la bautizaron Venezuela, la pequeña Venecia.",
+  "words": [
+   {
+    "w": " les",
+    "s": 0.0,
+    "e": 0.28
+   },
+   {
+    "w": " recordaron",
+    "s": 0.28,
+    "e": 0.8
+   },
+   {
+    "w": " a",
+    "s": 0.8,
+    "e": 0.98
+   },
+   {
+    "w": " Venecia",
+    "s": 0.98,
+    "e": 1.4
+   },
+   {
+    "w": " y",
+    "s": 1.4,
+    "e": 1.78
+   },
+   {
+    "w": " la",
+    "s": 1.78,
+    "e": 1.9
+   },
+   {
+    "w": " bautizaron",
+    "s": 1.9,
+    "e": 2.56
+   },
+   {
+    "w": " Venezuela,",
+    "s": 2.56,
+    "e": 3.22
+   },
+   {
+    "w": " la",
+    "s": 3.74,
+    "e": 3.88
+   },
+   {
+    "w": " pequeña",
+    "s": 3.88,
+    "e": 4.28
+   },
+   {
+    "w": " Venecia.",
+    "s": 4.28,
+    "e": 4.74
+   }
+  ]
+ }
+]
