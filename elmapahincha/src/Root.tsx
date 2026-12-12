@@ -313,7 +313,7 @@ t	<Composition id="V23" component={Video23} durationInFrames={V23_TOTAL} fps={60
 		<Composition id="VCOL" component={VideoCol} durationInFrames={VCOL_TOTAL} fps={60} width={1920} height={1080} />
 		<Composition id="VMEX" component={VideoMex} durationInFrames={VMEX_TOTAL} fps={60} width={1920} height={1080} />
 		<Composition id="VURU" component={VideoUru} durationInFrames={VURU_TOTAL} fps={60} width={1920} height={1080} />
-t	<Composition id="VNOM" component={VideoNom} durationInFrames={NOM_TOTAL} fps={60} width={1920} height={1080} />
+		<Composition id="VNOM" component={VideoNom} durationInFrames={NOM_TOTAL} fps={60} width={1920} height={1080} />
 		<Still id="ArtTest" component={ArtTest} width={1920} height={1080} />
 	</>
 );

@@ -343,7 +343,7 @@ export const VideoNom: React.FC = () => {
 			<Bubble f={f} id="a4" x={cxS} y={cyS} side={-1} />
 			<Bubble f={f} id="v3" x={vxS + 150} y={vyS + 120} />
 			<Bubble f={f} id="v4" x={kxS} y={kyS + 20} side={-1} />
-			<Captions f={f} />
+			{/* sin subtitulos (Jordi no los quiere en el largo) */}
 			{/* vineta */}
 			<AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 70% at 50% 50%, rgba(0,0,0,0) 60%, rgba(2,14,40,0.45) 100%)', pointerEvents: 'none'}} />
 		</AbsoluteFill>
