@@ -1,0 +1,72 @@
+[
+ {
+  "id": "h1",
+  "who": "N",
+  "text": "¿Y si cada país fuera, literalmente, lo que dice su nombre?"
+ },
+ {
+  "id": "h2",
+  "who": "N",
+  "text": "Argentina sería de plata pura..."
+ },
+ {
+  "id": "h3",
+  "who": "N",
+  "text": "Venezuela viviría encima del agua..."
+ },
+ {
+  "id": "h4",
+  "who": "N",
+  "text": "...y Honduras se hundiría hasta el fondo del mar."
+ },
+ {
+  "id": "h5",
+  "who": "N",
+  "text": "Hoy convertimos en realidad el nombre de cada país de Latinoamérica. ¡Vamos!"
+ },
+ {
+  "id": "a1",
+  "who": "N",
+  "text": "Empezamos por el sur. Argentina viene del latín argéntum, que significa plata."
+ },
+ {
+  "id": "a2",
+  "who": "N",
+  "text": "Los primeros exploradores creían que, río arriba, había una sierra llena de plata. Por eso a su gran río lo llamaron Río de la Plata... y el país terminó llamándose Argentina."
+ },
+ {
+  "id": "a3",
+  "who": "AR",
+  "text": "[emocionado] ¡Mirá cómo brillo, che! ¡Soy de plata!"
+ },
+ {
+  "id": "a4",
+  "who": "CL",
+  "text": "[molesto] ¡Oye, apágate un poco, que me dejai ciego!"
+ },
+ {
+  "id": "a5",
+  "who": "N",
+  "text": "Lo gracioso es que esa sierra de plata nunca apareció... pero el nombre se quedó para siempre."
+ },
+ {
+  "id": "v1",
+  "who": "N",
+  "text": "Subimos hasta el Caribe. En mil cuatrocientos noventa y nueve, la expedición de Alonso de Ojeda vio en el lago de Maracaibo aldeas enteras construidas sobre el agua."
+ },
+ {
+  "id": "v2",
+  "who": "N",
+  "text": "Les recordaron a Venecia... y la bautizaron Venezuela: la pequeña Venecia."
+ },
+ {
+  "id": "v3",
+  "who": "VE",
+  "text": "[feliz] ¡Epa, mi casa flota, chamo! ¡Esto es otro nivel!"
+ },
+ {
+  "id": "v4",
+  "who": "CO",
+  "text": "[molesto] ¡Ey, vecino, que me está mojando todo!"
+ }
+]
