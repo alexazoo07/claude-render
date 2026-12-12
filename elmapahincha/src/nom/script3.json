@@ -1,0 +1,467 @@
+[
+ {
+  "id": "h1",
+  "who": "N",
+  "text": "¿Y si cada país fuera, literalmente, lo que dice su nombre?"
+ },
+ {
+  "id": "h2",
+  "who": "N",
+  "text": "Argentina sería de plata pura..."
+ },
+ {
+  "id": "h3",
+  "who": "N",
+  "text": "Venezuela viviría encima del agua..."
+ },
+ {
+  "id": "h4",
+  "who": "N",
+  "text": "...y Honduras se hundiría hasta el fondo del mar."
+ },
+ {
+  "id": "h5",
+  "who": "N",
+  "text": "Hoy convertimos en realidad el nombre de cada país de Latinoamérica. ¡Vamos!"
+ },
+ {
+  "id": "a1",
+  "who": "N",
+  "text": "Empezamos por el sur. Argentina viene del latín argéntum, que significa plata."
+ },
+ {
+  "id": "a2",
+  "who": "N",
+  "text": "Los primeros exploradores creían que, río arriba, había una sierra llena de plata. Por eso a su gran río lo llamaron Río de la Plata... y el país terminó llamándose Argentina."
+ },
+ {
+  "id": "a3",
+  "who": "AR",
+  "text": "[emocionado] ¡Mirá cómo brillo, che! ¡Soy de plata!"
+ },
+ {
+  "id": "a4",
+  "who": "CL",
+  "text": "[molesto] ¡Oye, apágate un poco, que me dejai ciego!"
+ },
+ {
+  "id": "a5",
+  "who": "N",
+  "text": "Lo gracioso es que esa sierra de plata nunca apareció... pero el nombre se quedó para siempre."
+ },
+ {
+  "id": "c1",
+  "who": "N",
+  "text": "Justo al lado está Chile. Y aquí nadie se pone de acuerdo."
+ },
+ {
+  "id": "c2",
+  "who": "N",
+  "text": "Una teoría dice que viene del aimara «chilli»: donde se acaba la tierra. Otra, del quechua «chiri», que significa frío."
+ },
+ {
+  "id": "c3",
+  "who": "N",
+  "text": "Así que si gana la segunda... Chile sería un cubito de hielo de cuatro mil kilómetros."
+ },
+ {
+  "id": "c4",
+  "who": "CL",
+  "text": "[tiritando] ¡Brrr! ¡Se me congelaron hasta las empanadas!"
+ },
+ {
+  "id": "c5",
+  "who": "AR",
+  "text": "[riendo] ¡Jajaja, abrigate, che!"
+ },
+ {
+  "id": "u1",
+  "who": "N",
+  "text": "Cruzamos el Río de la Plata hasta Uruguay. Su nombre viene del guaraní."
+ },
+ {
+  "id": "u2",
+  "who": "N",
+  "text": "La versión más bonita, la del poeta Juan Zorrilla de San Martín, dice que significa «río de los pájaros pintados»."
+ },
+ {
+  "id": "u3",
+  "who": "N",
+  "text": "Y si fuera verdad... Uruguay estaría lleno de pájaros de todos los colores."
+ },
+ {
+  "id": "u4",
+  "who": "UY",
+  "text": "[contento] ¡Ta, qué lindo! Pero me están dejando todo pintado, bo."
+ },
+ {
+  "id": "p1",
+  "who": "N",
+  "text": "Subimos a Paraguay, otro nombre guaraní con varias teorías."
+ },
+ {
+  "id": "p2",
+  "who": "N",
+  "text": "Hay quien dice que es el río de los payaguás, un pueblo indígena. Pero el jesuita Antonio Ruiz de Montoya lo tradujo como «río coronado»."
+ },
+ {
+  "id": "p3",
+  "who": "N",
+  "text": "Y un río con corona... merece un país con corona."
+ },
+ {
+  "id": "p4",
+  "who": "PY",
+  "text": "[orgulloso] ¡Ahora sí! ¡Soy el rey de Sudamérica!"
+ },
+ {
+  "id": "p5",
+  "who": "BR",
+  "text": "[burlón] ¿Rey? ¿Rey de qué, si no tienes ni playa?"
+ },
+ {
+  "id": "b1",
+  "who": "N",
+  "text": "Al lado está Bolivia, y este es fácil: lleva el nombre de Simón Bolívar, el Libertador."
+ },
+ {
+  "id": "b2",
+  "who": "N",
+  "text": "De hecho, al principio se iba a llamar «República Bolívar». Hasta que alguien dijo: si de Rómulo viene Roma, de Bolívar viene Bolivia."
+ },
+ {
+  "id": "b3",
+  "who": "N",
+  "text": "Así que si Bolivia fuera lo que dice su nombre... sería el mismísimo Bolívar."
+ },
+ {
+  "id": "b4",
+  "who": "BO",
+  "text": "[solemne] ¡Libertad! ...Y una salteñita, por favor."
+ },
+ {
+  "id": "e1",
+  "who": "N",
+  "text": "Seguimos hacia Perú. Y lo curioso es que su nombre... ni siquiera viene de Perú."
+ },
+ {
+  "id": "e2",
+  "who": "N",
+  "text": "Viene de Birú, un cacique que vivía en Panamá. Los españoles que bajaban desde allí llamaron Birú a todas las tierras del sur... y acabó siendo Perú."
+ },
+ {
+  "id": "e3",
+  "who": "N",
+  "text": "Así que si Perú fuera lo que dice su nombre... estaría en Panamá."
+ },
+ {
+  "id": "e4",
+  "who": "PE",
+  "text": "[confundido] ¿Y yo qué hago aquí? ¡Mi ceviche se quedó en Lima, pues!"
+ },
+ {
+  "id": "q1",
+  "who": "N",
+  "text": "Ecuador es el más literal de todos: se llama así porque lo cruza la línea del ecuador."
+ },
+ {
+  "id": "q2",
+  "who": "N",
+  "text": "Una parte del país está en el hemisferio norte... y la otra, en el sur."
+ },
+ {
+  "id": "q3",
+  "who": "N",
+  "text": "Si fuera lo que dice su nombre, sería solo eso: una línea gigante dándole la vuelta al mundo."
+ },
+ {
+  "id": "q4",
+  "who": "EC",
+  "text": "[pensativo] Oiga, ¿entonces el verano me toca en junio o en diciembre?"
+ },
+ {
+  "id": "o1",
+  "who": "N",
+  "text": "Colombia homenajea a Cristóbal Colón. El detalle es que Colón... nunca pisó Colombia."
+ },
+ {
+  "id": "o2",
+  "who": "N",
+  "text": "Llegó a Venezuela, a Panamá, a Honduras... pero a Colombia, nunca."
+ },
+ {
+  "id": "o3",
+  "who": "N",
+  "text": "Si fuera lo que dice su nombre, Colombia estaría rodeada de carabelas... buscando a Colón."
+ },
+ {
+  "id": "o4",
+  "who": "CO",
+  "text": "[ofendido] ¡Me puso el nombre y ni una visita, parce!"
+ },
+ {
+  "id": "v1",
+  "who": "N",
+  "text": "Subimos hasta el Caribe. En mil cuatrocientos noventa y nueve, la expedición de Alonso de Ojeda vio en el lago de Maracaibo aldeas enteras construidas sobre el agua."
+ },
+ {
+  "id": "v2",
+  "who": "N",
+  "text": "Les recordaron a Venecia... y la bautizaron Venezuela: la pequeña Venecia."
+ },
+ {
+  "id": "v3",
+  "who": "VE",
+  "text": "[feliz] ¡Epa, mi casa flota, chamo! ¡Esto es otro nivel!"
+ },
+ {
+  "id": "v4",
+  "who": "CO",
+  "text": "[molesto] ¡Ey, vecino, que me está mojando todo!"
+ },
+ {
+  "id": "r1",
+  "who": "N",
+  "text": "Bajamos a Brasil. Su nombre viene de un árbol: el palo brasil, con una madera tan roja que parecía una brasa."
+ },
+ {
+  "id": "r2",
+  "who": "N",
+  "text": "Los portugueses lo talaron tanto, que el árbol terminó dándole nombre al país entero."
+ },
+ {
+  "id": "r3",
+  "who": "N",
+  "text": "Así que si Brasil fuera lo que dice su nombre... sería una brasa gigante."
+ },
+ {
+  "id": "r4",
+  "who": "BR",
+  "text": "[asustado] ¡Ai, ai, ai, que me quemo! ¡Traigan agua!"
+ },
+ {
+  "id": "r5",
+  "who": "VE",
+  "text": "[riendo] ¡Tranquilo, que yo tengo de sobra, pana!"
+ },
+ {
+  "id": "cta",
+  "who": "N",
+  "text": "Por cierto, si te está gustando el viaje, suscríbete: todavía nos quedan once países."
+ },
+ {
+  "id": "n1",
+  "who": "N",
+  "text": "Saltamos a Centroamérica. Panamá significa, según la versión más popular, «abundancia de peces y mariposas»."
+ },
+ {
+  "id": "n2",
+  "who": "N",
+  "text": "Y si fuera verdad... habría peces saltando en sus dos océanos y mariposas por todas partes."
+ },
+ {
+  "id": "n3",
+  "who": "PA",
+  "text": "[contento] ¡Bienvenidos al canal más bonito del mundo, mi hermano!"
+ },
+ {
+  "id": "k1",
+  "who": "N",
+  "text": "Al lado, Costa Rica. En mil quinientos dos, Colón vio a los indígenas con adornos de oro y pensó: esta costa es rica."
+ },
+ {
+  "id": "k2",
+  "who": "N",
+  "text": "Así que si fuera lo que dice su nombre... toda su costa sería de oro."
+ },
+ {
+  "id": "k3",
+  "who": "CR",
+  "text": "[feliz] ¡Pura vida! ¡Y ahora, puro oro!"
+ },
+ {
+  "id": "k4",
+  "who": "AR",
+  "text": "[celoso] ¡Ey, que el brillo era mío!"
+ },
+ {
+  "id": "i1",
+  "who": "N",
+  "text": "Nicaragua es una mezcla: Nicarao, el cacique que gobernaba la zona... y agua, por sus enormes lagos."
+ },
+ {
+  "id": "i2",
+  "who": "N",
+  "text": "O sea, que si fuera lo que dice su nombre... sería un cacique dándose un baño en un lago gigante."
+ },
+ {
+  "id": "i3",
+  "who": "NI",
+  "text": "[relajado] Pues mire, no se está nada mal aquí."
+ },
+ {
+  "id": "d1",
+  "who": "N",
+  "text": "Y llegamos a Honduras. Cuenta la historia que Colón, tras escapar de una tormenta en aguas muy profundas, dijo: gracias a Dios que hemos salido de estas honduras."
+ },
+ {
+  "id": "d2",
+  "who": "N",
+  "text": "Honduras, en el español de la época, significaba profundidades. Así que si fuera lo que dice su nombre..."
+ },
+ {
+  "id": "d3",
+  "who": "N",
+  "text": "...se hundiría hasta el fondo del mar."
+ },
+ {
+  "id": "d4",
+  "who": "HN",
+  "text": "[asustado] ¡Auxilio! ¡Que alguien me saque de aquí!"
+ },
+ {
+  "id": "s1",
+  "who": "N",
+  "text": "Por suerte, al lado vive alguien con el nombre perfecto: El Salvador, en honor a Jesucristo, el Salvador del Mundo."
+ },
+ {
+  "id": "s2",
+  "who": "SV",
+  "text": "[heroico] ¡Tranquilo, vecino! ¡Aquí llega el Salvador!"
+ },
+ {
+  "id": "s3",
+  "who": "N",
+  "text": "Y sí: el país más pequeño de Centroamérica, rescatando a su vecino."
+ },
+ {
+  "id": "s4",
+  "who": "HN",
+  "text": "[aliviado] ¡Gracias, hermano! Te debo una baleada."
+ },
+ {
+  "id": "g1",
+  "who": "N",
+  "text": "Guatemala viene del náhuatl «Quauhtlemallan», que significa «lugar de muchos árboles»."
+ },
+ {
+  "id": "g2",
+  "who": "N",
+  "text": "Y si fuera lo que dice su nombre... sería directamente una selva gigante."
+ },
+ {
+  "id": "g3",
+  "who": "GT",
+  "text": "[orgulloso] ¡Qué chilero! ¡Puro bosque, mano!"
+ },
+ {
+  "id": "m1",
+  "who": "N",
+  "text": "Subimos a México. Su nombre viene de los mexicas, y una de las teorías más bonitas dice que significa «en el ombligo de la luna»."
+ },
+ {
+  "id": "m2",
+  "who": "N",
+  "text": "Viene del náhuatl: metztli, luna... y xictli, ombligo."
+ },
+ {
+  "id": "m3",
+  "who": "N",
+  "text": "Así que si México fuera lo que dice su nombre... estaría justo en el centro de la luna."
+ },
+ {
+  "id": "m4",
+  "who": "MX",
+  "text": "[emocionado] ¡Órale! ¡Y desde aquí arriba se ve todo, güey!"
+ },
+ {
+  "id": "x1",
+  "who": "N",
+  "text": "Ahora, el Caribe. Cuba es un nombre taíno, de los pueblos que vivían allí antes de que llegara Colón."
+ },
+ {
+  "id": "x2",
+  "who": "N",
+  "text": "La teoría más aceptada dice que significa «tierra fértil»: un lugar donde todo lo que siembras, crece."
+ },
+ {
+  "id": "x3",
+  "who": "N",
+  "text": "Si fuera lo que dice su nombre... Cuba sería una granja gigante en mitad del mar."
+ },
+ {
+  "id": "x4",
+  "who": "CU",
+  "text": "[contento] ¡Asere, aquí crece hasta lo que no siembras!"
+ },
+ {
+  "id": "y1",
+  "who": "N",
+  "text": "República Dominicana toma el nombre de su capital, Santo Domingo, dedicada a santo Domingo de Guzmán."
+ },
+ {
+  "id": "y2",
+  "who": "N",
+  "text": "Pero claro... si fuera lo que dice su nombre, sería domingo todos los días del año."
+ },
+ {
+  "id": "y3",
+  "who": "DO",
+  "text": "[relajado] ¡Eso! Hamaca, playa y merengue, ¡de lunes a lunes!"
+ },
+ {
+  "id": "w1",
+  "who": "N",
+  "text": "Puerto Rico tiene la historia más loca. Colón llamó a la isla San Juan Bautista, y Puerto Rico era el nombre de su ciudad principal."
+ },
+ {
+  "id": "w2",
+  "who": "N",
+  "text": "Con los años, los nombres se intercambiaron: la isla pasó a ser Puerto Rico... y la ciudad, San Juan."
+ },
+ {
+  "id": "w3",
+  "who": "N",
+  "text": "Y si fuera lo que dice su nombre, sería un puerto lleno de tesoros."
+ },
+ {
+  "id": "w4",
+  "who": "PR",
+  "text": "[presumido] ¡Wepa! ¡Aquí atracan hasta los barcos piratas!"
+ },
+ {
+  "id": "z1",
+  "who": "N",
+  "text": "Y para terminar, cruzamos el océano hasta el país que les dio el idioma a todos estos: España."
+ },
+ {
+  "id": "z2",
+  "who": "N",
+  "text": "Su nombre viene de Hispania. Y según una teoría muy famosa, los fenicios la llamaron «i-shpanim»: la tierra de los damanes."
+ },
+ {
+  "id": "z3",
+  "who": "N",
+  "text": "Los damanes son unos animalitos que se parecen a los conejos... por eso se suele traducir como «tierra de conejos»."
+ },
+ {
+  "id": "z4",
+  "who": "N",
+  "text": "Y si España fuera lo que dice su nombre..."
+ },
+ {
+  "id": "z5",
+  "who": "ES",
+  "text": "[agobiado] ¡Tíos, que hay conejos hasta en la paella!"
+ },
+ {
+  "id": "z6",
+  "who": "AR",
+  "text": "[riendo] ¡Jajaja, qué lindo, gallego!"
+ },
+ {
+  "id": "end",
+  "who": "N",
+  "text": "¿Y tu país? ¿Qué sería si fuera lo que dice su nombre? Te leo en los comentarios."
+ }
+]

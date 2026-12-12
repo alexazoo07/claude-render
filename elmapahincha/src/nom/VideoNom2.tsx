@@ -9,16 +9,16 @@ import {T, NOM_TOTAL, st, en, wAt, K, camAt, toS, rnd, pop, fade, Silver, Water,
 // v2: estilo limpio = motor del mapa hincha (relieve, banderas, transformaciones)
 // + estilo pais-por-pais (mar liso con reticula, tierra clara, pais activo levantado, HUD navy)
 const FLAG = iso as Record<string, string>;
-const INK = '#14213d';
-const F1 = LILITA;
-const F2 = "'FredokaX', 'Arial Rounded MT Bold', sans-serif";
+export const INK = '#14213d';
+export const F1 = LILITA;
+export const F2 = "'FredokaX', 'Arial Rounded MT Bold', sans-serif";
 const W = 1920, H = 1080;
-const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
-const back = (u: number) => { u = clamp(u); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(u - 1, 3) + c1 * Math.pow(u - 1, 2); };
-const easeOut = (u: number) => 1 - Math.pow(1 - clamp(u), 3);
-const popT = (f: number, a: number, d = 20) => (f < a ? 0 : back((f - a) / d));
+export const clamp = (v: number, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+export const back = (u: number) => { u = clamp(u); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(u - 1, 3) + c1 * Math.pow(u - 1, 2); };
+export const easeOut = (u: number) => 1 - Math.pow(1 - clamp(u), 3);
+export const popT = (f: number, a: number, d = 20) => (f < a ? 0 : back((f - a) / d));
 
-const FontsF: React.FC = () => {
+export const FontsF: React.FC = () => {
 	const [h] = useState(() => delayRender('fredoka', {timeoutInMilliseconds: 20000}));
 	useEffect(() => {
 		const d: any = document;
@@ -34,7 +34,7 @@ const FontsF: React.FC = () => {
 // ---------- mapa limpio ----------
 const KEYS = Object.keys(WORLD);
 type Cam = {x: number; y: number; z: number};
-const MapClean: React.FC<{cam: Cam; f: number; flags: Record<string, number>; lift?: {k: string; p: number}[]; children?: React.ReactNode}> = ({cam, f, flags, lift = [], children}) => {
+export const MapClean: React.FC<{cam: Cam; f: number; flags: Record<string, number>; lift?: {k: string; p: number; dx?: number; dy?: number; sc?: number}[]; children?: React.ReactNode}> = ({cam, f, flags, lift = [], children}) => {
 	const {x, y, z} = cam;
 	const lw = Math.max(0.3, 1.1 / z);
 	return (
@@ -66,13 +66,13 @@ const MapClean: React.FC<{cam: Cam; f: number; flags: Record<string, number>; li
 				<image href={staticFile('tex/relief.jpg')} x={0} y={20} width={3830} height={1720} preserveAspectRatio="none" clipPath="url(#land)" style={{mixBlendMode: 'multiply'}} opacity={0.42} />
 				<g fill="none" stroke="rgba(40,55,80,0.55)" strokeWidth={lw} strokeLinejoin="round">{KEYS.map((k) => <path key={k} d={WORLD[k].d} />)}</g>
 				{/* pais activo levantado */}
-				{lift.map(({k, p}) => {
+				{lift.map(({k, p, dx = 0, dy = 0, sc: s0 = 1}) => {
 					const g = WORLD[k];
 					if (!g || p <= 0) return null;
-					const sc = 1 + 0.18 * (1 - p) * (p < 1 ? 1 : 0);
+					const sc = s0 * (1 + 0.18 * (1 - p) * (p < 1 ? 1 : 0));
 					const [cx, cy] = g.c;
 					return (
-						<g key={k} transform={`translate(${cx} ${cy - 3 / z * 0}) scale(${sc}) translate(${-cx} ${-cy})`} opacity={clamp(p * 2)}>
+						<g key={k} transform={`translate(${cx + dx} ${cy + dy}) scale(${sc}) translate(${-cx} ${-cy})`} opacity={clamp(p * 2)}>
 							<path d={g.d} fill="#fff" filter="url(#lsh)" />
 							<image href={staticFile(`flags/${FLAG[k]}.svg`)} x={g.b[0][0]} y={g.b[0][1]} width={g.b[1][0] - g.b[0][0]} height={g.b[1][1] - g.b[0][1]} preserveAspectRatio="none" clipPath={`url(#c_${k})`} />
 							<image href={staticFile('tex/relief.jpg')} x={0} y={20} width={3830} height={1720} preserveAspectRatio="none" clipPath={`url(#c_${k})`} style={{mixBlendMode: 'multiply'}} opacity={0.5} />
@@ -87,8 +87,8 @@ const MapClean: React.FC<{cam: Cam; f: number; flags: Record<string, number>; li
 };
 
 // ---------- caras (port del drawFace del motor pais por pais) ----------
-type Mood = 'curious' | 'happy' | 'sad' | 'angry' | 'shock' | 'love';
-const FaceN: React.FC<{x: number; y: number; r: number; mood: Mood; open?: number; f: number; seed: number; look?: number}> = ({x, y, r, mood, open = 0, f, seed, look}) => {
+export type Mood = 'curious' | 'happy' | 'sad' | 'angry' | 'shock' | 'love';
+export const FaceN: React.FC<{x: number; y: number; r: number; mood: Mood; open?: number; f: number; seed: number; look?: number}> = ({x, y, r, mood, open = 0, f, seed, look}) => {
 	const t = f / 60;
 	const hs = rnd(seed);
 	const blink = ((t + hs * 3) % 3.2) < 0.12;
@@ -142,7 +142,7 @@ const ORDER: [string, string, string, string][] = [
 	['SLV', 'El Salvador', '', ''], ['GTM', 'Guatemala', '', ''], ['MEX', 'México', '', ''], ['CUB', 'Cuba', '', ''],
 	['DOM', 'Rep. Dominicana', '', ''], ['PRI', 'Puerto Rico', '', ''], ['ESP', 'España', '', ''],
 ];
-const Flg: React.FC<{k: string; w: number; style?: React.CSSProperties}> = ({k, w, style}) => (
+export const Flg: React.FC<{k: string; w: number; style?: React.CSSProperties}> = ({k, w, style}) => (
 	<img src={staticFile(`flags/${FLAG[k]}.svg`)} style={{width: w, height: w * 0.72, objectFit: 'cover', borderRadius: 6, border: `3px solid ${INK}`, flexShrink: 0, ...style}} />
 );
 const HUD: React.FC<{f: number; show: number; idx: number; reveal: number[]}> = ({f, show, idx, reveal}) => {
@@ -196,7 +196,7 @@ const HUD: React.FC<{f: number; show: number; idx: number; reveal: number[]}> = 
 };
 
 // ---------- palabra gigante al revelar ----------
-const BigWord: React.FC<{f: number; a: number; b: number; l1: string; l2?: string; x?: number; y?: number}> = ({f, a, b, l1, l2, x = 360, y = 330}) => {
+export const BigWord: React.FC<{f: number; a: number; b: number; l1: string; l2?: string; x?: number; y?: number}> = ({f, a, b, l1, l2, x = 360, y = 330}) => {
 	if (f < a || f > b + 15) return null;
 	const u = popT(f, a, 22) * (1 - clamp((f - b) / 15));
 	const sh = f - a < 18 ? Math.sin((f - a) * 1.6) * 10 * (1 - (f - a) / 18) : 0;
@@ -230,7 +230,7 @@ const Bubble: React.FC<{f: number; id: string; x: number; y: number; r: number}>
 };
 
 // etiqueta de nombre tipo pastilla
-const NameTag: React.FC<{x: number; y: number; t: string; s: number}> = ({x, y, t, s}) => s <= 0 ? null : (
+export const NameTag: React.FC<{x: number; y: number; t: string; s: number}> = ({x, y, t, s}) => s <= 0 ? null : (
 	<div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) scale(${s})`, background: INK, color: '#fff', fontFamily: F1, fontSize: 26, padding: '4px 16px', borderRadius: 20, whiteSpace: 'nowrap', boxShadow: '0 5px 0 rgba(0,0,0,0.3)'}}>{t}</div>
 );
 

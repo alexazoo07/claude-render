@@ -30,6 +30,7 @@ import {VideoMex, TOTAL as VMEX_TOTAL} from './mex/VideoMex';
 import {VideoUru, TOTAL as VURU_TOTAL} from './uru/VideoUru';
 import {VideoNom, NOM_TOTAL} from './nom/VideoNom';
 import {VideoNom2} from './nom/VideoNom2';
+import {VideoNom3, NOM3_TOTAL} from './nom/VideoNom3';
 import {ArtTest} from './v9/ArtTest';
 import {T9a, T9b, T9c, T9d, T9e} from './v9/Thumbs9';
 import {Video9, V9_TOTAL} from './v9/Video9';
@@ -316,6 +317,7 @@ t	<Composition id="V23" component={Video23} durationInFrames={V23_TOTAL} fps={60
 		<Composition id="VURU" component={VideoUru} durationInFrames={VURU_TOTAL} fps={60} width={1920} height={1080} />
 		<Composition id="VNOM" component={VideoNom} durationInFrames={NOM_TOTAL} fps={60} width={1920} height={1080} />
 		<Composition id="VNOM2" component={VideoNom2} durationInFrames={NOM_TOTAL} fps={60} width={1920} height={1080} />
+		<Composition id="VNOM3" component={VideoNom3} durationInFrames={NOM3_TOTAL} fps={60} width={1920} height={1080} />
 		<Still id="ArtTest" component={ArtTest} width={1920} height={1080} />
 	</>
 );
