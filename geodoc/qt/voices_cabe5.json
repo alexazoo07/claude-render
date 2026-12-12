@@ -1,0 +1,42 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "c7x_4__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Costa Rica... ¡no cabe por seiscientos doce kilómetros cuadrados!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_4__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Costa Rica... ¡no cabe por seiscientos doce kilómetros cuadrados!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "s7x__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Cuatro países que hablan español, y quedan solo mil cuatrocientos setenta y seis kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "s7x__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Cuatro países que hablan español, y quedan solo mil cuatrocientos setenta y seis kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+}
+]
+}
