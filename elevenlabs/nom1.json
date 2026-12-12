@@ -1,0 +1,90 @@
+{
+ "model": "eleven_v4",
+ "full_audio": true,
+ "lines": [
+  {
+   "id": "h1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "¿Y si cada país fuera, literalmente, lo que dice su nombre?",
+   "stability": 0.5
+  },
+  {
+   "id": "h2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Argentina sería de plata pura...",
+   "stability": 0.5
+  },
+  {
+   "id": "h3",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Venezuela viviría encima del agua...",
+   "stability": 0.5
+  },
+  {
+   "id": "h4",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "...y Honduras se hundiría hasta el fondo del mar.",
+   "stability": 0.5
+  },
+  {
+   "id": "h5",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Hoy convertimos en realidad el nombre de cada país de Latinoamérica. ¡Vamos!",
+   "stability": 0.5
+  },
+  {
+   "id": "a1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Empezamos por el sur. Argentina viene del latín argéntum, que significa plata.",
+   "stability": 0.5
+  },
+  {
+   "id": "a2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Los primeros exploradores creían que, río arriba, había una sierra llena de plata. Por eso a su gran río lo llamaron Río de la Plata... y el país terminó llamándose Argentina.",
+   "stability": 0.5
+  },
+  {
+   "id": "a3",
+   "voice": "jbWMqMKDKL7X0v1DXTHH",
+   "text": "[emocionado] ¡Mirá cómo brillo, che! ¡Soy de plata!",
+   "stability": 0.0
+  },
+  {
+   "id": "a4",
+   "voice": "ClNifCEVq1smkl4M3aTk",
+   "text": "[molesto] ¡Oye, apágate un poco, que me dejai ciego!",
+   "stability": 0.0
+  },
+  {
+   "id": "a5",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Lo gracioso es que esa sierra de plata nunca apareció... pero el nombre se quedó para siempre.",
+   "stability": 0.5
+  },
+  {
+   "id": "v1",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Subimos hasta el Caribe. En mil cuatrocientos noventa y nueve, la expedición de Alonso de Ojeda vio en el lago de Maracaibo aldeas enteras construidas sobre el agua.",
+   "stability": 0.5
+  },
+  {
+   "id": "v2",
+   "voice": "w495jEjc73YEWOkc3VLu",
+   "text": "Les recordaron a Venecia... y la bautizaron Venezuela: la pequeña Venecia.",
+   "stability": 0.5
+  },
+  {
+   "id": "v3",
+   "voice": "mAzgmxqK7kiysmDNW3vx",
+   "text": "[feliz] ¡Epa, mi casa flota, chamo! ¡Esto es otro nivel!",
+   "stability": 0.0
+  },
+  {
+   "id": "v4",
+   "voice": "FA1FBP9TKxnBiw45fHmS",
+   "text": "[molesto] ¡Ey, vecino, que me está mojando todo!",
+   "stability": 0.0
+  }
+ ]
+}
