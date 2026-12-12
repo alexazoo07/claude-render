@@ -39,6 +39,10 @@ def _sc(cr, x, y):
     if abs(x) < 0.03: x = 0.03 if x >= 0 else -0.03
     if abs(y) < 0.03: y = 0.03 if y >= 0 else -0.03
     cr.scale(x, y)
+    if abs(x) <= 0.03 or abs(y) <= 0.03: cr.rectangle(0, 0, 0, 0); cr.clip()   # escala ~0: no pintar nada hasta el restore
+def _sck(cr, k):
+    _sc(cr, k, k)
+    if abs(k) < 0.12: cr.rectangle(0, 0, 0, 0); cr.clip()   # carteles que aun no han salido: nada de rectangulitos
 def cl(x, a=0., b=1.): return a if x < a else b if x > b else x
 def sm(x): x = cl(x); return x * x * (3 - 2 * x)
 def smt(x): x = cl(x); return x * x * x * (x * (x * 6 - 15) + 10)
@@ -512,7 +516,7 @@ def hud(cr, t, r, dim=0.):
     if cur is not None:
         it = cur; k = pop(t, it['t_in'], 0.35)
         nm = CO[it['iso']]['es'].upper(); w = max(tw(cr, nm, 30), tw(cr, km(CO[it['iso']]['area']), 18)) + 190
-        cr.save(); cr.translate(158, 1024); _sc(cr, k, k); cr.translate(-158, -1024)
+        cr.save(); cr.translate(158, 1024); _sck(cr, k); cr.translate(-158, -1024)
         card(cr, 158, 982, w, 76, A, fill=(1, 0.98, 0.92), r=12)
         flagbox(cr, it['iso'], 176, 996, 70, 48, A, r=5)
         text(cr, nm, 262, 1022, 30, INK, A)
@@ -566,7 +570,7 @@ def nocabe_card(cr, t, it, r):
     l1 = 'SOBRAN ' + km(over); l2 = f'solo quedaban {km(free)} libres' if st_cum > 0 else f'es {fmt(CO[it["iso"]]["area"] / A_HOST, 1)} veces España'
     w = max(tw(cr, nm, 64) + 120, tw(cr, l1, 40) + 60, tw(cr, l2, 30) + 60)
     x = W / 2 - w / 2; y = 120
-    cr.save(); cr.translate(W / 2, y + 90); _sc(cr, k, k); cr.translate(-W / 2, -(y + 90))
+    cr.save(); cr.translate(W / 2, y + 90); _sck(cr, k); cr.translate(-W / 2, -(y + 90))
     card(cr, x, y, w, 182, a, r=16)
     tx = W / 2 - (tw(cr, nm, 64) + 100) / 2
     flagbox(cr, it['iso'], tx, y + 22, 82, 56, a, r=6)
@@ -579,7 +583,7 @@ def badge(cr, t, b):
     if a <= 0: return
     k = pop(t, b['t0'], 0.4); col = {'g': (0.45, 0.85, 0.45), 'y': YEL, 'o': ORANGE, 'r': (1, .45, .45)}[b.get('c', 'g')]
     x, y = b.get('x', 330), b.get('y', 170)
-    cr.save(); cr.translate(x, y); cr.rotate(math.radians(-4)); _sc(cr, k, k)
+    cr.save(); cr.translate(x, y); cr.rotate(math.radians(-4)); _sck(cr, k)
     w = tw(cr, b['text'], 30) + 40
     card(cr, -w / 2, -28, w, 56, a, fill=col, r=12, bw=3, sh=5)
     text(cr, b['text'], 0, 11, 30, INK, a, anchor='c')
@@ -591,7 +595,7 @@ def bubble(cr, t, b, anchor):
     w = tw(cr, b['text'], 30) + 40; h = 58
     bx, by = x + 30, y - 100
     if bx + w > W - 20: bx = x - 30 - w
-    cr.save(); cr.translate(x, y - 40); _sc(cr, k, k); cr.translate(-x, -(y - 40))
+    cr.save(); cr.translate(x, y - 40); _sck(cr, k); cr.translate(-x, -(y - 40))
     rrect(cr, bx, by, w, h, 14); cr.move_to(x + (12 if bx > x else -12), by + h - 2); cr.line_to(x, y - 30); cr.line_to(x + (34 if bx > x else -34), by + h - 2)
     cr.set_source_rgba(1, 1, 1, a); cr.fill_preserve(); cr.set_source_rgba(*INK, a); cr.set_line_width(3); cr.stroke()
     rrect(cr, bx + 2, by + 2, w - 4, h - 4, 12); cr.set_source_rgba(1, 1, 1, a); cr.fill()
@@ -601,7 +605,7 @@ def bubble(cr, t, b, anchor):
 def title_es(cr, t, I, a):
     k = pop(t, I['t_title'], 0.5)
     if k <= 0 or a <= 0: return
-    cr.save(); cr.translate(W / 2, 260); _sc(cr, k, k); cr.translate(-W / 2, -260)
+    cr.save(); cr.translate(W / 2, 260); _sck(cr, k); cr.translate(-W / 2, -260)
     text(cr, '¿CUÁNTOS PAÍSES CABEN', W / 2, 205, 100, (1, 1, 1), a, anchor='c', outline=7, shadow=9)
     # DENTRO DE ESPAÑA? con ESPAÑA en rojo y amarillo
     parts = [('DENTRO DE ', YEL), ('ES', RED), ('PA', YEL), ('ÑA', RED), ('?', YEL)]
@@ -613,7 +617,7 @@ def rule(cr, t, I):
     if a <= 0: return
     k = pop(t, I['t_rule'], 0.4); s_ = 'CABE SI SU SUPERFICIE ENTRA EN EL HUECO LIBRE'
     w = tw(cr, s_, 38) + 60
-    cr.save(); cr.translate(W / 2, 960); cr.rotate(math.radians(-1.5)); _sc(cr, k, k)
+    cr.save(); cr.translate(W / 2, 960); cr.rotate(math.radians(-1.5)); _sck(cr, k)
     card(cr, -w / 2, -36, w, 72, a, fill=YEL, r=12, bw=3.5)
     text(cr, s_, 0, 14, 38, INK, a, anchor='c'); cr.restore()
 def round_card(cr, t, r):
@@ -622,7 +626,7 @@ def round_card(cr, t, r):
     k = pop(t, r['t0'], 0.45); cx, cy = r.get('card_xy', (330, 560))
     nm = r['name']; lines = r.get('card_lines', [nm])
     w = max(tw(cr, l, 56) for l in lines) + 80; h = 70 + 62 * len(lines)
-    cr.save(); cr.translate(cx, cy); _sc(cr, k, k)
+    cr.save(); cr.translate(cx, cy); _sck(cr, k)
     card(cr, -w / 2, -h / 2, w, h, a, r=14, bw=4)
     text(cr, r['tag'], 0, -h / 2 + 44, 28, BLUE, a, anchor='c')
     for i, l in enumerate(lines): text(cr, l, 0, -h / 2 + 104 + 62 * i, 56, INK, a, anchor='c')
@@ -633,7 +637,7 @@ def info_card(cr, t, I):
         k = pop(t, I['t_info'], 0.45)
         l1 = 'ESPAÑA · ' + km(A_HOST); l2 = f'1 HEX = {fmt(UNIT)} km² · {fmt(NH)} HEXÁGONOS'
         w = max(tw(cr, l1, 60) + 120, tw(cr, l2, 30) + 80); x = W / 2 - w / 2
-        cr.save(); cr.translate(W / 2, 140); _sc(cr, k, k); cr.translate(-W / 2, -140)
+        cr.save(); cr.translate(W / 2, 140); _sck(cr, k); cr.translate(-W / 2, -140)
         card(cr, x, 70, w, 140, a, r=16)
         tx = W / 2 - (tw(cr, l1, 60) + 92) / 2
         flagbox(cr, 'ESP', tx, 98, 72, 50, a, r=5); text(cr, l1, tx + 92, 145, 60, INK, a)
@@ -642,7 +646,7 @@ def info_card(cr, t, I):
     a = win(t, I['t_ask'], I['t_ask_end'], 0.25, 0.35)
     if a > 0:
         k = pop(t, I['t_ask'], 0.45)
-        cr.save(); cr.translate(W / 2, 150); cr.rotate(math.radians(-1.5)); _sc(cr, k, k); cr.translate(-W / 2, -150)
+        cr.save(); cr.translate(W / 2, 150); cr.rotate(math.radians(-1.5)); _sck(cr, k); cr.translate(-W / 2, -150)
         card(cr, W / 2 - 480, 62, 960, 186, a, fill=YEL, r=16, bw=4)
         w = tw(cr, '¿CUÁNTOS CABEN?', 64); text(cr, '¿CUÁNTOS CABEN?', W / 2 - 30, 135, 64, INK, a, anchor='c')
         emoji(cr, '1f914', W / 2 - 30 + w / 2 + 12, 84, 62, a)
@@ -655,7 +659,7 @@ def cta(cr, t, c):
     if a <= 0: return
     cr.set_source_rgba(0.05, 0.10, 0.22, 0.72 * a); cr.paint()
     k = pop(t, c['t0'] + 0.1, 0.5)
-    cr.save(); cr.translate(W / 2, H / 2); _sc(cr, k, k); cr.translate(-W / 2, -H / 2)
+    cr.save(); cr.translate(W / 2, H / 2); _sck(cr, k); cr.translate(-W / 2, -H / 2)
     card(cr, W / 2 - 520, 300, 1040, 430, a, fill=(0.10, 0.16, 0.32), r=24, bw=4)
     text(cr, '¿TE ESTÁ GUSTANDO?', W / 2, 270, 40, INK, a, anchor='c', outline=0)
     rrect(cr, W / 2 - 200, 232, 400, 56, 28); cr.set_source_rgba(*YEL, a); cr.fill_preserve(); cr.set_source_rgba(*INK, a); cr.set_line_width(3); cr.stroke()
@@ -679,7 +683,7 @@ def results(cr, t, F):
     a = win(t, F['t_answer'], F['t_bars'], 0.25, 0.35)
     if a > 0:
         k = pop(t, F['t_answer'], 0.5)
-        cr.save(); cr.translate(W / 2, H / 2); _sc(cr, k, k); cr.translate(-W / 2, -H / 2)
+        cr.save(); cr.translate(W / 2, H / 2); _sck(cr, k); cr.translate(-W / 2, -H / 2)
         card(cr, W / 2 - 400, 360, 800, 300, a, r=18, bw=4)
         text(cr, 'LA RESPUESTA', W / 2, 425, 40, BLUE, a, anchor='c')
         n = F['n']; nn = int(round(n * smt((t - F['t_answer'] - 0.2) / 1.2)))
@@ -689,7 +693,7 @@ def results(cr, t, F):
     a = win(t, F['t_bars'], F['t_list'], 0.25, 0.35)
     if a > 0:
         k = pop(t, F['t_bars'], 0.45)
-        cr.save(); cr.translate(W / 2, H / 2); _sc(cr, k, k); cr.translate(-W / 2, -H / 2)
+        cr.save(); cr.translate(W / 2, H / 2); _sck(cr, k); cr.translate(-W / 2, -H / 2)
         rows = F['bars']; h = 110 + 66 * len(rows); y0 = H / 2 - h / 2
         card(cr, W / 2 - 480, y0, 960, h, a, r=18, bw=4)
         text(cr, f'DE DÓNDE SON LOS {F["n"]}', W / 2, y0 + 64, 46, INK, a, anchor='c')
@@ -706,7 +710,7 @@ def results(cr, t, F):
     a = win(t, F['t_list'], F['t_outro'], 0.25, 0.35)
     if a > 0:
         k = pop(t, F['t_list'], 0.45)
-        cr.save(); cr.translate(W / 2, H / 2); _sc(cr, k, k); cr.translate(-W / 2, -H / 2)
+        cr.save(); cr.translate(W / 2, H / 2); _sck(cr, k); cr.translate(-W / 2, -H / 2)
         rows = F['list']; h = 120 + 70 * len(rows); y0 = H / 2 - h / 2
         card(cr, W / 2 - 430, y0, 860, h, a, r=18, bw=4)
         text(cr, '¿CUÁNTAS VECES CABE EN TU PAÍS?', W / 2, y0 + 66, 44, INK, a, anchor='c')
@@ -723,7 +727,7 @@ def results(cr, t, F):
     a = win(t, F['t_outro'], 1e9, 0.35, 0)
     if a > 0:
         k = pop(t, F['t_outro'], 0.5)
-        cr.save(); cr.translate(W / 2, 520); _sc(cr, k, k); cr.translate(-W / 2, -520)
+        cr.save(); cr.translate(W / 2, 520); _sck(cr, k); cr.translate(-W / 2, -520)
         text(cr, '¿QUÉ PAÍS', W / 2, 470, 100, (1, 1, 1), a, anchor='c', outline=7, shadow=9)
         text(cr, 'RELLENAMOS AHORA?', W / 2, 590, 110, YEL, a, anchor='c', outline=7, shadow=9)
         emoji(cr, '1f447', W / 2 - 160, 630, 56, a); text(cr, '¡COMENTA!', W / 2 + 30, 676, 46, (1, 1, 1), a, anchor='c', outline=4)
