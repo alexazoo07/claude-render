@@ -1,1 +1,1 @@
-{"project": "peru", "mode": "script", "args": "peru_voces.py qt/voices_peru1.json peru1", "cuenta": "2", "id": "peru-v1"}
+{"project": "peru", "mode": "script", "args": "peru_voces.py qt/voices_peru2.json peru2", "cuenta": "2", "id": "peru-v2"}
