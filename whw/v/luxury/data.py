@@ -15,7 +15,7 @@ COUNTRIES = [
  dict(iso='FRA', name='France', say='France has', col=(40, 120, 230), bbox=(-5.2, 8.3, 42.3, 51.1), iw=9,
       items=it([('Louis Vuitton', 'louisvuitton', 2.3, 48.0), ('Hermès', 'hermes', 2.5, 44.5)])),
  dict(iso='ITA', name='Italy', say='Italy has', col=(60, 195, 90), bbox=(6.5, 18.6, 36.6, 47.1), iw=9,
-      items=it([('Gucci', 'gucci', 10.0, 45.2), ('Prada', 'prada', 14.5, 41.0)])),
+      items=it([('Gucci', 'gucci', 11.2, 43.7), ('Prada', 'prada', 14.8, 41.0)])),
  dict(iso='ESP', name='Spain', say='Spain has', col=(235, 120, 40), bbox=(-9.6, 3.6, 35.8, 44), iw=8.5,
       items=it([('Loewe', 'loewe', -3.7, 40.2)])),
  dict(iso='CHE', name='Switzerland', say='Switzerland has', col=(220, 50, 60), bbox=(5.9, 10.5, 45.8, 47.8), iw=6,

@@ -13,7 +13,7 @@ COUNTRIES = [
  dict(iso='GBR', name='The United Kingdom', say='The United Kingdom has', col=(205, 40, 38), bbox=(-9, 2.5, 49.8, 59), iw=7.5,
       items=it([('Cadbury', 'cadbury', -3.6, 56.4), ('Galaxy', 'galaxy', -1.5, 52.6)])),
  dict(iso='BEL', name='Belgium', say='Belgium has', col=(200, 150, 110), bbox=(2.5, 6.45, 49.45, 51.55), iw=5,
-      items=it([("Côte d'Or", 'cotedor', 4.6, 50.6)])),
+      items=it([("Côte d'Or", 'cotedor', 5.0, 50.15)])),
  dict(iso='CHE', name='Switzerland', say='Switzerland has', col=(220, 50, 60), bbox=(5.9, 10.5, 45.8, 47.8), iw=6,
       items=it([('Lindt', 'lindt', 7.6, 47.2), ('Toblerone', 'toblerone', 8.9, 46.05)])),
  dict(iso='DEU', name='Germany', say='Germany has', col=(95, 60, 210), bbox=(5.8, 15.1, 47.2, 55.1), iw=8.5,
