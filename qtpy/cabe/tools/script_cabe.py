@@ -71,31 +71,42 @@ N = [
  ('c5_5', ('c', 5, 5), 'Fiyi, también.'),
  ('c5_6', ('c', 5, 6), 'Jamaica... ¡otra vez por los pelos! No cabe.'),
  ('c5_7', ('c', 5, 7), 'Y Chipre cierra la ronda: ¡noventa y nueve coma nueve siete por ciento! Quedan ciento cincuenta y nueve kilómetros cuadrados.'),
- ('r6', ('r', 6), 'Ronda final: del más pequeño al más grande. ¿Hasta dónde llegamos?'),
- ('c6_0', ('c', 6, 0), 'Empezamos con el Vaticano, Mónaco, Nauru y Tuvalu: cuatro países, y no se ve ni un hexágono.'),
- ('c6_8', ('c', 6, 8), 'Maldivas y Malta, dos puntitos en el mar.'),
- ('c6_12', ('c', 6, 12), 'El Caribe en miniatura: Barbados, Antigua y Barbuda...'),
- ('c6_19', ('c', 6, 19), 'Singapur: una ciudad entera en hexágono y medio.'),
- ('c6_26', ('c', 6, 26), 'Veintiséis países... y no llegamos ni al tres por ciento.'),
- ('c6_31', ('c', 6, 31), 'Brunéi, Palestina, Chipre...'),
- ('c6_34', ('c', 6, 34), 'Líbano, Kosovo, Jamaica.'),
- ('c6_38', ('c', 6, 38), 'Catar, que antes no cabía, ahora entra de sobra.'),
- ('c6_41', ('c', 6, 41), 'Cuarenta y dos países, y solo un veintinueve por ciento. Y tú, ¿cuántos dijiste?'),
- ('c6_45', ('c', 6, 45), 'Fiyi, Eslovenia...'),
- ('c6_47', ('c', 6, 47), 'Con El Salvador, pasamos de la mitad.'),
- ('c6_50', ('c', 6, 50), 'Yibuti, Macedonia del Norte...'),
- ('c6_52', ('c', 6, 52), 'Ruanda, el país de las mil colinas: setenta y cuatro por ciento.'),
- ('c6_53', ('c', 6, 53), 'Haití, Burundi... España empieza a sudar.'),
- ('c6_55', ('c', 6, 55), 'Guinea Ecuatorial: noventa por ciento.'),
- ('c6_56', ('c', 6, 56), 'Albania... ¡noventa y seis! Quedan dieciocho mil seiscientos kilómetros cuadrados.'),
- ('c6_57', ('c', 6, 57), 'Último intento: las islas Salomón... ¡no caben! Por poco más de diez mil.'),
+ ('r7x', ('r', 6), 'Ronda siete: los que hablan español.'),
+ ('c7x_0', ('c', 6, 0), 'Argentina, el país hispanohablante más grande del mundo: España cabe dentro cinco veces y media. No cabe.'),
+ ('c7x_1', ('c', 6, 1), 'Paraguay, en cambio, entra entero. Ochenta por ciento.'),
+ ('c7x_2', ('c', 6, 2), '¿Cuba? Esta vez no: le sobran diez mil kilómetros cuadrados.'),
+ ('c7x_3', ('c', 6, 3), 'República Dominicana, sí. Noventa por ciento.'),
+ ('c7x_4', ('c', 6, 4), 'Costa Rica... ¡no cabe por seiscientos doce kilómetros cuadrados!'),
+ ('c7x_5', ('c', 6, 5), 'El Salvador, entra.'),
+ ('c7x_6', ('c', 6, 6), 'Y Guinea Ecuatorial tapa el hueco: ¡noventa y nueve coma siete por ciento!'),
+ ('s7x', ('s', 6), 'Cuatro países que hablan español, y quedan solo mil cuatrocientos setenta y seis kilómetros cuadrados.'),
+ ('r6', ('r', 7), 'Ronda final: del más pequeño al más grande. ¿Hasta dónde llegamos?'),
+ ('c6_0', ('c', 7, 0), 'Empezamos con el Vaticano, Mónaco, Nauru y Tuvalu: cuatro países, y no se ve ni un hexágono.'),
+ ('c6_8', ('c', 7, 8), 'Maldivas y Malta, dos puntitos en el mar.'),
+ ('c6_12', ('c', 7, 12), 'El Caribe en miniatura: Barbados, Antigua y Barbuda...'),
+ ('c6_19', ('c', 7, 19), 'Singapur: una ciudad entera en hexágono y medio.'),
+ ('c6_26', ('c', 7, 26), 'Veintiséis países... y no llegamos ni al tres por ciento.'),
+ ('c6_31', ('c', 7, 31), 'Brunéi, Palestina, Chipre...'),
+ ('c6_34', ('c', 7, 34), 'Líbano, Kosovo, Jamaica.'),
+ ('c6_38', ('c', 7, 38), 'Catar, que antes no cabía, ahora entra de sobra.'),
+ ('c6_41', ('c', 7, 41), 'Cuarenta y dos países, y solo un veintinueve por ciento. Y tú, ¿cuántos dijiste?'),
+ ('c6_45', ('c', 7, 45), 'Fiyi, Eslovenia...'),
+ ('c6_47', ('c', 7, 47), 'Con El Salvador, pasamos de la mitad.'),
+ ('c6_50', ('c', 7, 50), 'Yibuti, Macedonia del Norte...'),
+ ('c6_52', ('c', 7, 52), 'Ruanda, el país de las mil colinas: setenta y cuatro por ciento.'),
+ ('c6_53', ('c', 7, 53), 'Haití, Burundi... España empieza a sudar.'),
+ ('c6_55', ('c', 7, 55), 'Guinea Ecuatorial: noventa por ciento.'),
+ ('c6_56', ('c', 7, 56), 'Albania... ¡noventa y seis! Quedan dieciocho mil seiscientos kilómetros cuadrados.'),
+ ('c6_57', ('c', 7, 57), 'Último intento: las islas Salomón... ¡no caben! Por poco más de diez mil.'),
  ('f1', ('f', 1), 'La respuesta: cincuenta y siete países caben dentro de España.'),
  ('f2', ('f', 2), 'Europa y América, empatadas con trece. Luego África, Asia y Oceanía.'),
  ('f3', ('f', 3), '¿Y cuántas veces cabe en tu país? Portugal entra en España cinco veces y media. Costa Rica, casi diez. Cuba, más de cuatro y media. Uruguay, casi tres. Y al revés: España cabe casi cuatro veces en México... y cinco veces y media en Argentina.'),
  ('f4', ('f', 4), '¿Qué país rellenamos ahora? Coméntalo.'),
 ]
 # cameos con voz propia: (id, ancla, texto en pantalla, texto tts, voz, quien habla)
+ARV = ('D09EpJbk4um1HKSpeTSc', None)
 K = [
+ ('k_arg', ('c', 6, 0), '¡Che! ¿Y yo dónde me meto?', '¡Che! ¿Y yo dónde me meto?', ARV, 'ARG', 'es'),
  ('k_prt', ('c', 0, 0), '¡Com licença, vizinho!', 'Com licença, vizinho!', LUIZ, 'PRT', 'pt'),
  ('k_fra', ('c', 0, 2), 'Oh là là... pardon!', 'Oh là là... pardon!', MARCEL, 'FRA', 'fr'),
  ('k_es1', ('c', 1, 0), 'Uf... esto aprieta', 'Uf... esto aprieta.', JOHNNY, 'host', 'es'),
@@ -104,7 +115,7 @@ K = [
  ('k_es2', ('c', 2, 7), '¡Que no respiro!', '¡Que no respiro!', JOHNNY, 'host', 'es'),
  ('k_es3', ('c', 3, 0), '¿Diecinueve veces? ¿En serio?', '¿Diecinueve veces? ¿En serio?', JOHNNY, 'host', 'es'),
  ('k_es4', ('c', 5, 7), '¡No me cabe ni un alfiler!', '¡No me cabe ni un alfiler!', JOHNNY, 'host', 'es'),
- ('k_es5', ('c', 6, 56), 'Ay, ay, ay...', 'Ay, ay, ay...', JOHNNY, 'host', 'es'),
+ ('k_es5', ('c', 7, 56), 'Ay, ay, ay...', 'Ay, ay, ay...', JOHNNY, 'host', 'es'),
 ]
 lines = {}
 for i, a, txt in N: lines[i] = {'id': i, 'anchor': a, 'text': txt, 'who': 'narr'}
@@ -122,5 +133,5 @@ for i, a, show, tts, v, who, lang in K:
                              'stability': 0.5, 'language': lang, 'strict': False})
 for l in job['lines']:
     if l['owner'] is None: l.pop('owner')
-json.dump(job, open('/home/claude/claude-render/geodoc/qt/voices_cabe3.json', 'w'), ensure_ascii=False, indent=0)
+json.dump(job, open('/home/claude/claude-render/geodoc/qt/voices_cabe5.json', 'w'), ensure_ascii=False, indent=0)
 print(len(job['lines']), 'tomas,', sum(len(l['text']) for l in job['lines']), 'caracteres')

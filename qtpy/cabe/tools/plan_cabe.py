@@ -18,6 +18,7 @@ RD = [
  ('RONDA 5', 'ÁFRICA', ['ÁFRICA'], ['DZA', 'TUN', 'SEN', 'GNQ', 'RWA', 'BDI', 'DJI', 'LSO', 'GMB', 'CPV']),
  ('RONDA 6', 'ISLAS DEL MUNDO', ['ISLAS DEL MUNDO'], ['NZL', 'ISL', 'IRL', 'LKA', 'TWN', 'FJI', 'JAM', 'CYP']),
 ]
+RD.append(('RONDA 7', 'LOS QUE HABLAN ESPAÑOL', ['LOS QUE HABLAN', 'ESPAÑOL'], ['ARG', 'PRY', 'CUB', 'DOM', 'CRI', 'SLV', 'GNQ']))
 small = sorted([c for c in CO.values() if c['iso'] != 'ESP' and c['iso'] in G['geo']], key=lambda c: c['area'])
 fin = []; cum = 0
 for c in small:
@@ -106,13 +107,13 @@ for ri, (tag, name, lines, isos) in enumerate(RD):
         else: a0 = a1 = clock; aw = []
         if kind == 'fit':
             k1 = max(k + 1, int(round(cum / A * NHT))); k1 = min(k1, NHT); it.update(k0=k, k1=k1); k = k1
-            if fast: it['t_fly0'] = clock + (0.3 if tiny else 0.5); fl = 0.7 if tiny else 1.2
+            if fast: it['t_fly0'] = clock + (0.4 if tiny else 0.6); fl = 0.9 if tiny else 1.4
             else: it['t_fly0'] = clock + 0.9; fl = 1.1 if tiny else 1.6
             for x in km_:
                 if SL[x]['who'] != 'host':
                     e = cameo(x, max(a1 + 0.1, clock + 0.6), iso); it['t_fly0'] = max(it['t_fly0'], e - 0.25)
             it['t_fly1'] = it['t_fly0'] + fl
-            end = it['t_fly1'] + (0.25 if fast else 0.5)
+            end = it['t_fly1'] + (0.35 if fast else 0.5)
             for x in km_:
                 if SL[x]['who'] == 'host':
                     e = cameo(x, it['t_fly1'] - 0.1, 'host'); end = max(end, e + 0.2)
@@ -169,6 +170,7 @@ def over(ri, j):
 badge_after(5, 7, '¡99,97 % LLENO!', 'y')
 rf = plan['rounds'][-1]['items']
 half = next(j for j, it in enumerate(rf) if it['kind'] == 'fit' and sum(CO[x['iso']]['area'] for x in rf[:j + 1]) > A / 2)
-badge_after(6, half, '¡MITAD LLENA!', 'g')
+badge_after(7, half, '¡MITAD LLENA!', 'g')
+badge_after(6, 6, '¡99,7 % LLENO!', 'y')
 json.dump(plan, open(P + 'data/plan.json', 'w'), ensure_ascii=False)
 print('dur', round(plan['dur'], 1), 'final n', n, 'regs', regs)

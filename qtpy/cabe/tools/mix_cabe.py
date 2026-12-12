@@ -15,7 +15,7 @@ for c in PL['voice']:
     i = int(c['t0'] * SR); a = a[:N - i]; v[i:i + len(a)] += a
 # musica: cambia en la ronda 4 y en la final, con fundidos
 R = PL['rounds']
-segs = [(0, R[3]['t0'] - 1, 'carefree.mp3'), (R[3]['t0'] - 1, R[6]['t0'] - 1, 'life_of_riley.mp3'), (R[6]['t0'] - 1, PL['dur'] + 0.5, 'local_forecast.mp3')]
+segs = [(0, R[3]['t0'] - 1, 'carefree.mp3'), (R[3]['t0'] - 1, R[-1]['t0'] - 1, 'life_of_riley.mp3'), (R[-1]['t0'] - 1, PL['dur'] + 0.5, 'local_forecast.mp3')]
 m = np.zeros(N, np.float32)
 for a, b, f in segs:
     x = ld(MUS + f); x = x / rms(x)
