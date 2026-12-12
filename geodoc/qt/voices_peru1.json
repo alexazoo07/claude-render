@@ -1,0 +1,2228 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "h1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Cuántos países caben dentro de Perú?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "h1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Cuántos países caben dentro de Perú?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "h2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Perú: un millón doscientos ochenta y cinco mil kilómetros cuadrados. Lo convertimos en hexágonos de mil kilómetros cuadrados cada uno... y le salen mil doscientos ochenta y cinco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "h2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Perú: un millón doscientos ochenta y cinco mil kilómetros cuadrados. Lo convertimos en hexágonos de mil kilómetros cuadrados cada uno... y le salen mil doscientos ochenta y cinco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "h3__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "La regla: un país cabe si su superficie entra en el hueco libre. ¿Cuántos crees que caben? Déjalo en los comentarios, que al final lo comprobamos.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "h3__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "La regla: un país cabe si su superficie entra en el hueco libre. ¿Cuántos crees que caben? Déjalo en los comentarios, que al final lo comprobamos.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r0__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda uno: los vecinos.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r0__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda uno: los vecinos.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c0_0__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ecuador, el vecino del norte: entra sin problema. Veintidós por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c0_0__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ecuador, el vecino del norte: entra sin problema. Veintidós por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c0_1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Chile, con sus cuatro mil kilómetros de largo... ¡también entra! Ochenta y uno por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c0_1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Chile, con sus cuatro mil kilómetros de largo... ¡también entra! Ochenta y uno por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c0_2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Bolivia... no cabe. Le sobran más de ochocientos cincuenta mil kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c0_2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Bolivia... no cabe. Le sobran más de ochocientos cincuenta mil kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c0_3__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Y Colombia? Tampoco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c0_3__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Y Colombia? Tampoco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c0_4__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Brasil, ni de broma: Perú cabe dentro de Brasil más de seis veces y media.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c0_4__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Brasil, ni de broma: Perú cabe dentro de Brasil más de seis veces y media.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "s0__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Dos vecinos dentro, y Perú ya al ochenta y uno por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "s0__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Dos vecinos dentro, y Perú ya al ochenta y uno por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda dos: Europa.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda dos: Europa.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_0__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "España, la madre patria... ¡entra entera! Treinta y nueve por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_0__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "España, la madre patria... ¡entra entera! Treinta y nueve por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Francia, el país más grande de la Unión Europea, también. ¡Ochenta y dos por ciento!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Francia, el país más grande de la Unión Europea, también. ¡Ochenta y dos por ciento!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Alemania? Ya no cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Alemania? Ya no cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_3__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "El Reino Unido... ¡por solo dieciséis mil kilómetros cuadrados! No cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_3__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "El Reino Unido... ¡por solo dieciséis mil kilómetros cuadrados! No cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_4__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Italia, tampoco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_4__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Italia, tampoco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_5__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Pero Portugal sí,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_5__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Pero Portugal sí,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_6__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Países Bajos,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_6__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Países Bajos,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_7__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Suiza,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_7__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Suiza,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_8__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Bélgica,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_8__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Bélgica,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_9__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Eslovenia: ¡noventa y nueve coma nueve por ciento!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_9__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Eslovenia: ¡noventa y nueve coma nueve por ciento!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_10__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Luxemburgo? ¡No cabe por mil cien kilómetros cuadrados!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_10__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Luxemburgo? ¡No cabe por mil cien kilómetros cuadrados!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_11__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Andorra sí,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_11__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Andorra sí,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_12__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y el Vaticano, que no llega ni a un kilómetro cuadrado.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c1_12__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y el Vaticano, que no llega ni a un kilómetro cuadrado.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "s1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nueve países europeos dentro de Perú, y quedan solo mil dieciséis kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "s1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nueve países europeos dentro de Perú, y quedan solo mil dieciséis kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda tres: Norteamérica, Centroamérica y el Caribe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda tres: Norteamérica, Centroamérica y el Caribe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_0__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "México, el gigante del norte... no cabe. Perú entra en México una vez y media.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_0__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "México, el gigante del norte... no cabe. Perú entra en México una vez y media.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Guatemala, entra.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Guatemala, entra.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Honduras,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Honduras,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_3__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nicaragua,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_3__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nicaragua,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_4__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Costa Rica,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_4__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Costa Rica,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_5__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Panamá, con canal y todo,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_5__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Panamá, con canal y todo,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_6__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "El Salvador,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_6__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "El Salvador,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_7__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Belice: toda Centroamérica junta... y solo llega al cuarenta por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_7__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Belice: toda Centroamérica junta... y solo llega al cuarenta por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_8__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ahora el Caribe: Cuba,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_8__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ahora el Caribe: Cuba,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_9__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "República Dominicana,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_9__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "República Dominicana,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_10__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Haití,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_10__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Haití,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_11__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Jamaica.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c2_11__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Jamaica.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "s2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Once países, toda Centroamérica y medio Caribe... y Perú, solo al cincuenta y seis por ciento. ¡Todavía sobra casi la mitad!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "s2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Once países, toda Centroamérica y medio Caribe... y Perú, solo al cincuenta y seis por ciento. ¡Todavía sobra casi la mitad!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "cta__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Te está gustando? Cada vídeo nos lleva muchísimo trabajo. Si te gusta, suscríbete: es gratis y nos ayuda un montón.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "cta__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Te está gustando? Cada vídeo nos lleva muchísimo trabajo. Si te gusta, suscríbete: es gratis y nos ayuda un montón.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r3__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda cuatro: Asia.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r3__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda cuatro: Asia.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_0__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "China... ni lo intentes. Perú cabe dentro de China siete veces y media.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_0__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "China... ni lo intentes. Perú cabe dentro de China siete veces y media.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Japón, en cambio, entra: veintinueve por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Japón, en cambio, entra: veintinueve por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Corea del Sur, también.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Corea del Sur, también.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_3__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Filipinas, siete mil islas: sesenta y uno por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_3__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Filipinas, siete mil islas: sesenta y uno por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_4__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Tailandia... ¡no cabe por seis mil kilómetros cuadrados!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_4__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Tailandia... ¡no cabe por seis mil kilómetros cuadrados!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_5__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Pero Malasia sí: ochenta y seis.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_5__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Pero Malasia sí: ochenta y seis.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_6__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nepal, con el Everest incluido: noventa y ocho por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_6__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nepal, con el Everest incluido: noventa y ocho por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_7__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Taiwán, ya no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_7__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Taiwán, ya no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_8__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Israel, sí.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_8__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Israel, sí.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_9__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Catar, el del Mundial... no cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_9__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Catar, el del Mundial... no cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_10__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Brunéi, entra,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_10__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Brunéi, entra,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_11__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Singapur, una ciudad entera,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_11__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Singapur, una ciudad entera,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_12__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Maldivas tapa el último hueco: quedan solo trescientos veinte kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c3_12__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Maldivas tapa el último hueco: quedan solo trescientos veinte kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r4__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda cinco: África.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r4__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda cinco: África.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_0__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Egipto, con pirámides y todo... ¡entra! Setenta y ocho por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_0__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Egipto, con pirámides y todo... ¡entra! Setenta y ocho por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Marruecos, ya no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Marruecos, ya no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nigeria, el país más poblado de África, tampoco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nigeria, el país más poblado de África, tampoco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_3__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Túnez, sí: noventa y uno por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_3__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Túnez, sí: noventa y uno por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_4__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Malaui, por los pelos: ¡noventa y nueve coma nueve!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_4__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Malaui, por los pelos: ¡noventa y nueve coma nueve!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_5__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Gambia, no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_5__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Gambia, no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_6__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Cabo Verde, tampoco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_6__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Cabo Verde, tampoco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_7__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Santo Tomé y Príncipe, sí,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_7__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Santo Tomé y Príncipe, sí,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_8__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Seychelles: quedan doscientos cincuenta y un kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c4_8__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Seychelles: quedan doscientos cincuenta y un kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r5__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda seis: islas del mundo.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r5__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda seis: islas del mundo.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_0__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Indonesia, diecisiete mil islas... no cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_0__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Indonesia, diecisiete mil islas... no cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Madagascar, en cambio, sí: casi la mitad de Perú.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Madagascar, en cambio, sí: casi la mitad de Perú.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nueva Zelanda, entra.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nueva Zelanda, entra.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_3__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Islandia, hielo y volcanes,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_3__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Islandia, hielo y volcanes,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_4__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Irlanda,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_4__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Irlanda,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_5__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Sri Lanka,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_5__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Sri Lanka,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_6__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Taiwán: ochenta y ocho por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_6__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Taiwán: ochenta y ocho por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_7__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Papúa Nueva Guinea, no cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_7__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Papúa Nueva Guinea, no cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_8__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Cuba, sí: noventa y siete.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_8__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Cuba, sí: noventa y siete.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_9__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Bahamas,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_9__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Bahamas,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_10__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Jamaica,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_10__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Jamaica,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_11__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Fiyi? ¡No cabe por cuatrocientos kilómetros cuadrados!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_11__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Fiyi? ¡No cabe por cuatrocientos kilómetros cuadrados!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_12__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Chipre, sí,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_12__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Chipre, sí,",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_13__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Trinidad y Tobago cierra la ronda: noventa y nueve coma siete por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c5_13__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "y Trinidad y Tobago cierra la ronda: noventa y nueve coma siete por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r7x__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda siete: los que hablan español.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r7x__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda siete: los que hablan español.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_0__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Argentina, el gigante del sur: Perú cabe dentro más de dos veces. No cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_0__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Argentina, el gigante del sur: Perú cabe dentro más de dos veces. No cabe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Colombia? ¡Entra entera! Ochenta y nueve por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Colombia? ¡Entra entera! Ochenta y nueve por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Venezuela, ya no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Venezuela, ya no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_3__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ecuador, que antes entraba, ahora no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_3__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ecuador, que antes entraba, ahora no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_4__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Uruguay, tampoco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_4__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Uruguay, tampoco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_5__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Panamá, sí: noventa y cuatro por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_5__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Panamá, sí: noventa y cuatro por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_6__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Costa Rica, también: ¡noventa y ocho!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_6__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Costa Rica, también: ¡noventa y ocho!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_7__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "República Dominicana, no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_7__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "República Dominicana, no.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_8__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y El Salvador... ¡no cabe por mil doscientos kilómetros cuadrados!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c7x_8__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y El Salvador... ¡no cabe por mil doscientos kilómetros cuadrados!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "s7x__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Tres países que hablan español, y quedan casi veinte mil kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "s7x__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Tres países que hablan español, y quedan casi veinte mil kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r6__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda final: del más pequeño al más grande. ¿Hasta dónde llegamos?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "r6__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ronda final: del más pequeño al más grande. ¿Hasta dónde llegamos?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_0__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Empezamos con el Vaticano, Mónaco, Nauru y Tuvalu: cuatro países, y no se ve ni un hexágono.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_0__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Empezamos con el Vaticano, Mónaco, Nauru y Tuvalu: cuatro países, y no se ve ni un hexágono.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_8__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Maldivas y Malta, dos puntitos en el mar.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_8__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Maldivas y Malta, dos puntitos en el mar.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_12__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "El Caribe en miniatura: Barbados, Antigua y Barbuda...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_12__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "El Caribe en miniatura: Barbados, Antigua y Barbuda...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_19__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Singapur: una ciudad entera en menos de un hexágono.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_19__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Singapur: una ciudad entera en menos de un hexágono.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_25__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Veinticinco países... y Perú, al uno por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_25__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Veinticinco países... y Perú, al uno por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_31__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Brunéi, Palestina, Chipre...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_31__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Brunéi, Palestina, Chipre...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_36__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Jamaica, Gambia, Catar...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_36__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Jamaica, Gambia, Catar...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_41__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Cuarenta y dos países, y solo un once por ciento. Y tú, ¿cuántos dijiste?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_41__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Cuarenta y dos países, y solo un once por ciento. Y tú, ¿cuántos dijiste?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_45__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Fiyi, Eslovenia, El Salvador...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_45__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Fiyi, Eslovenia, El Salvador...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_49__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Belice, Yibuti, Macedonia del Norte...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_49__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Belice, Yibuti, Macedonia del Norte...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_52__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ruanda, Haití, Burundi... un tercio de Perú.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_52__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ruanda, Haití, Burundi... un tercio de Perú.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_57__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Islas Salomón, Armenia, Lesoto...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_57__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Islas Salomón, Armenia, Lesoto...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_61__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Con Moldavia, llegamos a la mitad.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_61__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Con Moldavia, llegamos a la mitad.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_63__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Taiwán, Bután, Suiza, Países Bajos...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_63__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Taiwán, Bután, Suiza, Países Bajos...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_67__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Dinamarca, Estonia... Perú empieza a sudar.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_67__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Dinamarca, Estonia... Perú empieza a sudar.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_71__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Costa Rica: ochenta y tres por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_71__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Costa Rica: ochenta y tres por ciento.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_73__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Croacia, noventa y dos...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_73__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Croacia, noventa y dos...",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_74__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Togo... ¡noventa y seis! Quedan cuarenta y nueve mil kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_74__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Togo... ¡noventa y seis! Quedan cuarenta y nueve mil kilómetros cuadrados.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_75__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Último intento: Letonia... ¡no cabe! Por menos de dieciséis mil.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c6_75__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Último intento: Letonia... ¡no cabe! Por menos de dieciséis mil.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "f1__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "La respuesta: setenta y cinco países caben dentro de Perú.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "f1__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "La respuesta: setenta y cinco países caben dentro de Perú.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "f2__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Europa, la que más, con veintidós. Luego América, África, Asia y Oceanía.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "f2__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Europa, la que más, con veintidós. Luego América, África, Asia y Oceanía.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "f3__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Y cuántas veces cabe en tu país? Ecuador entra en Perú cuatro veces y media. España, dos veces y media. Chile, casi dos. Costa Rica, ¡veinticinco veces! Y al revés: Perú cabe una vez y media en México... y más de seis veces y media en Brasil.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "f3__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Y cuántas veces cabe en tu país? Ecuador entra en Perú cuatro veces y media. España, dos veces y media. Chile, casi dos. Costa Rica, ¡veinticinco veces! Y al revés: Perú cabe una vez y media en México... y más de seis veces y media en Brasil.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "f4__0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Qué país rellenamos ahora? Coméntalo.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "f4__1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Qué país rellenamos ahora? Coméntalo.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_pe1__0",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"owner": "SHARED",
+"name": "k_pe1",
+"text": "¡Asu mare, esto aprieta!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_pe1__1",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"owner": "SHARED",
+"name": "k_pe1",
+"text": "¡Asu mare, esto aprieta!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_bra__0",
+"voice": "BECjFqjKpX1jVslC0trK",
+"name": "k_bra",
+"text": "Desculpa, amigo... sou grande demais!",
+"stability": 0.5,
+"language": "pt",
+"strict": false
+},
+{
+"id": "k_bra__1",
+"voice": "BECjFqjKpX1jVslC0trK",
+"name": "k_bra",
+"text": "Desculpa, amigo... sou grande demais!",
+"stability": 0.5,
+"language": "pt",
+"strict": false
+},
+{
+"id": "k_esp__0",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"name": "k_esp",
+"text": "¡Anda, cuánto sitio!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_esp__1",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"name": "k_esp",
+"text": "¡Anda, cuánto sitio!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_gbr__0",
+"voice": "erjfZbWOeOlXoejyglLN",
+"name": "k_gbr",
+"text": "Sorry... ¿puedo pasar?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_gbr__1",
+"voice": "erjfZbWOeOlXoejyglLN",
+"name": "k_gbr",
+"text": "Sorry... ¿puedo pasar?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_mex__0",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"name": "k_mex",
+"text": "¡Órale, qué chiquito, compadre!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_mex__1",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"name": "k_mex",
+"text": "¡Órale, qué chiquito, compadre!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_pe2__0",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"owner": "SHARED",
+"name": "k_pe2",
+"text": "¿Siete veces y media? ¡Asu!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_pe2__1",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"owner": "SHARED",
+"name": "k_pe2",
+"text": "¿Siete veces y media? ¡Asu!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_pe3__0",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"owner": "SHARED",
+"name": "k_pe3",
+"text": "¡Causa, ya no entra ni un alfiler!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_pe3__1",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"owner": "SHARED",
+"name": "k_pe3",
+"text": "¡Causa, ya no entra ni un alfiler!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_arg__0",
+"voice": "D09EpJbk4um1HKSpeTSc",
+"name": "k_arg",
+"text": "¡Che! ¿Y yo dónde me meto?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_arg__1",
+"voice": "D09EpJbk4um1HKSpeTSc",
+"name": "k_arg",
+"text": "¡Che! ¿Y yo dónde me meto?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_pe4__0",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"owner": "SHARED",
+"name": "k_pe4",
+"text": "¡Oe, ya no hay espacio!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_pe4__1",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"owner": "SHARED",
+"name": "k_pe4",
+"text": "¡Oe, ya no hay espacio!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+}
+]
+}
