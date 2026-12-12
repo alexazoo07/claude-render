@@ -10,9 +10,9 @@ import VO from './vo.json';
 import WT from './wt.json';
 
 // ¿y si cada pais fuera lo q dice su nombre? — prueba 1 min
-const FPS = 60;
+export const FPS = 60;
 const FLAG = iso as Record<string, string>;
-const YEL = '#FFD23F';
+export const YEL = '#FFD23F';
 type Ln = {id: string; who: string; text: string};
 type Wd = {w: string; s: number; e: number};
 const vo = VO as Record<string, number>;
@@ -29,19 +29,19 @@ for (const l of SCR as Ln[]) {
 	cur += d;
 }
 export const NOM_TOTAL = Math.round(cur + 1.2 * FPS);
-const st = (id: string) => T[id].st;
-const en = (id: string) => T[id].en;
+export const st = (id: string) => T[id].st;
+export const en = (id: string) => T[id].en;
 // tiempo (frame) en q se dice una palabra de una linea
-const wAt = (id: string, w: string, fb = 0.5) => {
+export const wAt = (id: string, w: string, fb = 0.5) => {
 	const ws = wt[id] || [];
 	const x = ws.find((q) => q.w.toLowerCase().replace(/[^a-záéíóúñü0-9]/g, '').startsWith(w));
 	return Math.round(st(id) + (x ? x.s : fb * (en(id) - st(id)) / FPS) * FPS);
 };
 
 // ---------- camara suave ----------
-type K = {t: number; x: number; y: number; z: number; d?: number};
-const ease = (p: number) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
-const camAt = (keys: K[], f: number) => {
+export type K = {t: number; x: number; y: number; z: number; d?: number};
+export const ease = (p: number) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
+export const camAt = (keys: K[], f: number) => {
 	let c = {x: keys[0].x, y: keys[0].y, z: keys[0].z};
 	for (let i = 1; i < keys.length; i++) {
 		const k = keys[i];
@@ -53,15 +53,15 @@ const camAt = (keys: K[], f: number) => {
 	c.z *= 1 + 0.012 * Math.sin(f / 240) + f * 0.00001;
 	return c;
 };
-const toS = (c: {x: number; y: number; z: number}, x: number, y: number) => [960 + (x - c.x) * c.z, 540 + (y - c.y) * c.z];
+export const toS = (c: {x: number; y: number; z: number}, x: number, y: number) => [960 + (x - c.x) * c.z, 540 + (y - c.y) * c.z];
 
 // ---------- helpers ----------
-const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
-const pop = (f: number, at: number, d = 14) => {
+export const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+export const pop = (f: number, at: number, d = 14) => {
 	const p = Math.min(1, Math.max(0, (f - at) / d));
 	return p <= 0 ? 0 : 1 + Math.sin(p * Math.PI) * 0.18 * (1 - p) - (1 - p) * 0.4 * (1 - p);
 };
-const fade = (f: number, a: number, b: number, d = 12) => Math.min(Math.max(0, (f - a) / d), Math.max(0, (b - f) / d), 1);
+export const fade = (f: number, a: number, b: number, d = 12) => Math.min(Math.max(0, (f - a) / d), Math.max(0, (b - f) / d), 1);
 const Txt: React.FC<{children: React.ReactNode; s: number; c?: string; style?: React.CSSProperties}> = ({children, s, c = '#fff', style}) => (
 	<span style={{fontFamily: LILITA, fontSize: s, color: c, WebkitTextStroke: `${s * 0.13}px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 ${s * 0.07}px 0 ${INK}`, lineHeight: 1.02, whiteSpace: 'nowrap', ...style}}>{children}</span>
 );
@@ -126,12 +126,12 @@ const Bubble: React.FC<{f: number; id: string; x: number; y: number; side?: 1 | 
 };
 
 // ---------- efectos en coordenadas de mundo ----------
-const ARGP: [number, number][] = [[1250, 1300], [1305, 1335], [1282, 1395], [1242, 1450], [1268, 1505], [1232, 1560], [1250, 1612], [1325, 1365], [1222, 1345], [1290, 1450], [1215, 1500]];
-const VENP: [number, number][] = [[1178, 882], [1212, 902], [1245, 888], [1168, 925], [1200, 945], [1252, 932], [1232, 966], [1155, 900], [1268, 908], [1192, 868], [1222, 925]];
-const Star4: React.FC<{x: number; y: number; s: number; o: number}> = ({x, y, s, o}) => (
+export const ARGP: [number, number][] = [[1250, 1300], [1305, 1335], [1282, 1395], [1242, 1450], [1268, 1505], [1232, 1560], [1250, 1612], [1325, 1365], [1222, 1345], [1290, 1450], [1215, 1500]];
+export const VENP: [number, number][] = [[1178, 882], [1212, 902], [1245, 888], [1168, 925], [1200, 945], [1252, 932], [1232, 966], [1155, 900], [1268, 908], [1192, 868], [1222, 925]];
+export const Star4: React.FC<{x: number; y: number; s: number; o: number}> = ({x, y, s, o}) => (
 	<path d={`M${x} ${y - s} Q${x + s * 0.12} ${y - s * 0.12} ${x + s} ${y} Q${x + s * 0.12} ${y + s * 0.12} ${x} ${y + s} Q${x - s * 0.12} ${y + s * 0.12} ${x - s} ${y} Q${x - s * 0.12} ${y - s * 0.12} ${x} ${y - s}Z`} fill="#fff" opacity={o} />
 );
-const Silver: React.FC<{f: number; t: number; shine: number}> = ({f, t, shine}) => {
+export const Silver: React.FC<{f: number; t: number; shine: number}> = ({f, t, shine}) => {
 	if (t <= 0) return null;
 	const A = WORLD.ARG, b = A.b;
 	const sx = b[0][0] - 120 + ((f * 2.2) % 420);
@@ -165,7 +165,7 @@ const Silver: React.FC<{f: number; t: number; shine: number}> = ({f, t, shine}) 
 		</g>
 	);
 };
-const House: React.FC<{x: number; y: number; s: number; o: number}> = ({x, y, s, o}) => (
+export const House: React.FC<{x: number; y: number; s: number; o: number}> = ({x, y, s, o}) => (
 	<g transform={`translate(${x} ${y}) scale(${s / 20})`} opacity={o}>
 		<path d="M-7 4 V14 M-2 4 V14 M3 4 V14 M8 4 V14" stroke="#5A3A22" strokeWidth={1.6} />
 		<rect x={-9} y={-4} width={18} height={9} fill="#C68A4E" stroke={INK} strokeWidth={1.2} />
@@ -174,7 +174,7 @@ const House: React.FC<{x: number; y: number; s: number; o: number}> = ({x, y, s,
 		<path d="M-12 14 q3 -2 6 0 t6 0 t6 0 t6 0" stroke="#fff" strokeWidth={1.1} fill="none" opacity={0.8} />
 	</g>
 );
-const Water: React.FC<{f: number; t: number; hs: number[]; boat: number}> = ({f, t, hs, boat}) => {
+export const Water: React.FC<{f: number; t: number; hs: number[]; boat: number}> = ({f, t, hs, boat}) => {
 	if (t <= 0) return null;
 	const V = WORLD.VEN, b = V.b;
 	const bx = b[0][0] + 20 + ((f * 0.35) % 110);
@@ -201,7 +201,7 @@ const Water: React.FC<{f: number; t: number; hs: number[]; boat: number}> = ({f,
 		</g>
 	);
 };
-const Sink: React.FC<{f: number; t: number; p: number}> = ({f, t, p}) => {
+export const Sink: React.FC<{f: number; t: number; p: number}> = ({f, t, p}) => {
 	if (t <= 0) return null;
 	const H = WORLD.HND;
 	const [cx, cy] = H.c;
