@@ -5,7 +5,7 @@ modes:
   tts <job.json>  -> out/<id>.mp3 + out/<id>.json (character timestamps) per line
 job.json = {"model": "eleven_v3", "lines": [{"id": "l01", "voice": "<voice_id>", "text": "[excited] ¡Hola!", "stability": 0.4}]}
 """
-import json, os, sys, base64, urllib.request, urllib.error
+import json, os, sys, base64, urllib.request, urllib.error, urllib.parse
 KEY = os.environ.get('ELEVENLABS_API_KEY', '').strip()
 BASE = 'https://api.elevenlabs.io'
 OUT = 'out'; os.makedirs(OUT, exist_ok=True)
@@ -59,6 +59,18 @@ def check(job_path):
         except Exception as e: r['tts'] = str(e)[:120]
         res[vid] = r; print(vid, r)
     json.dump(res, open(f'{OUT}/check.json', 'w'), indent=1)
+def search(job_path):
+    res = {}
+    for q in json.load(open(job_path))['q']:
+        qs = '&'.join(f'{k}={urllib.parse.quote(str(v))}' for k, v in q.items() if k != 'tag')
+        try:
+            vs = req('GET', '/v1/shared-voices?page_size=12&sort=trending&' + qs).get('voices', [])
+            res[q['tag']] = [{'id': v['voice_id'], 'owner': v.get('public_owner_id'), 'name': v.get('name'), 'acc': v.get('accent'), 'lang': v.get('language'), 'age': v.get('age'), 'use': v.get('usage_character_count_1y'), 'cl': v.get('cloned_by_count'), 'desc': (v.get('description') or '')[:90]} for v in vs]
+        except Exception as e: res[q['tag']] = str(e)[:200]
+    json.dump(res, open(f'{OUT}/search.json', 'w'), ensure_ascii=False, indent=1)
+    for k, v in res.items():
+        print('==', k)
+        for x in (v if isinstance(v, list) else [])[:8]: print('  ', x['id'], x['name'], x['acc'], x['age'], x['use'], x['cl'])
 def usage(job_path=None):
     # saldo de créditos (no gasta nada)
     sub = req('GET', '/v1/user/subscription')
@@ -130,4 +142,4 @@ if __name__ == '__main__':
     if not KEY: sys.exit('ELEVENLABS_API_KEY secret missing')
     print('key length', len(KEY))
     m = sys.argv[1]
-    {'list': lambda: list_voices(), 'check': lambda: check(sys.argv[2]), 'add': lambda: addv(sys.argv[2]), 'usage': lambda: usage(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else None)}.get(m, lambda: tts(sys.argv[2]))()
+    {'list': lambda: list_voices(), 'check': lambda: check(sys.argv[2]), 'add': lambda: addv(sys.argv[2]), 'search': lambda: search(sys.argv[2]), 'usage': lambda: usage(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else None)}.get(m, lambda: tts(sys.argv[2]))()
