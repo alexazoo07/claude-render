@@ -1,0 +1,601 @@
+{
+"model": "eleven_v4",
+"full_audio": false,
+"lines": [
+{
+"id": "h1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Y si cada idioma se convirtiera en un país?",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Todos los países que hablan español... unidos en uno solo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El inglés, convertido en el país más grande del planeta...",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "...y un país nuevo con más de mil setecientos millones de personas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Hoy redibujamos el mapa del mundo con una sola regla: cada país se une al país del idioma principal de su gobierno. ¡Vamos!",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Empezamos con el alemán. Alemania, Austria, Suiza y Liechtenstein se juntan en un solo país: Germania.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Tiene menos territorio que España... pero más del doble de gente: ciento dos millones.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "d2b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y su selección de fútbol partiría con cuatro Mundiales, todos alemanes.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "d3",
+"voice": "elrPOnQZaau5IoISMrJe",
+"text": "[serio] Perfecto. A partir de ahora, todos los trenes saldrán puntuales.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "d4",
+"voice": "GgV5QStPLpmkN7FOHJtY",
+"text": "[preocupado] ¿Y qué hago yo con mis otros tres idiomas?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "d5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Porque en Suiza la mayoría habla alemán... pero también hay francés, italiano y romanche. En este mapa, gana la mayoría.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "z1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El chino es rápido: China y Taiwán, pintados del mismo color. Aquí solo manda el idioma, nada de política.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "z2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Mil cuatrocientos treinta millones de personas... aunque ya no sería el país más poblado del mundo. Ahora verás por qué.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "z2b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Eso sí: el chino mandarín seguiría siendo el idioma con más hablantes nativos del mundo. Casi mil millones.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "z3",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "[sorprendido] ¿Cómo que no soy el primero?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "i1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Porque el hindi y el urdu, hablados en la calle, son prácticamente el mismo idioma: el indostánico. Se escriben distinto... pero se entienden.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "i2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Así que India y Pakistán formarían Indostán: mil setecientos millones de personas. El país más poblado de la Tierra.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "i3",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "[nervioso] ¿Juntos? Bueno... pero el críquet lo organizo yo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "i4",
+"voice": "vH5LP38dcYJ3CIbC2rKX",
+"text": "[molesto] Ni lo sueñes. El capitán soy yo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El ruso une a Rusia, Bielorrusia, Kazajistán y Kirguistán, donde es idioma oficial.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Veinte millones de kilómetros cuadrados: todavía más grande que la Rusia de hoy. Pero con solo ciento ochenta millones de habitantes... casi todo es tundra y estepa.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r3",
+"voice": "XCV7OOxwKwPMAdSwpD4R",
+"text": "[orgulloso] Todavía más grande. Me gusta.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El árabe crea un gigante desde el Atlántico hasta el golfo Pérsico: una veintena de países, de Marruecos a Omán.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Casi trece millones de kilómetros cuadrados y cuatrocientos setenta millones de personas. Sería el tercer país más grande del nuevo mapa.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a3",
+"voice": "M7K7PORtDHQ4jggWnT0E",
+"text": "[contento] Tranquilos, que el café lo pongo yo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a3b",
+"voice": "A9ATTqUUQ6GHu0coCz8t",
+"text": "[sonriente] Y yo pongo el cuscús y el té con menta.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a4",
+"voice": "IES4nrmZdUBHByLBde0P",
+"text": "[orgulloso] Y la capital, El Cairo. La ciudad más grande del mundo árabe.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "f1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El francés junta a Francia con media África: de Senegal al Congo, pasando por Madagascar, Haití y Luxemburgo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Bélgica? No: allí la mayoría habla neerlandés. Ahora iremos a por ella.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Veintidós países, diez millones de kilómetros cuadrados y cuatrocientos sesenta y cinco millones de personas. Y lo más curioso: más del ochenta por ciento viviría en África.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f4",
+"voice": "Xy5q4w05TJGcKXPWeWoz",
+"text": "[sorprendido] Attendez... ¿entonces la capital ya no es París?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "f5",
+"voice": "qGwq3bbZd3aOEpsBcuc6",
+"text": "[riendo] ¡La capital es Kinsasa, amigo! Somos más.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "f5b",
+"voice": "4NXnXTAwm3xM0tMCOn0r",
+"text": "[riendo] ¡Y el fútbol africano también va a mandar aquí!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "f6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y tiene razón: Kinsasa ya es la ciudad francófona más grande del mundo, más que París.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "p1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El portugués une a Brasil, Portugal, Angola, Mozambique y cuatro países más, hasta Timor Oriental.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "p2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Diez millones setecientos mil kilómetros cuadrados y trescientos millones de personas. Y aquí el jefe... no es Portugal.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "p3",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "[alegre] ¡Claro que no! ¡Yo soy más de dos tercios del país!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "p4",
+"voice": "BECjFqjKpX1jVslC0trK",
+"text": "[resignado] Yo inventé el idioma... y ahora soy el pequeño.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "p5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Eso sí, Lusofonía ya tendría cinco Mundiales... todos de Brasil.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "m1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Hay uniones más pequeñas, pero muy curiosas. El malayo y el indonesio son casi el mismo idioma: Indonesia, Malasia y Brunéi formarían Nusantara, con trescientos veinte millones de personas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "m2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El persa juntaría a Irán, Afganistán y Tayikistán: la Gran Persia.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "m3",
+"voice": "TXoBVQ9S1J8PyUCOfL3s",
+"text": "[orgulloso] Como en los viejos tiempos del imperio.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "m4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y el neerlandés uniría a los Países Bajos, a Bélgica... y a Surinam, al otro lado del océano.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "m5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y luego están los solitarios: Japón, Corea, Grecia, Italia o Turquía, que se quedan prácticamente igual.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "m6",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "[tranquilo] Mejor. Así nadie me desordena nada.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En los Balcanes pasa algo curioso: el serbio, el croata, el bosnio y el montenegrino se entienden perfectamente entre sí. Para los lingüistas, son variantes de una misma lengua.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Así que, en este mapa, los cuatro volverían a estar juntos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b3",
+"voice": "TRnNlYQWHAJwo9K75wNE",
+"text": "[incómodo] ¿Otra vez juntos? Bueno... pero el mar es mío.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Rumanía y Moldavia, que hablan rumano, también se unirían. Y las dos Coreas... compartirían, al menos, el mismo color.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "E Italia se quedaría con San Marino y el Vaticano... que ya tenía dentro.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b6",
+"voice": "uScy1bXtKz8vPzfdFsFw",
+"text": "[feliz] ¡Perfecto! Nada cambia, pero ahora es oficial.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y hay idiomas enormes que se quedarían sin país: el kurdo, con decenas de millones de hablantes repartidos entre Turquía, Irak, Irán y Siria. O el quechua, con unos ocho millones en los Andes.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "cta",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y antes de llegar a los dos gigantes, si te está gustando el vídeo, suscríbete. Es gratis y ayuda muchísimo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y llegamos al español. Veinte países y Puerto Rico: de México a la Patagonia, el Caribe, España... y hasta Guinea Ecuatorial, en África.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Doce millones de kilómetros cuadrados y cuatrocientos ochenta millones de personas. Más grande que Estados Unidos, que Brasil y que China.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "La gran pregunta: ¿dónde estaría la capital? Ciudad de México es la ciudad hispanohablante más grande del mundo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e4",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[emocionado] ¡Pues la capital aquí, güey! ¡Ya tenemos el Zócalo listo!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e5",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[indignado] ¡Ni loco! La capital es Buenos Aires, la más linda.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e6",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[ofendido] Perdonad, pero el idioma se llama castellano por algo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y en fútbol sería imparable: sumando Argentina, Uruguay y España, tendría siete Copas del Mundo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e7b",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "[orgulloso] Y el café de la capital, sea cual sea, lo pongo yo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e7c",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "[ofendido] ¿Y a mí nadie me pregunta nada, po?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e7d",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Además, el español es el segundo idioma con más hablantes nativos del mundo, solo por detrás del chino mandarín.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e8",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "[orgulloso] Y la primera de la historia fue mía, ¿eh?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "n1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y ahora, el monstruo: el inglés.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "n2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Estados Unidos, el Reino Unido, Canadá, Australia, Nueva Zelanda... y gran parte de África, donde el inglés es el idioma oficial.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "n3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuarenta y cuatro países, contando las islas del Caribe y del Pacífico. Treinta y cinco millones de kilómetros cuadrados: el doble que Rusia. Y más de mil millones de personas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "n3b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Normal: el inglés es el idioma más hablado del planeta. Según Ethnologue, unos mil quinientos millones de personas lo hablan, como primera o segunda lengua.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "n4",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "[orgulloso] ¡Por fin! ¡El país más grande del mundo! ¡Y la capital, Washington!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "n5",
+"voice": "erjfZbWOeOlXoejyglLN",
+"text": "[aristocrático] Disculpa, querido... el idioma lo inventamos nosotros.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "n6",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"text": "[riendo] Tranquilos, que yo pongo las playas.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "n7",
+"voice": "zwbf3iHXH6YGoTCPStfx",
+"text": "[calmado] Y ojo, que más de la mitad de la gente de este país viviría en África.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "n8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y es verdad: Nigeria, Kenia o Sudáfrica sumarían más de quinientos treinta millones de personas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "n9",
+"voice": "N2lVS1w4EtoT3dr4eOWO",
+"text": "[amable] ¿Y Quebec? Lo siento, pero Quebec se va con Francofonía.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "x1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y la gran pregunta: ¿qué pasaría en un cara a cara entre Hispania y Anglolandia?",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "x2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En territorio y en población, gana Anglolandia de calle: casi el triple de tierra y más del doble de gente.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "x3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pero en fútbol... Hispania tendría siete Mundiales. Anglolandia, solo uno: el de Inglaterra en mil novecientos sesenta y seis.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "x4",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[burlón] ¡Siete a uno! ¡Andá a jugar con la pelota ovalada!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "x5",
+"voice": "erjfZbWOeOlXoejyglLN",
+"text": "[digno] Bueno... nosotros inventamos el fútbol, querido.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "end1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Así quedaría el nuevo mapa del mundo. Anglolandia, el más grande. Indostán, el más poblado. Y Gran Rusia, la que más tundra tiene.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "end1b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "De casi doscientos países, el mundo pasaría a tener menos de setenta.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "end1c",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y en número de países, ganaría también el inglés, con cuarenta y cuatro. Luego el francés, con veintidós, el español con veintiuno... y el árabe con veinte.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "end1d",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Aunque, si cada uno de los más de siete mil idiomas vivos del mundo tuviera su propio país... el mapa sería un caos de siete mil colores.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "end2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Hispania... la única con siete Mundiales.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "end3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y tú, ¿en qué país-idioma te tocaría vivir? ¿Y cuál crees que sería el más fuerte? Te leo en los comentarios.",
+"stability": 0.5,
+"language": "es"
+}
+]
+}

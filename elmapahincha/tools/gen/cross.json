@@ -1,0 +1,3874 @@
+{
+"ZWE": {
+"n": "Zimbabwe",
+"d": 850,
+"dall": 850,
+"a": [
+25.239063,
+-17.843066
+],
+"b": [
+32.992773,
+-19.984863
+],
+"iso2": "ZW",
+"sov": "Zimbabwe",
+"typ": "Sovereign country"
+},
+"ZMB": {
+"n": "Zambia",
+"d": 1425,
+"dall": 1425,
+"a": [
+22.150684,
+-16.597168
+],
+"b": [
+33.195703,
+-9.626172
+],
+"iso2": "ZM",
+"sov": "Zambia",
+"typ": "Sovereign country"
+},
+"YEM": {
+"n": "Yemen",
+"d": 1146,
+"dall": 1330,
+"a": [
+43.487598,
+12.698828
+],
+"b": [
+51.977637,
+18.996143
+],
+"iso2": "YE",
+"sov": "Yemen",
+"typ": "Sovereign country"
+},
+"VNM": {
+"n": "Vietnam",
+"d": 1642,
+"dall": 1642,
+"a": [
+104.891895,
+8.583252
+],
+"b": [
+105.275391,
+23.345215
+],
+"iso2": "VN",
+"sov": "Vietnam",
+"typ": "Sovereign country"
+},
+"VEN": {
+"n": "Venezuela",
+"d": 1491,
+"dall": 1491,
+"a": [
+-59.828906,
+8.27915
+],
+"b": [
+-73.366211,
+9.194141
+],
+"iso2": "VE",
+"sov": "Venezuela",
+"typ": "Sovereign country"
+},
+"VAT": {
+"n": "Vatican",
+"d": 1,
+"dall": 1,
+"a": [
+12.430566,
+41.897559
+],
+"b": [
+12.438379,
+41.906201
+],
+"iso2": "VA",
+"sov": "Vatican",
+"typ": "Sovereign country"
+},
+"VUT": {
+"n": "Vanuatu",
+"d": 119,
+"dall": 769,
+"a": [
+167.093945,
+-15.580859
+],
+"b": [
+166.567383,
+-14.641797
+],
+"iso2": "VU",
+"sov": "Vanuatu",
+"typ": "Sovereign country"
+},
+"UZB": {
+"n": "Uzbekistan",
+"d": 1470,
+"dall": 1470,
+"a": [
+73.136914,
+40.810645
+],
+"b": [
+55.975684,
+44.994922
+],
+"iso2": "UZ",
+"sov": "Uzbekistan",
+"typ": "Sovereign country"
+},
+"URY": {
+"n": "Uruguay",
+"d": 594,
+"dall": 594,
+"a": [
+-54.168555,
+-34.670703
+],
+"b": [
+-57.608887,
+-30.187793
+],
+"iso2": "UY",
+"sov": "Uruguay",
+"typ": "Sovereign country"
+},
+"FSM": {
+"n": "Micronesia",
+"d": 25,
+"dall": 2787,
+"a": [
+158.314844,
+6.813672
+],
+"b": [
+158.134766,
+6.944824
+],
+"iso2": "FM",
+"sov": "Federated States of Micronesia",
+"typ": "Sovereign country"
+},
+"MHL": {
+"n": "Marshall Is.",
+"d": 40,
+"dall": 712,
+"a": [
+171.39375,
+7.110937
+],
+"b": [
+171.035742,
+7.156104
+],
+"iso2": "MH",
+"sov": "Marshall Islands",
+"typ": "Sovereign country"
+},
+"MNP": {
+"n": "N. Mariana Is.",
+"d": 21,
+"dall": 524,
+"a": [
+145.684277,
+15.125098
+],
+"b": [
+145.821875,
+15.265381
+],
+"iso2": "MP",
+"sov": "United States of America",
+"typ": "Dependency"
+},
+"VIR": {
+"n": "U.S. Virgin Is.",
+"d": 33,
+"dall": 83,
+"a": [
+-64.580469,
+17.750195
+],
+"b": [
+-64.889111,
+17.701709
+],
+"iso2": "VI",
+"sov": "United States of America",
+"typ": "Dependency"
+},
+"GUM": {
+"n": "Guam",
+"d": 44,
+"dall": 44,
+"a": [
+144.699512,
+13.25752
+],
+"b": [
+144.909668,
+13.599023
+],
+"iso2": "GU",
+"sov": "United States of America",
+"typ": "Dependency"
+},
+"ASM": {
+"n": "American Samoa",
+"d": 28,
+"dall": 28,
+"a": [
+-170.820508,
+-14.312109
+],
+"b": [
+-170.568115,
+-14.266797
+],
+"iso2": "AS",
+"sov": "United States of America",
+"typ": "Dependency"
+},
+"PRI": {
+"n": "Puerto Rico",
+"d": 174,
+"dall": 279,
+"a": [
+-65.62085,
+18.242334
+],
+"b": [
+-67.264062,
+18.3646
+],
+"iso2": "PR",
+"sov": "United States of America",
+"typ": "Dependency"
+},
+"USA": {
+"n": "United States of America",
+"d": 4646,
+"dall": 8871,
+"a": [
+-66.987012,
+44.827686
+],
+"b": [
+-123.701123,
+38.907275
+],
+"iso2": "US",
+"sov": "United States of America",
+"typ": "Country"
+},
+"SGS": {
+"n": "S. Geo. and the Is.",
+"d": 166,
+"dall": 879,
+"a": [
+-35.798584,
+-54.763477
+],
+"b": [
+-38.017432,
+-54.008008
+],
+"iso2": "GS",
+"sov": "United Kingdom",
+"typ": "Dependency"
+},
+"IOT": {
+"n": "Br. Indian Ocean Ter.",
+"d": 24,
+"dall": 24,
+"a": [
+72.429102,
+-7.435352
+],
+"b": [
+72.445605,
+-7.22041
+],
+"iso2": "IO",
+"sov": "United Kingdom",
+"typ": "Disputed"
+},
+"SHN": {
+"n": "Saint Helena",
+"d": 16,
+"dall": 1307,
+"a": [
+-5.78252,
+-16.004004
+],
+"b": [
+-5.6625,
+-15.912793
+],
+"iso2": "SH",
+"sov": "United Kingdom",
+"typ": "Dependency"
+},
+"PCN": {
+"n": "Pitcairn Is.",
+"d": 10,
+"dall": 10,
+"a": [
+-128.3,
+-24.412598
+],
+"b": [
+-128.330127,
+-24.323242
+],
+"iso2": "PN",
+"sov": "United Kingdom",
+"typ": "Dependency"
+},
+"AIA": {
+"n": "Anguilla",
+"d": 22,
+"dall": 22,
+"a": [
+-63.16001,
+18.171387
+],
+"b": [
+-62.97959,
+18.264795
+],
+"iso2": "AI",
+"sov": "United Kingdom",
+"typ": "Dependency"
+},
+"FLK": {
+"n": "Falkland Is.",
+"d": 144,
+"dall": 233,
+"a": [
+-57.92251,
+-51.403516
+],
+"b": [
+-59.532227,
+-52.236426
+],
+"iso2": "FK",
+"sov": "United Kingdom",
+"typ": "Disputed"
+},
+"CYM": {
+"n": "Cayman Is.",
+"d": 34,
+"dall": 182,
+"a": [
+-81.107129,
+19.305176
+],
+"b": [
+-81.419092,
+19.374756
+],
+"iso2": "KY",
+"sov": "United Kingdom",
+"typ": "Dependency"
+},
+"BMU": {
+"n": "Bermuda",
+"d": 22,
+"dall": 22,
+"a": [
+-64.862842,
+32.273877
+],
+"b": [
+-64.668311,
+32.381934
+],
+"iso2": "BM",
+"sov": "United Kingdom",
+"typ": "Dependency"
+},
+"VGB": {
+"n": "British Virgin Is.",
+"d": 16,
+"dall": 56,
+"a": [
+-64.695117,
+18.41167
+],
+"b": [
+-64.545166,
+18.438135
+],
+"iso2": "VG",
+"sov": "United Kingdom",
+"typ": "Dependency"
+},
+"TCA": {
+"n": "Turks and Caicos Is.",
+"d": 23,
+"dall": 73,
+"a": [
+-71.847656,
+21.843457
+],
+"b": [
+-71.636914,
+21.787549
+],
+"iso2": "TC",
+"sov": "United Kingdom",
+"typ": "Dependency"
+},
+"MSR": {
+"n": "Montserrat",
+"d": 14,
+"dall": 14,
+"a": [
+-62.154248,
+16.681201
+],
+"b": [
+-62.175781,
+16.80957
+],
+"iso2": "MS",
+"sov": "United Kingdom",
+"typ": "Dependency"
+},
+"JEY": {
+"n": "Jersey",
+"d": 18,
+"dall": 18,
+"a": [
+-2.009912,
+49.180811
+],
+"b": [
+-2.220508,
+49.266357
+],
+"iso2": "JE",
+"sov": "United Kingdom",
+"typ": "Country"
+},
+"GGY": {
+"n": "Guernsey",
+"d": 11,
+"dall": 11,
+"a": [
+-2.639014,
+49.450928
+],
+"b": [
+-2.520898,
+49.506299
+],
+"iso2": "GG",
+"sov": "United Kingdom",
+"typ": "Country"
+},
+"IMN": {
+"n": "Isle of Man",
+"d": 45,
+"dall": 45,
+"a": [
+-4.785352,
+54.073047
+],
+"b": [
+-4.395557,
+54.40293
+],
+"iso2": "IM",
+"sov": "United Kingdom",
+"typ": "Country"
+},
+"GBR": {
+"n": "United Kingdom",
+"d": 969,
+"dall": 1236,
+"a": [
+-3.053076,
+58.634814
+],
+"b": [
+-5.622119,
+50.050684
+],
+"iso2": "GB",
+"sov": "United Kingdom",
+"typ": "Country"
+},
+"ARE": {
+"n": "United Arab Emirates",
+"d": 510,
+"dall": 510,
+"a": [
+51.592578,
+24.078857
+],
+"b": [
+56.16748,
+26.047461
+],
+"iso2": "AE",
+"sov": "United Arab Emirates",
+"typ": "Sovereign country"
+},
+"UKR": {
+"n": "Ukraine",
+"d": 1317,
+"dall": 1317,
+"a": [
+22.131836,
+48.405322
+],
+"b": [
+40.12832,
+49.307227
+],
+"iso2": "UA",
+"sov": "Ukraine",
+"typ": "Sovereign country"
+},
+"UGA": {
+"n": "Uganda",
+"d": 792,
+"dall": 792,
+"a": [
+29.576953,
+-1.387891
+],
+"b": [
+33.976074,
+4.220215
+],
+"iso2": "UG",
+"sov": "Uganda",
+"typ": "Sovereign country"
+},
+"TKM": {
+"n": "Turkmenistan",
+"d": 1298,
+"dall": 1298,
+"a": [
+66.522266,
+37.348486
+],
+"b": [
+52.493848,
+41.780371
+],
+"iso2": "TM",
+"sov": "Turkmenistan",
+"typ": "Sovereign country"
+},
+"TUR": {
+"n": "Turkey",
+"d": 1647,
+"dall": 1688,
+"a": [
+44.765137,
+37.142432
+],
+"b": [
+26.095996,
+39.520801
+],
+"iso2": "TR",
+"sov": "Turkey",
+"typ": "Sovereign country"
+},
+"TUN": {
+"n": "Tunisia",
+"d": 791,
+"dall": 791,
+"a": [
+9.51875,
+30.229395
+],
+"b": [
+9.687988,
+37.340381
+],
+"iso2": "TN",
+"sov": "Tunisia",
+"typ": "Sovereign country"
+},
+"TTO": {
+"n": "Trinidad and Tobago",
+"d": 138,
+"dall": 206,
+"a": [
+-61.906104,
+10.069141
+],
+"b": [
+-60.917627,
+10.840234
+],
+"iso2": "TT",
+"sov": "Trinidad and Tobago",
+"typ": "Sovereign country"
+},
+"TON": {
+"n": "Tonga",
+"d": 30,
+"dall": 336,
+"a": [
+-175.078174,
+-21.129004
+],
+"b": [
+-175.362354,
+-21.106836
+],
+"iso2": "TO",
+"sov": "Tonga",
+"typ": "Sovereign country"
+},
+"TGO": {
+"n": "Togo",
+"d": 576,
+"dall": 576,
+"a": [
+1.187207,
+6.089404
+],
+"b": [
+-0.068604,
+11.115625
+],
+"iso2": "TG",
+"sov": "Togo",
+"typ": "Sovereign country"
+},
+"TLS": {
+"n": "Timor-Leste",
+"d": 273,
+"dall": 372,
+"a": [
+124.968262,
+-9.294238
+],
+"b": [
+127.296094,
+-8.424512
+],
+"iso2": "TL",
+"sov": "East Timor",
+"typ": "Sovereign country"
+},
+"THA": {
+"n": "Thailand",
+"d": 1650,
+"dall": 1650,
+"a": [
+101.113965,
+5.636768
+],
+"b": [
+99.890332,
+20.424414
+],
+"iso2": "TH",
+"sov": "Thailand",
+"typ": "Sovereign country"
+},
+"TZA": {
+"n": "Tanzania",
+"d": 1519,
+"dall": 1519,
+"a": [
+30.477051,
+-1.083008
+],
+"b": [
+40.463574,
+-10.464355
+],
+"iso2": "TZ",
+"sov": "United Republic of Tanzania",
+"typ": "Sovereign country"
+},
+"TJK": {
+"n": "Tajikistan",
+"d": 709,
+"dall": 709,
+"a": [
+67.426172,
+39.465576
+],
+"b": [
+75.11875,
+37.385693
+],
+"iso2": "TJ",
+"sov": "Tajikistan",
+"typ": "Sovereign country"
+},
+"TWN": {
+"n": "Taiwan",
+"d": 380,
+"dall": 385,
+"a": [
+120.839844,
+21.925
+],
+"b": [
+121.593652,
+25.275342
+],
+"iso2": "CN-TW",
+"sov": "Taiwan",
+"typ": "Sovereign country"
+},
+"SYR": {
+"n": "Syria",
+"d": 776,
+"dall": 776,
+"a": [
+42.268555,
+37.276562
+],
+"b": [
+35.787305,
+32.734912
+],
+"iso2": "SY",
+"sov": "Syria",
+"typ": "Sovereign country"
+},
+"CHE": {
+"n": "Switzerland",
+"d": 353,
+"dall": 353,
+"a": [
+10.45459,
+46.899414
+],
+"b": [
+5.971484,
+46.151221
+],
+"iso2": "CH",
+"sov": "Switzerland",
+"typ": "Sovereign country"
+},
+"SWE": {
+"n": "Sweden",
+"d": 1566,
+"dall": 1566,
+"a": [
+20.622168,
+69.036865
+],
+"b": [
+13.321387,
+55.346387
+],
+"iso2": "SE",
+"sov": "Sweden",
+"typ": "Sovereign country"
+},
+"SWZ": {
+"n": "eSwatini",
+"d": 183,
+"dall": 183,
+"a": [
+31.958398,
+-27.305859
+],
+"b": [
+31.335156,
+-25.755566
+],
+"iso2": "SZ",
+"sov": "eSwatini",
+"typ": "Sovereign country"
+},
+"SUR": {
+"n": "Suriname",
+"d": 512,
+"dall": 512,
+"a": [
+-56.704346,
+2.036475
+],
+"b": [
+-54.054199,
+5.80791
+],
+"iso2": "SR",
+"sov": "Suriname",
+"typ": "Sovereign country"
+},
+"SDS": {
+"n": "S. Sudan",
+"d": 1277,
+"dall": 1277,
+"a": [
+24.147363,
+8.665625
+],
+"b": [
+35.268359,
+5.492285
+],
+"iso2": "SS",
+"sov": "South Sudan",
+"typ": "Sovereign country"
+},
+"SDN": {
+"n": "Sudan",
+"d": 2045,
+"dall": 2045,
+"a": [
+23.583203,
+8.76582
+],
+"b": [
+36.871387,
+21.996729
+],
+"iso2": "SD",
+"sov": "Sudan",
+"typ": "Sovereign country"
+},
+"LKA": {
+"n": "Sri Lanka",
+"d": 434,
+"dall": 434,
+"a": [
+79.982324,
+9.812695
+],
+"b": [
+80.724121,
+5.979053
+],
+"iso2": "LK",
+"sov": "Sri Lanka",
+"typ": "Sovereign country"
+},
+"ESP": {
+"n": "Spain",
+"d": 1078,
+"dall": 2526,
+"a": [
+3.287891,
+42.343701
+],
+"b": [
+-7.406152,
+37.179443
+],
+"iso2": "ES",
+"sov": "Spain",
+"typ": "Sovereign country"
+},
+"KOR": {
+"n": "South Korea",
+"d": 507,
+"dall": 641,
+"a": [
+128.374609,
+38.623437
+],
+"b": [
+126.531445,
+34.314258
+],
+"iso2": "KR",
+"sov": "South Korea",
+"typ": "Sovereign country"
+},
+"ZAF": {
+"n": "South Africa",
+"d": 1824,
+"dall": 2929,
+"a": [
+31.287891,
+-22.402051
+],
+"b": [
+18.461621,
+-34.346875
+],
+"iso2": "ZA",
+"sov": "South Africa",
+"typ": "Sovereign country"
+},
+"SOM": {
+"n": "Somalia",
+"d": 1848,
+"dall": 1848,
+"a": [
+41.532715,
+-1.695312
+],
+"b": [
+51.254883,
+11.830713
+],
+"iso2": "SO",
+"sov": "Somalia",
+"typ": "Sovereign country"
+},
+"SOL": {
+"n": "Somaliland",
+"d": 700,
+"dall": 700,
+"a": [
+48.938086,
+9.451758
+],
+"b": [
+42.65957,
+10.621387
+],
+"iso2": "-99",
+"sov": "Somaliland",
+"typ": "Sovereign country"
+},
+"SLB": {
+"n": "Solomon Is.",
+"d": 145,
+"dall": 1335,
+"a": [
+160.818945,
+-9.862793
+],
+"b": [
+159.625586,
+-9.31123
+],
+"iso2": "SB",
+"sov": "Solomon Islands",
+"typ": "Sovereign country"
+},
+"SVK": {
+"n": "Slovakia",
+"d": 423,
+"dall": 423,
+"a": [
+22.538672,
+49.072705
+],
+"b": [
+16.86543,
+48.386914
+],
+"iso2": "SK",
+"sov": "Slovakia",
+"typ": "Sovereign country"
+},
+"SVN": {
+"n": "Slovenia",
+"d": 256,
+"dall": 256,
+"a": [
+13.615234,
+45.476758
+],
+"b": [
+16.283594,
+46.857275
+],
+"iso2": "SI",
+"sov": "Slovenia",
+"typ": "Sovereign country"
+},
+"SGP": {
+"n": "Singapore",
+"d": 39,
+"dall": 39,
+"a": [
+103.650195,
+1.325537
+],
+"b": [
+103.996387,
+1.365234
+],
+"iso2": "SG",
+"sov": "Singapore",
+"typ": "Sovereign country"
+},
+"SLE": {
+"n": "Sierra Leone",
+"d": 348,
+"dall": 348,
+"a": [
+-11.50752,
+6.906543
+],
+"b": [
+-12.427979,
+9.898145
+],
+"iso2": "SL",
+"sov": "Sierra Leone",
+"typ": "Sovereign country"
+},
+"SYC": {
+"n": "Seychelles",
+"d": 27,
+"dall": 27,
+"a": [
+55.542969,
+-4.785547
+],
+"b": [
+55.455762,
+-4.558789
+],
+"iso2": "SC",
+"sov": "Seychelles",
+"typ": "Sovereign country"
+},
+"SRB": {
+"n": "Serbia",
+"d": 489,
+"dall": 489,
+"a": [
+22.42207,
+42.328857
+],
+"b": [
+18.905371,
+45.931738
+],
+"iso2": "RS",
+"sov": "Republic of Serbia",
+"typ": "Sovereign country"
+},
+"SEN": {
+"n": "Senegal",
+"d": 714,
+"dall": 714,
+"a": [
+-11.389404,
+12.404395
+],
+"b": [
+-17.535645,
+14.755127
+],
+"iso2": "SN",
+"sov": "Senegal",
+"typ": "Sovereign country"
+},
+"SAU": {
+"n": "Saudi Arabia",
+"d": 2270,
+"dall": 2270,
+"a": [
+34.950781,
+29.353516
+],
+"b": [
+54.977344,
+19.995947
+],
+"iso2": "SA",
+"sov": "Saudi Arabia",
+"typ": "Sovereign country"
+},
+"STP": {
+"n": "S\u00e3o Tom\u00e9 and Principe",
+"d": 42,
+"dall": 207,
+"a": [
+6.556836,
+0.047363
+],
+"b": [
+6.686914,
+0.404395
+],
+"iso2": "ST",
+"sov": "S\u00e3o Tom\u00e9 and Principe",
+"typ": "Sovereign country"
+},
+"SMR": {
+"n": "San Marino",
+"d": 12,
+"dall": 12,
+"a": [
+12.426367,
+43.894092
+],
+"b": [
+12.503711,
+43.989746
+],
+"iso2": "SM",
+"sov": "San Marino",
+"typ": "Sovereign country"
+},
+"WSM": {
+"n": "Samoa",
+"d": 68,
+"dall": 155,
+"a": [
+-172.224951,
+-13.804297
+],
+"b": [
+-172.778516,
+-13.516797
+],
+"iso2": "WS",
+"sov": "Samoa",
+"typ": "Sovereign country"
+},
+"VCT": {
+"n": "St. Vin. and Gren.",
+"d": 25,
+"dall": 77,
+"a": [
+-61.203906,
+13.142285
+],
+"b": [
+-61.138965,
+13.35874
+],
+"iso2": "VC",
+"sov": "Saint Vincent and the Grenadines",
+"typ": "Sovereign country"
+},
+"LCA": {
+"n": "Saint Lucia",
+"d": 42,
+"dall": 42,
+"a": [
+-60.951416,
+13.717578
+],
+"b": [
+-60.908105,
+14.093359
+],
+"iso2": "LC",
+"sov": "Saint Lucia",
+"typ": "Sovereign country"
+},
+"KNA": {
+"n": "St. Kitts and Nevis",
+"d": 26,
+"dall": 43,
+"a": [
+-62.630664,
+17.23999
+],
+"b": [
+-62.827051,
+17.386426
+],
+"iso2": "KN",
+"sov": "Saint Kitts and Nevis",
+"typ": "Sovereign country"
+},
+"RWA": {
+"n": "Rwanda",
+"d": 252,
+"dall": 252,
+"a": [
+30.509961,
+-1.067285
+],
+"b": [
+28.921777,
+-2.682031
+],
+"iso2": "RW",
+"sov": "Rwanda",
+"typ": "Sovereign country"
+},
+"RUS": {
+"n": "Russia",
+"d": 7881,
+"dall": 8200,
+"a": [
+37.495117,
+44.695264
+],
+"b": [
+157.202246,
+51.212744
+],
+"iso2": "RU",
+"sov": "Russia",
+"typ": "Sovereign country"
+},
+"ROU": {
+"n": "Romania",
+"d": 742,
+"dall": 742,
+"a": [
+29.635352,
+44.979639
+],
+"b": [
+20.241797,
+46.108594
+],
+"iso2": "RO",
+"sov": "Romania",
+"typ": "Sovereign country"
+},
+"QAT": {
+"n": "Qatar",
+"d": 178,
+"dall": 178,
+"a": [
+51.022754,
+24.565234
+],
+"b": [
+51.262305,
+26.153271
+],
+"iso2": "QA",
+"sov": "Qatar",
+"typ": "Sovereign country"
+},
+"PRT": {
+"n": "Portugal",
+"d": 583,
+"dall": 2127,
+"a": [
+-6.618262,
+41.942383
+],
+"b": [
+-8.997803,
+37.032275
+],
+"iso2": "PT",
+"sov": "Portugal",
+"typ": "Sovereign country"
+},
+"POL": {
+"n": "Poland",
+"d": 808,
+"dall": 808,
+"a": [
+22.839746,
+49.038916
+],
+"b": [
+14.211426,
+53.950342
+],
+"iso2": "PL",
+"sov": "Poland",
+"typ": "Sovereign country"
+},
+"PHL": {
+"n": "Philippines",
+"d": 757,
+"dall": 1768,
+"a": [
+124.059766,
+12.56709
+],
+"b": [
+120.599707,
+18.507861
+],
+"iso2": "PH",
+"sov": "Philippines",
+"typ": "Sovereign country"
+},
+"PER": {
+"n": "Peru",
+"d": 2110,
+"dall": 2110,
+"a": [
+-70.183789,
+-18.325195
+],
+"b": [
+-75.62627,
+-0.122852
+],
+"iso2": "PE",
+"sov": "Peru",
+"typ": "Sovereign country"
+},
+"PRY": {
+"n": "Paraguay",
+"d": 1061,
+"dall": 1061,
+"a": [
+-55.714648,
+-27.414844
+],
+"b": [
+-61.756836,
+-19.645313
+],
+"iso2": "PY",
+"sov": "Paraguay",
+"typ": "Sovereign country"
+},
+"PNG": {
+"n": "Papua New Guinea",
+"d": 1384,
+"dall": 1762,
+"a": [
+140.973438,
+-2.609766
+],
+"b": [
+150.617969,
+-10.557617
+],
+"iso2": "PG",
+"sov": "Papua New Guinea",
+"typ": "Sovereign country"
+},
+"PAN": {
+"n": "Panama",
+"d": 652,
+"dall": 652,
+"a": [
+-77.195996,
+7.972461
+],
+"b": [
+-82.939844,
+9.44917
+],
+"iso2": "PA",
+"sov": "Panama",
+"typ": "Sovereign country"
+},
+"PLW": {
+"n": "Palau",
+"d": 41,
+"dall": 650,
+"a": [
+134.534668,
+7.360645
+],
+"b": [
+134.651172,
+7.712109
+],
+"iso2": "PW",
+"sov": "Palau",
+"typ": "Sovereign country"
+},
+"PAK": {
+"n": "Pakistan",
+"d": 1862,
+"dall": 1862,
+"a": [
+76.766895,
+35.661719
+],
+"b": [
+61.566895,
+25.186328
+],
+"iso2": "PK",
+"sov": "Pakistan",
+"typ": "Sovereign country"
+},
+"OMN": {
+"n": "Oman",
+"d": 988,
+"dall": 1132,
+"a": [
+53.085645,
+16.648389
+],
+"b": [
+56.387988,
+24.979199
+],
+"iso2": "OM",
+"sov": "Oman",
+"typ": "Sovereign country"
+},
+"NOR": {
+"n": "Norway",
+"d": 1779,
+"dall": 2624,
+"a": [
+6.590527,
+58.097314
+],
+"b": [
+30.926367,
+70.401123
+],
+"iso2": "-99",
+"sov": "Norway",
+"typ": "Sovereign country"
+},
+"PRK": {
+"n": "North Korea",
+"d": 708,
+"dall": 708,
+"a": [
+124.98877,
+37.931445
+],
+"b": [
+130.240332,
+42.891797
+],
+"iso2": "KP",
+"sov": "North Korea",
+"typ": "Sovereign country"
+},
+"NGA": {
+"n": "Nigeria",
+"d": 1456,
+"dall": 1456,
+"a": [
+14.619727,
+12.150977
+],
+"b": [
+2.706445,
+6.369238
+],
+"iso2": "NG",
+"sov": "Nigeria",
+"typ": "Sovereign country"
+},
+"NER": {
+"n": "Niger",
+"d": 1845,
+"dall": 1845,
+"a": [
+0.987305,
+13.041895
+],
+"b": [
+14.979004,
+22.996191
+],
+"iso2": "NE",
+"sov": "Niger",
+"typ": "Sovereign country"
+},
+"NIC": {
+"n": "Nicaragua",
+"d": 539,
+"dall": 539,
+"a": [
+-83.15752,
+14.993066
+],
+"b": [
+-87.667529,
+12.903564
+],
+"iso2": "NI",
+"sov": "Nicaragua",
+"typ": "Sovereign country"
+},
+"NZL": {
+"n": "New Zealand",
+"d": 838,
+"dall": 5170,
+"a": [
+174.302539,
+-41.019531
+],
+"b": [
+166.731543,
+-46.197852
+],
+"iso2": "NZ",
+"sov": "New Zealand",
+"typ": "Country"
+},
+"NIU": {
+"n": "Niue",
+"d": 20,
+"dall": 20,
+"a": [
+-169.903809,
+-19.137891
+],
+"b": [
+-169.834033,
+-18.966016
+],
+"iso2": "NU",
+"sov": "New Zealand",
+"typ": "Dependency"
+},
+"COK": {
+"n": "Cook Is.",
+"d": 11,
+"dall": 11,
+"a": [
+-159.84248,
+-21.229102
+],
+"b": [
+-159.736865,
+-21.240625
+],
+"iso2": "CK",
+"sov": "New Zealand",
+"typ": "Dependency"
+},
+"NLD": {
+"n": "Netherlands",
+"d": 320,
+"dall": 7973,
+"a": [
+3.520508,
+51.486182
+],
+"b": [
+7.197266,
+53.282275
+],
+"iso2": "NL",
+"sov": "Netherlands",
+"typ": "Country"
+},
+"ABW": {
+"n": "Aruba",
+"d": 26,
+"dall": 26,
+"a": [
+-69.895703,
+12.422998
+],
+"b": [
+-70.035107,
+12.614111
+],
+"iso2": "AW",
+"sov": "Netherlands",
+"typ": "Country"
+},
+"CUW": {
+"n": "Cura\u00e7ao",
+"d": 57,
+"dall": 57,
+"a": [
+-68.751074,
+12.059766
+],
+"b": [
+-69.158887,
+12.380273
+],
+"iso2": "CW",
+"sov": "Netherlands",
+"typ": "Country"
+},
+"NPL": {
+"n": "Nepal",
+"d": 836,
+"dall": 836,
+"a": [
+88.054883,
+26.430029
+],
+"b": [
+80.316895,
+29.57207
+],
+"iso2": "NP",
+"sov": "Nepal",
+"typ": "Sovereign country"
+},
+"NRU": {
+"n": "Nauru",
+"d": 7,
+"dall": 7,
+"a": [
+166.916406,
+-0.546484
+],
+"b": [
+166.955664,
+-0.496973
+],
+"iso2": "NR",
+"sov": "Nauru",
+"typ": "Sovereign country"
+},
+"NAM": {
+"n": "Namibia",
+"d": 1507,
+"dall": 1507,
+"a": [
+25.001758,
+-17.568555
+],
+"b": [
+16.447559,
+-28.617578
+],
+"iso2": "NA",
+"sov": "Namibia",
+"typ": "Sovereign country"
+},
+"MOZ": {
+"n": "Mozambique",
+"d": 2020,
+"dall": 2020,
+"a": [
+40.463574,
+-10.464355
+],
+"b": [
+32.112891,
+-26.839453
+],
+"iso2": "MZ",
+"sov": "Mozambique",
+"typ": "Sovereign country"
+},
+"MAR": {
+"n": "Morocco",
+"d": 2098,
+"dall": 2098,
+"a": [
+-1.795605,
+34.751904
+],
+"b": [
+-17.003076,
+21.420703
+],
+"iso2": "MA",
+"sov": "Morocco",
+"typ": "Sovereign country"
+},
+"SAH": {
+"n": "W. Sahara",
+"d": 1139,
+"dall": 1139,
+"a": [
+-8.68335,
+27.656445
+],
+"b": [
+-17.048047,
+20.806152
+],
+"iso2": "EH",
+"sov": "Western Sahara",
+"typ": "Indeterminate"
+},
+"MNE": {
+"n": "Montenegro",
+"d": 188,
+"dall": 188,
+"a": [
+19.342383,
+41.869092
+],
+"b": [
+18.974219,
+43.542334
+],
+"iso2": "ME",
+"sov": "Montenegro",
+"typ": "Sovereign country"
+},
+"MNG": {
+"n": "Mongolia",
+"d": 2395,
+"dall": 2395,
+"a": [
+119.895898,
+46.732861
+],
+"b": [
+87.743164,
+48.881641
+],
+"iso2": "MN",
+"sov": "Mongolia",
+"typ": "Sovereign country"
+},
+"MDA": {
+"n": "Moldova",
+"d": 343,
+"dall": 343,
+"a": [
+26.84707,
+48.387158
+],
+"b": [
+28.471387,
+45.507178
+],
+"iso2": "MD",
+"sov": "Moldova",
+"typ": "Sovereign country"
+},
+"MCO": {
+"n": "Monaco",
+"d": 6,
+"dall": 6,
+"a": [
+7.377734,
+43.731738
+],
+"b": [
+7.436914,
+43.761475
+],
+"iso2": "MC",
+"sov": "Monaco",
+"typ": "Sovereign country"
+},
+"MEX": {
+"n": "Mexico",
+"d": 3324,
+"dall": 3325,
+"a": [
+-117.128271,
+32.53335
+],
+"b": [
+-87.853223,
+18.268994
+],
+"iso2": "MX",
+"sov": "Mexico",
+"typ": "Sovereign country"
+},
+"MUS": {
+"n": "Mauritius",
+"d": 64,
+"dall": 64,
+"a": [
+57.383301,
+-20.503711
+],
+"b": [
+57.656543,
+-19.989941
+],
+"iso2": "MU",
+"sov": "Mauritius",
+"typ": "Sovereign country"
+},
+"MRT": {
+"n": "Mauritania",
+"d": 1588,
+"dall": 1588,
+"a": [
+-16.535254,
+15.838379
+],
+"b": [
+-4.822607,
+24.995605
+],
+"iso2": "MR",
+"sov": "Mauritania",
+"typ": "Sovereign country"
+},
+"MLT": {
+"n": "Malta",
+"d": 24,
+"dall": 42,
+"a": [
+14.532715,
+35.820215
+],
+"b": [
+14.35127,
+35.978418
+],
+"iso2": "MT",
+"sov": "Malta",
+"typ": "Sovereign country"
+},
+"MLI": {
+"n": "Mali",
+"d": 1852,
+"dall": 1852,
+"a": [
+4.227637,
+19.142773
+],
+"b": [
+-11.492432,
+12.166943
+],
+"iso2": "ML",
+"sov": "Mali",
+"typ": "Sovereign country"
+},
+"MDV": {
+"n": "Maldives",
+"d": 8,
+"dall": 114,
+"a": [
+73.395313,
+3.229395
+],
+"b": [
+73.427734,
+3.289844
+],
+"iso2": "MV",
+"sov": "Maldives",
+"typ": "Sovereign country"
+},
+"MYS": {
+"n": "Malaysia",
+"d": 1146,
+"dall": 2174,
+"a": [
+109.548926,
+1.84834
+],
+"b": [
+119.255566,
+5.365918
+],
+"iso2": "MY",
+"sov": "Malaysia",
+"typ": "Sovereign country"
+},
+"MWI": {
+"n": "Malawi",
+"d": 895,
+"dall": 895,
+"a": [
+32.937305,
+-9.399707
+],
+"b": [
+35.272559,
+-17.118457
+],
+"iso2": "MW",
+"sov": "Malawi",
+"typ": "Sovereign country"
+},
+"MDG": {
+"n": "Madagascar",
+"d": 1559,
+"dall": 1559,
+"a": [
+45.205762,
+-25.570508
+],
+"b": [
+49.263477,
+-12.080176
+],
+"iso2": "MG",
+"sov": "Madagascar",
+"typ": "Sovereign country"
+},
+"MKD": {
+"n": "North Macedonia",
+"d": 216,
+"dall": 216,
+"a": [
+23.003613,
+41.739844
+],
+"b": [
+20.488965,
+41.272607
+],
+"iso2": "MK",
+"sov": "North Macedonia",
+"typ": "Sovereign country"
+},
+"LUX": {
+"n": "Luxembourg",
+"d": 84,
+"dall": 84,
+"a": [
+6.344336,
+49.452734
+],
+"b": [
+5.97627,
+50.167187
+],
+"iso2": "LU",
+"sov": "Luxembourg",
+"typ": "Sovereign country"
+},
+"LTU": {
+"n": "Lithuania",
+"d": 370,
+"dall": 372,
+"a": [
+21.046094,
+56.070068
+],
+"b": [
+26.775684,
+55.273096
+],
+"iso2": "LT",
+"sov": "Lithuania",
+"typ": "Sovereign country"
+},
+"LIE": {
+"n": "Liechtenstein",
+"d": 24,
+"dall": 24,
+"a": [
+9.580273,
+47.057373
+],
+"b": [
+9.527539,
+47.270752
+],
+"iso2": "LI",
+"sov": "Liechtenstein",
+"typ": "Sovereign country"
+},
+"LBY": {
+"n": "Libya",
+"d": 1982,
+"dall": 1982,
+"a": [
+11.50459,
+33.181934
+],
+"b": [
+24.979492,
+20.002588
+],
+"iso2": "LY",
+"sov": "Libya",
+"typ": "Sovereign country"
+},
+"LBR": {
+"n": "Liberia",
+"d": 550,
+"dall": 550,
+"a": [
+-10.283203,
+8.485156
+],
+"b": [
+-7.544971,
+4.351318
+],
+"iso2": "LR",
+"sov": "Liberia",
+"typ": "Sovereign country"
+},
+"LSO": {
+"n": "Lesotho",
+"d": 240,
+"dall": 240,
+"a": [
+27.753125,
+-30.6
+],
+"b": [
+28.625781,
+-28.581738
+],
+"iso2": "LS",
+"sov": "Lesotho",
+"typ": "Sovereign country"
+},
+"LBN": {
+"n": "Lebanon",
+"d": 211,
+"dall": 211,
+"a": [
+36.383887,
+34.65791
+],
+"b": [
+35.108594,
+33.083691
+],
+"iso2": "LB",
+"sov": "Lebanon",
+"typ": "Sovereign country"
+},
+"LVA": {
+"n": "Latvia",
+"d": 444,
+"dall": 444,
+"a": [
+21.014941,
+56.258936
+],
+"b": [
+28.202051,
+56.2604
+],
+"iso2": "LV",
+"sov": "Latvia",
+"typ": "Sovereign country"
+},
+"LAO": {
+"n": "Laos",
+"d": 1067,
+"dall": 1067,
+"a": [
+107.414746,
+14.562891
+],
+"b": [
+101.70752,
+22.486572
+],
+"iso2": "LA",
+"sov": "Laos",
+"typ": "Sovereign country"
+},
+"KGZ": {
+"n": "Kyrgyzstan",
+"d": 964,
+"dall": 964,
+"a": [
+80.209375,
+42.190039
+],
+"b": [
+69.297656,
+39.524805
+],
+"iso2": "KG",
+"sov": "Kyrgyzstan",
+"typ": "Sovereign country"
+},
+"KWT": {
+"n": "Kuwait",
+"d": 205,
+"dall": 205,
+"a": [
+48.44248,
+28.54292
+],
+"b": [
+47.148242,
+30.000977
+],
+"iso2": "KW",
+"sov": "Kuwait",
+"typ": "Sovereign country"
+},
+"KOS": {
+"n": "Kosovo",
+"d": 157,
+"dall": 157,
+"a": [
+20.800586,
+43.261084
+],
+"b": [
+20.694922,
+41.853809
+],
+"iso2": "-99",
+"sov": "Kosovo",
+"typ": "Disputed"
+},
+"KIR": {
+"n": "Kiribati",
+"d": 48,
+"dall": 4430,
+"a": [
+-157.175781,
+1.739844
+],
+"b": [
+-157.578955,
+1.902051
+],
+"iso2": "KI",
+"sov": "Kiribati",
+"typ": "Sovereign country"
+},
+"KEN": {
+"n": "Kenya",
+"d": 1215,
+"dall": 1215,
+"a": [
+35.268359,
+5.492285
+],
+"b": [
+39.221777,
+-4.692383
+],
+"iso2": "KE",
+"sov": "Kenya",
+"typ": "Sovereign country"
+},
+"KAZ": {
+"n": "Kazakhstan",
+"d": 2946,
+"dall": 2946,
+"a": [
+46.660938,
+48.412256
+],
+"b": [
+87.322852,
+49.085791
+],
+"iso2": "KZ",
+"sov": "Kazakhstan",
+"typ": "Sovereignty"
+},
+"JOR": {
+"n": "Jordan",
+"d": 576,
+"dall": 576,
+"a": [
+38.773535,
+33.372217
+],
+"b": [
+34.950781,
+29.353516
+],
+"iso2": "JO",
+"sov": "Jordan",
+"typ": "Sovereign country"
+},
+"JPN": {
+"n": "Japan",
+"d": 1240,
+"dall": 2970,
+"a": [
+141.455469,
+41.404736
+],
+"b": [
+130.918848,
+33.975732
+],
+"iso2": "JP",
+"sov": "Japan",
+"typ": "Sovereign country"
+},
+"JAM": {
+"n": "Jamaica",
+"d": 229,
+"dall": 229,
+"a": [
+-76.210791,
+17.913525
+],
+"b": [
+-78.339502,
+18.287207
+],
+"iso2": "JM",
+"sov": "Jamaica",
+"typ": "Sovereign country"
+},
+"ITA": {
+"n": "Italy",
+"d": 1162,
+"dall": 1228,
+"a": [
+16.056836,
+37.941846
+],
+"b": [
+6.804492,
+45.814551
+],
+"iso2": "IT",
+"sov": "Italy",
+"typ": "Sovereign country"
+},
+"ISR": {
+"n": "Israel",
+"d": 447,
+"dall": 447,
+"a": [
+35.840723,
+33.415674
+],
+"b": [
+34.904297,
+29.477344
+],
+"iso2": "IL",
+"sov": "Israel",
+"typ": "Disputed"
+},
+"PSX": {
+"n": "Palestine",
+"d": 136,
+"dall": 181,
+"a": [
+34.907813,
+31.351318
+],
+"b": [
+35.362109,
+32.507471
+],
+"iso2": "PS",
+"sov": "Israel",
+"typ": "Indeterminate"
+},
+"IRL": {
+"n": "Ireland",
+"d": 463,
+"dall": 463,
+"a": [
+-9.835352,
+51.48335
+],
+"b": [
+-7.24668,
+55.353027
+],
+"iso2": "IE",
+"sov": "Ireland",
+"typ": "Sovereign country"
+},
+"IRQ": {
+"n": "Iraq",
+"d": 999,
+"dall": 999,
+"a": [
+48.546484,
+29.962354
+],
+"b": [
+38.773535,
+33.372217
+],
+"iso2": "IQ",
+"sov": "Iraq",
+"typ": "Sovereign country"
+},
+"IRN": {
+"n": "Iran",
+"d": 2275,
+"dall": 2275,
+"a": [
+61.587891,
+25.202344
+],
+"b": [
+44.023242,
+39.377441
+],
+"iso2": "IR",
+"sov": "Iran",
+"typ": "Sovereign country"
+},
+"IDN": {
+"n": "Indonesia",
+"d": 1136,
+"dall": 5336,
+"a": [
+117.574414,
+4.170605
+],
+"b": [
+110.256055,
+-2.966113
+],
+"iso2": "ID",
+"sov": "Indonesia",
+"typ": "Sovereign country"
+},
+"IND": {
+"n": "India",
+"d": 3078,
+"dall": 3711,
+"a": [
+96.355859,
+29.249072
+],
+"b": [
+77.065918,
+8.315918
+],
+"iso2": "IN",
+"sov": "India",
+"typ": "Sovereign country"
+},
+"ISL": {
+"n": "Iceland",
+"d": 509,
+"dall": 509,
+"a": [
+-13.556104,
+65.097656
+],
+"b": [
+-24.475684,
+65.525195
+],
+"iso2": "IS",
+"sov": "Iceland",
+"typ": "Sovereign country"
+},
+"HUN": {
+"n": "Hungary",
+"d": 525,
+"dall": 525,
+"a": [
+22.857227,
+48.029541
+],
+"b": [
+16.093066,
+46.863281
+],
+"iso2": "HU",
+"sov": "Hungary",
+"typ": "Sovereign country"
+},
+"HND": {
+"n": "Honduras",
+"d": 670,
+"dall": 670,
+"a": [
+-83.15752,
+14.993066
+],
+"b": [
+-89.362598,
+14.416016
+],
+"iso2": "HN",
+"sov": "Honduras",
+"typ": "Sovereign country"
+},
+"HTI": {
+"n": "Haiti",
+"d": 318,
+"dall": 318,
+"a": [
+-71.757422,
+19.688184
+],
+"b": [
+-74.459961,
+18.393066
+],
+"iso2": "HT",
+"sov": "Haiti",
+"typ": "Sovereign country"
+},
+"GUY": {
+"n": "Guyana",
+"d": 832,
+"dall": 832,
+"a": [
+-60.017529,
+8.549316
+],
+"b": [
+-56.482812,
+1.942139
+],
+"iso2": "GY",
+"sov": "Guyana",
+"typ": "Sovereign country"
+},
+"GNB": {
+"n": "Guinea-Bissau",
+"d": 331,
+"dall": 331,
+"a": [
+-16.711816,
+12.354834
+],
+"b": [
+-13.732764,
+11.736035
+],
+"iso2": "GW",
+"sov": "Guinea-Bissau",
+"typ": "Sovereign country"
+},
+"GIN": {
+"n": "Guinea",
+"d": 854,
+"dall": 854,
+"a": [
+-15.043018,
+10.940137
+],
+"b": [
+-7.681201,
+8.410352
+],
+"iso2": "GN",
+"sov": "Guinea",
+"typ": "Sovereign country"
+},
+"GTM": {
+"n": "Guatemala",
+"d": 490,
+"dall": 490,
+"a": [
+-92.235156,
+14.54541
+],
+"b": [
+-89.161475,
+17.814844
+],
+"iso2": "GT",
+"sov": "Guatemala",
+"typ": "Sovereign country"
+},
+"GRD": {
+"n": "Grenada",
+"d": 31,
+"dall": 31,
+"a": [
+-61.782178,
+12.008447
+],
+"b": [
+-61.607031,
+12.223291
+],
+"iso2": "GD",
+"sov": "Grenada",
+"typ": "Sovereign country"
+},
+"GRC": {
+"n": "Greece",
+"d": 675,
+"dall": 847,
+"a": [
+26.581348,
+41.60127
+],
+"b": [
+21.892383,
+36.737305
+],
+"iso2": "GR",
+"sov": "Greece",
+"typ": "Sovereign country"
+},
+"GHA": {
+"n": "Ghana",
+"d": 749,
+"dall": 749,
+"a": [
+-0.068604,
+11.115625
+],
+"b": [
+-3.114014,
+5.088672
+],
+"iso2": "GH",
+"sov": "Ghana",
+"typ": "Sovereign country"
+},
+"DEU": {
+"n": "Germany",
+"d": 879,
+"dall": 901,
+"a": [
+8.670313,
+54.903418
+],
+"b": [
+13.014355,
+47.478076
+],
+"iso2": "DE",
+"sov": "Germany",
+"typ": "Sovereign country"
+},
+"GEO": {
+"n": "Georgia",
+"d": 602,
+"dall": 602,
+"a": [
+39.97832,
+43.419824
+],
+"b": [
+46.626367,
+41.159668
+],
+"iso2": "GE",
+"sov": "Georgia",
+"typ": "Sovereign country"
+},
+"GMB": {
+"n": "Gambia",
+"d": 324,
+"dall": 324,
+"a": [
+-13.826709,
+13.407812
+],
+"b": [
+-16.824805,
+13.341064
+],
+"iso2": "GM",
+"sov": "Gambia",
+"typ": "Sovereign country"
+},
+"GAB": {
+"n": "Gabon",
+"d": 725,
+"dall": 725,
+"a": [
+11.130176,
+-3.916309
+],
+"b": [
+13.220313,
+2.256445
+],
+"iso2": "GA",
+"sov": "Gabon",
+"typ": "Sovereign country"
+},
+"FRA": {
+"n": "France",
+"d": 1078,
+"dall": 13465,
+"a": [
+7.493164,
+43.767139
+],
+"b": [
+-4.720752,
+48.539893
+],
+"iso2": "-99",
+"sov": "France",
+"typ": "Country"
+},
+"SPM": {
+"n": "St. Pierre and Miquelon",
+"d": 34,
+"dall": 41,
+"a": [
+-56.354199,
+46.795312
+],
+"b": [
+-56.364648,
+47.098975
+],
+"iso2": "PM",
+"sov": "France",
+"typ": "Dependency"
+},
+"WLF": {
+"n": "Wallis and Futuna Is.",
+"d": 17,
+"dall": 249,
+"a": [
+-178.04668,
+-14.318359
+],
+"b": [
+-178.194385,
+-14.255469
+],
+"iso2": "WF",
+"sov": "France",
+"typ": "Dependency"
+},
+"MAF": {
+"n": "St-Martin",
+"d": 13,
+"dall": 13,
+"a": [
+-63.123047,
+18.068945
+],
+"b": [
+-63.009424,
+18.104297
+],
+"iso2": "MF",
+"sov": "France",
+"typ": "Dependency"
+},
+"BLM": {
+"n": "St-Barth\u00e9lemy",
+"d": 8,
+"dall": 8,
+"a": [
+-62.875439,
+17.913574
+],
+"b": [
+-62.799707,
+17.908691
+],
+"iso2": "BL",
+"sov": "France",
+"typ": "Dependency"
+},
+"PYF": {
+"n": "Fr. Polynesia",
+"d": 59,
+"dall": 1627,
+"a": [
+-149.181787,
+-17.862305
+],
+"b": [
+-149.611426,
+-17.531641
+],
+"iso2": "PF",
+"sov": "France",
+"typ": "Dependency"
+},
+"NCL": {
+"n": "New Caledonia",
+"d": 387,
+"dall": 896,
+"a": [
+166.970313,
+-22.322852
+],
+"b": [
+164.059668,
+-20.141504
+],
+"iso2": "NC",
+"sov": "France",
+"typ": "Dependency"
+},
+"ATF": {
+"n": "Fr. S. Antarctic Lands",
+"d": 142,
+"dall": 1442,
+"a": [
+70.207422,
+-49.665039
+],
+"b": [
+69.002441,
+-48.66123
+],
+"iso2": "TF",
+"sov": "France",
+"typ": "Dependency"
+},
+"ALD": {
+"n": "\u00c5land",
+"d": 36,
+"dall": 63,
+"a": [
+19.799805,
+60.081738
+],
+"b": [
+19.888281,
+60.405811
+],
+"iso2": "AX",
+"sov": "Finland",
+"typ": "Country"
+},
+"FIN": {
+"n": "Finland",
+"d": 1161,
+"dall": 1161,
+"a": [
+27.889941,
+70.06167
+],
+"b": [
+23.021289,
+59.816016
+],
+"iso2": "FI",
+"sov": "Finland",
+"typ": "Country"
+},
+"FJI": {
+"n": "Fiji",
+"d": 151,
+"dall": 1060,
+"a": [
+178.667676,
+-18.080859
+],
+"b": [
+177.254883,
+-17.914941
+],
+"iso2": "FJ",
+"sov": "Fiji",
+"typ": "Sovereign country"
+},
+"ETH": {
+"n": "Ethiopia",
+"d": 1650,
+"dall": 1650,
+"a": [
+32.998926,
+7.899512
+],
+"b": [
+47.978223,
+7.99707
+],
+"iso2": "ET",
+"sov": "Ethiopia",
+"typ": "Sovereign country"
+},
+"EST": {
+"n": "Estonia",
+"d": 291,
+"dall": 391,
+"a": [
+27.351953,
+57.528125
+],
+"b": [
+23.494434,
+59.195654
+],
+"iso2": "EE",
+"sov": "Estonia",
+"typ": "Sovereign country"
+},
+"ERI": {
+"n": "Eritrea",
+"d": 815,
+"dall": 815,
+"a": [
+37.008984,
+17.058887
+],
+"b": [
+43.116699,
+12.708594
+],
+"iso2": "ER",
+"sov": "Eritrea",
+"typ": "Sovereign country"
+},
+"GNQ": {
+"n": "Eq. Guinea",
+"d": 244,
+"dall": 424,
+"a": [
+11.328711,
+2.167432
+],
+"b": [
+9.385938,
+1.139258
+],
+"iso2": "GQ",
+"sov": "Equatorial Guinea",
+"typ": "Sovereign country"
+},
+"SLV": {
+"n": "El Salvador",
+"d": 259,
+"dall": 259,
+"a": [
+-87.731641,
+13.483105
+],
+"b": [
+-90.104736,
+13.834766
+],
+"iso2": "SV",
+"sov": "El Salvador",
+"typ": "Sovereign country"
+},
+"EGY": {
+"n": "Egypt",
+"d": 1582,
+"dall": 1582,
+"a": [
+36.871387,
+21.996729
+],
+"b": [
+25.112012,
+31.626904
+],
+"iso2": "EG",
+"sov": "Egypt",
+"typ": "Sovereign country"
+},
+"ECU": {
+"n": "Ecuador",
+"d": 751,
+"dall": 1825,
+"a": [
+-75.284473,
+-0.106543
+],
+"b": [
+-80.478564,
+-4.430078
+],
+"iso2": "EC",
+"sov": "Ecuador",
+"typ": "Sovereign country"
+},
+"DOM": {
+"n": "Dominican Rep.",
+"d": 386,
+"dall": 386,
+"a": [
+-72.000391,
+18.5979
+],
+"b": [
+-68.33916,
+18.611523
+],
+"iso2": "DO",
+"sov": "Dominican Republic",
+"typ": "Sovereign country"
+},
+"DMA": {
+"n": "Dominica",
+"d": 47,
+"dall": 47,
+"a": [
+-61.281689,
+15.249023
+],
+"b": [
+-61.458105,
+15.633105
+],
+"iso2": "DM",
+"sov": "Dominica",
+"typ": "Sovereign country"
+},
+"DJI": {
+"n": "Djibouti",
+"d": 240,
+"dall": 240,
+"a": [
+41.798242,
+10.980469
+],
+"b": [
+43.116699,
+12.708594
+],
+"iso2": "DJ",
+"sov": "Djibouti",
+"typ": "Sovereign country"
+},
+"GRL": {
+"n": "Greenland",
+"d": 2667,
+"dall": 2667,
+"a": [
+-43.906543,
+59.815479
+],
+"b": [
+-30.70293,
+83.593408
+],
+"iso2": "GL",
+"sov": "Denmark",
+"typ": "Country"
+},
+"FRO": {
+"n": "Faeroe Is.",
+"d": 44,
+"dall": 105,
+"a": [
+-6.725195,
+61.951465
+],
+"b": [
+-7.172168,
+62.285596
+],
+"iso2": "FO",
+"sov": "Denmark",
+"typ": "Dependency"
+},
+"DNK": {
+"n": "Denmark",
+"d": 337,
+"dall": 470,
+"a": [
+8.670703,
+54.90332
+],
+"b": [
+10.609961,
+57.736914
+],
+"iso2": "DK",
+"sov": "Denmark",
+"typ": "Country"
+},
+"CZE": {
+"n": "Czechia",
+"d": 491,
+"dall": 491,
+"a": [
+18.832227,
+49.510791
+],
+"b": [
+12.089844,
+50.301758
+],
+"iso2": "CZ",
+"sov": "Czechia",
+"typ": "Sovereign country"
+},
+"CYN": {
+"n": "N. Cyprus",
+"d": 176,
+"dall": 176,
+"a": [
+32.720215,
+35.145361
+],
+"b": [
+34.556055,
+35.662061
+],
+"iso2": "-99",
+"sov": "Northern Cyprus",
+"typ": "Sovereign country"
+},
+"CYP": {
+"n": "Cyprus",
+"d": 160,
+"dall": 160,
+"a": [
+34.050195,
+34.988379
+],
+"b": [
+32.300977,
+35.082959
+],
+"iso2": "CY",
+"sov": "Cyprus",
+"typ": "Sovereign country"
+},
+"CUB": {
+"n": "Cuba",
+"d": 1130,
+"dall": 1130,
+"a": [
+-74.136816,
+20.231934
+],
+"b": [
+-84.887207,
+21.856982
+],
+"iso2": "CU",
+"sov": "Cuba",
+"typ": "Sovereignty"
+},
+"HRV": {
+"n": "Croatia",
+"d": 461,
+"dall": 524,
+"a": [
+19.400977,
+45.189062
+],
+"b": [
+13.517188,
+45.481787
+],
+"iso2": "HR",
+"sov": "Croatia",
+"typ": "Sovereign country"
+},
+"CIV": {
+"n": "C\u00f4te d'Ivoire",
+"d": 798,
+"dall": 798,
+"a": [
+-2.815674,
+5.153027
+],
+"b": [
+-8.136621,
+10.02207
+],
+"iso2": "CI",
+"sov": "Ivory Coast",
+"typ": "Sovereign country"
+},
+"CRI": {
+"n": "Costa Rica",
+"d": 459,
+"dall": 459,
+"a": [
+-82.879346,
+8.070654
+],
+"b": [
+-85.621387,
+11.184473
+],
+"iso2": "CR",
+"sov": "Costa Rica",
+"typ": "Sovereign country"
+},
+"COD": {
+"n": "Dem. Rep. Congo",
+"d": 2360,
+"dall": 2360,
+"a": [
+29.775195,
+-13.438086
+],
+"b": [
+19.323438,
+5.070752
+],
+"iso2": "CD",
+"sov": "Democratic Republic of the Congo",
+"typ": "Sovereign country"
+},
+"COG": {
+"n": "Congo",
+"d": 1198,
+"dall": 1198,
+"a": [
+18.499805,
+3.604102
+],
+"b": [
+12.018359,
+-5.004297
+],
+"iso2": "CG",
+"sov": "Republic of the Congo",
+"typ": "Sovereign country"
+},
+"COM": {
+"n": "Comoros",
+"d": 62,
+"dall": 171,
+"a": [
+43.446777,
+-11.914551
+],
+"b": [
+43.299023,
+-11.374512
+],
+"iso2": "KM",
+"sov": "Comoros",
+"typ": "Sovereign country"
+},
+"COL": {
+"n": "Colombia",
+"d": 1862,
+"dall": 1862,
+"a": [
+-69.965918,
+-4.235938
+],
+"b": [
+-71.597461,
+12.434375
+],
+"iso2": "CO",
+"sov": "Colombia",
+"typ": "Sovereign country"
+},
+"CHN": {
+"n": "China",
+"d": 5015,
+"dall": 5015,
+"a": [
+78.757812,
+31.30249
+],
+"b": [
+134.752344,
+47.71543
+],
+"iso2": "CN",
+"sov": "China",
+"typ": "Country"
+},
+"MAC": {
+"n": "Macao",
+"d": 8,
+"dall": 8,
+"a": [
+113.478906,
+22.195557
+],
+"b": [
+113.548145,
+22.222607
+],
+"iso2": "MO",
+"sov": "China",
+"typ": "Country"
+},
+"HKG": {
+"n": "Hong Kong",
+"d": 45,
+"dall": 56,
+"a": [
+114.335254,
+22.39624
+],
+"b": [
+113.896484,
+22.428174
+],
+"iso2": "HK",
+"sov": "China",
+"typ": "Country"
+},
+"CHL": {
+"n": "Chile",
+"d": 4048,
+"dall": 4646,
+"a": [
+-69.510937,
+-17.506055
+],
+"b": [
+-71.297754,
+-53.883398
+],
+"iso2": "CL",
+"sov": "Chile",
+"typ": "Sovereign country"
+},
+"TCD": {
+"n": "Chad",
+"d": 1776,
+"dall": 1776,
+"a": [
+15.84502,
+7.475293
+],
+"b": [
+15.984082,
+23.445215
+],
+"iso2": "TD",
+"sov": "Chad",
+"typ": "Sovereign country"
+},
+"CAF": {
+"n": "Central African Rep.",
+"d": 1439,
+"dall": 1439,
+"a": [
+27.40332,
+5.10918
+],
+"b": [
+14.431152,
+6.038721
+],
+"iso2": "CF",
+"sov": "Central African Republic",
+"typ": "Sovereign country"
+},
+"CPV": {
+"n": "Cabo Verde",
+"d": 53,
+"dall": 319,
+"a": [
+-23.504687,
+14.916113
+],
+"b": [
+-23.748096,
+15.328516
+],
+"iso2": "CV",
+"sov": "Cabo Verde",
+"typ": "Sovereign country"
+},
+"CAN": {
+"n": "Canada",
+"d": 4973,
+"dall": 5538,
+"a": [
+-141.002148,
+60.300244
+],
+"b": [
+-56.01748,
+51.929297
+],
+"iso2": "CA",
+"sov": "Canada",
+"typ": "Sovereign country"
+},
+"CMR": {
+"n": "Cameroon",
+"d": 1304,
+"dall": 1304,
+"a": [
+14.461719,
+13.021777
+],
+"b": [
+9.979883,
+2.167773
+],
+"iso2": "CM",
+"sov": "Cameroon",
+"typ": "Sovereign country"
+},
+"KHM": {
+"n": "Cambodia",
+"d": 634,
+"dall": 642,
+"a": [
+107.519434,
+14.705078
+],
+"b": [
+103.152832,
+10.913721
+],
+"iso2": "KH",
+"sov": "Cambodia",
+"typ": "Sovereign country"
+},
+"MMR": {
+"n": "Myanmar",
+"d": 2058,
+"dall": 2074,
+"a": [
+98.562598,
+10.034961
+],
+"b": [
+97.599219,
+28.517041
+],
+"iso2": "MM",
+"sov": "Myanmar",
+"typ": "Sovereign country"
+},
+"BDI": {
+"n": "Burundi",
+"d": 262,
+"dall": 262,
+"a": [
+29.403223,
+-4.449316
+],
+"b": [
+30.408496,
+-2.312988
+],
+"iso2": "BI",
+"sov": "Burundi",
+"typ": "Sovereign country"
+},
+"BFA": {
+"n": "Burkina Faso",
+"d": 879,
+"dall": 879,
+"a": [
+-5.523535,
+10.426025
+],
+"b": [
+2.38916,
+11.89707
+],
+"iso2": "BF",
+"sov": "Burkina Faso",
+"typ": "Sovereign country"
+},
+"BGR": {
+"n": "Bulgaria",
+"d": 536,
+"dall": 536,
+"a": [
+22.916016,
+41.336279
+],
+"b": [
+28.585352,
+43.742236
+],
+"iso2": "BG",
+"sov": "Bulgaria",
+"typ": "Sovereign country"
+},
+"BRN": {
+"n": "Brunei",
+"d": 121,
+"dall": 142,
+"a": [
+114.608301,
+4.023975
+],
+"b": [
+115.047656,
+5.016357
+],
+"iso2": "BN",
+"sov": "Brunei",
+"typ": "Sovereign country"
+},
+"BRA": {
+"n": "Brazil",
+"d": 4400,
+"dall": 4400,
+"a": [
+-60.651367,
+5.221143
+],
+"b": [
+-53.370605,
+-33.742188
+],
+"iso2": "BR",
+"sov": "Brazil",
+"typ": "Sovereign country"
+},
+"BWA": {
+"n": "Botswana",
+"d": 1109,
+"dall": 1109,
+"a": [
+25.258789,
+-17.793555
+],
+"b": [
+20.739844,
+-26.848828
+],
+"iso2": "BW",
+"sov": "Botswana",
+"typ": "Sovereign country"
+},
+"BIH": {
+"n": "Bosnia and Herz.",
+"d": 361,
+"dall": 361,
+"a": [
+18.453906,
+42.564502
+],
+"b": [
+15.822852,
+45.202783
+],
+"iso2": "BA",
+"sov": "Bosnia and Herzegovina",
+"typ": "Sovereign country"
+},
+"BOL": {
+"n": "Bolivia",
+"d": 1607,
+"dall": 1607,
+"a": [
+-69.578613,
+-10.951758
+],
+"b": [
+-57.887598,
+-20.02041
+],
+"iso2": "BO",
+"sov": "Bolivia",
+"typ": "Sovereign country"
+},
+"BTN": {
+"n": "Bhutan",
+"d": 332,
+"dall": 332,
+"a": [
+92.073438,
+26.914844
+],
+"b": [
+88.73877,
+27.175586
+],
+"iso2": "BT",
+"sov": "Bhutan",
+"typ": "Sovereign country"
+},
+"BEN": {
+"n": "Benin",
+"d": 698,
+"dall": 698,
+"a": [
+1.622656,
+6.216797
+],
+"b": [
+2.805273,
+12.383838
+],
+"iso2": "BJ",
+"sov": "Benin",
+"typ": "Sovereign country"
+},
+"BLZ": {
+"n": "Belize",
+"d": 304,
+"dall": 304,
+"a": [
+-88.295654,
+18.472412
+],
+"b": [
+-89.232812,
+15.888672
+],
+"iso2": "BZ",
+"sov": "Belize",
+"typ": "Sovereign country"
+},
+"BEL": {
+"n": "Belgium",
+"d": 290,
+"dall": 290,
+"a": [
+5.81543,
+49.553809
+],
+"b": [
+2.524902,
+51.097119
+],
+"iso2": "BE",
+"sov": "Belgium",
+"typ": "Sovereign country"
+},
+"BLR": {
+"n": "Belarus",
+"d": 660,
+"dall": 660,
+"a": [
+23.605273,
+51.51792
+],
+"b": [
+30.882227,
+55.596387
+],
+"iso2": "BY",
+"sov": "Belarus",
+"typ": "Sovereign country"
+},
+"BRB": {
+"n": "Barbados",
+"d": 30,
+"dall": 30,
+"a": [
+-59.521875,
+13.062207
+],
+"b": [
+-59.64668,
+13.303125
+],
+"iso2": "BB",
+"sov": "Barbados",
+"typ": "Sovereign country"
+},
+"BGD": {
+"n": "Bangladesh",
+"d": 758,
+"dall": 758,
+"a": [
+88.369922,
+26.564111
+],
+"b": [
+92.324121,
+20.791846
+],
+"iso2": "BD",
+"sov": "Bangladesh",
+"typ": "Sovereign country"
+},
+"BHR": {
+"n": "Bahrain",
+"d": 49,
+"dall": 49,
+"a": [
+50.574902,
+25.806787
+],
+"b": [
+50.564063,
+26.246436
+],
+"iso2": "BH",
+"sov": "Bahrain",
+"typ": "Sovereign country"
+},
+"BHS": {
+"n": "Bahamas",
+"d": 102,
+"dall": 868,
+"a": [
+-78.044922,
+24.287451
+],
+"b": [
+-78.162793,
+25.202344
+],
+"iso2": "BS",
+"sov": "The Bahamas",
+"typ": "Sovereign country"
+},
+"AZE": {
+"n": "Azerbaijan",
+"d": 465,
+"dall": 481,
+"a": [
+45.001367,
+41.290967
+],
+"b": [
+50.365918,
+40.279492
+],
+"iso2": "AZ",
+"sov": "Azerbaijan",
+"typ": "Sovereign country"
+},
+"AUT": {
+"n": "Austria",
+"d": 578,
+"dall": 578,
+"a": [
+17.147363,
+48.005957
+],
+"b": [
+9.580273,
+47.057373
+],
+"iso2": "AT",
+"sov": "Austria",
+"typ": "Sovereign country"
+},
+"AUS": {
+"n": "Australia",
+"d": 4040,
+"dall": 5447,
+"a": [
+153.616895,
+-28.673047
+],
+"b": [
+113.682813,
+-22.637793
+],
+"iso2": "AU",
+"sov": "Australia",
+"typ": "Country"
+},
+"IOA": {
+"n": "Indian Ocean Ter.",
+"d": 16,
+"dall": 987,
+"a": [
+105.584082,
+-10.5125
+],
+"b": [
+105.705469,
+-10.430664
+],
+"iso2": "-99",
+"sov": "Australia",
+"typ": "Dependency"
+},
+"HMD": {
+"n": "Heard I. and McDonald Is.",
+"d": 42,
+"dall": 42,
+"a": [
+73.251172,
+-52.975781
+],
+"b": [
+73.837793,
+-53.112793
+],
+"iso2": "HM",
+"sov": "Australia",
+"typ": "Dependency"
+},
+"NFK": {
+"n": "Norfolk Island",
+"d": 10,
+"dall": 10,
+"a": [
+167.960742,
+-29.096289
+],
+"b": [
+167.920605,
+-29.013965
+],
+"iso2": "NF",
+"sov": "Australia",
+"typ": "Dependency"
+},
+"ATC": {
+"n": "Ashmore and Cartier Is.",
+"d": 3,
+"dall": 3,
+"a": [
+123.595215,
+-12.435938
+],
+"b": [
+123.572461,
+-12.423926
+],
+"iso2": "-99",
+"sov": "Australia",
+"typ": "Dependency"
+},
+"ARM": {
+"n": "Armenia",
+"d": 357,
+"dall": 357,
+"a": [
+43.439453,
+41.107129
+],
+"b": [
+46.490625,
+38.906689
+],
+"iso2": "AM",
+"sov": "Armenia",
+"typ": "Sovereign country"
+},
+"ARG": {
+"n": "Argentina",
+"d": 3425,
+"dall": 3695,
+"a": [
+-71.918652,
+-51.989551
+],
+"b": [
+-62.843359,
+-21.997266
+],
+"iso2": "AR",
+"sov": "Argentina",
+"typ": "Sovereign country"
+},
+"ATG": {
+"n": "Antigua and Barb.",
+"d": 22,
+"dall": 80,
+"a": [
+-61.887109,
+17.098145
+],
+"b": [
+-61.686475,
+17.069824
+],
+"iso2": "AG",
+"sov": "Antigua and Barbuda",
+"typ": "Sovereign country"
+},
+"AGO": {
+"n": "Angola",
+"d": 1760,
+"dall": 1878,
+"a": [
+23.380664,
+-17.640625
+],
+"b": [
+12.302539,
+-6.092578
+],
+"iso2": "AO",
+"sov": "Angola",
+"typ": "Sovereign country"
+},
+"AND": {
+"n": "Andorra",
+"d": 29,
+"dall": 29,
+"a": [
+1.428125,
+42.461328
+],
+"b": [
+1.739453,
+42.575928
+],
+"iso2": "AD",
+"sov": "Andorra",
+"typ": "Sovereign country"
+},
+"DZA": {
+"n": "Algeria",
+"d": 2137,
+"dall": 2137,
+"a": [
+11.967871,
+23.517871
+],
+"b": [
+-8.678418,
+28.689404
+],
+"iso2": "DZ",
+"sov": "Algeria",
+"typ": "Sovereign country"
+},
+"ALB": {
+"n": "Albania",
+"d": 336,
+"dall": 336,
+"a": [
+19.703418,
+42.647949
+],
+"b": [
+20.206836,
+39.653516
+],
+"iso2": "AL",
+"sov": "Albania",
+"typ": "Sovereign country"
+},
+"AFG": {
+"n": "Afghanistan",
+"d": 1536,
+"dall": 1536,
+"a": [
+74.891309,
+37.231641
+],
+"b": [
+60.843359,
+29.858691
+],
+"iso2": "AF",
+"sov": "Afghanistan",
+"typ": "Sovereign country"
+},
+"KAS": {
+"n": "Siachen Glacier",
+"d": 95,
+"dall": 95,
+"a": [
+76.766895,
+35.661719
+],
+"b": [
+77.799414,
+35.495898
+],
+"iso2": "-99",
+"sov": "Kashmir",
+"typ": "Indeterminate"
+},
+"ATA": {
+"n": "Antarctica",
+"d": 5645,
+"dall": 5936,
+"a": [
+113.099414,
+-65.799902
+],
+"b": [
+-57.168262,
+-63.234766
+],
+"iso2": "AQ",
+"sov": "Antarctica",
+"typ": "Indeterminate"
+},
+"SXM": {
+"n": "Sint Maarten",
+"d": 12,
+"dall": 12,
+"a": [
+-63.012305,
+18.04541
+],
+"b": [
+-63.124707,
+18.064307
+],
+"iso2": "SX",
+"sov": "Netherlands",
+"typ": "Country"
+},
+"TUV": {
+"n": "Tuvalu",
+"d": 8,
+"dall": 8,
+"a": [
+179.195703,
+-8.534766
+],
+"b": [
+179.203027,
+-8.466309
+],
+"iso2": "TV",
+"sov": "Tuvalu",
+"typ": "Sovereign country"
+}
+}

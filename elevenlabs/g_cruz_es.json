@@ -1,0 +1,650 @@
+{
+"model": "eleven_v4",
+"full_audio": false,
+"lines": [
+{
+"id": "h1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cruzar el Vaticano andando te lleva doce minutos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cruzar Rusia... te lleva más de seis meses.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h3",
+"voice": "XCV7OOxwKwPMAdSwpD4R",
+"text": "[orgulloso] Seis meses... y eso si no te pilla el invierno.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "h4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Hoy cruzamos todos los países del mundo de punta a punta: andando, en bici, en coche y en avión.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Cuál es el más largo de cruzar? Y quédate hasta Sudamérica, porque hay un país que te va a sorprender.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "l1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las reglas: medimos la distancia más larga en línea recta dentro de cada país.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "l2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Andando vas a cinco kilómetros por hora, ocho horas al día. En bici, a veinte. En coche, a noventa, sin parar. Y en avión, a ochocientos cincuenta.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "l3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y pintamos el mapa: verde si lo cruzas andando en menos de una semana, amarillo si tardas menos de un mes, naranja hasta tres meses... y rojo si necesitas más. ¡Vamos!",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Empezamos en Europa, y por lo más pequeño. El Vaticano mide poco más de un kilómetro de punta a punta.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Andando, doce minutos. En coche... ni te da tiempo a meter tercera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e3",
+"voice": "G0q9AYE8QsarSbMtaIEu",
+"text": "[tranquilo] Aquí se viene a rezar, hijo mío, no a correr.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Mónaco, San Marino, Liechtenstein y Andorra se cruzan andando en una sola mañana.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Luxemburgo ya pide dos días a pie... y en avión, seis minutos: despegas y ya estás aterrizando.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Países Bajos, Bélgica y Suiza rondan la semana andando. Aunque en bici, los neerlandeses lo cruzan en dos días.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e7",
+"voice": "cblS8WYNsiBLGnlV6jjx",
+"text": "[relajado] ¿Dos días? Yo voy en bici hasta a por el pan.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Portugal: quinientos ochenta kilómetros. Dos semanas andando, seis horas y media en coche.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España y Francia, empatadas: unos mil setenta kilómetros. Casi un mes andando cada una.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e10",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[indignado] ¿Empatado con Francia? ¡Pero si yo tengo más sol!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e11",
+"voice": "Xy5q4w05TJGcKXPWeWoz",
+"text": "[burlón] El sol no cuenta, mon ami. Los kilómetros, sí.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e12",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Italia, con su bota, se estira hasta los mil ciento sesenta kilómetros: veintinueve días andando.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e12b",
+"voice": "uScy1bXtKz8vPzfdFsFw",
+"text": "[orgulloso] Veintinueve días... ¡y cada día, una pizza distinta!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e13",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Alemania se queda en veintidós días, el Reino Unido en veinticuatro... y Ucrania, el país más grande que está entero en Europa, pasa del mes.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e14",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y en el norte, Noruega: mil setecientos ochenta kilómetros de fiordos. Cuarenta y cinco días a pie.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e15",
+"voice": "tJDFCHyviItsYF1qqToS",
+"text": "[serio] Y si vienes en invierno, suma otros veinte para quitar la nieve.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "e15b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Suecia, su vecina, se queda en treinta y nueve días, y Finlandia en veintinueve.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e15c",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Islandia, Irlanda y Grecia, en cambio, se cruzan en dos o tres semanas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "e16",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El resto de Europa se cruza casi entero en menos de un mes. Aquí, con unas buenas zapatillas, llegas a todas partes.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Bajamos a África, y aquí las distancias se disparan.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Egipto: mil quinientos ochenta kilómetros. Cuarenta días andando junto al Nilo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f3",
+"voice": "IES4nrmZdUBHByLBde0P",
+"text": "[sonriente] Tranquilo, las pirámides llevan cuatro mil años esperándote.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "f4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Nigeria, treinta y seis días. Sudáfrica, cuarenta y seis.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Argelia, el país más grande de África, necesita cincuenta y tres días a pie... casi todos por el Sáhara.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pero el más largo en línea recta es la República Democrática del Congo: dos mil trescientos sesenta kilómetros. ¡Cincuenta y nueve días!",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f7",
+"voice": "qGwq3bbZd3aOEpsBcuc6",
+"text": "[riendo] ¡Y con la selva más grande de África por el camino!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "f7b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Madagascar, una de las islas más grandes del planeta, se cruza en treinta y nueve días.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f7c",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Libia y Sudán rondan los cincuenta días, y Etiopía, cuarenta y uno.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y el resto de África se pinta casi todo de naranja: entre uno y tres meses de caminata.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Asia ya es otra liga.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Japón parece pequeño, pero solo su isla principal mide mil doscientos cuarenta kilómetros: un mes andando.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g3",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "[educado] Por eso inventamos el tren bala.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "g3b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Turquía, a caballo entre dos continentes, pide cuarenta y un días.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g3c",
+"voice": "BBDrztZkxBGUtbn7HTXa",
+"text": "[orgulloso] ¡Desayunas en Europa y cenas en Asia!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "g4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Corea del Sur se cruza en trece días. Vietnam y Tailandia, en unos cuarenta y uno.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Irán y Arabia Saudí casi empatan: dos mil doscientos setenta kilómetros. Cincuenta y siete días.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g5b",
+"voice": "M7K7PORtDHQ4jggWnT0E",
+"text": "[orgulloso] Y por el camino no vas a cruzar ni un solo río: no tengo ninguno permanente.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "g6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "La India sube a tres mil ochenta: setenta y siete días andando... y treinta y cuatro horas al volante, sin parar.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g7",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "[riendo] ¿Sin parar? ¡Con mi tráfico eso es imposible, amigo!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "g7b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y en las islas la cosa se complica: Indonesia tiene más de diecisiete mil, y Filipinas, más de siete mil.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Kazajistán, el país sin mar más grande del mundo, pide setenta y cuatro días.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y China: cinco mil kilómetros. Ciento veinticinco días andando, más de cuatro meses. El primer rojo del mapa.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g10",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "[serio] Y aunque lo cruces entero, en todo el país es la misma hora.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "cta",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Si te está gustando el viaje, suscríbete: es gratis y ayuda muchísimo al canal.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "g11",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El resto de Asia se reparte entre el amarillo y el naranja... con Mongolia rozando los dos meses.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "o1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En Oceanía, Nueva Zelanda: ochocientos cuarenta kilómetros en su isla más grande. Veintiún días.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "o2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Papúa Nueva Guinea, treinta y cinco. Y Australia...",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "o3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro mil cuarenta kilómetros. ¡Ciento un días andando, casi todo por el desierto!",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "o4",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"text": "[riendo] ¡Y lleva agua, colega, que aquí hasta los canguros se cansan!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "o5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En coche, cuarenta y cinco horas sin parar. Rojo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "n1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Saltamos a Norteamérica. México: tres mil trescientos kilómetros de punta a punta. Ochenta y tres días andando.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "n2",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[emocionado] ¡Ochenta y tres días, güey! Pero con tacos por el camino, ni te enteras.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "n3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Estados Unidos, solo la parte continental: cuatro mil seiscientos cincuenta kilómetros. Ciento dieciséis días a pie.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "n4",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "[orgulloso] ¿Andar? ¡Aquí vamos en coche hasta al buzón!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "n5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Canadá, todavía más: casi cinco mil kilómetros. Ciento veinticuatro días... con osos y nieve incluidos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "n6",
+"voice": "N2lVS1w4EtoT3dr4eOWO",
+"text": "[amable] Lo siento, pero sí: llévate un buen abrigo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "c1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En Centroamérica todo se acorta. El Salvador se cruza en seis días y medio andando... y en menos de tres horas en coche.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Guatemala, Costa Rica y Nicaragua rondan las dos semanas. Honduras y Panamá, unos dieciséis días.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c3",
+"voice": "iLBKOC6fii4qTYKJeaHK",
+"text": "[pícaro] Y si te cansas, cruzas en barco por el canal, que para eso lo tenemos.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "c4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En el Caribe, Cuba es larguísima: mil ciento treinta kilómetros. Veintiocho días.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c5",
+"voice": "hsPqKgfWI5YayyFu0nuN",
+"text": "[riendo] ¡Asere, veintiocho días caminando con este calor no los aguanta nadie!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "c6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "República Dominicana, diez días. Jamaica, menos de seis. Y Trinidad y Tobago, tres y medio.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "s1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y llegamos a Sudamérica. Uruguay: seiscientos kilómetros. Quince días andando.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "s2",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "[tranquilo] Quince días con el mate en la mano... ¿qué apuro hay?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "s3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Paraguay pide veintiséis días. Ecuador, diecinueve. Guyana, tres semanas, y Surinam, casi dos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "s4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Venezuela, treinta y siete. Bolivia, cuarenta. Colombia, cuarenta y seis y medio.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "s5",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "[orgulloso] ¡Y con dos océanos para elegir dónde terminar, parce!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "s6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Perú supera los dos mil cien kilómetros: cincuenta y tres días.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "s7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Argentina: tres mil cuatrocientos veinticinco kilómetros. Ochenta y seis días andando, casi tres meses. En avión, cuatro horas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "s8",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[canchero] Tranqui, que con un asado en cada parada se pasa volando.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "s9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pero la gran sorpresa es Chile. De ancho mide, de media, unos ciento ochenta kilómetros...",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "s10",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "...pero de largo, en línea recta, son cuatro mil cuarenta y ocho kilómetros. ¡Ciento un días andando! Más que Argentina, más que México... y lo mismo que Australia.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "s11",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "[orgulloso] ¡Flaquito, pero larguito, po!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "s12",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[molesto] ¡Mirá vos... el flaco me ganó!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "s13",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Brasil: cuatro mil cuatrocientos kilómetros. Ciento diez días andando, casi cuatro meses. El gigante de Sudamérica.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "s14",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "[alegre] ¡Y al final del camino... playa!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y ahora sí: el récord del mundo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Rusia. Siete mil ochocientos ochenta kilómetros en línea recta. Ciento noventa y siete días andando: más de seis meses.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En bici, cuarenta y nueve días. En coche, ochenta y ocho horas sin parar. Y en avión, más de nueve horas: más que un vuelo de Madrid a Nueva York... sin salir de Rusia.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r4",
+"voice": "XCV7OOxwKwPMAdSwpD4R",
+"text": "[orgulloso] Y tranquilo... que te esperan once husos horarios.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "end1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Así queda el mapa del mundo: verde para los que cruzas en una semana... y rojo para los gigantes.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "end1b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Solo siete países pasan de los tres meses andando. Y la mitad de los países del mundo se cruza en menos de diecisiete días.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "end1c",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y si quisieras cruzar todos los países del mundo, uno detrás de otro, andando... necesitarías casi trece años. Sin un solo día libre.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "end2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y tú, ¿cuánto tardarías en cruzar tu país? ¿Lo has hecho alguna vez? Te leo en los comentarios.",
+"stability": 0.5,
+"language": "es"
+}
+]
+}

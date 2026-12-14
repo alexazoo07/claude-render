@@ -1,0 +1,650 @@
+{
+"model": "eleven_v4",
+"full_audio": false,
+"lines": [
+{
+"id": "h1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Walking across Vatican City takes twelve minutes.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "h2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Crossing Russia takes more than six months.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "h3",
+"voice": "XCV7OOxwKwPMAdSwpD4R",
+"text": "[proud] Six months... if winter doesn't catch you first.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "h4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Today we cross every country on Earth from end to end: on foot, by bike, by car and by plane.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "h5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Which one takes the longest? And stay until South America, because one country there will surprise you.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "l1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "The rules: we measure the longest straight line inside each country.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "l2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Walking at five kilometres an hour, eight hours a day. Cycling at twenty. Driving at ninety, non-stop. And flying at eight hundred and fifty.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "l3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And we paint the map: green if you can walk across in under a week, yellow under a month, orange up to three months... and red if it takes longer. Let's go!",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "We start in Europe, with the smallest. Vatican City is just over one kilometre from end to end.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "On foot, twelve minutes. By car... you won't even get to third gear.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e3",
+"voice": "G0q9AYE8QsarSbMtaIEu",
+"text": "[calm] My child, you come here to pray, not to race.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "e4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Monaco, San Marino, Liechtenstein and Andorra can all be walked across in a single morning.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Luxembourg already takes two days on foot... and six minutes by plane: you take off and you're already landing.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "The Netherlands, Belgium and Switzerland take about a week on foot. By bike, though, the Dutch cross theirs in two days.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e7",
+"voice": "cblS8WYNsiBLGnlV6jjx",
+"text": "[relaxed] Two days? I bike everywhere, even to buy bread.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "e8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Portugal: five hundred and eighty kilometres. Two weeks on foot, six and a half hours by car.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Spain and France, tied: about one thousand and seventy kilometres. Almost a month on foot each.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e10",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[outraged] Tied with France? But I have way more sunshine!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "e11",
+"voice": "Xy5q4w05TJGcKXPWeWoz",
+"text": "[mocking] Sunshine doesn't count, mon ami. Kilometres do.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "e12",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Italy, with its boot, stretches to one thousand one hundred and sixty kilometres: twenty-nine days on foot.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e12b",
+"voice": "uScy1bXtKz8vPzfdFsFw",
+"text": "[proud] Twenty-nine days... and a different pizza every single day!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "e13",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Germany takes twenty-two days, the United Kingdom twenty-four... and Ukraine, the largest country entirely in Europe, takes over a month.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e14",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And up north, Norway: one thousand seven hundred and eighty kilometres of fjords. Forty-five days on foot.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e15",
+"voice": "tJDFCHyviItsYF1qqToS",
+"text": "[serious] And if you come in winter, add twenty more for shovelling snow.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "e15b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Sweden, next door, takes thirty-nine days, and Finland twenty-nine.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e15c",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Iceland, Ireland and Greece, on the other hand, take two or three weeks.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "e16",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "The rest of Europe can almost all be crossed in under a month. Here, with good shoes, you can get anywhere.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "f1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Down to Africa, where distances shoot up.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "f2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Egypt: one thousand five hundred and eighty kilometres. Forty days walking along the Nile.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "f3",
+"voice": "IES4nrmZdUBHByLBde0P",
+"text": "[smiling] Relax, the pyramids have been waiting for you for four thousand years.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "f4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Nigeria, thirty-six days. South Africa, forty-six.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "f5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Algeria, the biggest country in Africa, needs fifty-three days on foot... almost all of them in the Sahara.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "f6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "But the longest straight line belongs to the Democratic Republic of the Congo: two thousand three hundred and sixty kilometres. Fifty-nine days!",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "f7",
+"voice": "qGwq3bbZd3aOEpsBcuc6",
+"text": "[laughing] And with Africa's biggest rainforest along the way!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "f7b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And Madagascar, one of the largest islands on the planet, takes thirty-nine days.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "f7c",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Libya and Sudan take around fifty days, and Ethiopia forty-one.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "f8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And the rest of Africa turns mostly orange: between one and three months of walking.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Asia is a whole other league.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Japan looks small, but its main island alone is one thousand two hundred and forty kilometres long: a month on foot.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g3",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "[polite] That is why we invented the bullet train.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "g3b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Turkey, straddling two continents, needs forty-one days.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g3c",
+"voice": "BBDrztZkxBGUtbn7HTXa",
+"text": "[proud] Breakfast in Europe, dinner in Asia!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "g4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "South Korea takes thirteen days. Vietnam and Thailand, about forty-one.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Iran and Saudi Arabia almost tie: two thousand two hundred and seventy kilometres. Fifty-seven days.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g5b",
+"voice": "M7K7PORtDHQ4jggWnT0E",
+"text": "[proud] And you won't cross a single river on the way: I don't have any permanent ones.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "g6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "India goes up to three thousand and eighty: seventy-seven days on foot... and thirty-four hours behind the wheel, non-stop.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g7",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "[laughing] Non-stop? With my traffic, that's impossible, my friend!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "g7b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And with islands it gets tricky: Indonesia has over seventeen thousand, and the Philippines over seven thousand.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Kazakhstan, the world's largest landlocked country, needs seventy-four days.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And China: five thousand kilometres. One hundred and twenty-five days on foot, over four months. The first red on the map.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g10",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "[serious] And even if you cross all of me, it's the same time everywhere.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "cta",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "If you're enjoying the trip, subscribe: it's free and it helps the channel a lot.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "g11",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "The rest of Asia is split between yellow and orange... with Mongolia close to two months.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "o1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "In Oceania, New Zealand: eight hundred and forty kilometres on its biggest island. Twenty-one days.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "o2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Papua New Guinea, thirty-five. And Australia...",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "o3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Four thousand and forty kilometres. One hundred and one days on foot, mostly through the desert!",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "o4",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"text": "[laughing] And bring water, mate, even the kangaroos get tired out here!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "o5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "By car, forty-five hours non-stop. Red.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "n1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Over to North America. Mexico: three thousand three hundred kilometres end to end. Eighty-three days on foot.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "n2",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[excited] Eighty-three days, dude! But with tacos along the way, you won't even notice.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "n3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "The United States, just the mainland: four thousand six hundred and fifty kilometres. One hundred and sixteen days on foot.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "n4",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "[proud] Walk? Around here we drive to the mailbox!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "n5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And Canada, even more: almost five thousand kilometres. One hundred and twenty-four days... bears and snow included.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "n6",
+"voice": "N2lVS1w4EtoT3dr4eOWO",
+"text": "[friendly] Sorry, but yes: bring a really good coat.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "c1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "In Central America everything shrinks. El Salvador takes six and a half days on foot... and under three hours by car.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "c2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Guatemala, Costa Rica and Nicaragua take about two weeks. Honduras and Panama, around sixteen days.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "c3",
+"voice": "iLBKOC6fii4qTYKJeaHK",
+"text": "[cheeky] And if you get tired, take a boat through the canal, that's what it's for.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "c4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "In the Caribbean, Cuba is super long: one thousand one hundred and thirty kilometres. Twenty-eight days.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "c5",
+"voice": "hsPqKgfWI5YayyFu0nuN",
+"text": "[laughing] Bro, nobody can walk twenty-eight days in this heat!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "c6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "The Dominican Republic, ten days. Jamaica, under six. And Trinidad and Tobago, three and a half.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "s1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And now, South America. Uruguay: six hundred kilometres. Fifteen days on foot.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "s2",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "[calm] Fifteen days with my mate in hand... what's the rush?",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "s3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Paraguay needs twenty-six days. Ecuador, nineteen. Guyana, three weeks, and Suriname, almost two.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "s4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Venezuela, thirty-seven. Bolivia, forty. Colombia, forty-six and a half.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "s5",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "[proud] And with two oceans to choose where you finish, bro!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "s6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Peru tops two thousand one hundred kilometres: fifty-three days.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "s7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Argentina: three thousand four hundred and twenty-five kilometres. Eighty-six days on foot, almost three months. By plane, four hours.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "s8",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[cocky] Relax, with a barbecue at every stop, it flies by.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "s9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "But the big surprise is Chile. On average, it's only about one hundred and eighty kilometres wide...",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "s10",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "...but its length, in a straight line, is four thousand and forty-eight kilometres. One hundred and one days on foot! More than Argentina, more than Mexico... and the same as Australia.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "s11",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "[proud] Skinny, but loooong!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "s12",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[annoyed] No way... the skinny one beat me!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "s13",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And Brazil: four thousand four hundred kilometres. One hundred and ten days on foot, nearly four months. The giant of South America.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "s14",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "[cheerful] And at the end of the road... beach!",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "r1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And now: the world record.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "r2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Russia. Seven thousand eight hundred and eighty kilometres in a straight line. One hundred and ninety-seven days on foot: over six months.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "r3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "By bike, forty-nine days. By car, eighty-eight hours non-stop. And by plane, over nine hours: longer than a flight from London to New York... without leaving Russia.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "r4",
+"voice": "XCV7OOxwKwPMAdSwpD4R",
+"text": "[proud] And don't worry... eleven time zones are waiting for you.",
+"stability": 0.0,
+"language": "en"
+},
+{
+"id": "end1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Here is the world map: green for the ones you cross in a week... and red for the giants.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "end1b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Only seven countries take more than three months on foot. And half the countries in the world can be crossed in under seventeen days.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "end1c",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And if you wanted to cross every country in the world, one after another, on foot... you'd need almost thirteen years. Without a single day off.",
+"stability": 0.5,
+"language": "en"
+},
+{
+"id": "end2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "And you, how long would it take to cross your country? Have you ever done it? Tell me in the comments.",
+"stability": 0.5,
+"language": "en"
+}
+]
+}

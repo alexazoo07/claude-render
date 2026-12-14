@@ -1,0 +1,734 @@
+{
+"model": "eleven_v4",
+"full_audio": false,
+"lines": [
+{
+"id": "h1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Si tu país tiene un solo idioma oficial... desaparece.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Si tiene dos... también.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h2b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Brasil, Francia, Japón, Canadá, la India... todos borrados en un segundo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda a ronda, vamos a borrar del mapa a todos los países según cuántos idiomas oficiales tienen. Solo puede quedar uno.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h4",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[nervioso] Che... ¿y cuántos idiomas tengo yo?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "h5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ya lo verás. Empezamos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "l1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "La regla: solo cuentan los idiomas oficiales en todo el país, por ley o por constitución. Los que son oficiales solo en una región, no cuentan.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "l1b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En el mundo se hablan más de siete mil lenguas. Pero la mayoría de los países solo hace oficial una... y eso aquí se paga caro.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "l2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y empezamos con ciento noventa y seis países en el mapa.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda uno: fuera todos los países con un solo idioma oficial. Y aquí cae casi medio mundo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Europa se queda casi vacía. Fuera Francia, Alemania, Italia, Portugal, Polonia, Grecia...",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1b2",
+"voice": "Xy5q4w05TJGcKXPWeWoz",
+"text": "[indignado] Pardon? ¡Pero si el francés es el idioma de la diplomacia!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1b3",
+"voice": "uScy1bXtKz8vPzfdFsFw",
+"text": "[dramático] ¡Mamma mia! ¡Ni con la pasta me salvo!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1b4",
+"voice": "elrPOnQZaau5IoISMrJe",
+"text": "[serio] Inaceptable. Voy a presentar una reclamación por escrito.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1c",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y fuera España: el catalán, el gallego y el euskera son cooficiales... pero solo en sus comunidades.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1d",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[indignado] ¡Pero si yo tengo cuatro idiomas!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1e",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las reglas son las reglas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1f",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El Reino Unido no tiene ningún idioma oficial por ley: el inglés lo es de hecho. Así que cuenta como uno. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1g",
+"voice": "erjfZbWOeOlXoejyglLN",
+"text": "[indignado] ¿Disculpa? ¡Esto es una falta de educación!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1h",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En América la ronda es brutal. Fuera Brasil, fuera Chile, fuera Uruguay, fuera Colombia, Venezuela, Cuba... y toda Centroamérica.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1h2",
+"voice": "hsPqKgfWI5YayyFu0nuN",
+"text": "[riendo] ¡Asere, a mí ni me dio tiempo a sacar el dominó!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1h3",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "[resignado] Bueno, parce... por lo menos me voy con café.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1i",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "[sorprendido] ¿Qué? ¡Pero si yo hablo portugués y samba!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1j",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Argentina: el español es su único idioma oficial de hecho. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1k",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[indignado] ¡No, no, no! ¡Esto es un robo, che!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1l",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Estados Unidos, que en dos mil veinticinco declaró el inglés idioma oficial por orden ejecutiva... también fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1m",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "[enfadado] ¡Eh! ¡Esto no puede ser legal!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1n",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[desesperado] ¡Espérate! ¡Yo tengo sesenta y ocho lenguas indígenas reconocidas como nacionales!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1o",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Nacionales, sí... pero México no declara ninguna como oficial por ley, ni siquiera el español. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1p",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En África caen Egipto, Argelia... no, Argelia tiene árabe y tamazight: se salva por ahora. Caen Egipto, Túnez, Libia, Angola, Ghana, Nigeria...",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1p2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y aquí viene lo más injusto: en Nigeria se hablan más de quinientas lenguas... pero solo el inglés es oficial. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1p3",
+"voice": "zwbf3iHXH6YGoTCPStfx",
+"text": "[indignado] ¡Quinientas lenguas y me echas por una!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1q",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y en Asia, la ronda se lleva a China, Japón, Rusia, Arabia Saudí, Indonesia, Turquía, Vietnam... hasta Corea del Norte y Corea del Sur.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1r",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "[serio] Mil cuatrocientos millones de personas... y un solo idioma. Lo acepto.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1s",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "[educado] Gracias por invitarme. Me retiro con honor.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1s2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Indonesia pasa por lo mismo: tiene más de setecientas lenguas vivas, pero solo una oficial, el indonesio.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1s3",
+"voice": "XotCjwyXKZut9iYp5lQ8",
+"text": "[sorprendido] ¿En serio? ¡Si yo soy diecisiete mil islas!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1s5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y en Oceanía cae Australia, que tampoco tiene idioma oficial por ley.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1s6",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"text": "[riendo] ¿Fuera? Sin problema, colega, me voy a la playa.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1s4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Así que no se trata de cuántos idiomas se hablan, sino de cuántos ha hecho oficiales cada país. Y la mayoría elige uno solo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1t",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Después de la primera ronda, de ciento noventa y seis países... quedan solo sesenta y seis.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1u",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Mira cómo ha quedado el mapa: Europa casi vacía, América con un puñado de supervivientes... y África y Asia llenas de huecos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r1v",
+"voice": "N2lVS1w4EtoT3dr4eOWO",
+"text": "[nervioso] Uf, me he salvado por los pelos... ¿no?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r1w",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Spoiler: no.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "cta",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Si quieres saber quién gana, suscríbete y quédate hasta el final, porque el último en pie te va a sorprender.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda dos: fuera los que tienen exactamente dos idiomas oficiales.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Canadá, con inglés y francés. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2c",
+"voice": "N2lVS1w4EtoT3dr4eOWO",
+"text": "[educado] Lo siento... digo, sorry... digo, pardon.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r2d",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Irlanda, con irlandés e inglés. Finlandia, con finés y sueco. Noruega, con noruego y sami. Fuera los tres.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2e",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Paraguay, con español y guaraní... fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2f",
+"voice": "rooCDyI2p1wGjgC5O5lH",
+"text": "[triste] ¡Pero si el guaraní lo habla la mayoría de mi gente!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r2f2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El Vaticano también tiene dos: italiano y latín. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2f3",
+"voice": "G0q9AYE8QsarSbMtaIEu",
+"text": "[sereno] Que la paz os acompañe... a todos los eliminados.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r2g",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Haití, con francés y criollo haitiano. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2h",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y la India, que reconoce veintidós lenguas en su Constitución... pero para todo el país solo tiene dos oficiales: hindi e inglés. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2i",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "[sorprendido] ¿Veintidós lenguas... y me eliminas en la ronda dos?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r2j",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pakistán, Filipinas, Kenia, Tanzania, Marruecos, Argelia, Madagascar... todos con dos. Todos fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2j2",
+"voice": "kIdaq3mPZbYm2kpFTtYI",
+"text": "[riendo] ¡Inglés y suajili, hakuna matata! Bueno... fuera.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r2k",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y caen también un montón de islas del Pacífico, como Samoa, Tonga o Tuvalu.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2k2",
+"voice": "wfC9TpCSCTGAwxF7hSNi",
+"text": "[sorprendido] ¿Filipino e inglés y me eliminas? ¡Si yo canto en los dos!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r2k3",
+"voice": "A9ATTqUUQ6GHu0coCz8t",
+"text": "[resignado] Árabe y amazigh... y ni así. Bueno, me voy a tomar un té.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r2l",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Fin de la ronda dos. Quedan veinte.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2m",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y entre los supervivientes ya solo quedan dos americanos: Perú y Bolivia.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r2n",
+"voice": "w1rsvPqUG3rlqfR8qlTU",
+"text": "[tranquilo] Tranquilo, hermano. Yo tengo unos cuantos guardados.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r3a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda tres: tres idiomas oficiales.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r3b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Bélgica: neerlandés, francés y alemán. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r3c",
+"voice": "sqTHW0pPDMUu2IXfJT0G",
+"text": "[resignado] Bueno... al menos me consuelo con chocolate.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r3d",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Luxemburgo: luxemburgués, francés y alemán. Fuera. Bosnia y Herzegovina: bosnio, croata y serbio. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r3e",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Nueva Zelanda, con inglés, maorí y lengua de signos. Fuera. Y Guinea Ecuatorial, la única de África con el español como oficial, junto al francés y el portugués... fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r3f",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Perú, con español, quechua y aimara...",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r3g",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "...fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r3h",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "[dolido] ¡Tanto quechua para nada, causa!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r3h2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Papúa Nueva Guinea, el país con más lenguas vivas del planeta, más de ochocientas, solo tiene tres oficiales. Fuera también.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r3i",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Caen también Burundi, Comoras, Seychelles, Mauricio, Fiyi y Vanuatu.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r3j",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Quedan siete países. Y solo uno es de América.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r4a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda cuatro: cuatro idiomas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r4b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Suiza: alemán, francés, italiano y romanche. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r4c",
+"voice": "GgV5QStPLpmkN7FOHJtY",
+"text": "[resignado] Bueno. Me voy a esquiar.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r4d",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Singapur: inglés, malayo, chino mandarín y tamil. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r4d2",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "[serio] Cuatro idiomas y una ciudad impecable... y aun así fuera.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r4e",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Ruanda: kinyarwanda, inglés, francés y suajili. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r4f",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Quedan cuatro. Y ahora viene un salto enorme: de la ronda cinco a la once... no cae nadie.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r4g",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Sudáfrica, Malí, Zimbabue y Bolivia siguen vivos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r12a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda doce. Sudáfrica: zulú, xhosa, afrikáans, inglés... y así hasta doce, contando la lengua de signos, oficial desde dos mil veintitrés.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r12b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r12c",
+"voice": "JbAJPrBwqw2dm8hxfklG",
+"text": "[sorprendido] ¿Doce idiomas... y no me alcanza?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r13a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda trece: Malí. En dos mil veintitrés convirtió trece lenguas nacionales en oficiales... y el francés dejó de serlo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r13b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pero trece no basta. Fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r13c",
+"voice": "JpY1JVZYl2cULQ6TRyVj",
+"text": "[resignado] Trece idiomas... y ni uno para protestar.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r16a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y llegamos a la gran final. Solo quedan dos: Zimbabue y Bolivia.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r16b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Zimbabue tiene dieciséis idiomas oficiales. Llegó a tener el récord Guinness del país con más idiomas oficiales.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r16c",
+"voice": "RpTfxDuMsNoCRCm8CwIo",
+"text": "[confiado] Dieciséis. Nadie me gana.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "r16d",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pero Bolivia...",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r16e",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "...tiene treinta y siete. El español y treinta y seis lenguas indígenas: quechua, aimara, guaraní... todas oficiales en su Constitución de dos mil nueve.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r16f",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda dieciséis: Zimbabue... fuera.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "r16g",
+"voice": "RpTfxDuMsNoCRCm8CwIo",
+"text": "[sorprendido] ¿Treinta y siete? ¡Eso es trampa!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "w1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El último país en pie... es Bolivia.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "w2",
+"voice": "w1rsvPqUG3rlqfR8qlTU",
+"text": "[emocionado] ¡Treinta y siete idiomas, hermano! ¡Y en todos te digo lo mismo: gané!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "w3",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[resignado] Bueno... ¿me prestás un idioma, aunque sea?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "w3b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Por eso su nombre oficial no es República de Bolivia, sino Estado Plurinacional de Bolivia.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "w3c",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "[celoso] Bueno, ya, pero el quechua lo hablamos más aquí, ¿ah?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "w4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Un país de doce millones de habitantes... con más idiomas oficiales que ningún otro del planeta.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "w4b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Recapitulemos: ciento treinta países cayeron en la primera ronda, cuarenta y seis en la segunda, trece en la tercera, tres en la cuarta... y luego Sudáfrica, Malí y Zimbabue, uno a uno.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "w5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y tú, ¿cuántos idiomas hablas? ¿Habrías sobrevivido a alguna ronda? Te leo en los comentarios.",
+"stability": 0.5,
+"language": "es"
+}
+]
+}

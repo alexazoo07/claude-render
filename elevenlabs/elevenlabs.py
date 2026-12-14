@@ -19,12 +19,20 @@ def isolate(audio):
     r = urllib.request.Request(BASE + '/v1/audio-isolation', data=body, method='POST', headers={'xi-api-key': KEY, 'Content-Type': f'multipart/form-data; boundary={bnd}', 'Accept': 'audio/mpeg'})
     return urllib.request.urlopen(r, timeout=300).read()
 def req(method, path, body=None):
+    import time
     data = json.dumps(body).encode() if body is not None else None
-    r = urllib.request.Request(BASE + path, data=data, method=method, headers={'xi-api-key': KEY, 'Content-Type': 'application/json', 'Accept': 'application/json'})
-    try:
-        return json.load(urllib.request.urlopen(r, timeout=300))
-    except urllib.error.HTTPError as e:
-        print('HTTP', e.code, path, e.read()[:800].decode('utf8', 'replace')); raise
+    for att in range(6):
+        r = urllib.request.Request(BASE + path, data=data, method=method, headers={'xi-api-key': KEY, 'Content-Type': 'application/json', 'Accept': 'application/json'})
+        try:
+            return json.load(urllib.request.urlopen(r, timeout=300))
+        except urllib.error.HTTPError as e:
+            msg = e.read()[:800].decode('utf8', 'replace'); print('HTTP', e.code, path, msg)
+            if e.code in (429, 500, 502, 503, 504) and att < 5: time.sleep(8 * (att + 1)); continue
+            raise
+        except (urllib.error.URLError, TimeoutError) as e:
+            print('net err', e)
+            if att < 5: time.sleep(8 * (att + 1)); continue
+            raise
 def list_voices():
     try: mine = req('GET', '/v2/voices?page_size=100')
     except Exception: mine = {}

@@ -1,0 +1,657 @@
+{
+"model": "eleven_v4",
+"full_audio": false,
+"lines": [
+{
+"id": "h1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Qué país tiene la mejor comida del mundo?",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Italia con su pizza. México con sus tacos. Perú con su ceviche. España con su paella.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h3",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[indignado] ¿Y el asado qué? ¡El asado es lo mejor del mundo!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "h4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Hoy lo decidimos de verdad: treinta y dos países, un torneo a eliminatoria directa... y un solo campeón.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "h5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y ojo, porque el resultado no lo decido yo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "l1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las notas salen de TasteAtlas, la guía gastronómica que puntúa las cocinas del mundo con cientos de miles de valoraciones de usuarios.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "l2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Entran las treinta y dos mejores cocinas de su ranking de dos mil veinticinco. En cada cruce, gana la que tiene mejor nota. Sin trampas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "l3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Así queda el cuadro. ¡Que empiece el campeonato!",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Dieciseisavos de final. Abre el torneo la gran favorita: Italia, con su pizza napolitana... contra Croacia y su pašticada.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro sesenta y cuatro contra cuatro treinta y cinco. Italia pasa sin despeinarse.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a2b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Dato: el arte del pizzero napolitano es Patrimonio Cultural Inmaterial de la Unesco desde dos mil diecisiete.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a2c",
+"voice": "TRnNlYQWHAJwo9K75wNE",
+"text": "[resignado] Bueno... me vuelvo a la playa de Dubrovnik.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y el primer clásico: Argentina contra Chile. Asado contra pastel de choclo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a4",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "[confiado] Esta vez sí te gano, po.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro veintisiete... contra cuatro veinticinco. ¡Por dos centésimas! Argentina pasa.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a6",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[burlón] ¡Dos centésimas, pero gané igual, eh!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "México y sus tacos al pastor contra Colombia y su bandeja paisa: cuatro cuarenta y seis contra cuatro treinta y uno. México, adentro.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a7b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y no es casualidad: la cocina tradicional mexicana fue la primera cocina nacional reconocida por la Unesco, en dos mil diez, junto a la comida gastronómica de los franceses.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a7c",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "[triste] Pues con la bandeja paisa yo quedo lleno para tres días, parce.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Estados Unidos contra Rusia, hamburguesa contra pelmeni. Gana la hamburguesa.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a9",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "[orgulloso] ¡Ja! ¡Con extra de queso!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a9b",
+"voice": "XCV7OOxwKwPMAdSwpD4R",
+"text": "[serio] En Siberia, los pelmeni se congelan solos. Eso también es tecnología.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a10",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España, con su paella, contra Marruecos y su tajín. Cuatro cincuenta y tres para España. No hay color.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a11",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Francia contra Alemania: el cruasán contra la salchicha. Francia, cuatro cuarenta y ocho. Alemania, cuatro veintisiete. Fuera Alemania.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a12",
+"voice": "elrPOnQZaau5IoISMrJe",
+"text": "[serio] La salchicha merecía más respeto.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a13",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Japón gana al pho de Vietnam con su sushi, y Corea del Sur supera a Filipinas por solo seis centésimas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a13b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Por cierto, la cocina tradicional japonesa, el washoku, también es patrimonio de la Unesco. Y Corea tiene en esa lista su tradición de preparar kimchi.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a13c",
+"voice": "srhGhMYcxqeTNVuSRvWg",
+"text": "[emocionado] ¡Y con kimchi en cada comida, eh!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a14",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Grecia aplasta a Serbia con su gyros, y Turquía se lleva el duelo del kebab contra el jachapuri de Georgia.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a15",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "China pasa con sus jiaozi contra el curri de Tailandia. Y la India se impone al Líbano.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a16",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y llega uno de los favoritos: Perú, con su ceviche, contra Hungría y su gulash.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a17",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro cincuenta y cuatro. La tercera mejor nota de todo el torneo. Perú, a octavos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a17b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y desde dos mil veintitrés, la tradición del ceviche peruano también es patrimonio de la Unesco.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a18",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "[orgulloso] ¡Y esto recién empieza, causa!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a19",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Brasil gana a Malasia con su feijoada, Portugal deja fuera a Polonia con el pastel de nata... e Indonesia, con su rendang, elimina a Rumanía.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "a19b",
+"voice": "h83JI5fjWWu9AOKOVRYh",
+"text": "[resignado] Mis pierogi no se merecían esto.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "a20",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Así queda el cuadro de octavos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "cta",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y si ya tienes hambre... suscríbete, que es gratis y no engorda.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Octavos de final. Italia contra Argentina.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b2",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[confiado] Tranquilo, que mi asado no le teme a nadie.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b3",
+"voice": "uScy1bXtKz8vPzfdFsFw",
+"text": "[burlón] Mamma mia... ¿y mi abuela te enseñó a hacer la milanesa o no?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro sesenta y cuatro contra cuatro veintisiete. Italia gana... y muchos dicen que la cocina argentina tiene más de italiana de lo que parece.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y el gran derbi de Norteamérica: México contra Estados Unidos. Tacos contra hamburguesa.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b6",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[emocionado] ¡Órale, aquí no hay competencia, güey!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro cuarenta y seis contra cuatro cuarenta y dos. México se queda con el derbi.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b8",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "[enfadado] Okay... pero el kétchup lo pongo yo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España contra Francia: paella contra cruasán. Cuatro cincuenta y tres contra cuatro cuarenta y ocho. España, a cuartos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b10",
+"voice": "Xy5q4w05TJGcKXPWeWoz",
+"text": "[ofendido] ¡Esto es un escándalo! ¡Inventamos la alta cocina!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b11",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Japón contra Corea del Sur. Sushi contra bibimbap. Gana Japón, cuatro cuarenta y nueve.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b12",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Grecia contra Turquía: dos vecinos que llevan siglos discutiendo de quién es cada plato. Gana Grecia, con cuatro sesenta.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b13",
+"voice": "BBDrztZkxBGUtbn7HTXa",
+"text": "[indignado] ¡Ese gyros se parece mucho a mi kebab!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b14",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "China contra India, el choque de los gigantes: cuatro cuarenta y ocho contra cuatro cuarenta y tres. Pasa China.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b15",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Perú contra Brasil: ceviche contra feijoada. Perú gana con claridad: cuatro cincuenta y cuatro contra cuatro treinta y seis.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b16",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "[triste] Bueno... me vuelvo a la playa con mi feijoada.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b17",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Portugal contra Indonesia. Pastel de nata contra rendang. Portugal, cuatro cincuenta y tres. A cuartos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "b17b",
+"voice": "XotCjwyXKZut9iYp5lQ8",
+"text": "[sorprendido] ¿Por cinco centésimas? ¡El rendang lleva ocho horas cocinándose!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "b18",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ya tenemos los ocho mejores.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuartos de final. Italia contra México. La pizza contra los tacos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c2",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[confiado] Con el picante que traigo, te vas a enchilar, compadre.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "c3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pero Italia tiene la mejor nota del mundo: cuatro sesenta y cuatro. México se despide con la cabeza alta.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c4",
+"voice": "uScy1bXtKz8vPzfdFsFw",
+"text": "[feliz] Grazie, amico. ¡Pero esos tacos estaban buonissimi!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "c5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España contra Japón. Paella contra sushi: el arroz, en las dos esquinas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro cincuenta y tres contra cuatro cuarenta y nueve. España, a semifinales.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c7",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[emocionado] ¡Y sin echarle chorizo, eh!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "c8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Grecia contra China. Cuatro sesenta contra cuatro cuarenta y ocho. Grecia sigue intratable.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y el cruce más ajustado del torneo: Perú contra Portugal.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c10",
+"voice": "BECjFqjKpX1jVslC0trK",
+"text": "[confiado] Tengo trescientas sesenta y cinco recetas de bacalao. Una para cada día.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "c11",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "[nervioso] Y yo tengo el ceviche, ¿ah?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "c12",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro cincuenta y cuatro... contra cuatro cincuenta y tres. ¡Por una centésima! ¡Perú está en semifinales!",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "c13",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "[eufórico] ¡Arriba Perú, carajo!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "c14",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las semifinales están servidas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Primera semifinal: Italia contra España. El Mediterráneo, partido en dos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "d2",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[desafiante] Pizza, pasta, sí... pero yo tengo el jamón ibérico.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "d3",
+"voice": "uScy1bXtKz8vPzfdFsFw",
+"text": "[orgulloso] ¿Y yo qué? ¡El parmesano, la mozzarella, el prosciutto!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "d4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro sesenta y cuatro contra cuatro cincuenta y tres. Italia, a la final.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "d5",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "[resignado] Bueno... al menos queda el partido por el tercer puesto.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "d6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Segunda semifinal: Grecia contra Perú. La cocina mediterránea contra la gran potencia de Sudamérica.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "d7",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "[emocionado] ¡Vamos, que todo Sudamérica está conmigo!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "d8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro sesenta... contra cuatro cincuenta y cuatro. Grecia gana. Perú cae, pero se va como la mejor cocina de toda América.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "d9",
+"voice": "n0vzWypeCK1NlWPVwhOc",
+"text": "[sonriente] Bien jugado, amigo. Tu ceviche es una maravilla.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "t1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Partido por el tercer puesto: España contra Perú. La madre patria contra el alumno aventajado.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "t2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro cincuenta y tres para España... cuatro cincuenta y cuatro para Perú. ¡Otra vez por una centésima! ¡Perú, bronce del mundo!",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "t3",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "[feliz] ¡Bronce mundial! ¡Esto lo celebro con un pisco!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "t4",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "[molesto] Oye, el pisco es chileno.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "f1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y llega la gran final del Mundial de cocina. Italia contra Grecia. La pizza contra el gyros. Las dos mejores notas del planeta.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Grecia fue campeona de este mismo ranking el año pasado.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f3",
+"voice": "n0vzWypeCK1NlWPVwhOc",
+"text": "[confiado] Ya gané una vez. Puedo hacerlo otra.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "f4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pero esta vez la nota de Italia es cuatro sesenta y cuatro... y la de Grecia, cuatro sesenta.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Italia es campeona del mundo de la cocina!",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f6",
+"voice": "uScy1bXtKz8vPzfdFsFw",
+"text": "[eufórico] ¡Campioni del mondo! ¡Pizza para todos, invito yo!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "f7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Así queda el podio: Italia, oro. Grecia, plata. Y Perú, bronce, la mejor cocina de América.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "f8",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "[indignado] Yo sigo diciendo que el asado era campeón...",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "f9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y tú, ¿qué cocina habría puesto en la final? ¿Estás de acuerdo con el podio? Te leo en los comentarios.",
+"stability": 0.5,
+"language": "es"
+}
+]
+}
