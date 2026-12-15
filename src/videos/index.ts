@@ -16,6 +16,7 @@ import { ciShort } from './ci_short';
 import { ejercitos, ejercitosThumbs } from './ejercitos';
 import { ejercitosShort } from './ejercitos_short';
 import { idiomas, idiomasThumbs } from './idiomas';
+import { idiomasShort } from './idiomas_short';
 import type { Spec } from '../engine/builder';
 import type { ThumbV } from '../engine/Thumb';
 // Registra aquí cada vídeo nuevo: { spec, thumbs: [5 miniaturas] }
@@ -23,5 +24,5 @@ export const VIDEOS: { spec: Spec; thumbs: ThumbV[] }[] = [{ spec: mexico, thumb
   { spec: habitantes, thumbs: habitantesThumbs }, { spec: habitantesShort, thumbs: [] },
   { spec: ci, thumbs: ciThumbs }, { spec: ciShort, thumbs: [] },
   { spec: ejercitos, thumbs: ejercitosThumbs }, { spec: ejercitosShort, thumbs: [] },
-  { spec: idiomas, thumbs: idiomasThumbs }];
+  { spec: idiomas, thumbs: idiomasThumbs }, { spec: idiomasShort, thumbs: [] }];
 // Shorts: mismo registro, con .short() en el builder (composición V-<id>-short de 1080x1920)
