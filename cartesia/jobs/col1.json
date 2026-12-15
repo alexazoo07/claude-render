@@ -1,0 +1,756 @@
+{
+ "model": "sonic-3",
+ "lines": [
+  {
+   "id": "I0",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "¿Cuántos países caben dentro de Colombia?",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "positivity"
+   ]
+  },
+  {
+   "id": "I1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Colombia: un millón ciento treinta y nueve mil kilómetros cuadrados, el cuarto país más grande de Sudamérica.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "positivity"
+   ]
+  },
+  {
+   "id": "S_CO1",
+   "voice": "b0689631-eee7-4a6c-bb86-195f1d267c2e",
+   "text": "¿Cómo así? ¿Me van a meter países aquí dentro?",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "I2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "La regla: convertimos Colombia en hexágonos de mil kilómetros cuadrados.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "positivity"
+   ]
+  },
+  {
+   "id": "I3",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Le salen mil ciento treinta y nueve.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "positivity"
+   ]
+  },
+  {
+   "id": "I4",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Un país cabe si su superficie entra en el hueco que queda libre.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "positivity"
+   ]
+  },
+  {
+   "id": "I5",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "¿Cuántos crees que caben? Apúntalo en los comentarios.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "positivity"
+   ]
+  },
+  {
+   "id": "R1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Ronda uno: los vecinos.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "B1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Empezamos por el gigante: Brasil, ocho millones y medio de kilómetros cuadrados.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_BR",
+   "voice": "07b6f895-78b9-4921-8e10-8a21c99c2e8a",
+   "text": "Com licença… ¿dónde me pongo?",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "B2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "No cabe ni de broma: Brasil es siete veces y media Colombia.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "P1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Perú, un millón doscientos ochenta y cinco mil.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "P2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Por poquito… ¡no cabe! Sobran ciento cuarenta y seis mil kilómetros cuadrados.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_PE",
+   "voice": "079e3a17-5545-4bc5-93e3-e11df6fe37b8",
+   "text": "¿Cómo que no quepo? ¡Si somos casi del mismo tamaño!",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "V1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Venezuela, novecientos doce mil.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_VE",
+   "voice": "c9251f0b-3097-4771-bfe9-b77a9bbdb5d1",
+   "text": "Permiso, pana, que voy pasando.",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "V2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Cabe, y Colombia ya está llena al ochenta por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "E1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Ecuador, doscientos ochenta y cuatro mil.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "E2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "No cabe: le sobran cincuenta y siete mil.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "A1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Panamá, setenta y cinco mil… cabe: ochenta y siete por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_PA",
+   "voice": "bef24f4f-adc9-4cef-acbf-cc1ceb98224b",
+   "text": "Tranquilos, que yo antes vivía aquí.",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "R1E",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "De cinco vecinos, solo caben dos.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "R2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Ronda dos: toda Centroamérica y el Caribe.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "C1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Guatemala, Honduras, Nicaragua, El Salvador, Costa Rica, Panamá y Belice.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "C2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Centroamérica entera dentro, y Colombia solo al cuarenta y seis por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "C3",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Ahora el Caribe: Cuba, República Dominicana, Haití y Jamaica.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_CU",
+   "voice": "cd0140c9-7160-4232-bf8a-5107a4ea438e",
+   "text": "¡Asere, qué calor hace aquí dentro!",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "C4",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Bahamas, Trinidad y Tobago y las islitas del Caribe.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "C5",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Veinte países, y Colombia solo está llena al sesenta y cinco por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "C6",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "¿Y si metemos a Ecuador, que antes no cabía?",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "C7",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "¡Ahora sí cabe! Noventa por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_EC",
+   "voice": "692279a6-ebcc-4735-a21e-9b8e31f6b3de",
+   "text": "¡Les dije que yo sí entraba!",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "C8",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "¿Y Uruguay? No cabe: sobran sesenta y tres mil kilómetros cuadrados.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "R3",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Ronda tres: ¿cuánta Europa cabe en Colombia?",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "D1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "España, quinientos cinco mil. Cabe, y llena casi la mitad.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_ES",
+   "voice": "58e531e3-b212-49df-adee-c335a19c2429",
+   "text": "¡Anda, qué verde está todo esto!",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "D2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Francia, seiscientos cuarenta y cuatro mil contando sus territorios de ultramar.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "D3",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "No cabe… ¡por solo diez mil kilómetros cuadrados! Lo que mide Líbano.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_FR",
+   "voice": "d9f4af15-c402-4f50-bbda-d8823d028d6a",
+   "text": "Mon Dieu… ¿por un Líbano?",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "D4",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Portugal, noventa y dos mil: cabe. Italia, trescientos dos mil: setenta y nueve por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "D5",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Reino Unido, doscientos cuarenta y cuatro mil…",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "D6",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "¡No cabe por menos de cinco mil kilómetros cuadrados!",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_GB",
+   "voice": "6cb8801d-259a-4bdc-978f-b45808d58cd3",
+   "text": "Sorry… ¿y si encojo la barriga?",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "D7",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Alemania ni lo intenta: sobran ciento dieciocho mil.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "D8",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Rellenamos con Suiza, Países Bajos, Bélgica y Austria: noventa y seis por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "D9",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Queda un huequito de cuarenta y dos mil. Dinamarca mide cuarenta y tres mil…",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "D10",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "¡No cabe por mil ciento veintisiete kilómetros cuadrados!",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_DK",
+   "voice": "8c889eba-5b31-4179-8fb2-37bbee22db64",
+   "text": "¿En serio? ¡Por un trocito así!",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "D11",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Y entran los diminutos: Luxemburgo, Andorra, Malta, Liechtenstein, San Marino, Mónaco y el Vaticano.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "D12",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Catorce países europeos dentro, y Colombia al noventa y siete por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F0",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Y ahora, la ronda definitiva: todos los países del mundo, del más pequeño al más grande, hasta que uno no quepa.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Empezamos por el más pequeño: el Vaticano, menos de medio kilómetro cuadrado.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Mónaco, Nauru, Tuvalu, San Marino, Liechtenstein…",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F3",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Veinticinco países, y ninguno llega a llenar un solo hexágono.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F4",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Luxemburgo, Cabo Verde, Trinidad y Tobago, Chipre, Líbano, Jamaica…",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F5",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "El Salvador es el primer país hispano en entrar: el número cuarenta y ocho.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F6",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Cincuenta países dentro, y Colombia solo al veintiséis por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F7",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Haití, Guinea Ecuatorial, Albania, Armenia…",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F8",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Medio llena con Lesoto, el país número sesenta.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F9",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Bélgica, Taiwán, Bután, Suiza, Países Bajos, Dinamarca…",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F10",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Estonia, República Dominicana: ochenta y cinco por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F11",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Eslovaquia, Costa Rica, Bosnia: noventa y ocho coma seis por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "F12",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Y el siguiente es Croacia: cincuenta y seis mil quinientos… y solo quedan dieciséis mil.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_HR",
+   "voice": "4ad22058-7cb6-402c-a115-196cbfc25dce",
+   "text": "Uf… ¿y si entro de lado?",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "F13",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "No cabe. Ni de lado.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "ANS",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "La respuesta: setenta y tres países caben dentro de Colombia. ¿Acertaste?",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "S_CO2",
+   "voice": "b0689631-eee7-4a6c-bb86-195f1d267c2e",
+   "text": "¡Uf, qué apretado estoy!",
+   "language": "es",
+   "speed": 1.0
+  },
+  {
+   "id": "K1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "¿Y quién ocupó más espacio?",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "positivity"
+   ]
+  },
+  {
+   "id": "K2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Europa metió veintiún países y se queda casi la mitad: cuarenta y cuatro por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "positivity"
+   ]
+  },
+  {
+   "id": "K3",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "América, quince países: solo un dieciocho por ciento.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "positivity"
+   ]
+  },
+  {
+   "id": "X0",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "¿Y cuántas veces cabe tu país en Colombia?",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "X1",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "España, más de dos veces.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "X2",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Ecuador, cuatro.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "X3",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Uruguay, seis y media.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "X4",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Panamá, quince.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "X5",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Costa Rica, veintidós.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "X6",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "República Dominicana, veintitrés.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "X7",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "Y El Salvador… ¡cincuenta y cuatro!",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  },
+  {
+   "id": "O0",
+   "voice": "399002e9-7f7d-42d4-a6a8-9b91bd809b9d",
+   "text": "¿Qué país rellenamos ahora? Te leo en los comentarios.",
+   "language": "es",
+   "speed": 1.1,
+   "emotion": [
+    "excited"
+   ]
+  }
+ ]
+}
