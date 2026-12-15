@@ -158,6 +158,8 @@ export class Video {
     this.s.ducks!.push({ t0: reveal - len, t1: reveal + 0.3, amt: 0.45 });
     return this;
   }
+  /** Voz en off: public/<path>.wav en t, con la música bajada mientras suena. */
+  vo(t: number, path: string, d: number, gain = 1.0, duck = 0.55) { this.s.sfx.push({ t, name: path, gain }); this.s.ducks!.push({ t0: t, t1: t + d, amt: duck }); return this; }
   info(t0: number, t1: number, i: Omit<Info, 't0' | 't1'>) { this.s.infos.push({ t0, t1, ...i }); this.s2(t0, 'select', 0.35); return this; }
   group(t0: number, t1: number, title: string, items: Group['items'], sub?: string) { this.s.groups.push({ t0, t1, title, sub, items }); this.s2(t0, 'select', 0.35); items.forEach((_, i) => this.s2(t0 + 0.15 + i * 0.12, 'pop', 0.3)); return this; }
   versusBar(x: Versus) { this.s.versus.push(x); x.steps.slice(1).forEach((s) => this.s2(s.t, 'tick', 0.4)); return this; }

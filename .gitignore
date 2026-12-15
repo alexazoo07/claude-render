@@ -6,3 +6,6 @@ out/
 # música: al repositorio solo van los MP3 de la librería (los WAV pesan 500 MB)
 public/music/*.wav
 public/music/lib/*.wav
+research/vo_raw/
+research/idiomas_urls.txt
+research/idiomas_gen.txt

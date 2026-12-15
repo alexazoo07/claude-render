@@ -4,7 +4,7 @@ import React from 'react';
 import { C, DISPLAY } from './theme';
 
 const INK = '#141320';
-export type ObjName = 'trophy' | 'ball' | 'thermo' | 'ban' | 'fire' | 'snow' | 'crown' | 'money' | 'question' | 'gum' | 'phone' | 'bill' | 'passport' | 'earth' | 'brain' | 'tank';
+export type ObjName = 'trophy' | 'ball' | 'thermo' | 'ban' | 'fire' | 'snow' | 'crown' | 'money' | 'question' | 'gum' | 'phone' | 'bill' | 'passport' | 'earth' | 'brain' | 'tank' | 'talk';
 export const OBJ: Record<ObjName, React.ReactNode> = {
   trophy: (<g stroke={INK} strokeWidth={7} strokeLinejoin="round"><path d="M-60,-80 H60 V-20 C60,30 25,50 0,52 C-25,50 -60,30 -60,-20 Z" fill="#FFC83D" /><path d="M-60,-62 H-88 V-36 C-88,-10 -70,4 -52,6 M60,-62 H88 V-36 C88,-10 70,4 52,6" fill="none" /><rect x={-14} y={50} width={28} height={26} fill="#E0A21C" /><rect x={-46} y={74} width={92} height={22} rx={6} fill="#7A4B12" /><path d="M-40,-66 V-20 C-40,10 -24,26 -10,32" stroke="#FFF2B5" strokeWidth={9} fill="none" /></g>),
   ball: (<g stroke={INK} strokeWidth={7}><circle r={88} fill="#fff" /><path d="M0,-30 L28,-10 L18,24 L-18,24 L-28,-10 Z" fill={INK} /><path d="M0,-30 V-86 M28,-10 L80,-30 M18,24 L50,70 M-18,24 L-50,70 M-28,-10 L-80,-30" fill="none" /></g>),
@@ -93,6 +93,14 @@ export const OBJ: Record<ObjName, React.ReactNode> = {
       <rect x={-108} y={36} width={216} height={50} rx={25} fill="#3B3D35" />
       {[-80, -40, 0, 40, 80].map((x) => <circle key={x} cx={x} cy={61} r={14} fill="#9A9C90" strokeWidth={5} />)}
       <path d="M-84,-32 C-70,-40 -50,-40 -36,-36" stroke="#C8D27A" strokeWidth={9} strokeLinecap="round" fill="none" />
+    </g>
+  ),
+  // bocadillo de diálogo (idiomas): globo blanco con "Aa" de colores
+  talk: (
+    <g stroke={INK} strokeWidth={7} strokeLinejoin="round">
+      <path d="M-96,-60 C-96,-88 -76,-98 -50,-98 H50 C76,-98 96,-88 96,-60 V30 C96,56 76,66 50,66 H-6 L-52,100 L-40,66 H-50 C-76,66 -96,56 -96,30 Z" fill="#FFFFFF" />
+      <text x={-6} y={12} textAnchor="middle" fontFamily={DISPLAY} fontSize={92} fill="#3D8BFD" stroke={INK} strokeWidth={6} paintOrder="stroke">Aa</text>
+      <path d="M-78,-76 C-66,-86 -48,-88 -30,-88" stroke="#D6E6FF" strokeWidth={10} strokeLinecap="round" fill="none" />
     </g>
   ),
 };
