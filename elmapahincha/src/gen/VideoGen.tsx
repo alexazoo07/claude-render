@@ -22,16 +22,17 @@ export type Ev = {type: string; f0: number; f1: number; [k: string]: any};
 export type TL = {key: string; lang: string; total: number; lines: Record<string, {st: number; en: number; who: string; text: string; mood?: string}>; ev: Ev[]; secs: [number, number, string][]};
 
 // ---------- emoji -> twemoji ----------
+export const STK = (w: number) => `drop-shadow(${w}px 0 0 #fff) drop-shadow(-${w}px 0 0 #fff) drop-shadow(0 ${w}px 0 #fff) drop-shadow(0 -${w}px 0 #fff) drop-shadow(${w * 0.7}px 0 0 #0b1328) drop-shadow(-${w * 0.7}px 0 0 #0b1328) drop-shadow(0 ${w * 0.7}px 0 #0b1328) drop-shadow(0 -${w * 0.7}px 0 #0b1328) drop-shadow(0 ${w * 1.6}px 0 rgba(0,0,0,0.35))`;
 const EMO = /(\p{Extended_Pictographic}(?:️)?(?:‍\p{Extended_Pictographic}️?)*)/u;
 const cp = (s: string) => Array.from(s).map((c) => c.codePointAt(0)!.toString(16)).filter((h) => h !== 'fe0f').join('-');
 export const Tx: React.FC<{t: string; s?: number}> = ({t, s = 1}) => (
-	<>{String(t).split(EMO).map((p, i) => (i % 2 ? <img key={i} src={staticFile(`emoji/${cp(p)}.svg`)} style={{height: `${0.95 * s}em`, verticalAlign: '-0.12em', margin: '0 0.08em'}} /> : <React.Fragment key={i}>{p}</React.Fragment>))}</>
+	<>{String(t).split(EMO).map((p, i) => (i % 2 ? <img key={i} src={staticFile(`emoji/${cp(p)}.svg`)} style={{height: `${0.95 * s}em`, verticalAlign: '-0.12em', margin: '0 0.12em', filter: STK(3)}} /> : <React.Fragment key={i}>{p}</React.Fragment>))}</>
 );
-const Emo: React.FC<{e: string; s: number; style?: React.CSSProperties}> = ({e, s, style}) => <img src={staticFile(`emoji/${e}.svg`)} style={{width: s, height: s, ...style}} />;
+const Emo: React.FC<{e: string; s: number; style?: React.CSSProperties}> = ({e, s, style}) => <img src={staticFile(`emoji/${e}.svg`)} style={{width: s, height: s, filter: STK(Math.max(1.5, s / 26)), ...style}} />;
 
 // ---------- camara ----------
 type C = {x: number; y: number; z: number};
-const ease = (p: number) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
+const ease = (p: number) => 0.5 - 0.5 * Math.cos(Math.PI * p);
 const camAt = (keys: {t: number; c: C; d: number}[], f: number): C => {
 	let c = {...keys[0].c};
 	for (let i = 1; i < keys.length; i++) {
@@ -40,7 +41,7 @@ const camAt = (keys: {t: number; c: C; d: number}[], f: number): C => {
 		const p = ease(Math.min(1, (f - k.t) / Math.max(1, k.d)));
 		c = {x: c.x + (k.c.x - c.x) * p, y: c.y + (k.c.y - c.y) * p, z: Math.exp(Math.log(c.z) + (Math.log(k.c.z) - Math.log(c.z)) * p)};
 	}
-	c.z *= 1 + 0.012 * Math.sin(f / 240) + 0.02 * ((f % 1500) / 1500);
+	c.z *= 1 + 0.018 * Math.sin(f / 420) ; c.x += 6 * Math.sin(f / 510) / c.z; c.y += 4 * Math.cos(f / 610) / c.z;
 	return c;
 };
 const toS = (c: C, x: number, y: number): [number, number] => [960 + (x - c.x) * c.z, 540 + (y - c.y) * c.z];
@@ -50,7 +51,7 @@ const faceR = (k: string, c: C, mul = 1) => { const b = W[k]?.b; if (!b) return 
 const index = (tl: TL) => {
 	const by: Record<string, Ev[]> = {};
 	for (const e of tl.ev) (by[e.type] = by[e.type] || []).push(e);
-	const camK = [{t: 0, c: {x: 1915, y: 900, z: 0.5}, d: 1}, ...(by.cam || []).map((e) => ({t: e.f0, c: {x: e.x, y: e.y, z: e.z}, d: e.d ?? 70}))].sort((a, b) => a.t - b.t);
+	const camK = [{t: 0, c: {x: 1915, y: 900, z: 0.5}, d: 1}, ...(by.cam || []).map((e) => ({t: e.f0, c: {x: e.x, y: e.y, z: e.z}, d: Math.max(110, e.d ?? 110)}))].sort((a, b) => a.t - b.t);
 	const resets = [...(by.reset || []), ...(by.revive || [])].map((e) => e.f0).sort((a, b) => a - b);
 	// pintura por pais
 	const paint: Record<string, [number, string][]> = {};
@@ -89,7 +90,7 @@ const MapG: React.FC<{cam: C; f: number; ix: ReturnType<typeof index>; lifts: Ev
 	const deadSet = new Set(dead.map((d) => d[0]));
 	const fl: [string, number][] = [];
 	if (f >= ix.allFlags) (ix.allList || KEYS).forEach((k) => { if (FLAG[k] && !UK.includes(k) && W[k]) fl.push([k, clamp((f - ix.allFlags) / 20)]); });
-	for (const [k, t] of Object.entries(ix.flags)) if (f >= t && f < ix.allFlags) fl.push([k, clamp((f - t) / 15)]);
+	for (const [k, t] of Object.entries(ix.flags)) if (f >= t && f < ix.allFlags && t > rs) fl.push([k, clamp((f - t) / 15)]);
 	const clipK = new Set<string>([...fl.map((q) => q[0]), ...lifts.map((l) => l.iso)]);
 	return (
 		<svg width={SW} height={SH} style={{position: 'absolute', inset: 0}}>
@@ -119,6 +120,12 @@ const MapG: React.FC<{cam: C; f: number; ix: ReturnType<typeof index>; lifts: Ev
 				{dead.map(([k, t]) => {
 					const u = f - t; if (u > 50 || u < 0) return null; const [cx, cy] = W[k].c; const s = (8 + 22 * easeOut(u / 10)) / z * 1.4;
 					return <g key={'x' + k} opacity={1 - clamp((u - 30) / 20)} stroke="#ff3b3b" strokeWidth={6 / z} strokeLinecap="round"><line x1={cx - s} y1={cy - s} x2={cx + s} y2={cy + s} /><line x1={cx + s} y1={cy - s} x2={cx - s} y2={cy + s} /></g>;
+				})}
+				{(ix.by.merge || []).filter((e) => f >= e.f0 && f < e.f1 + 14 && e.f0 > rs).map((e, j) => {
+					const a = clamp((f - e.f0) / 20) * clamp((e.f1 + 14 - f) / 14); const pl = 0.6 + 0.4 * Math.sin((f - e.f0) / 9);
+					return <g key={'mg' + j} fill="none" strokeLinejoin="round" opacity={a}>
+						{(e.iso as string[]).filter((k) => W[k]).map((k) => <path key={k} d={W[k].d} stroke="#fff" strokeWidth={(2.2 + 1.6 * pl) / z} />)}
+					</g>;
 				})}
 				{lifts.map((l) => {
 					const g = W[l.iso]; if (!g) return null;
@@ -332,6 +339,12 @@ export const VideoGen: React.FC<{tl: TL; thumb?: boolean}> = ({tl, thumb}) => {
 	const talk = (k: string) => { const l = ix.lines.find((q) => q.who === k && f >= q.st && f < q.en); return l ? 0.45 + 0.45 * Math.sin(f / 2.4) : 0; };
 	for (const e of active(by.spk, f)) if (!faces.find((q) => q.k === e.iso)) faces.push({k: e.iso, mood: e.mood as Mood, open: talk(e.iso), p: popT(f, e.f0, 18) * clamp((e.f1 - f) / 12)});
 	for (const l of lifts) if (!faces.find((q) => q.k === l.iso) && W[l.iso]) faces.push({k: l.iso, mood: 'curious', open: 0, p: popT(f, l.f0 + 8, 20) * clamp((l.f1 - f) / 12)});
+	const rs0 = lastReset(ix.resets, f);
+	for (const e of active(by.merge, f, 0, 12).filter((e) => e.f0 > rs0)) {
+		const ks = (e.iso as string[]).filter((k) => W[k] && !faces.find((q) => q.k === k)).map((k) => { const b = W[k].b; return {k, r: Math.min(b[1][0] - b[0][0], b[1][1] - b[0][1]) * cam.z * 0.3}; }).filter((o) => o.r >= 24).sort((a, b) => b.r - a.r).slice(0, 9);
+		const MO: Mood[] = ['happy', 'love', 'curious', 'happy', 'shock'];
+		ks.forEach((o, i) => faces.push({k: o.k, mood: MO[(i + o.k.charCodeAt(0)) % MO.length], open: 0, p: popT(f, e.f0 + 20 + i * 7, 18) * clamp((e.f1 - f) / 12) * 0.85}));
+	}
 	const scr = faces.map((q) => { const [x, y] = toS(cam, W[q.k]?.c[0] ?? 0, W[q.k]?.c[1] ?? 0); return {...q, x, y, r: faceR(q.k, cam) * q.p}; });
 	const offS = (q?: {x: number; y: number}) => !q || q.x < 60 || q.x > 1860 || q.y < 110 || q.y > 1000;
 	const card = latest(by.card, f, 12);

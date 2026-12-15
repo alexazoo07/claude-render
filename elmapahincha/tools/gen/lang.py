@@ -41,21 +41,28 @@ def paint(g, stg=6, **kw):
 def unite(g, pad=0.85, stg=6, **kw):
     # camara + pintar + flags
     k = [x for x in ks(g) if x in W or x == 'GBR']
-    return [E('cam', **fitcam(k, pad), **kw), paint(g, stg, **kw), E('merge', iso=k, c=G[g][1], until='sec', **kw)]
+    return [E('cam', **fitcam(k, pad, zmax=3.2), d=130, **kw), paint(g, stg, **kw), E('merge', iso=k, c=G[g][1], until='sec', **kw)]
 
 S = Spec('lang', ('es', 'en'))
 # ---------------- HOOK ----------------
 S.sec('hook')
+ALLK = sorted({k for g in G for k in ks(g) if k in W or k == 'GBR'})
+SOLOS = [k for k in W if len(k) == 3 and k not in ALLK and k not in ('ATA', 'GRL', 'ATF', 'FLK', 'GUF', 'NCL', 'PYF', 'PRI', 'ESH', 'SOL', 'CYN', 'KAS', 'KOS')]
 S.N('h1', '¿Y si cada idioma se convirtiera en un país?', 'What if every language became a country?',
-    E('title', l1=T('¿Y SI LOS IDIOMAS', 'WHAT IF LANGUAGES'), l2=T('FUERAN PAÍSES?', 'WERE COUNTRIES?'), until='h1'), E('cam', x=1915, y=900, z=0.5, d=1))
+    E('title', l1=T('¿Y SI LOS IDIOMAS', 'WHAT IF LANGUAGES'), l2=T('FUERAN PAÍSES?', 'WERE COUNTRIES?'), until='h1'), E('cam', x=1915, y=900, z=0.5, d=1),
+    E('cam', x=1950, y=820, z=0.62, p=0.05, d=400), E('flags', iso=ALLK + SOLOS, stg=0.5, p=0.0),
+    E('icons', items=['1f4ac', '1f30d', '1f5fa'], p=0.35, until='h1'))
 S.N('h2', 'Todos los países que hablan español... unidos en uno solo.', 'Every Spanish-speaking country... united into one.',
-    *unite('ES', pad=0.7, stg=3, w='todos', we='every'))
+    E('reset', p=0.0, mute=True), *unite('ES', pad=0.7, stg=3, w='todos', we='every'), E('big', l1=T('HISPANIA'), w='unidos', we='united', until=1.8))
 S.N('h3', 'El inglés, convertido en el país más grande del planeta...', 'English, turned into the biggest country on the planet...',
-    *unite('EN', pad=0.4, stg=2, w='inglés', we='english'))
+    *unite('EN', pad=0.4, stg=2, w='inglés', we='english'), E('big', l1=T('35 M km²'), w='país', we='country', until=1.8))
 S.N('h4', '...y un país nuevo con más de mil setecientos millones de personas.', '...and a brand new country with over one billion seven hundred million people.',
     *unite('HI', pad=0.85, stg=10), E('big', l1=T('1.700 M', '1.7 BN'), w='mil', we='billion', until=2.4))
 S.N('h5', 'Hoy redibujamos el mapa del mundo con una sola regla: cada país se une al país del idioma principal de su gobierno. ¡Vamos!', 'Today we redraw the world map with one rule: every country joins the country of its government\'s main language. Let\'s go!',
-    E('cam', x=1915, y=900, z=0.5, d=90), E('reset', p=0.0), E('flash', p=0.0))
+    E('cam', x=1915, y=880, z=0.52, d=120),
+    *[paint(g, stg=1, p=0.05 + 0.05 * i) for i, g in enumerate(['AR', 'FR', 'PT', 'RU', 'ZH', 'DE', 'MS', 'FA'])],
+    E('rules', items=[{'e': '1f30d', 't': T('Cada país...', 'Every country...')}, {'e': '1f5e3', 't': T('...con el idioma de su gobierno...', "...with its government's language...")}, {'e': '1f91d', 't': T('...se une en uno solo', '...merges into one')}], w='regla', we='rule', until='h5'),
+    E('reset', w='vamos', we='let', mute=True), E('flash', w='vamos', we='let'))
 # ---------------- ALEMAN ----------------
 S.sec('de')
 S.N('d1', 'Empezamos con el alemán. Alemania, Austria, Suiza y Liechtenstein se juntan en un solo país: Germania.', 'We start with German. Germany, Austria, Switzerland and Liechtenstein merge into one country: Germania.',
