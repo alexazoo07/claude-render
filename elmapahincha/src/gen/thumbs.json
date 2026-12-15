@@ -1,0 +1,863 @@
+{
+"cruzes1": {
+"tl": "cruz_es",
+"frame": 28482,
+"top": "¿CUÁNTO TARDARÍAS",
+"bot": "EN CRUZAR TU PAÍS?",
+"balls": [
+{
+"iso": "RUS",
+"x": 1500,
+"y": 560,
+"s": 420,
+"mood": "shock",
+"open": 0.6
+}
+],
+"badges": [
+{
+"t": "197 DÍAS",
+"x": 560,
+"y": 560,
+"c": "#ee4646",
+"r": -5,
+"fs": 130
+}
+]
+},
+"cruzes2": {
+"tl": "cruz_es",
+"frame": 29823,
+"top": "ANDANDO 🚶",
+"bot": "¿CUÁL ES EL MÁS LARGO?",
+"balls": [
+{
+"iso": "VAT",
+"x": 430,
+"y": 560,
+"s": 300,
+"mood": "happy",
+"open": 0
+},
+{
+"iso": "RUS",
+"x": 1490,
+"y": 560,
+"s": 420,
+"mood": "shock",
+"open": 0.6
+}
+],
+"badges": [
+{
+"t": "12 MIN",
+"x": 430,
+"y": 790,
+"c": "#2fbf63",
+"r": -5,
+"fs": 90
+},
+{
+"t": "197 DÍAS",
+"x": 1490,
+"y": 840,
+"c": "#ee4646",
+"r": 4,
+"fs": 100
+}
+]
+},
+"cruzes3": {
+"tl": "cruz_es",
+"frame": 27060,
+"top": "CHILE > ARGENTINA",
+"bot": "101 DÍAS",
+"balls": [
+{
+"iso": "CHL",
+"x": 620,
+"y": 560,
+"s": 380,
+"mood": "love",
+"open": 0
+},
+{
+"iso": "ARG",
+"x": 1320,
+"y": 600,
+"s": 320,
+"mood": "angry",
+"open": 0
+}
+]
+},
+"cruzes4": {
+"tl": "cruz_es",
+"frame": 29823,
+"top": "CRUZAR EL MUNDO A PIE",
+"balls": [
+{
+"iso": "BRA",
+"x": 1520,
+"y": 560,
+"s": 330,
+"mood": "shock",
+"open": 0.5
+}
+],
+"badges": [
+{
+"t": "13 AÑOS",
+"x": 700,
+"y": 560,
+"c": "#ffd23f",
+"r": -5,
+"fs": 150
+}
+]
+},
+"cruzes5": {
+"tl": "cruz_es",
+"frame": 19983,
+"top": "¿CUÁNTO TARDARÍAS",
+"bot": "EN CRUZAR TU PAÍS?",
+"balls": [
+{
+"iso": "USA",
+"x": 600,
+"y": 560,
+"s": 340,
+"mood": "shock",
+"open": 0.5
+},
+{
+"iso": "MEX",
+"x": 1050,
+"y": 620,
+"s": 280,
+"mood": "happy",
+"open": 0
+},
+{
+"iso": "CAN",
+"x": 1460,
+"y": 560,
+"s": 320,
+"mood": "curious",
+"open": 0
+}
+]
+},
+"cruzen1": {
+"tl": "cruz_en",
+"frame": 28482,
+"top": "HOW LONG TO CROSS",
+"bot": "YOUR COUNTRY?",
+"balls": [
+{
+"iso": "RUS",
+"x": 1500,
+"y": 560,
+"s": 420,
+"mood": "shock",
+"open": 0.6
+}
+],
+"badges": [
+{
+"t": "197 DAYS",
+"x": 560,
+"y": 560,
+"c": "#ee4646",
+"r": -5,
+"fs": 130
+}
+]
+},
+"cruzen2": {
+"tl": "cruz_en",
+"frame": 29823,
+"top": "ON FOOT 🚶",
+"bot": "WHICH IS THE LONGEST?",
+"balls": [
+{
+"iso": "VAT",
+"x": 430,
+"y": 560,
+"s": 300,
+"mood": "happy",
+"open": 0
+},
+{
+"iso": "RUS",
+"x": 1490,
+"y": 560,
+"s": 420,
+"mood": "shock",
+"open": 0.6
+}
+],
+"badges": [
+{
+"t": "12 MIN",
+"x": 430,
+"y": 790,
+"c": "#2fbf63",
+"r": -5,
+"fs": 90
+},
+{
+"t": "197 DAYS",
+"x": 1490,
+"y": 840,
+"c": "#ee4646",
+"r": 4,
+"fs": 100
+}
+]
+},
+"cruzen3": {
+"tl": "cruz_en",
+"frame": 27060,
+"top": "CHILE > ARGENTINA",
+"bot": "101 DAYS",
+"balls": [
+{
+"iso": "CHL",
+"x": 620,
+"y": 560,
+"s": 380,
+"mood": "love",
+"open": 0
+},
+{
+"iso": "ARG",
+"x": 1320,
+"y": 600,
+"s": 320,
+"mood": "angry",
+"open": 0
+}
+]
+},
+"cruzen4": {
+"tl": "cruz_en",
+"frame": 29823,
+"top": "WALKING THE WHOLE WORLD",
+"balls": [
+{
+"iso": "BRA",
+"x": 1520,
+"y": 560,
+"s": 330,
+"mood": "shock",
+"open": 0.5
+}
+],
+"badges": [
+{
+"t": "13 YEARS",
+"x": 700,
+"y": 560,
+"c": "#ffd23f",
+"r": -5,
+"fs": 150
+}
+]
+},
+"cruzen5": {
+"tl": "cruz_en",
+"frame": 19983,
+"top": "HOW LONG TO CROSS",
+"bot": "YOUR COUNTRY?",
+"balls": [
+{
+"iso": "USA",
+"x": 600,
+"y": 560,
+"s": 340,
+"mood": "shock",
+"open": 0.5
+},
+{
+"iso": "MEX",
+"x": 1050,
+"y": 620,
+"s": 280,
+"mood": "happy",
+"open": 0
+},
+{
+"iso": "CAN",
+"x": 1460,
+"y": 560,
+"s": 320,
+"mood": "curious",
+"open": 0
+}
+]
+},
+"langes1": {
+"tl": "lang_es",
+"frame": 29362,
+"top": "¿Y SI LOS IDIOMAS",
+"bot": "FUERAN PAÍSES?",
+"balls": [
+{
+"iso": "MEX",
+"x": 520,
+"y": 560,
+"s": 330,
+"mood": "happy",
+"open": 0
+},
+{
+"iso": "USA",
+"x": 1400,
+"y": 560,
+"s": 330,
+"mood": "shock",
+"open": 0.5
+}
+]
+},
+"langes2": {
+"tl": "lang_es",
+"frame": 19089,
+"top": "HISPANIA",
+"bot": "FUERAN PAÍSES?",
+"balls": [
+{
+"iso": "ESP",
+"x": 700,
+"y": 580,
+"s": 300,
+"mood": "love",
+"open": 0
+},
+{
+"iso": "ARG",
+"x": 1200,
+"y": 600,
+"s": 300,
+"mood": "happy",
+"open": 0
+}
+],
+"badges": [
+{
+"t": "7 🏆",
+"x": 1600,
+"y": 330,
+"c": "#ffd23f",
+"r": 5,
+"fs": 150
+}
+]
+},
+"langes3": {
+"tl": "lang_es",
+"frame": 5405,
+"top": "¿Y SI LOS IDIOMAS",
+"bot": "1.700 MILLONES",
+"balls": [
+{
+"iso": "IND",
+"x": 700,
+"y": 560,
+"s": 330,
+"mood": "shock",
+"open": 0.6
+},
+{
+"iso": "PAK",
+"x": 1200,
+"y": 560,
+"s": 330,
+"mood": "angry",
+"open": 0
+}
+]
+},
+"langes4": {
+"tl": "lang_es",
+"frame": 27360,
+"top": "EL NUEVO MAPA",
+"bot": "FUERAN PAÍSES?"
+},
+"langes5": {
+"tl": "lang_es",
+"frame": 22767,
+"top": "HISPANIA vs ANGLOLANDIA",
+"bot": "FUERAN PAÍSES?",
+"balls": [
+{
+"iso": "MEX",
+"x": 560,
+"y": 580,
+"s": 340,
+"mood": "angry",
+"open": 0
+},
+{
+"iso": "GBR",
+"x": 1360,
+"y": 580,
+"s": 340,
+"mood": "shock",
+"open": 0.5
+}
+]
+},
+"langen1": {
+"tl": "lang_en",
+"frame": 29362,
+"top": "WHAT IF LANGUAGES",
+"bot": "WERE COUNTRIES?",
+"balls": [
+{
+"iso": "MEX",
+"x": 520,
+"y": 560,
+"s": 330,
+"mood": "happy",
+"open": 0
+},
+{
+"iso": "USA",
+"x": 1400,
+"y": 560,
+"s": 330,
+"mood": "shock",
+"open": 0.5
+}
+]
+},
+"langen2": {
+"tl": "lang_en",
+"frame": 19089,
+"top": "HISPANIA",
+"bot": "WERE COUNTRIES?",
+"balls": [
+{
+"iso": "ESP",
+"x": 700,
+"y": 580,
+"s": 300,
+"mood": "love",
+"open": 0
+},
+{
+"iso": "ARG",
+"x": 1200,
+"y": 600,
+"s": 300,
+"mood": "happy",
+"open": 0
+}
+],
+"badges": [
+{
+"t": "7 🏆",
+"x": 1600,
+"y": 330,
+"c": "#ffd23f",
+"r": 5,
+"fs": 150
+}
+]
+},
+"langen3": {
+"tl": "lang_en",
+"frame": 5405,
+"top": "WHAT IF LANGUAGES",
+"bot": "1.7 BILLION",
+"balls": [
+{
+"iso": "IND",
+"x": 700,
+"y": 560,
+"s": 330,
+"mood": "shock",
+"open": 0.6
+},
+{
+"iso": "PAK",
+"x": 1200,
+"y": 560,
+"s": 330,
+"mood": "angry",
+"open": 0
+}
+]
+},
+"langen4": {
+"tl": "lang_en",
+"frame": 27360,
+"top": "THE NEW WORLD MAP",
+"bot": "WERE COUNTRIES?"
+},
+"langen5": {
+"tl": "lang_en",
+"frame": 22767,
+"top": "HISPANIA vs ANGLOLAND",
+"bot": "WERE COUNTRIES?",
+"balls": [
+{
+"iso": "MEX",
+"x": 560,
+"y": 580,
+"s": 340,
+"mood": "angry",
+"open": 0
+},
+{
+"iso": "GBR",
+"x": 1360,
+"y": 580,
+"s": 340,
+"mood": "shock",
+"open": 0.5
+}
+]
+},
+"elim1": {
+"tl": "elim_es",
+"frame": 12299,
+"top": "SI TU PAÍS HABLA",
+"bot": "ESTOS IDIOMAS, DESAPARECE",
+"balls": [
+{
+"iso": "ARG",
+"x": 620,
+"y": 560,
+"s": 330,
+"mood": "shock",
+"open": 0.6
+},
+{
+"iso": "ESP",
+"x": 1300,
+"y": 560,
+"s": 330,
+"mood": "angry",
+"open": 0
+}
+]
+},
+"elim2": {
+"tl": "elim_es",
+"frame": 28390,
+"top": "EL ÚLTIMO EN PIE",
+"bot": "37 IDIOMAS",
+"balls": [
+{
+"iso": "BOL",
+"x": 960,
+"y": 570,
+"s": 420,
+"mood": "love",
+"open": 0
+}
+]
+},
+"elim3": {
+"tl": "elim_es",
+"frame": 12299,
+"top": "1 IDIOMA = ELIMINADO",
+"bot": "¿Y TU PAÍS?",
+"balls": [
+{
+"iso": "MEX",
+"x": 500,
+"y": 560,
+"s": 300,
+"mood": "shock",
+"open": 0.6
+},
+{
+"iso": "BRA",
+"x": 960,
+"y": 560,
+"s": 300,
+"mood": "sad",
+"open": 0
+},
+{
+"iso": "USA",
+"x": 1420,
+"y": 560,
+"s": 300,
+"mood": "angry",
+"open": 0
+}
+]
+},
+"elim4": {
+"tl": "elim_es",
+"frame": 26378,
+"top": "SOLO PUEDE QUEDAR UNO",
+"balls": [
+{
+"iso": "ZWE",
+"x": 620,
+"y": 580,
+"s": 340,
+"mood": "happy",
+"open": 0
+},
+{
+"iso": "BOL",
+"x": 1300,
+"y": 580,
+"s": 340,
+"mood": "curious",
+"open": 0
+}
+],
+"badges": [
+{
+"t": "16",
+"x": 620,
+"y": 860,
+"c": "#ee4646",
+"r": -5,
+"fs": 100
+},
+{
+"t": "37",
+"x": 1300,
+"y": 860,
+"c": "#2fbf63",
+"r": 5,
+"fs": 100
+}
+]
+},
+"elim5": {
+"tl": "elim_es",
+"frame": 18536,
+"top": "SI TU PAÍS HABLA",
+"bot": "ESTOS IDIOMAS, DESAPARECE",
+"balls": [
+{
+"iso": "IND",
+"x": 620,
+"y": 560,
+"s": 330,
+"mood": "shock",
+"open": 0.6
+},
+{
+"iso": "CAN",
+"x": 1300,
+"y": 560,
+"s": 330,
+"mood": "sad",
+"open": 0
+}
+],
+"badges": [
+{
+"t": "❌",
+"x": 960,
+"y": 560,
+"c": "#ffffff",
+"r": 0,
+"fs": 200
+}
+]
+},
+"chef1": {
+"tl": "chef_es",
+"frame": 29017,
+"top": "¿QUIÉN GANARÍA UN",
+"bot": "MUNDIAL DE COCINA?",
+"balls": [
+{
+"iso": "ITA",
+"x": 560,
+"y": 570,
+"s": 330,
+"mood": "love",
+"open": 0
+},
+{
+"iso": "PER",
+"x": 1360,
+"y": 570,
+"s": 330,
+"mood": "happy",
+"open": 0
+}
+],
+"badges": [
+{
+"t": "🍕",
+"x": 830,
+"y": 520,
+"c": "#ffffff",
+"r": 0,
+"fs": 200
+},
+{
+"t": "🐟",
+"x": 1090,
+"y": 520,
+"c": "#ffffff",
+"r": 0,
+"fs": 200
+}
+]
+},
+"chef2": {
+"tl": "chef_es",
+"frame": 12987,
+"top": "MUNDIAL DE COCINA",
+"bot": "ITALIA vs ARGENTINA",
+"balls": [
+{
+"iso": "ITA",
+"x": 560,
+"y": 560,
+"s": 350,
+"mood": "happy",
+"open": 0
+},
+{
+"iso": "ARG",
+"x": 1360,
+"y": 560,
+"s": 350,
+"mood": "angry",
+"open": 0
+}
+],
+"badges": [
+{
+"t": "🍕",
+"x": 820,
+"y": 760,
+"c": "#ffffff",
+"r": 0,
+"fs": 200
+},
+{
+"t": "🥩",
+"x": 1100,
+"y": 760,
+"c": "#ffffff",
+"r": 0,
+"fs": 200
+}
+]
+},
+"chef3": {
+"tl": "chef_es",
+"frame": 29017,
+"top": "LA MEJOR COMIDA",
+"bot": "DEL MUNDO",
+"balls": [
+{
+"iso": "ITA",
+"x": 960,
+"y": 560,
+"s": 400,
+"mood": "love",
+"open": 0
+}
+],
+"badges": [
+{
+"t": "🏆",
+"x": 1450,
+"y": 470,
+"c": "#ffd23f",
+"r": 5,
+"fs": 220
+}
+]
+},
+"chef4": {
+"tl": "chef_es",
+"frame": 21556,
+"top": "¿PERÚ O PORTUGAL?",
+"bot": "POR UNA CENTÉSIMA",
+"balls": [
+{
+"iso": "PER",
+"x": 600,
+"y": 570,
+"s": 350,
+"mood": "shock",
+"open": 0.5
+},
+{
+"iso": "PRT",
+"x": 1320,
+"y": 570,
+"s": 350,
+"mood": "curious",
+"open": 0
+}
+]
+},
+"chef5": {
+"tl": "chef_es",
+"frame": 3239,
+"top": "32 PAÍSES",
+"bot": "MUNDIAL DE COCINA",
+"balls": [
+{
+"iso": "MEX",
+"x": 480,
+"y": 560,
+"s": 290,
+"mood": "happy",
+"open": 0
+},
+{
+"iso": "ESP",
+"x": 960,
+"y": 560,
+"s": 290,
+"mood": "angry",
+"open": 0
+},
+{
+"iso": "ARG",
+"x": 1440,
+"y": 560,
+"s": 290,
+"mood": "shock",
+"open": 0.5
+}
+],
+"badges": [
+{
+"t": "🌮",
+"x": 480,
+"y": 330,
+"c": "#ffffff",
+"r": 0,
+"fs": 200
+},
+{
+"t": "🥘",
+"x": 960,
+"y": 330,
+"c": "#ffffff",
+"r": 0,
+"fs": 200
+},
+{
+"t": "🥩",
+"x": 1440,
+"y": 330,
+"c": "#ffffff",
+"r": 0,
+"fs": 200
+}
+]
+}
+}

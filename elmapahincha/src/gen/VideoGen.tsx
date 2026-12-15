@@ -129,7 +129,7 @@ const MapG: React.FC<{cam: C; f: number; ix: ReturnType<typeof index>; lifts: Ev
 					const pc = cols.find((q) => q[0] === l.iso);
 					return (
 						<g key={'l' + l.iso + l.f0} transform={`translate(${cx} ${cy}) scale(${sc}) translate(${-cx} ${-cy})`} opacity={clamp(p * 2)}>
-							<path d={g.d} fill="#fff" filter="url(#lsh)" />
+							<path d={g.d} fill={deadSet.has(l.iso) ? '#39404d' : '#fff'} filter="url(#lsh)" />
 							{!deadSet.has(l.iso) && <image href={staticFile(`flags/${flagOf(l.iso)}.svg`)} x={g.b[0][0]} y={g.b[0][1]} width={g.b[1][0] - g.b[0][0]} height={g.b[1][1] - g.b[0][1]} preserveAspectRatio="none" clipPath={`url(#c_${l.iso})`} />}
 							{pc && <path d={g.d} fill={pc[1]} opacity={0.35 * pc[2]} />}
 							<image href={staticFile('tex/relief.jpg')} x={0} y={20} width={3830} height={1720} preserveAspectRatio="none" clipPath={`url(#c_${l.iso})`} style={{mixBlendMode: 'multiply'}} opacity={0.5} />
@@ -320,7 +320,9 @@ const Confetti: React.FC<{f: number; a: number}> = ({f, a}) => {
 export const VideoGen: React.FC<{tl: TL; thumb?: boolean}> = ({tl, thumb}) => {
 	const f = useCurrentFrame();
 	const ix = useMemo(() => index(tl), [tl]);
-	const {by} = ix;
+	const by0 = ix.by;
+	const HIDE = ['big', 'end', 'title', 'board', 'vs', 'bracket', 'duel', 'vsmini', 'rules', 'icons', 'tags', 'counter', 'cta', 'pin', 'q', 'skip', 'podium', 'confetti', 'flash', 'dish'];
+	const by: typeof by0 = thumb ? Object.fromEntries(Object.entries(by0).filter(([k]) => !HIDE.includes(k))) : by0;
 	const cam = camAt(ix.camK, f);
 	const lifts = active(by.lift, f, 0, 14);
 	// caras: los que hablan + los levantados
@@ -374,7 +376,7 @@ export const VideoGen: React.FC<{tl: TL; thumb?: boolean}> = ({tl, thumb}) => {
 			{active(by.crown, f).map((e, i) => { const q = scr.find((s) => s.k === e.iso); const [x, y] = q ? [q.x, q.y - q.r * 1.25] : toS(cam, W[e.iso].c[0], W[e.iso].c[1] - 40); return <div key={'cr' + i} style={{position: 'absolute', left: x - 55, top: y - 60, transform: `scale(${popT(f, e.f0, 18)}) rotate(-8deg)`}}><Emo e="1f451" s={110} /></div>; })}
 			{active(by.q, f, 0, 10).map((e, i) => { const [x, y] = toS(cam, W[e.iso].c[0], W[e.iso].c[1]); return <div key={'q' + i} style={{position: 'absolute', left: x + 50, top: y - 150, transform: `scale(${popT(f, e.f0, 16) * clamp((e.f1 + 10 - f) / 10)})`, width: 90, height: 90, borderRadius: '50%', background: '#ee4646', border: `6px solid ${INK}`, color: '#fff', fontFamily: F1, fontSize: 64, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>?</div>; })}
 			{/* medallas de los q hablan desde fuera */}
-			{ix.lines.filter((l) => l.who !== 'N' && f >= l.st - 10 && f < l.en + 20).map((l) => {
+			{!thumb && ix.lines.filter((l) => l.who !== 'N' && f >= l.st - 10 && f < l.en + 20).map((l) => {
 				const q = scr.find((s) => s.k === l.who);
 				if (!offS(q)) return null;
 				const p = popT(f, l.st - 10, 18) * (1 - clamp((f - l.en - 8) / 12)); const R = 70;
@@ -397,7 +399,7 @@ export const VideoGen: React.FC<{tl: TL; thumb?: boolean}> = ({tl, thumb}) => {
 			{legend && !thumb && <div style={{position: 'absolute', right: 26, bottom: card ? 140 : 30, background: 'rgba(20,33,61,0.92)', border: '4px solid #fff', borderRadius: 18, padding: '10px 16px', transform: `scale(${popT(f, legend.f0, 18)})`, transformOrigin: '100% 100%'}}>{(legend.items as any[]).map((it, i) => <div key={i} style={{display: 'flex', alignItems: 'center', gap: 10, height: 36}}><div style={{width: 26, height: 26, borderRadius: 6, background: it.c, border: '2px solid #fff'}} /><span style={{fontFamily: F1, fontSize: 26, color: '#fff'}}>{it.t}</span></div>)}</div>}
 			{counter && (() => {
 				const from = prevCounter ? prevCounter.n : counter.n; const p = clamp((f - counter.f0) / 40); let n = Math.round(from + (counter.n - from) * easeOut(p));
-				if (counter.l === 'QUEDAN' && counter.n > 100) { const rs = lastReset(ix.resets, f); let dd = 0; for (const arr of Object.values(ix.elim)) if (arr.some((q) => q <= f && q > rs)) dd++; n = Math.max(1, 196 - dd); }
+				if (counter.l === 'QUEDAN') { const rs = lastReset(ix.resets, f); let dd = 0; for (const arr of Object.values(ix.elim)) if (arr.some((q) => q <= f && q > rs)) dd++; n = Math.max(1, 196 - dd); }
 				return <div style={{position: 'absolute', right: 26, top: 24, background: INK, border: '4px solid #fff', borderRadius: 20, padding: '6px 22px', display: 'flex', alignItems: 'baseline', gap: 12, boxShadow: '0 6px 0 rgba(0,0,0,0.3)', transform: `scale(${1 + 0.1 * Math.max(0, 1 - (f - counter.f0) / 14)})`}}><span style={{fontFamily: F1, fontSize: 28, color: '#c7d2ea'}}>{counter.l}</span><span style={{fontFamily: F1, fontSize: 56, color: YEL}}>{n}</span></div>;
 			})()}
 			{active(by.skip, f, 0, 12).map((e, i) => <div key={'sk' + i} style={{position: 'absolute', left: 0, right: 0, top: 200, display: 'flex', justifyContent: 'center', gap: 14, transform: `scale(${popT(f, e.f0, 18) * clamp((e.f1 + 12 - f) / 12)})`}}>{Array.from({length: e.b - e.a + 1}, (_, j) => <div key={j} style={{width: 120, height: 120, borderRadius: 24, background: INK, border: '5px solid #fff', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', opacity: clamp((f - e.f0 - j * 8) / 10)}}><span style={{fontFamily: F1, fontSize: 22, color: '#c7d2ea'}}>RONDA</span><span style={{fontFamily: F1, fontSize: 52, color: '#fff'}}>{e.a + j}</span><span style={{fontFamily: F1, fontSize: 20, color: '#2fbf63'}}>NADIE</span></div>)}</div>)}
