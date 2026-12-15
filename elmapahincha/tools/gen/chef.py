@@ -168,3 +168,6 @@ S.C('f8', 'ARG', '[indignado] Yo sigo diciendo que el asado era campeón...', No
 S.N('f9', 'Y tú, ¿qué cocina habría puesto en la final? ¿Estás de acuerdo con el podio? Te leo en los comentarios.', None,
     E('end', l1=T('¿Y TU CAMPEÓN?'), l2=T('Déjalo en los comentarios 👇'), p=0.0, until=99999))
 S.music = [('hook', 'Quirky_Dog'), ('r32', 'Monkeys_Spinning_Monkeys'), ('r16', 'Hyperfun'), ('qf', 'Sneaky_Snitch'), ('sf', 'Investigations'), ('final', 'Hyperfun')]
+# un respiro despues de cada ganador
+for i, l in enumerate(S.lines[:-1]):
+    if any(e.get('type') in ('vsw', 'bracket') for e in l['ev']) and S.lines[i + 1]['gap'] is None: S.lines[i + 1]['gap'] = 0.9

@@ -118,6 +118,11 @@ def build(spec, vo, lang, dual):
             elif isinstance(u, (int, float)): d['f1'] = f + int(u * FPS)
             d.pop('until', None)
             evs.append(d)
+    # los levantados duran hasta el siguiente levantamiento (asi no se acumulan caras)
+    lifts = sorted([e for e in evs if e['type'] == 'lift'], key=lambda e: e['f0'])
+    for i, e in enumerate(lifts):
+        nxt = [q['f0'] for q in lifts[i + 1:] if q['f0'] > e['f0'] + 40]
+        if nxt: e['f1'] = min(e['f1'], nxt[0] + 12)
     lines = {l['id']: {'st': F(st[l['id']]), 'en': F(en[l['id']]), 'who': l['who'], 'text': clean(tx(T(l['es'], l['en'] or l['es']), lang)), 'mood': l.get('mood')} for l in L}
     # caras automaticas pa los q hablan
     for l in L:
