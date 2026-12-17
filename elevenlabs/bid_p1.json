@@ -1,0 +1,711 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "N_f4afd6daf3",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "On the seventeenth of August, nineteen forty-five, Sukarno and Hatta proclaimed Indonesia's independence in Jakarta.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_28446970df",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "It's true. Indonesia is the largest archipelago in the world, with more than seventeen thousand islands.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_516cfda835",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "And so, the invitations flew to every corner of the world.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_ed429a4b7e",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Indonesia and Malaysia share a land border on Borneo, and their people can visit each other without a visa.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_663a1538fa",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Six o'clock. Another call.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_446ba12c3b",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Prince Diponegoro's keris, a ceremonial dagger, was taken to the Netherlands in the eighteen hundreds. It came home in twenty twenty, followed by four hundred seventy-two more treasures in twenty twenty-three.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_f1250c9fc0",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "China helped Indonesia build Whoosh, Southeast Asia's first high-speed railway: one hundred forty-two kilometres, from Jakarta to Bandung.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_bf342537f3",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Indonesia is over five thousand kilometres wide, with three time zones. At seven in the evening in Jakarta, it's eight in the morning in New York.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_1fb331e766",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Australians are one of the biggest groups of tourists in Bali, with over a million visits every year.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_1dc1673267",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Eleven o'clock. Only one name card was still standing on the table.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_bd3d3b8275",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "And Indonesia blew out every candle. Alone.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_0480bd8e51",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "India's independence day is the fifteenth of August. Just two days before Indonesia's.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_a94fa95246",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "President Sukarno really was the chief guest at India's first Republic Day in nineteen fifty. And seventy-five years later, in twenty twenty-five, Indonesia was the chief guest again.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_5aee8f271f",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "And again. And again.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_37e808c847",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Which country would come to your birthday first?",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "ID_86d590aa0d",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Look at this cake! Three floors, strawberry cream, and eighty-one candles. One for every year!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_8fff754a08",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "And the best part? A chair with your name on it.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_6ed2533e9b",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "And you're invited too! Comment your country, so I know who's coming.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_5b08fe62f2",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Both stripes of it.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_8a08115223",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Why were you on top of a mountain on my birthday?!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_fb2f6fa715",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Like this video if you think Malaysia should run.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_d33782d98c",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "That's MY nutmeg!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_8ac9595ce8",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "That one! Thank you for returning it. Now... what about the rest?",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_651b510b05",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Comment if the Dutch should bring the rest.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_a1dd6ec03e",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Wait. The line only goes to Bandung.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_27e08fbe5b",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Gate open! Music on! Tumpeng is hot!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_4a9e027014",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Eight in the morning? It's seven at night here.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_b0f657eb3e",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "My birthday is TODAY!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_900c64b7bc",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "...That's actually really sweet.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_ba80f70fad",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "I'll hold my own Agustusan games! Krupuk race!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_a15e0e31a5",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "I eat it, no hands... Nom nom nom! Winner!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_5ce238a06e",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Wait. Am I... the krupuk?",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_706279fb8e",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "If it ever happened to you, comment a little cake. Then I'll know I'm not the only one.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_97bb99dd91",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Eighty-one years. The biggest party in the world. And I'm sitting here... alone.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_1d0876cef0",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "I wish somebody remembered.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_90d7f7a30c",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Who's ringing the bell this late? ...Hello?",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_cdb1fd715c",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "You flew all the way here... just for me?",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_87ce5fbe5a",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "There's... a lot of candle smoke.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_7692e60af8",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "That's my nutmeg.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_5a0f9b5d30",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Like this video for the best friends in the world!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_0280b7aa55",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "This is harder than it looks!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_a79f89cf1a",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Happy birthday, Indonesia!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ID_a6bb1b68d7",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "Because one friend came first.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "IN_466a23eb6e",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "Namaste, Indonesia! Happy birthday! Sorry, sorry, I'm late! The flight took forever!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "IN_c7b9a60e16",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "My own birthday was two days ago, and you were the only one who came. Now it's my turn.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "IN_3ce524dddd",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "And on my very first Republic Day, your president Sukarno was my chief guest.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "IN_60fc81790c",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "Of course. Friends aren't the ones who say yes. They're the ones who show up.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "IN_4b0712796b",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "Now, light the candles again. This time, you get a real wish. With a friend.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "IN_e9aa3982f0",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "...and, sent!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "IN_bc919f6176",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "Me too. The one who comes first holds everyone up.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "IN_dfc8425457",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "Go, Indonesia! It's your birthday! Grab it!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "IN_339c1fd1f3",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "And I'll always come first. Oh! Malaysia's birthday is in two weeks! You're all coming, right?",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MY_151163dcb8",
+"voice": "bIHbv24MWmeRgasZH58o",
+"text": "Selamat hari jadi, Indonesia! Happy birthday! Small problem... I'm going to be a little late.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MY_4ebb88aeef",
+"voice": "bIHbv24MWmeRgasZH58o",
+"text": "I wanted to see if I could smell your rendang from up here. And I can! It smells delicious.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MY_9aebdd08fe",
+"voice": "bIHbv24MWmeRgasZH58o",
+"text": "Hey! India sent me your photo, so I ran the rest of the way! Three weeks in three hours!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MY_4ed21d3ac3",
+"voice": "bIHbv24MWmeRgasZH58o",
+"text": "I'll go on the bottom. I already climbed Mount Kinabalu today.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MY_57a5c7d4d8",
+"voice": "bIHbv24MWmeRgasZH58o",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "NL_31d923fd5c",
+"voice": "COD96vfwrPlMeaUXwauW",
+"text": "Details, details. I can't make it, I'm afraid. I'm cooking dinner. Just a pinch of nutmeg.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "NL_cf9ebcb9cb",
+"voice": "COD96vfwrPlMeaUXwauW",
+"text": "Hello? Indonesia? You're breaking up... I'm below sea level... the signal is very bad...",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "NL_d268010c8e",
+"voice": "COD96vfwrPlMeaUXwauW",
+"text": "I saw the photo. Nobody should look that sad on their birthday. I brought you some nutmeg.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "NL_b77c9b0042",
+"voice": "COD96vfwrPlMeaUXwauW",
+"text": "I'll supervise. Dikes are more my thing.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "NL_0c6036859f",
+"voice": "COD96vfwrPlMeaUXwauW",
+"text": "Happy birthday, Indonesia!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "CN_f2e7cd0f7e",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "Ni hao, Indonesia! Happy birthday! I am coming by bullet train!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "CN_d3ad36d88e",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "From Bandung, I will take a very fast boat.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "CN_6f72115e94",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "I took Whoosh to Bandung, then built a boat. Please do not ask about the paperwork.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "CN_97678c57fb",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "I am not wobbling. The pole is wobbling.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "CN_b525128fd7",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "US_a6e504d67f",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "Wait, which time is it there, exactly? My phone says you have three time zones!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "US_099d61ac8b",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "Thursday is basically today somewhere! Love ya, bye!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "US_22c4d52949",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "Move over, dude, I'm climbing!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "US_ce3f601779",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "AU_2f3a13a8af",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"text": "I'd love to, but I can't. I'm already in Bali.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "AU_bb68e66a1a",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"text": "He says happy birthday. In his sleep. Also, you look a little sad. Sorry.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "AU_c03e039da9",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"text": "Bottom is good. Very grounded. No worries.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "AU_2797ed5500",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+}
+]
+}

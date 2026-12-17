@@ -1,0 +1,146 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "MX_e01c9a51aa",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Happy birthday, Mexico! Viva México!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "BZ_b44a16588a",
+"voice": "TT7tPlYlWLvcEiOfrtEK",
+"text": "Happy birthday, Mexico! Viva México!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "GT_bed30a4296",
+"voice": "y49lIAGrsmQl8dzq2W93",
+"text": "Happy birthday, Mexico! Viva México!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ES_2bdb223576",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "Happy birthday, Mexico! Viva México!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "JP_b2f5b35810",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "Happy birthday, Mexico! Viva México!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "CA_aca12f76e7",
+"voice": "iP95p4xoKVk53GoZ742B",
+"text": "Happy birthday, Mexico! Viva México!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "US_bb440d1d48",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "Happy birthday, Mexico! Viva México!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_7abb5acd1f",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "BZ_46aa4def42",
+"voice": "TT7tPlYlWLvcEiOfrtEK",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "GT_0978c77828",
+"voice": "y49lIAGrsmQl8dzq2W93",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ES_8a44922c0b",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "JP_1b7dc33bbe",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "CA_a9c08bcd6a",
+"voice": "iP95p4xoKVk53GoZ742B",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "US_ce3f601779",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+}
+]
+}

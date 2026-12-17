@@ -1,0 +1,631 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "N_c443d36db3",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "On the sixteenth of September, eighteen ten, Father Miguel Hidalgo rang a church bell in Dolores and called for independence. That was the Grito.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_28bfbde180",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "It's true. The Great Pyramid of Cholula, in Puebla, is the largest pyramid on Earth by volume.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_01fbde4b68",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Five thirty. The first phone call.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_debb400463",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Temple Four in Tikal is about seventy metres tall. It's one of the tallest ancient buildings in the Americas.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_b63fec2645",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Chocolate was already a drink in Mexico. The Maya and the Aztecs enjoyed it long before it reached Spain.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_d339760289",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Six thirty.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_24638501a7",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Seven o'clock. The party started.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_7bd159d989",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Seven thirty.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_900b890d0b",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Eight o'clock. Nine. Ten. The messages kept coming.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_b94b8c93cc",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Eleven o'clock, the hour of the Grito. But tonight, only one name card was still standing on the table.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_8de313b73c",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "And he blew out every candle. Alone.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_d72b0fb7b6",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Belize celebrates its independence on the twenty-first of September. Just five days after Mexico's Grito.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_613817ca81",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "The Maya built cities across southern Mexico, Belize and Guatemala. Mexico and Belize share about two hundred and fifty kilometres of border.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_5aee8f271f",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "And again. And again.",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "N_37e808c847",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Which country would come to your birthday first?",
+"language": "en",
+"stability": 0.5
+},
+{
+"id": "MX_887772e49d",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Look at this cake! Three floors of tres leches and two hundred and sixteen candles. One for every year!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_7981861cdd",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "And the best part? A chair with your name on it.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_610ab0a52c",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "And you're invited too! Comment your country, so I know who's coming.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_795a68d75d",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "He's holding a snake, but he's very excited.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_6b8dc93a49",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Why were you on top of a Maya temple on my birthday?!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_8d83739ef9",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Since I grew up, you mean.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_440c21b367",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "You could at least bring me a present.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_505c40ce08",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "You're on a landline!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_7912e4ae31",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Japan! Yes! All the way across the Pacific!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_7b4561d77d",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "How early?",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_43790f9492",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Hello? ...Anybody?",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_221f838e76",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "It's not far. It's just... big.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_92bd3561e1",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Canada! You're coming, right? We're on the same continent!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_98aa33894e",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "That's okay. More tacos for me.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_f489674f1c",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "I'm the striker...",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_389503f5a8",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "I'm also the referee... Yellow card! ...No card!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_27593c01ae",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Hey. You. Has anybody ever forgotten your birthday?",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_6c1b519ac9",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "They never called. They never even said no. Maybe they just forgot about me.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_d492d3d737",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "I'll just blow out the candles myself. Make a wish...",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_d75162a944",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Like this video if you'd sit with me right now. Just so I'm not alone.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_f496d70a5b",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Belize? You came? You never called! I thought you forgot about me!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_870d9ee5fc",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "I'm not crying. It's the candle smoke.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_6ba62acb1a",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Okay. I wish... I wish everybody was here. Just once.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_29978f79c5",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "Everybody came. Everybody actually came!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_e98a12c963",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "At mine, we hit a piñata!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_56fcad21b3",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "This is harder than it looks!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "MX_38ed65bb3d",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "This is the best birthday I ever had. Not because everybody came...",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "GT_271f6ba860",
+"voice": "y49lIAGrsmQl8dzq2W93",
+"text": "Hola, amigo! Happy birthday! Small problem... I'm going to be a little late.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "GT_62ad46976e",
+"voice": "y49lIAGrsmQl8dzq2W93",
+"text": "I wanted to see if I could spot your cake from up here. And I can! It looks delicious.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "GT_e663fe55d4",
+"voice": "y49lIAGrsmQl8dzq2W93",
+"text": "Amigo! Belize sent me your photo, so I ran the rest of the way! Three days in three hours!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "GT_6719fb677d",
+"voice": "y49lIAGrsmQl8dzq2W93",
+"text": "I'll go first. I'm used to swinging at things in the jungle.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ES_5c6ddd241d",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "Details, details. I can't make it, I'm afraid. I'm having my hot chocolate and churros.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ES_9bbe8a658f",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "Hello? México? You're breaking up... I'm going into a tunnel... for my siesta.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ES_c88ac22c8c",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "I saw the photo. Nobody should look that sad on their birthday. I brought you some chocolate.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "ES_602d500173",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "I'll supervise. Piñatas are more Mexico's thing.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "JP_017335454a",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "Konnichiwa, Mexico! Happy birthday! I am coming by plane!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "JP_93c74d0b7a",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "The flight is tomorrow. But Japanese planes are never late. I am just very, very early.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "JP_fbc0642d5f",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "I came by normal plane. It was four minutes late. I am deeply ashamed.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "JP_10f8b074dc",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "I am not spinning. The planet is spinning.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "US_3515c971bc",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "Wait, which part of the border are you at? Like, there's a lot of border.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "US_099d61ac8b",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "Thursday is basically today somewhere! Love ya, bye!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "US_6daa614ed6",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "Move over, dude, I'm swinging for the fences!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "CA_22ae3ba9b1",
+"voice": "iP95p4xoKVk53GoZ742B",
+"text": "I would love to. But I'm so big that it takes me three days just to cross myself. Sorry.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "CA_2fa9be8358",
+"voice": "iP95p4xoKVk53GoZ742B",
+"text": "Sorry. I'm also sorry that I'm not there. And sorry for saying sorry.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "CA_8af942758e",
+"voice": "iP95p4xoKVk53GoZ742B",
+"text": "Ow! ...Sorry. That was my head. Sorry.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "BZ_7168c96978",
+"voice": "TT7tPlYlWLvcEiOfrtEK",
+"text": "I couldn't call, there's no signal at sea! Forget you? Never!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "BZ_1ae95e86dd",
+"voice": "TT7tPlYlWLvcEiOfrtEK",
+"text": "And we share the Maya, too. Their cities are on both sides of our border.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "BZ_bdc820b296",
+"voice": "TT7tPlYlWLvcEiOfrtEK",
+"text": "Of course. Friends aren't the ones who say yes. They're the ones who show up.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "BZ_a7a1f2793a",
+"voice": "TT7tPlYlWLvcEiOfrtEK",
+"text": "Now, light the candles again. This time, you get a real wish. With a friend.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "BZ_8f4f42ef15",
+"voice": "TT7tPlYlWLvcEiOfrtEK",
+"text": "...and, sent!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "BZ_9b531ba80d",
+"voice": "TT7tPlYlWLvcEiOfrtEK",
+"text": "Me next. I can't see, but I can feel the reef.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+},
+{
+"id": "BZ_4859c02909",
+"voice": "TT7tPlYlWLvcEiOfrtEK",
+"text": "Go, México! It's your birthday! Break it!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+]
+}
+]
+}
