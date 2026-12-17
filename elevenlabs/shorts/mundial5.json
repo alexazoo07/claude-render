@@ -1,0 +1,125 @@
+{
+ "model": "eleven_v4",
+ "plain": true,
+ "lines": [
+  {
+   "id": "h1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[screaming with joy, celebrating, Spain Spanish accent] ¡Campeones del mundo, otra vez!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h1_2",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[screaming with joy, celebrating, Spain Spanish accent] ¡Campeones del mundo, otra vez!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h2_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[angry, frustrated, shouting, Argentinian accent] ¡Fue en la prórroga, che!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[proud, shouting, Argentinian accent] ¡Y yo tengo tres, con Messi!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_1",
+   "voice": "r3iAb8WkyAi3ZFxWKM1K",
+   "text": "[proud, laughing, Uruguayan accent] ¡Yo gané el primero, bo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a3_1",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[smug, relaxed, laughing, Brazilian accent] Cinco. Me sobran estrellas.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[teasing, laughing, Argentinian accent] ¡Hace veinticuatro años, Brasil!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b2_1",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[offended, shouting, Brazilian accent] ¡Pero tengo cinco, mano!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_1",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[shouting, dramatic, Italian accent] ¡Cuatro! ¡Mamma mia!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_2",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[shouting, dramatic, Italian accent] ¡Cuatro! ¡Mamma mia!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_1",
+   "voice": "dlGxemPxFMTY7iXagmOj",
+   "text": "[serious, calm, dry, German accent] Cuatro. Igual que tú.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c3_1",
+   "voice": "BgSuJ0Hy2FCBCixYWq4c",
+   "text": "[smug, elegant, French accent] ¡Dos estrellas, mon ami!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c4_1",
+   "voice": "1p905cdbJ1e1JQxhFTGJ",
+   "text": "[sad, sighing, British accent] Uno... desde mil novecientos sesenta y seis.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c4_2",
+   "voice": "1p905cdbJ1e1JQxhFTGJ",
+   "text": "[sad, sighing, British accent] Uno... desde mil novecientos sesenta y seis.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[celebrating, laughing, Spain Spanish accent] ¡Dos! ¡Y el último, el nuestro!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[curious, excited, Spain Spanish accent] ¿Quién será el primero con seis?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_2",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[curious, excited, Spain Spanish accent] ¿Quién será el primero con seis?",
+   "language": "es",
+   "stability": 0.5
+  }
+ ]
+}
