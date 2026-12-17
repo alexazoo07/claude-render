@@ -25,7 +25,7 @@ G = pickle.load(open(P + 'data/geo_mont.pkl', 'rb'))
 PL = json.load(open(P + 'data/plan.json'))
 FONT = 'Lilita One'
 INK = (0.10, 0.09, 0.14)
-HK = 0.24 / 6961.          # altura en radios del globo por metro (aconcagua = 0.30 R)
+def hpx(m, R): return m / 6961. * 96. * (R / 400.) ** 0.55   # altura en pixeles: crece menos que el zoom (de cerca no hay paredes gigantes)
 D2R = math.pi / 180
 # ---------------------------------------------------------------- utilidades
 def cl(x, a=0., b=1.): return a if x < a else b if x > b else x
@@ -119,9 +119,9 @@ def mk_waves():
 WAVES = mk_waves()
 # ---------------------------------------------------------------- camara (ortografica)
 class Cam:
-    def __init__(s, lon, lat, R, oy=0.):
+    def __init__(s, lon, lat, R, oy=0., ox=0.):
         s.lon, s.lat, s.R, s.oy = lon, lat, R, oy
-        s.cx, s.cy = W / 2, H / 2 + oy
+        s.cx, s.cy = W / 2 + ox, H / 2 + oy
         s.sl, s.cl_ = math.sin(lat * D2R), math.cos(lat * D2R)
     def proj(s, ll):
         lam = (ll[:, 0] - s.lon) * D2R; ph = ll[:, 1] * D2R
@@ -133,14 +133,15 @@ class Cam:
         return s.cx + s.R * x[0], s.cy - s.R * y[0], z[0]
 def cam_at(t):
     K = PL['cam']
-    if t <= K[0]['t']: k = K[0]; return Cam(k['lon'], k['lat'], k['R'], k.get('oy', 0))
+    if t <= K[0]['t']: k = K[0]; return Cam(k['lon'], k['lat'], k['R'], k.get('oy', 0), k.get('ox', 0))
     for a, b in zip(K, K[1:]):
         if t <= b['t']:
             u = (t - a['t']) / max(1e-6, b['t'] - a['t']); u = smt(u) if b.get('ease', 'smt') == 'smt' else sm(u)
             dl = ((b['lon'] - a['lon'] + 180) % 360) - 180
             R = math.exp(math.log(a['R']) * (1 - u) + math.log(b['R']) * u)
-            return Cam(a['lon'] + dl * u, a['lat'] + (b['lat'] - a['lat']) * u, R, a.get('oy', 0) + (b.get('oy', 0) - a.get('oy', 0)) * u)
-    k = K[-1]; return Cam(k['lon'], k['lat'], k['R'], k.get('oy', 0))
+            return Cam(a['lon'] + dl * u, a['lat'] + (b['lat'] - a['lat']) * u, R, a.get('oy', 0) + (b.get('oy', 0) - a.get('oy', 0)) * u,
+                       a.get('ox', 0) + (b.get('ox', 0) - a.get('ox', 0)) * u)
+    k = K[-1]; return Cam(k['lon'], k['lat'], k['R'], k.get('oy', 0), k.get('ox', 0))
 # ---------------------------------------------------------------- alturas en el tiempo
 RISE = {r['iso']: r for r in PL['rises']}
 def height_m(a3, t):
@@ -171,119 +172,164 @@ def poly(cr, pts):
     cr.move_to(*pts[0])
     for p in pts[1:]: cr.line_to(*p)
     cr.close_path()
-def snow_k(m): return cl((m - 2300) / 3200.)
+def snow_k(m): return cl((m - 3800) / 2500.)
+def mk_stripes():
+    w = 512; img = np.zeros((4, w, 4), np.uint8); rng = np.random.default_rng(5); x = 0
+    while x < w:
+        sw = int(rng.integers(6, 20)); a_ = int(rng.uniform(0, 26)); img[:, x:x + sw, 3] = a_; x += sw
+        img[:, max(0, x - 1):x, 3] = 70
+    s_ = cairo.ImageSurface.create_for_data(memoryview(img.reshape(-1)), cairo.FORMAT_ARGB32, w, 4, w * 4); s_._keep = img
+    pat = cairo.SurfacePattern(s_); pat.set_extend(cairo.EXTEND_REPEAT); return pat
+STRIPES = mk_stripes()
+def raised(a3, t):
+    """grupo de dibujo estable (no depende de umbrales que parpadean)"""
+    w = PL.get('wave')
+    if w and w['t0'] - 0.1 <= t < w['t3']: return True
+    if G[a3].get('follow'): a3 = G[a3]['follow']
+    r = RISE.get(a3); return bool(r and t >= r['t0'])
+DIM = [0., set()]
 def draw_world(cr, cam, t, faces):
     R = cam.R
-    # disco del oceano + halo
     g = cairo.RadialGradient(cam.cx, cam.cy, R * 0.98, cam.cx, cam.cy, R * 1.12)
     g.add_color_stop_rgba(0, 0.55, 0.80, 1.0, 0.45); g.add_color_stop_rgba(1, 0.55, 0.80, 1.0, 0)
     cr.set_source(g); cr.arc(cam.cx, cam.cy, R * 1.12, 0, 2 * math.pi); cr.fill()
     g = cairo.RadialGradient(cam.cx - R * 0.25, cam.cy - R * 0.3, R * 0.05, cam.cx, cam.cy, R)
     g.add_color_stop_rgb(0, 0.42, 0.72, 0.93); g.add_color_stop_rgb(0.75, 0.30, 0.60, 0.86); g.add_color_stop_rgb(1, 0.20, 0.45, 0.74)
     cr.set_source(g); cr.arc(cam.cx, cam.cy, R, 0, 2 * math.pi); cr.fill_preserve()
-    cr.save(); cr.clip_preserve(); m = cairo.Matrix(); m.translate(-cam.cx * 0, 0); cr.set_source(WAVES); cr.fill(); cr.restore()
-    cr.new_path()
-    # paises: cada anillo por separado, ordenados por la Y de su parte de abajo
-    items = []
+    cr.save(); cr.clip_preserve(); cr.set_source(WAVES); cr.fill(); cr.restore(); cr.new_path()
+    act = None
+    for r in PL['rises']:
+        if r['t0'] <= t: act = r['iso']
+    fine = R > 850
+    items = []; boxes = {}
     for a3, c in G.items():
+        RG = c['fine'] if fine else c['rings']
+        if not RG: continue
         hm = height_m(a3, t) if a3 != 'ATA' else 0.
-        hp = hm * HK * R
-        RG = c['fine'] if R > 850 else c['rings']
+        big = int(np.argmax([len(r) for r in RG]))
+        rs = ring_screen(cam, RG[big])
+        hf = 1.
+        if rs is not None:
+            zb = rs[1]; fr = zb > 0.02
+            if fr.sum() >= 3:
+                pf = rs[0][fr]; boxes[a3] = (pf.min(0), pf.max(0))
+            hf = sm((zb.min() + 0.02) / 0.22)         # pais tocando el borde del globo: se queda plano (sin saltos)
+        hp = hpx(hm, R) * hf
+        rz = raised(a3, t) and a3 != 'ATA'
         for i, ring in enumerate(RG):
             rs = ring_screen(cam, ring)
             if rs is None: continue
             pts, z = rs
+            if (z > 0.02).sum() < 2: continue
             x0, y0 = pts.min(0); x1, y1 = pts.max(0)
             if x1 < -50 or x0 > W + 50 or y1 < -50 or y0 - hp > H + 50: continue
             if (x1 - x0) < 0.8 and (y1 - y0) < 0.8 and hp < 2: continue
-            items.append((y1, a3, i, pts, hp, hm, z))
-    act = None
-    for r in PL['rises']:
-        if r['t0'] <= t: act = r['iso']
-    items.sort(key=lambda it: (it[4] > 1.5, it[1] == act, it[0]))   # plano, levantados de arriba a abajo, y el protagonista encima
-    # caja de la bandera: anillo principal del pais
-    boxes = {}
-    for y1, a3, i, pts, hp, hm, z in items:
-        if i == 0 or a3 not in boxes or len(pts) > boxes[a3][1]:
-            if a3 not in boxes or len(pts) > boxes[a3][1]: boxes[a3] = ((pts.min(0), pts.max(0)), len(pts))
-    # el anillo mas grande manda
-    big = {}
-    for a3, c in G.items():
-        RG = c['fine'] if R > 850 else c['rings']
-        if RG: big[a3] = int(np.argmax([len(r) for r in RG]))
-    for y1, a3, i, pts, hp, hm, z in items:
-        if i == big.get(a3): boxes[a3] = ((pts.min(0), pts.max(0)), len(pts))
-    cr.save(); cr.arc(cam.cx, cam.cy, R * 1.0, 0, 2 * math.pi)
-    if R > 0: cr.rectangle(0, 0, W, H) if False else None
-    cr.restore()
+            items.append((y1, a3, i, pts, hp, hm, z, rz))
+    items.sort(key=lambda it: (it[7], it[1] == act and it[7], it[0], it[1]))
     lw = cl(R / 900, 0.6, 2.4)
-    for y1, a3, i, pts, hp, hm, z in items:
+    # sombras de lo levantado
+    for y1, a3, i, pts, hp, hm, z, rz in items:
         if hp <= 1.5 or not (z > 0.02).all(): continue
         for f in (0.35, 0.7, 1.0):
             poly(cr, pts + np.array([hp * 0.30 * f, hp * 0.05 * f])); cr.set_source_rgba(0.02, 0.08, 0.20, 0.09); cr.fill()
-    for y1, a3, i, pts, hp, hm, z in items:
+    for y1, a3, i, pts, hp, hm, z, rz in items:
         c = G[a3]
         top = pts.copy(); top[:, 1] -= hp
-        if hp > 1.5:
-            # pared de madera (solo con los puntos de delante)
+        if hp > 1.0:
             fr = z > 0.02
-            if fr.all(): cr.set_source(WOOD); poly(cr, pts); cr.fill()
-            a = pts; b = np.roll(pts, -1, 0); ok = fr & np.roll(fr, -1)
+            if len(pts) > 12 and fr.all():
+                kk = 3 if len(pts) < 200 else 6
+                sp = np.copy(pts)
+                for _ in range(2): sp = (np.roll(sp, 1, 0) + np.roll(sp, -1, 0) + sp * 2) / 4
+                sp = np.vstack([sp[::max(1, len(sp) // 400)]]) if len(sp) > 800 else sp
+                wp = sp
+            else: wp = pts
+            a = wp; b = np.roll(wp, -1, 0); frw = np.ones(len(wp), bool) if wp is not pts else fr; ok = frw & np.roll(frw, -1)
             sw = a[:, 0] > b[:, 0]
             p1 = np.where(sw[:, None], b, a); p2 = np.where(sw[:, None], a, b)
-            def quads():
+            def wallpath():
+                if fr.all(): poly(cr, wp)
                 for k in range(len(a)):
                     if not ok[k] or (abs(p2[k, 0] - p1[k, 0]) < 0.05 and abs(p2[k, 1] - p1[k, 1]) < 0.05): continue
                     cr.move_to(p1[k, 0], p1[k, 1]); cr.line_to(p2[k, 0], p2[k, 1]); cr.line_to(p2[k, 0], p2[k, 1] - hp); cr.line_to(p1[k, 0], p1[k, 1] - hp); cr.close_path()
-            quads(); cr.set_source(WOOD); cr.fill()
-            g = cairo.LinearGradient(0, y1 - hp * 0.6, 0, y1)
-            g.add_color_stop_rgba(0, 0, 0, 0, 0.0); g.add_color_stop_rgba(1, 0.05, 0.02, 0.0, 0.38)
-            if fr.all(): poly(cr, pts)
-            quads(); cr.set_source(g); cr.fill()
-            # sombreado: lado izquierdo mas oscuro, base oscura
-            # nieve bajo el borde superior
-            sk = snow_k(hm)
-            if sk > 0.02:
-                th = min(hp * (0.07 + 0.12 * sk), 60)
-                n = len(top); jag = 0.55 + 0.45 * np.abs(np.sin(np.arange(n) * 2.7 + i))
-                bot = top.copy(); bot[:, 1] += th * jag
-                for k in range(n):
-                    k2 = (k + 1) % n
-                    if not (fr[k] and fr[k2]): continue
-                    cr.move_to(*top[k]); cr.line_to(*top[k2]); cr.line_to(*bot[k2]); cr.line_to(*bot[k]); cr.close_path()
-                cr.set_source_rgb(0.95, 0.97, 1.0); cr.fill()
-            # contorno de la pared
-            cr.set_line_width(lw * 0.9); cr.set_source_rgba(*INK, 0.55)
-            if fr.all(): poly(cr, pts); cr.stroke()
-        # cara superior: bandera estirada
+            wc = G[G[a3]['follow']]['wall'] if G[a3].get('follow') else c['wall']
+            wallpath(); cr.set_source_rgb(*(x * 0.80 for x in wc)); cr.fill()
+            wallpath(); cr.set_source(STRIPES); cr.fill()
+            g = cairo.LinearGradient(0, y1 - hp, 0, y1)
+            g.add_color_stop_rgba(0, 1, 1, 1, 0.10); g.add_color_stop_rgba(0.5, 0, 0, 0, 0.0); g.add_color_stop_rgba(1, 0, 0, 0, 0.40)
+            wallpath(); cr.set_source(g); cr.fill()
+            if DIM[0] > 0 and a3 != act and a3 not in DIM[1]:
+                wallpath(); cr.set_source_rgba(0.02, 0.07, 0.18, 0.30 * DIM[0]); cr.fill()
+            # aristas: base y los dos lados del prisma
+            if fr.all():
+                cr.set_line_width(lw * 1.2); cr.set_source_rgba(*INK, 0.75); poly(cr, wp); cr.stroke()
+                for k in (int(np.argmin(wp[:, 0])), int(np.argmax(wp[:, 0]))):
+                    cr.move_to(wp[k, 0], wp[k, 1]); cr.line_to(wp[k, 0], wp[k, 1] - hp); cr.stroke()
+            # nieve (solo los muy altos) o bisel claro
+            sk = snow_k(hm); n = len(top)
+            th = min(hp * (0.05 + 0.10 * sk), 46) if sk > 0.02 else min(6., hp * 0.3)
+            jag = (0.55 + 0.45 * np.abs(np.sin(np.arange(n) * 2.7 + i))) if sk > 0.02 else np.ones(n)
+            bot = top.copy(); bot[:, 1] += th * jag
+            for k in range(n):
+                k2 = (k + 1) % n
+                if not (fr[k] and fr[k2]): continue
+                cr.move_to(*top[k]); cr.line_to(*top[k2]); cr.line_to(*bot[k2]); cr.line_to(*bot[k]); cr.close_path()
+            if sk > 0.02: cr.set_source_rgb(0.95, 0.97, 1.0)
+            else: cr.set_source_rgba(1, 1, 1, 0.35)
+            cr.fill()
         if a3 == 'ATA': poly(cr, top); cr.set_source_rgb(0.95, 0.91, 0.80); cr.fill_preserve(); cr.set_source_rgba(0.55, 0.5, 0.4, 0.6); cr.set_line_width(lw); cr.stroke(); continue
         fs = flag_surf(c['iso2'])
-        (bx0, by0), (bx1, by1) = boxes[a3][0]
-        by0 -= hp; by1 -= hp
         poly(cr, top)
-        if fs is not None and (bx1 - bx0) > 1.5:
-            sx = (bx1 - bx0) / fs.get_width(); sy = (by1 - by0) / fs.get_height()
-            pat = cairo.SurfacePattern(fs); m = cairo.Matrix(); m.translate(bx0, by0); m.scale(max(sx, 1e-3), max(sy, 1e-3)); m.invert(); pat.set_matrix(m)
+        if fs is not None and a3 in boxes:
+            (bx0, by0), (bx1, by1) = boxes[a3]
+            by0 -= hp; by1 -= hp
+            sx = max(bx1 - bx0, 2) / fs.get_width(); sy = max(by1 - by0, 2) / fs.get_height()
+            pat = cairo.SurfacePattern(fs); m = cairo.Matrix(); m.translate(bx0, by0); m.scale(sx, sy); m.invert(); pat.set_matrix(m)
             pat.set_filter(cairo.FILTER_GOOD); cr.set_source(pat)
-        else: cr.set_source_rgb(0.85, 0.85, 0.80)
+        else: cr.set_source_rgb(*(G[a3]['wall'] if 'wall' in G[a3] else (0.85, 0.85, 0.8)))
         cr.fill_preserve()
-        cr.set_line_width(lw * (1.5 if hp > 1.5 else 1.0)); cr.set_source_rgba(*INK, 0.85 if hp > 1.5 else 0.5); cr.stroke()
-    # sombra del borde del globo (le da volumen)
+        cr.set_line_width(lw * (1.5 if hp > 1.0 else 1.0)); cr.set_source_rgba(*INK, 0.85 if hp > 1.0 else 0.5); cr.stroke()
+        if DIM[0] > 0 and a3 != act and a3 not in DIM[1]:
+            # resto un poco apagado: el protagonista resalta
+            poly(cr, top); cr.set_source_rgba(0.02, 0.07, 0.18, 0.30 * DIM[0]); cr.fill()
     g = cairo.RadialGradient(cam.cx, cam.cy, R * 0.80, cam.cx, cam.cy, R * 1.0)
     g.add_color_stop_rgba(0, 0, 0.05, 0.2, 0); g.add_color_stop_rgba(1, 0, 0.05, 0.2, 0.28)
     cr.set_source(g); cr.arc(cam.cx, cam.cy, R, 0, 2 * math.pi); cr.fill()
     cr.set_source_rgba(*INK, 0.7); cr.set_line_width(3); cr.arc(cam.cx, cam.cy, R, 0, 2 * math.pi); cr.stroke()
 # ---------------------------------------------------------------- caras, montañas, cifras
+def hf_of(cam, a3):
+    c = G[a3]; RG = c['fine'] if cam.R > 850 else c['rings']
+    if not RG: return 1.
+    big = max(RG, key=len); _, _, z = cam.proj(big.astype(np.float64))
+    return sm((z.min() + 0.02) / 0.22)
 def anchor_of(cam, a3, t, lonlat=None):
     c = G[a3]; lon, lat = lonlat or c['lp']
     x, y, z = cam.p(lon, lat)
-    hp = height_m(a3, t) * HK * cam.R
+    hp = hpx(height_m(a3, t), cam.R) * hf_of(cam, a3)
     return x, y - hp, z
+def face_span(cam, a3):
+    (x0, y0, x1, y1) = G[a3]['bbox']
+    a, b, _ = cam.p(x0, y0); c2, d, _ = cam.p(x1, y1)
+    return math.hypot(c2 - a, d - b)
+def ball(cr, x, y, iso2, t, a=1.):
+    """pais diminuto: bolita con su bandera y anillo que late"""
+    if a <= 0.01: return
+    r = 30 * a
+    for k in range(2):
+        ph = ((t * 0.8) + k * 0.5) % 1.0
+        cr.arc(x, y + 46, 10 + 70 * ph, 0, 2 * math.pi); cr.set_source_rgba(1, 0.85, 0.2, 0.8 * (1 - ph) * a); cr.set_line_width(4); cr.stroke()
+    cr.move_to(x, y + 46); cr.line_to(x, y + r); cr.set_source_rgba(*INK, a); cr.set_line_width(3); cr.stroke()
+    fs = flag_surf(iso2)
+    cr.save(); cr.arc(x, y, r, 0, 2 * math.pi); cr.clip()
+    if fs is not None:
+        cr.translate(x - r * 1.35, y - r); cr.scale(r * 2.7 / fs.get_width(), r * 2 / fs.get_height()); cr.set_source_surface(fs, 0, 0); cr.paint_with_alpha(a)
+    cr.restore()
+    cr.arc(x, y, r, 0, 2 * math.pi); cr.set_source_rgba(*INK, a); cr.set_line_width(4); cr.stroke()
 def face_size(cam, a3):
     (x0, y0, x1, y1) = G[a3]['bbox']
     a, b, _ = cam.p((x0 + x1) / 2, (y0 + y1) / 2); c2, d, _ = cam.p(x1, y1)
     span = math.hypot(c2 - a, d - b)
-    return cl(span * 0.42, 14, 120)
+    return cl(span * 0.42, 16, 110)
 def eyes(cr, x, y, sz, t, look=(0, 0), mood='look', a=1., seed=0.):
     """ojos grandes de la referencia: blancos con contorno, pupila; 'happy' = ^ ^ ; 'angry' = cejas"""
     ex = sz * 0.30; er = sz * 0.27
@@ -364,7 +410,7 @@ def bubble(cr, t, b, ax, ay):
     side = b.get('side', 'up')
     bx = cl(ax - bw / 2 + b.get('dx', 0), 20, W - bw - 20)
     by = ay - bh - 46 if side == 'up' else ay + 46
-    by = cl(by, 20, H - bh - 150)
+    by = cl(by, 130, 925 - bh)
     cr.save(); cr.translate(ax, ay); _sc(cr, k, k); cr.translate(-ax, -ay)
     tx = cl(ax, bx + 30, bx + bw - 30)
     rrect(cr, bx, by, bw, bh, 22)
@@ -388,6 +434,123 @@ def pin(cr, x, y, label, k, a=1.):
     cr.set_source_rgba(0.88, 0.16, 0.18, a); cr.fill_preserve(); cr.set_source_rgba(*INK, a); cr.set_line_width(3.5); cr.stroke()
     cr.arc(0, -32, 6, 0, 2 * math.pi); cr.set_source_rgba(1, 1, 1, a); cr.fill()
     otext(cr, label, 24, -22, 38, anchor='l', a=a, ow=6)
+    cr.restore()
+# ---------------------------------------------------------------- HUD
+CATS = [(0, 1000, 'MENOS DE 1.000 m', (0.18, 0.75, 0.39)), (1000, 3000, '1.000 - 3.000 m', (1.0, 0.78, 0.15)),
+        (3000, 5000, '3.000 - 5.000 m', (1.0, 0.52, 0.15)), (5000, 1e9, 'MÁS DE 5.000 m', (0.93, 0.27, 0.27))]
+PANEL = (0.05, 0.10, 0.20)
+def panel(cr, x, y, w, h, a=1., r=18):
+    rrect(cr, x + 4, y + 6, w, h, r); cr.set_source_rgba(0, 0, 0, 0.25 * a); cr.fill()
+    rrect(cr, x, y, w, h, r); cr.set_source_rgba(*PANEL, 0.84 * a); cr.fill_preserve(); cr.set_source_rgba(1, 1, 1, 0.9 * a); cr.set_line_width(3); cr.stroke()
+def flagbox(cr, iso2, x, y, w, h, a=1.):
+    fs = flag_surf(iso2)
+    if fs is None: return
+    cr.save(); rrect(cr, x, y, w, h, 6); cr.clip()
+    cr.translate(x, y); cr.scale(w / fs.get_width(), h / fs.get_height()); cr.set_source_surface(fs, 0, 0); cr.paint_with_alpha(a); cr.restore()
+    rrect(cr, x, y, w, h, 6); cr.set_source_rgba(*INK, a); cr.set_line_width(3); cr.stroke()
+def hud(cr, t):
+    Hd = PL['hud']; a = sm((t - Hd['t_in']) / 0.6) * (1 - sm((t - Hd['t_out']) / 0.6))
+    if a <= 0: return
+    ev = [e for e in Hd['events'] if e['t'] <= t]
+    # paises vistos + barra
+    n = sum(1 for e in ev if e['count']); N = Hd['total']
+    panel(cr, 28, 22, 470, 104, a)
+    otext(cr, 'PAÍSES VISTOS', 52, 66, 36, anchor='l', a=a, ow=5)
+    last = max([e['t'] for e in ev if e['count']], default=-9)
+    kb = 1 + 0.18 * (1 - eoc((t - last) / 0.35)) if t - last < 0.35 else 1
+    cr.save(); cr.translate(476, 54); _sc(cr, kb, kb); otext(cr, f'{n}/{N}', 0, 12, 46, fill=YEL, anchor='r', a=a, ow=6); cr.restore()
+    bx, by, bw, bh = 52, 86, 422, 20
+    rrect(cr, bx, by, bw, bh, 10); cr.set_source_rgba(1, 1, 1, 0.15 * a); cr.fill()
+    pr = n / max(1, N); prev = sum(1 for e in ev if e['count'] and e['t'] < last) / max(1, N)
+    pr = prev + (pr - prev) * eoc((t - last) / 0.6)
+    if pr > 0:
+        rrect(cr, bx, by, max(bh, bw * pr), bh, 10)
+        g = cairo.LinearGradient(0, by, 0, by + bh); g.add_color_stop_rgba(0, 1, 0.9, 0.35, a); g.add_color_stop_rgba(1, 1, 0.62, 0.1, a)
+        cr.set_source(g); cr.fill_preserve(); cr.set_source_rgba(*INK, a); cr.set_line_width(2.5); cr.stroke()
+    # el mas alto
+    best = None
+    for e in ev:
+        if best is None or e['m'] > best['m'] + 0.5: best = e
+    panel(cr, W - 28 - 500, 22, 500, 104, a)
+    otext(cr, 'EL MÁS ALTO', W - 528 + 24, 60, 30, fill=YEL, anchor='l', a=a, ow=5)
+    if best:
+        kb = 1 + 0.25 * (1 - eoc((t - best['t']) / 0.4)) if t - best['t'] < 0.4 else 1
+        cr.save(); cr.translate(W - 528 + 70, 96); _sc(cr, kb, kb)
+        flagbox(cr, G[best['iso']]['iso2'], -46, -22, 66, 48, a)
+        nm = best['name'].upper()
+        fsz = 34 if len(nm) < 14 else 26
+        otext(cr, nm, 32, 12, fsz, anchor='l', a=a, ow=5)
+        cr.restore()
+        otext(cr, fmt(best['m']) + ' m', W - 50, 60, 40, grad=YG, anchor='r', a=a, ow=6)
+    # rangos de altura
+    cw, ch, gap = 250, 100, 14; x0 = W / 2 - (4 * cw + 3 * gap) / 2; y0 = H - ch - 22
+    for k, (lo, hi, lab, col) in enumerate(CATS):
+        x = x0 + k * (cw + gap)
+        es = [e for e in ev if e['count'] and lo <= e['m'] < hi]
+        lt = max([e['t'] for e in es], default=-9)
+        kb = 1 + 0.15 * (1 - eoc((t - lt) / 0.35)) if t - lt < 0.35 else 1
+        cr.save(); cr.translate(x + cw / 2, y0 + ch / 2); _sc(cr, kb, kb); cr.translate(-(x + cw / 2), -(y0 + ch / 2))
+        rrect(cr, x + 4, y0 + 6, cw, ch, 16); cr.set_source_rgba(0, 0, 0, 0.25 * a); cr.fill()
+        rrect(cr, x, y0, cw, ch, 16); cr.set_source_rgba(*PANEL, 0.84 * a); cr.fill_preserve(); cr.set_source_rgba(*col, a); cr.set_line_width(5); cr.stroke()
+        rrect(cr, x + 10, y0 + 10, cw - 20, 34, 9); cr.set_source_rgba(*col, a); cr.fill()
+        otext(cr, lab, x + cw / 2, y0 + 37, 25, a=a, ow=4, shadow=False)
+        otext(cr, str(len(es)), x + cw / 2, y0 + 90, 46, a=a, ow=6)
+        cr.restore()
+def region_banner(cr, t):
+    for R_ in PL['regions']:
+        if R_['t0'] <= t <= R_['t0'] + 2.8:
+            k = eob((t - R_['t0']) / 0.4); a = 1 - sm((t - R_['t0'] - 2.4) / 0.4)
+            sz = 64; w = tw(cr, R_['text'], sz) + 80
+            cr.save(); cr.translate(W / 2, 200); _sc(cr, k, k)
+            rrect(cr, -w / 2 + 5, -50 + 7, w, 96, 20); cr.set_source_rgba(0, 0, 0, 0.3 * a); cr.fill()
+            rrect(cr, -w / 2, -50, w, 96, 20); cr.set_source_rgba(1.0, 0.82, 0.18, a); cr.fill_preserve(); cr.set_source_rgba(*INK, a); cr.set_line_width(6); cr.stroke()
+            font(cr, sz); cr.set_source_rgba(*INK, a); cr.move_to(-tw(cr, R_['text'], sz) / 2, 22); cr.show_text(R_['text'])
+            cr.restore()
+def bars_panel(cr, t, S):
+    a = win(t, S['t0'], S['t1'], 0.4, 0.4)
+    if a <= 0: return
+    x, y, w, h = S.get('x', 1180), 160, S.get('w', 700), 760
+    k = eob((t - S['t0']) / 0.45)
+    cr.save(); cr.translate(x + w / 2, y + h / 2); _sc(cr, k, k); cr.translate(-(x + w / 2), -(y + h / 2))
+    panel(cr, x, y, w, h, a)
+    otext(cr, S['title'], x + w / 2, y + 66, 50, fill=YEL, a=a, ow=7)
+    B = S['bars']; n = len(B); bw = (w - 80) / n - 30; mx = max(b['val'] for b in B); base = y + h - 110; top = y + 150
+    for i, b in enumerate(B):
+        bx = x + 40 + i * (bw + 30) + 15
+        kk = eoc((t - b['t']) / 1.1)
+        if kk <= 0: continue
+        hh = (base - top) * b['val'] / mx * kk
+        rrect(cr, bx, base - hh, bw, hh, 12)
+        g = cairo.LinearGradient(0, base - hh, 0, base); g.add_color_stop_rgba(0, *[min(1, c * 1.15) for c in b['col']], a); g.add_color_stop_rgba(1, *[c * 0.7 for c in b['col']], a)
+        cr.set_source(g); cr.fill_preserve(); cr.set_source_rgba(*INK, a); cr.set_line_width(4); cr.stroke()
+        if b.get('water'):   # mar
+            wy = base - (base - top) * b['water'] / mx * kk
+            cr.rectangle(bx - 14, wy, bw + 28, base - wy); cr.set_source_rgba(0.2, 0.5, 0.9, 0.55 * a); cr.fill()
+            cr.move_to(bx - 14, wy); cr.line_to(bx + bw + 14, wy); cr.set_source_rgba(1, 1, 1, 0.9 * a); cr.set_line_width(3); cr.stroke()
+        otext(cr, fmt(b['val'] * kk) + ' m', bx + bw / 2, base - hh - 18, 40, grad=YG, a=a, ow=6)
+        otext(cr, b['label'], bx + bw / 2, base + 48, 28, a=a, ow=4)
+        if b.get('sub'): otext(cr, b['sub'], bx + bw / 2, base + 82, 22, fill=(0.85, 0.9, 1), a=a, ow=3)
+    cr.restore()
+def rank_panel(cr, t, S):
+    a = win(t, S['t0'], S['t1'], 0.4, 0.5)
+    if a <= 0: return
+    x, y, w = 1150, 150, 730; rows = S['rows']; rh = 118; h = 120 + rh * len(rows)
+    k = eob((t - S['t0']) / 0.45)
+    cr.save(); cr.translate(x + w / 2, y + 60); _sc(cr, k, k); cr.translate(-(x + w / 2), -(y + 60))
+    panel(cr, x, y, w, h, a)
+    otext(cr, S['title'], x + w / 2, y + 72, 52, fill=YEL, a=a, ow=7)
+    mx = max(r['m'] for r in rows)
+    for i, r in enumerate(rows):
+        kk = eob((t - r['t']) / 0.4)
+        if kk <= 0: continue
+        yy = y + 120 + i * rh
+        cr.save(); cr.translate(x + 40, yy + rh / 2); _sc(cr, kk, kk); cr.translate(-(x + 40), -(yy + rh / 2))
+        otext(cr, str(r['pos']), x + 56, yy + 72, 56, fill=YEL, a=a, ow=7)
+        flagbox(cr, r['iso2'], x + 100, yy + 22, 96, 70, a)
+        otext(cr, r['name'], x + 220, yy + 60, 40, anchor='l', a=a, ow=6)
+        otext(cr, r['peak'], x + 220, yy + 96, 26, fill=(0.85, 0.9, 1), anchor='l', a=a, ow=4)
+        otext(cr, fmt(r['m']) + ' m', x + w - 30, yy + 76, 48, grad=YG, anchor='r', a=a, ow=7)
+        cr.restore()
     cr.restore()
 # ---------------------------------------------------------------- escena especial: chimborazo vs everest
 def equator_scene(cr, cam, t, S):
@@ -429,7 +592,7 @@ def equator_scene(cr, cam, t, S):
             cr.restore()
     kb = eob((t - S['t_ban']) / 0.45)
     if kb > 0:
-        cr.save(); cr.translate(W / 2, 110); _sc(cr, kb, kb)
+        cr.save(); cr.translate(W / 2, 92); _sc(cr, kb, kb)
         w1 = tw(cr, '¡+2 KM ', 92); w2 = tw(cr, 'MÁS LEJOS!', 92); x0 = -(w1 + w2) / 2
         otext(cr, '¡+2 KM ', x0, 0, 92, fill=YEL, anchor='l', a=a, ow=12); otext(cr, 'MÁS LEJOS!', x0 + w1, 0, 92, anchor='l', a=a, ow=12)
         cr.restore()
@@ -439,6 +602,12 @@ def frame(t):
     surf = cairo.ImageSurface.create_for_data(memoryview(buf.reshape(-1)), cairo.FORMAT_ARGB32, W, H, W * 4)
     cr = cairo.Context(surf); cr.set_antialias(cairo.ANTIALIAS_BEST)
     cam = cam_at(t)
+    DIM[0] = 0.; DIM[1] = set()
+    cur = [r for r in PL['rises'] if r['t0'] - 0.3 <= t <= r['t_lab1']]
+    if cur and not any(S['t0'] - 0.3 <= t <= S['t1'] for S in PL.get('specials', [])):
+        r0 = min(r['t0'] for r in cur); DIM[0] = sm((t - r0 + 0.3) / 0.5)
+        ln = cur[-1]['line']; DIM[1] = {r['iso'] for r in PL['rises'] if r['line'] == ln}
+        DIM[1] |= {b['iso'] for b in PL['bubbles'] if b['t0'] - 0.1 <= t <= b['t1']}
     draw_world(cr, cam, t, None)
     labs = []
     for r in PL['rises']:
@@ -447,26 +616,40 @@ def frame(t):
         if pz < 0.15: continue
         al = 1 - sm((t - r.get('t_lab1', 1e9)) / 0.4)
         ms = cl(cam.R / 1500, 0.7, 1.4) * 46
-        peak_marker(cr, px, py, ms * eob((t - r['t0']) / 0.4))
-        if al > 0:
+        if al <= 0 or r.get('nolabel') and al <= 0: continue
+        peak_marker(cr, px, py, ms * eob((t - r['t0']) / 0.4), max(0., min(1., al)))
+        if al > 0 and not r.get('nolabel'):
             k = eob((t - r['t0']) / 0.45) * r.get('lk', 1.0)
-            py_f = py - (r['m'] - height_m(a3, t)) * HK * cam.R   # cifra fija a la altura final
+            py_f = py - hpx(r['m'] - height_m(a3, t), cam.R) * hf_of(cam, a3)   # cifra fija a la altura final
             lx = px + r.get('ldx', 0); ly = py_f - ms - 70 + r.get('ldy', 0)
-            lx = cl(lx, 220, W - 220); ly = cl(ly, 110, H - 220)
+            fx_, fy_, _ = anchor_of(cam, a3, t, r.get('face'))
+            fsz = 46 if face_span(cam, a3) < 34 else max(30, face_size(cam, a3) * r.get('fs', 1.0))
+            ftop = fy_ - (92 + 34) if face_span(cam, a3) < 34 else fy_ - fsz * 0.5
+            if abs(fx_ - lx) < 240 and ly > ftop - 62: ly = ftop - 62    # la cifra no tapa la cara
+            lx = cl(lx, 260, W - 260); ly = cl(ly, 190, 860)
             labs.append((lx, ly, count_val(a3, t), r['name'], k, al))
     LABS = labs
-    # caras (encima de los marcadores, debajo de las cifras)
+    # caras (encima de los marcadores, debajo de las cifras): solo los que importan ahora
+    speak = {b['iso'] for b in PL['bubbles'] if b['t0'] - 0.1 <= t <= b['t1']}
     for r in PL['rises']:
         if t < r['t0'] - 0.05 or t > r.get('t_off', 1e9): continue
-        a3 = r['iso']; fx, fy, fz = anchor_of(cam, a3, t, r.get('face'))
+        a3 = r['iso']
+        show = (t <= r['t_lab1'] + 0.4) or a3 in speak
+        if not show: continue
+        fa = 1 - sm((t - r['t_lab1'] - 0.1) / 0.3) if a3 not in speak else 1.
+        fx, fy, fz = anchor_of(cam, a3, t, r.get('face'))
         if fz < 0.15: continue
         sz = face_size(cam, a3) * r.get('fs', 1.0)
+        tiny = face_span(cam, a3) < 34
         mood = 'look'; look = (0.3 * math.sin(t * 0.7 + len(a3)), 0)
         for mt in r.get('moods', []):
             if mt[0] <= t <= mt[1]: mood = mt[2]
         if t < r['t0'] + r.get('dur', 1.6) + 0.4: mood = 'happy'
         k = eob((t - r['t0']) / 0.5)
-        if k > 0.02: eyes(cr, fx, fy, sz * k, t, look, mood, seed=len(a3) * 0.37)
+        if tiny:
+            ball(cr, fx, fy - 46, G[a3]['iso2'], t, k * fa)
+            if k > 0.02: eyes(cr, fx, fy - 46, 34 * k, t, look, mood, a=fa, seed=len(a3) * 0.37)
+        elif k > 0.02: eyes(cr, fx, fy, max(sz, 30) * k, t, look, mood, a=fa, seed=len(a3) * 0.37)
     for l in LABS: num_label(cr, *l)
     for p in PL.get('pins', []):
         if p['t0'] <= t <= p['t1']:
@@ -474,12 +657,16 @@ def frame(t):
             pin(cr, x, y, p['label'], eob((t - p['t0']) / 0.4), 1 - sm((t - p['t1'] + 0.3) / 0.3))
     for S in PL.get('specials', []):
         if S['kind'] == 'equator': equator_scene(cr, cam, t, S)
+        elif S['kind'] == 'bars': bars_panel(cr, t, S)
+        elif S['kind'] == 'rank': rank_panel(cr, t, S)
     for b in PL['bubbles']:
         if b['t0'] - 0.05 <= t <= b['t1'] + 0.3:
             fx, fy, _ = anchor_of(cam, b['iso'], t, b.get('face'))
             sz = face_size(cam, b['iso'])
             bubble(cr, t, b, fx, fy - sz * 0.45)
     title(cr, t)
+    hud(cr, t)
+    region_banner(cr, t)
     # sin subtitulos (pedido de jordi)
     if t > PL['dur'] - 0.6: cr.set_source_rgba(0, 0, 0, sm((t - PL['dur'] + 0.6) / 0.6)); cr.paint()
     if t < 0.25: cr.set_source_rgba(0, 0, 0, 1 - sm(t / 0.25)); cr.paint()
@@ -495,7 +682,7 @@ if __name__ == '__main__':
     else:
         out, f0, f1 = sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
         p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                              '-c:v', 'libx264', '-preset', 'slow', '-crf', '14', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+                              '-c:v', 'libx264', '-preset', 'slow', '-crf', '15', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
         import time; t0 = time.time()
         for f in range(f0, f1):
             p.stdin.write(np.ascontiguousarray(frame(f / FPS)).tobytes())
