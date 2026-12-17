@@ -1,0 +1,132 @@
+{
+ "model": "eleven_v4",
+ "plain": true,
+ "lines": [
+  {
+   "id": "h1_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[screaming with joy, falling, Argentinian accent] ¡La Luna es mía, cheee!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h1_2",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[screaming with joy, falling, Argentinian accent] ¡La Luna es mía, cheee!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h2_1",
+   "voice": "qKiF0EEU7wtRm1G2mLMh",
+   "text": "[shouting, excited, Mexican accent] ¡Hazme un hueco, güey!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_1",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[shouting, laughing, party mood, Brazilian accent] ¡Cuidado, que soy enorme!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[angry, squashed, shouting, Argentinian accent] ¡Me estás aplastando!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_1",
+   "voice": "nZDJE2daaH0meWHbWbxh",
+   "text": "[cocky, smug, American accent] Tranquilos. Yo llegué primero.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b2_1",
+   "voice": "htFfPSZGJwjBv1CL0aMD",
+   "text": "[shy, apologetic, polite] Perdón... ¿me dejan pasar?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b3_1",
+   "voice": "qKiF0EEU7wtRm1G2mLMh",
+   "text": "[panicking, shouting, Mexican accent] ¡Ya no cabe nadie!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_1",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[cheerful, shouting, excited, Colombian accent] ¡Que sí, en trocitos!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_2",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[cheerful, shouting, excited, Colombian accent] ¡Que sí, en trocitos!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[shouting, desperate, running, Chilean accent] ¡Falto yo, po!",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "c2_2",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[shouting, desperate, running, Chilean accent] ¡Falto yo, po!",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "c3_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[laughing, teasing, Argentinian accent] ¡No entrás, sos muy largo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c4_1",
+   "voice": "r3iAb8WkyAi3ZFxWKM1K",
+   "text": "[shy, then happy] Permiso... ¡yo sí!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c4_2",
+   "voice": "r3iAb8WkyAi3ZFxWKM1K",
+   "text": "[shy, then happy] Permiso... ¡yo sí!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d1_1",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[celebrating, shouting, ecstatic, Brazilian accent] ¡Llena! ¡Diez países!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[curious, excited, Spain Spanish accent] ¿Y en Marte? ¿Cuántos caben?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_2",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[curious, excited, Spain Spanish accent] ¿Y en Marte? ¿Cuántos caben?",
+   "language": "es",
+   "stability": 0.5
+  }
+ ]
+}
