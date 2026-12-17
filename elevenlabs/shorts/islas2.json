@@ -1,0 +1,139 @@
+{
+ "model": "eleven_v4",
+ "plain": true,
+ "lines": [
+  {
+   "id": "h1_1",
+   "voice": "NDcVpQJv7Naa7ZKrqtEk",
+   "text": "[screaming, falling from the sky, proud] ¡Nadie tiene más islas que yo!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h1_2",
+   "voice": "NDcVpQJv7Naa7ZKrqtEk",
+   "text": "[screaming, falling from the sky, proud] ¡Nadie tiene más islas que yo!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h2_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[annoyed, shouting, proud] ¡Tú, siete mil! ¡Yo, diecisiete mil!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_1",
+   "voice": "j210dv0vWm7fCknyQpbA",
+   "text": "[surprised, excited, shouting, Japanese accent] ¡Conté mal! ¡Tengo el doble!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_2",
+   "voice": "j210dv0vWm7fCknyQpbA",
+   "text": "[surprised, excited, shouting, Japanese accent] ¡Conté mal! ¡Tengo el doble!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[laughing, mocking, excited] ¡Ja! ¡Sigo ganando yo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_1",
+   "voice": "htFfPSZGJwjBv1CL0aMD",
+   "text": "[shy, apologetic, polite] Perdón... yo tengo cincuenta y dos mil.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b2_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[shocked, screaming] ¿Quéee? ¡No puede ser!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "b2_2",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[shocked, screaming] ¿Quéee? ¡No puede ser!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "c1_1",
+   "voice": "dlGxemPxFMTY7iXagmOj",
+   "text": "[bored, deadpan, calm, dry] Ciento setenta y ocho mil.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_2",
+   "voice": "dlGxemPxFMTY7iXagmOj",
+   "text": "[bored, deadpan, calm, dry] Ciento setenta y ocho mil.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_1",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[roaring, shouting, viking, proud] ¡Doscientas treinta y nueve mil!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "c2_2",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[roaring, shouting, viking, proud] ¡Doscientas treinta y nueve mil!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "c3_1",
+   "voice": "1p905cdbJ1e1JQxhFTGJ",
+   "text": "[smug, arrogant, calm] Doscientas sesenta y siete mil. Gané.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c4_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[outraged, shouting, comedic] ¡Si no tienes ni una palmera!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d1_1",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[shouting, triumphant] ¡Con mis piedras, trescientas veinte mil!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d2_1",
+   "voice": "1p905cdbJ1e1JQxhFTGJ",
+   "text": "[angry, outraged, shouting] ¡Las piedras no cuentan!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[curious, friendly, playful] ¿Y tú? ¿Una piedra es una isla?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_2",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[curious, friendly, playful] ¿Y tú? ¿Una piedra es una isla?",
+   "language": "es",
+   "stability": 0.5
+  }
+ ]
+}
