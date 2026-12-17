@@ -1,0 +1,125 @@
+{
+ "model": "eleven_v4",
+ "plain": true,
+ "lines": [
+  {
+   "id": "h1_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[shouting, proud, Chilean accent] ¡Soy el país más largo del mundo!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h1_2",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[shouting, proud, Chilean accent] ¡Soy el país más largo del mundo!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h2_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[annoyed, shouting, Argentinian accent] ¡Pará! ¡Yo mido tres mil setecientos kilómetros!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[smug, Chilean accent] Yo mido cuatro mil doscientos setenta, po.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_1",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[laughing, excited, shouting, Brazilian accent] ¡Y yo cuatro mil trescientos noventa y cinco! ¡Gané!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_2",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[laughing, excited, shouting, Brazilian accent] ¡Y yo cuatro mil trescientos noventa y cinco! ¡Gané!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a3_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[suspicious, Chilean accent] ¿Y de ancho cuánto mides?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a4_1",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[nervous, quiet, Brazilian accent] Eh... cuatro mil trescientos diecinueve.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[laughing, mocking, Chilean accent] ¡Eso no es largo, eso es una pelota!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b2_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[curious, Spain Spanish accent] Chile, ¿y tú cuánto mides de ancho?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b3_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[proud, Chilean accent] Ciento setenta y siete kilómetros de media.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_1",
+   "voice": "qKiF0EEU7wtRm1G2mLMh",
+   "text": "[laughing hard, shouting, Mexican accent] ¡Pero si eres un fideo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_2",
+   "voice": "qKiF0EEU7wtRm1G2mLMh",
+   "text": "[laughing hard, shouting, Mexican accent] ¡Pero si eres un fideo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[shouting, proud, Chilean accent] ¡Un fideo veinticuatro veces más largo que ancho!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "c2_2",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[shouting, proud, Chilean accent] ¡Un fideo veinticuatro veces más largo que ancho!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "c3_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[defeated, sighing, Argentinian accent] Encima es verdad...",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[curious, playful, Chilean accent] ¿Conoces un país más flaco que yo?",
+   "language": "es",
+   "stability": 0.5
+  }
+ ]
+}
