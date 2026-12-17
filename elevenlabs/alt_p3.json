@@ -1,0 +1,343 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "HK_cmv",
+"voice": "hMVIjTMgEWvSbYaHT4k9",
+"text": "¿Alguien me ve?",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "ES_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "tres mil setecientos quince metros. Un volcán en las Canarias, mucho más cerca de África que de Madrid.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GQ_c",
+"voice": "DZksvRcjbVkbnIwYVMEQ",
+"text": "¡Mi capital vive a los pies de un volcán!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "SV_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ahora El Salvador, con el cerro El Pital.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HN_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "dos mil ochocientos setenta metros, un poquito más alto que su vecino salvadoreño.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NI_c",
+"voice": "7QXA3lh7d25G1SzsIJdv",
+"text": "¡Hasta mis volcanes quedan bajitos!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "PA_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Panamá, con el volcán Barú.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CU_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "mil novecientos setenta y cuatro metros. En su cima hay un busto de José Martí.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "DO_c",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Aquí arriba hasta hace frío!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "HT_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Haití, con el Pic la Selle.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B1_d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El Tajumulco le gana al Teide por cuatrocientos ochenta y ocho metros.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B2_intro",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Segunda parada: Sudamérica, donde viven los gigantes de los Andes.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "VE_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Venezuela, con el pico Bolívar.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "EC_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "seis mil doscientos sesenta y tres metros: la cima más alejada del centro de la Tierra.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PE_c",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "¡El rey de los trópicos!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "BO_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Bolivia sube al Sajama.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PY_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "ochocientos cuarenta y dos metros: un país sin mar y sin grandes montañas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "UY_c",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "¡Es un cerro, no una loma!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "AR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Argentina, con el Aconcagua.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B2_d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El Aconcagua gana al Ojos del Salado por solo sesenta y ocho metros.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B3_intro",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Tercera parada: Norteamérica.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "US_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Estados Unidos, con Denali, en Alaska.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CA_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cinco mil novecientos cincuenta y nueve metros, en el territorio de Yukón: la segunda montaña más alta de Norteamérica.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B3_dA",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "¡Más alto, sí!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "FR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Francia sube al Mont Blanc.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "IT_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Misma montaña, misma altura. Como la frontera se discute, aquí suben juntos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CH_c",
+"voice": "FpTvPrHf2kM5JHZdIcak",
+"text": "¡Todo puntual, hasta mi cima!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "DE_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Alemania, con el Zugspitze.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PL_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "dos mil quinientos metros, en los Tatras, en la frontera con Eslovaquia.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GB_c",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "¡Es bajito, pero llueve un montón!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "PT_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Portugal, con el Pico, en las Azores.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NO_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "dos mil cuatrocientos sesenta y nueve metros, el punto más alto de toda Escandinavia.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GR_c",
+"voice": "Aoh8oiCIlPke1wFxeNuK",
+"text": "¡Zeus manda saludos!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "B4_d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Quién gana el Mont Blanc? Francia o Italia.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B4_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Rusia lidera Europa con el Elbrus, seguida de Francia, Italia y Suiza.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "TR_c",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "¡Aquí aparcó Noé!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "ID_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Indonesia, con el Puncak Jaya, en Nueva Guinea.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "QA_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Solo ciento tres metros. Un rascacielos de Doha, la Torre Burj Doha, mide doscientos treinta y ocho.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PK_c",
+"voice": "ztwZnGFc2Casuvd49Dzj",
+"text": "¡Segundo del mundo!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "CN_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y China sube... al Everest.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B5_d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Empate: los dos comparten el Everest, con ocho mil ochocientos cuarenta y nueve metros.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SK_1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y ahora, todos juntos: cuarenta y seis países, ordenados de menor a mayor altura.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CL_q",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Cuál te sorprendió más?",
+"language": "es",
+"stability": 0.5
+}
+]
+}

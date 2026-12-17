@@ -1,0 +1,349 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "HK_cnp",
+"voice": "MWqKtvxRYrsfKFZfU1He",
+"text": "¡Estoy en las nubes!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "ES_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España. Su techo está en una isla: el Teide, en Tenerife.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GQ_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Su techo es el pico Basilé, de tres mil once metros, en la isla de Bioko, justo donde está la capital, Malabo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GT_c",
+"voice": "hsPqKgfWI5YayyFu0nuN",
+"text": "¡El techo de Centroamérica es mío!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "HN_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Honduras responde con el cerro Las Minas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NI_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pero su punto más alto no es un volcán: es el Mogotón, de dos mil ochenta y cinco metros, en la frontera con Honduras.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CR_c",
+"voice": "lwj51hDCMKjaHKMJZirf",
+"text": "¡Pura vida desde las alturas!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "CU_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuba sube a la Sierra Maestra, al pico Turquino.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "DO_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "tres mil ciento uno metros: la montaña más alta de todo el Caribe.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PR_c",
+"voice": "1hB7zCGWj11SeMuBseeI",
+"text": "¡Pa que no se diga!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "B1_d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Duelo! Guatemala contra España.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B1_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Así queda el ranking: Guatemala, Costa Rica y España suben al podio.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CO_c",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "¡Del mar a la nieve en un ratico!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "EC_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ecuador sube al Chimborazo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PE_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "seis mil setecientos sesenta y ocho metros: la montaña más alta de toda la zona tropical del planeta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "BR_c",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "¡Soy grande en el mapa, pero bajito en las alturas!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "PY_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Paraguay, con el cerro Peró.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "UY_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Solo quinientos catorce metros. Aun así, es lo más alto del país, en la sierra de Carapé.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CL_c",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "¡Casi te alcanzo, Argentina!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "B2_d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Duelo andino! Argentina contra Chile.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B2_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El podio andino: Argentina, Chile y Perú. Y Bolivia y Ecuador pisan los talones.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "MX_c",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Órale, qué altote!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "CA_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Canadá, con el monte Logan.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B3_d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Denali gana al Pico de Orizaba por quinientos cincuenta y cuatro metros.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B4_intro",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuarta parada: Europa, con los Alpes y el Cáucaso.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "IT_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Italia sube al mismo Mont Blanc.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CH_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cuatro mil seiscientos treinta y cuatro metros, en el macizo del Monte Rosa.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "AT_c",
+"voice": "yytxkT3pNVMWDHn3KXrY",
+"text": "¡Hasta hay carretera!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "PL_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Polonia, con el Rysy.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GB_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Solo mil trescientos cuarenta y cinco metros. Y es la montaña más alta de todas las Islas Británicas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NL_c",
+"voice": "COD96vfwrPlMeaUXwauW",
+"text": "¡Mi montaña es la más plana del mundo!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "NO_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Noruega, con el Galdhøpiggen.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "dos mil novecientos dieciocho metros: según los mitos, aquí vivían los dioses.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "RU_c",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "¡Soy enorme y además tengo el techo de Europa!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "B4_dB",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "¡No, es nuestro!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "TR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cinco mil ciento treinta y siete metros: según la tradición, donde se posó el arca de Noé.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "JP_c",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "¡Qué vistas tan bonitas!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "QA_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Qatar, con la colina Qurayn Abu al Bawl.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PK_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "ocho mil seiscientos once metros: la segunda montaña más alta del mundo, en la frontera con China.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "IN_c",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "¡Tercera del mundo, y subiendo!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "B5_d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Duelo por el techo del mundo! China contra Nepal.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B5_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El podio de Asia, y del mundo: China y Nepal, Pakistán y la India.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SK_4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y en lo más alto, el techo del mundo: Nepal y China, con ocho mil ochocientos cuarenta y nueve metros.",
+"language": "es",
+"stability": 0.5
+}
+]
+}

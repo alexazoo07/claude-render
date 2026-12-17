@@ -1,0 +1,355 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "HK_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Nepal, con el Everest: ocho mil ochocientos cuarenta y nueve metros.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B1_intro",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Primera parada: España, Centroamérica y el Caribe. Los primeros hispanohablantes en crecer.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GQ_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Guinea Ecuatorial, el único país africano donde el español es lengua oficial.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GT_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cuatro mil doscientos tres metros: el punto más alto de toda Centroamérica.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SV_c",
+"voice": "9ZVfdvBemUaGEWZgCiv0",
+"text": "Pequeño, pero con vistas.",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "NI_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Nicaragua, tierra de volcanes.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "tres mil ochocientos veintiuno metros. Su nombre se suele traducir como tierra de aguas eternas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PA_c",
+"voice": "STFMZniNPVEtF1Ug6b81",
+"text": "¡Dos océanos y un canal! ¿Qué más quieres?",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "DO_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "República Dominicana y su pico Duarte.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "mil trescientos treinta y ocho metros. No es un país independiente, pero se merece su torre.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HT_c",
+"voice": "VDgmHvDX3FGlfm5y206M",
+"text": "¡Esta vez ganaron ellos!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "B1_dB",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Pero el Teide tiene mejor playa!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "CO_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cinco mil setecientos setenta y cinco metros: nieve eterna a pocos kilómetros del mar Caribe.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "VE_c",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "¡Pico Bolívar y salto Ángel, qué combo!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "PE_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Perú, con el Huascarán.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "BR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "dos mil novecientos noventa y cinco metros. Un país enorme, y su techo no llega a tres mil metros.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "BO_c",
+"voice": "M7K7PORtDHQ4jggWnT0E",
+"text": "¡Yo ya empiezo desde arriba!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "UY_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Uruguay, y su cerro Catedral.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CL_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "seis mil ochocientos noventa y tres metros: el volcán activo más alto del mundo, en la frontera con Argentina.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "AR_c",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡Soy el techo de América, che!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "B2_dB",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "Ganaste por poco, pero el volcán es mío.",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "MX_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cinco mil seiscientos treinta y seis metros: el volcán más alto del país. Citlaltépetl significa monte de la estrella.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "US_c",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "¡Hasta Alaska crece!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "B3_d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Duelo! Estados Unidos contra México.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B3_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y este es el ranking de toda América: ocho gigantes, y los Andes mandan.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "FR_c",
+"voice": "wF7p6L9pwDvZVDoqbRiE",
+"text": "¡Un pic magnifique!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "CH_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Suiza, con la Punta Dufour.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "AT_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "tres mil setecientos noventa y ocho metros, con una carretera panorámica que casi llega a la cima.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "DE_c",
+"voice": "YYSDvkDDnQXWMDjhmB8P",
+"text": "¡Hay cafetería en mi techo!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "GB_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Reino Unido, con el Ben Nevis, en Escocia.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NL_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Su techo europeo, el Vaalserberg, tiene solo trescientos veintidós metros con siete. Y una cuarta parte del país está bajo el nivel del mar.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PT_c",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "¡Mi pico está en medio del océano!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "GR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Grecia, con el monte Olimpo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "RU_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cinco mil seiscientos cuarenta y dos metros, en el Cáucaso: la montaña más alta de Europa.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B4_dA",
+"voice": "wF7p6L9pwDvZVDoqbRiE",
+"text": "¡Es nuestro!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "TR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Turquía, con el monte Ararat.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "JP_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "tres mil setecientos setenta y seis metros: un volcán símbolo del país.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "ID_c",
+"voice": "gUzzwyvvop8GQmnl2Akf",
+"text": "¡Tengo más de diecisiete mil islas!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "PK_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pakistán, con el K2.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "IN_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "ocho mil quinientos ochenta y seis metros: la tercera montaña más alta del mundo, en la frontera con Nepal.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CN_c",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "¡Aquí arriba hay que compartir con Nepal!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "B5_dB",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "¡Y mía también!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "SK_3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ahora empiezan los que tocan las nubes. Y los Andes mandan: Argentina, Chile, Perú y Bolivia.",
+"language": "es",
+"stability": 0.5
+}
+]
+}

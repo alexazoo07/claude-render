@@ -1,0 +1,342 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "HK_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "La misma escala para todos. ¿Quién llega más alto?",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "ES_c",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Vaya, mi punto más alto ni siquiera está en la península!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "GT_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Guatemala sube a su volcán Tajumulco.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SV_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "dos mil setecientos treinta metros, justo en la frontera con Honduras. Es el país más pequeño de Centroamérica.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HN_c",
+"voice": "uc1bP8ode9kpUoLa3zdR",
+"text": "¡Te gané, El Salvador!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "CR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Costa Rica sube al cerro Chirripó.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PA_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "tres mil cuatrocientos setenta y cinco metros, un volcán dormido. Dicen que desde su cima se ven el Pacífico y el Caribe.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CU_c",
+"voice": "P5oKQC0uccAVbhCpX8GX",
+"text": "¡Desde aquí arriba se ve toda la isla!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "PR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Puerto Rico, un territorio de Estados Unidos, con el Cerro de Punta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HT_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "dos mil seiscientos ochenta metros. Comparte isla con República Dominicana, que se queda con el techo de toda la isla.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B1_dA",
+"voice": "hsPqKgfWI5YayyFu0nuN",
+"text": "¡Centroamérica manda!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "CO_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Colombia sube al pico Cristóbal Colón.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "VE_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cuatro mil novecientos setenta y ocho metros. Y su salto Ángel cae casi mil metros: la cascada más alta del mundo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "EC_c",
+"voice": "pUMGuUt2CdIr0gdKAupW",
+"text": "¡Soy el que está más cerca de las estrellas!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "BR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Brasil, el gigante, con el pico da Neblina.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "BO_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "seis mil quinientos cuarenta y dos metros, un volcán extinguido. La Paz ya está a más de tres mil seiscientos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PY_c",
+"voice": "TTfJ6x7olNX5yvlMWLyu",
+"text": "¡Mi techo es muy tranquilo!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "CL_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Chile, con el Ojos del Salado.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "AR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "seis mil novecientos sesenta y un metros: la montaña más alta fuera de Asia, y el techo de todo el continente americano.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B2_dA",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡Te gané por sesenta y ocho metros!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "MX_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "México sube al Pico de Orizaba.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "US_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "seis mil ciento noventa metros: el techo de Norteamérica. Algunos lo llaman McKinley.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CA_c",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "¡Perdón, solo soy la segunda!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "B3_dB",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Pero aquí hay mejores tacos!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "FR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cuatro mil ochocientos seis metros, el techo de los Alpes, compartido con Italia. La frontera exacta se discute.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "IT_c",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "¡Mamma mia, qué vistas!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "AT_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Austria, con el Grossglockner.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "DE_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "dos mil novecientos sesenta y dos metros, en la frontera con Austria. Hay un teleférico y hasta un restaurante en la cima.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PL_c",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "¡Mi techo es de postal!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "NL_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Países Bajos, el país más llano de la lista.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PT_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "dos mil trescientos cincuenta y un metros: un volcán en medio del Atlántico.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NO_c",
+"voice": "0cheeVA5B3Cv6DGq65cT",
+"text": "¡Fiordos y cimas, lo tengo todo!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "RU_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Rusia, con el Elbrus.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B4_d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Empate técnico: la misma montaña, la misma altura, y una frontera que ellos mismos discuten.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B5_intro",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Última parada: Asia, donde viven las montañas más altas del planeta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "JP_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Japón, con el monte Fuji.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "ID_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cuatro mil ochocientos ochenta y cuatro metros: la montaña más alta de Oceanía, con nieve casi en el ecuador.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "QA_c",
+"voice": "6ZDFxWiAykFxCoe683WK",
+"text": "¡Mis rascacielos son más altos que mi montaña!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "IN_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "India, con el Kangchenjunga.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CN_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "ocho mil ochocientos cuarenta y nueve metros: el techo del planeta. La cima está en la frontera con Nepal, así que comparten el récord.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B5_dA",
+"voice": "MWqKtvxRYrsfKFZfU1He",
+"text": "¡Esta montaña es mía!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "SK_2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Primero, los bajitos. Aquí hasta un edificio de oficinas se siente como una montaña.",
+"language": "es",
+"stability": 0.5
+}
+]
+}
