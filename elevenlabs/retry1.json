@@ -1,0 +1,326 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "TR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Turquía, con el monte Ararat.",
+"language": "es",
+"stability": 0.5,
+"_dst": "alt"
+},
+{
+"id": "JP_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "tres mil setecientos setenta y seis metros: un volcán símbolo del país.",
+"language": "es",
+"stability": 0.5,
+"_dst": "alt"
+},
+{
+"id": "ID_c",
+"voice": "gUzzwyvvop8GQmnl2Akf",
+"text": "¡Tengo más de diecisiete mil islas!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+],
+"_dst": "alt"
+},
+{
+"id": "IN_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "ocho mil quinientos ochenta y seis metros: la tercera montaña más alta del mundo, en la frontera con Nepal.",
+"language": "es",
+"stability": 0.5,
+"_dst": "alt"
+},
+{
+"id": "B5_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El podio de Asia, y del mundo: China y Nepal, Pakistán y la India.",
+"language": "es",
+"stability": 0.5,
+"_dst": "alt"
+},
+{
+"id": "SK_4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y en lo más alto, el techo del mundo: Nepal y China, con ocho mil ochocientos cuarenta y nueve metros.",
+"language": "es",
+"stability": 0.5,
+"_dst": "alt"
+},
+{
+"id": "QA_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Solo ciento tres metros. Un rascacielos de Doha, la Torre Burj Doha, mide doscientos treinta y ocho.",
+"language": "es",
+"stability": 0.5,
+"_dst": "alt"
+},
+{
+"id": "CL_q",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Cuál te sorprendió más?",
+"language": "es",
+"stability": 0.5,
+"_dst": "alt"
+},
+{
+"id": "PL_c",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "¡Mi techo es de postal!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+],
+"_dst": "alt"
+},
+{
+"id": "PT_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "dos mil trescientos cincuenta y un metros: un volcán en medio del Atlántico.",
+"language": "es",
+"stability": 0.5,
+"_dst": "alt"
+},
+{
+"id": "JP_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Japón, con el monte Fuji.",
+"language": "es",
+"stability": 0.5,
+"_dst": "alt"
+},
+{
+"id": "ID_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "cuatro mil ochocientos ochenta y cuatro metros: la montaña más alta de Oceanía, con nieve casi en el ecuador.",
+"language": "es",
+"stability": 0.5,
+"_dst": "alt"
+},
+{
+"id": "N_0480bd8e51",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "India's independence day is the fifteenth of August. Just two days before Indonesia's.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bid"
+},
+{
+"id": "N_a94fa95246",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "President Sukarno really was the chief guest at India's first Republic Day in nineteen fifty. And seventy-five years later, in twenty twenty-five, Indonesia was the chief guest again.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bid"
+},
+{
+"id": "ID_6ed2533e9b",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "And you're invited too! Comment your country, so I know who's coming.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+],
+"_dst": "bid"
+},
+{
+"id": "N_d339760289",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Six thirty.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bid"
+},
+{
+"id": "N_24638501a7",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Seven o'clock. The party started.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bid"
+},
+{
+"id": "N_6f4da97a23",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "In July nineteen forty-seven, Indian pilot Biju Patnaik flew a Dakota plane into Java and rescued Indonesia's prime minister. Indonesia later gave him one of its highest honours.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bid"
+},
+{
+"id": "N_e8c479e9a0",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "And then... the bell rang again.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bid"
+},
+{
+"id": "ID_63314fa04b",
+"voice": "TX3LPaxmHKxFdv7VOQHJ",
+"text": "A giant nasi tumpeng. Satay for every guest. A dance floor for my dangdut moves.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+],
+"_dst": "bid"
+},
+{
+"id": "N_28bfbde180",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "It's true. The Great Pyramid of Cholula, in Puebla, is the largest pyramid on Earth by volume.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_b63fec2645",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Chocolate was already a drink in Mexico. The Maya and the Aztecs enjoyed it long before it reached Spain.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_7bd159d989",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Seven thirty.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_900b890d0b",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Eight o'clock. Nine. Ten. The messages kept coming.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_b94b8c93cc",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Eleven o'clock, the hour of the Grito. But tonight, only one name card was still standing on the table.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_d72b0fb7b6",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Belize celebrates its independence on the twenty-first of September. Just five days after Mexico's Grito.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_613817ca81",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "The Maya built cities across southern Mexico, Belize and Guatemala. Mexico and Belize share about two hundred and fifty kilometres of border.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_516cfda835",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "And so, the invitations flew to every corner of the world.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_a06614d640",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Mexico has more Spanish speakers than any other country: about a hundred and thirty million, nearly three times Spain.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_be2d0fffd9",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Tokyo is over eleven thousand kilometres from Mexico City. Yet in eighteen eighty-eight, Japan signed its first fully equal treaty with a foreign country: Mexico.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_72d20f2c99",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "The Mexico–US border is about three thousand one hundred kilometres long. Millions of people cross it every year.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_87a9328228",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Eleven fifty-nine. One minute left of his birthday.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "N_2e08965347",
+"voice": "JBFqnCBsd6RMkjVDRZzb",
+"text": "Mexico and Belize share the Mesoamerican Reef, the second-largest barrier reef system in the world, about a thousand kilometres long.",
+"language": "en",
+"stability": 0.5,
+"_dst": "bmx"
+},
+{
+"id": "GT_bed30a4296",
+"voice": "y49lIAGrsmQl8dzq2W93",
+"text": "Happy birthday, Mexico! Viva México!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+],
+"_dst": "bmx"
+},
+{
+"id": "CA_aca12f76e7",
+"voice": "iP95p4xoKVk53GoZ742B",
+"text": "Happy birthday, Mexico! Viva México!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+],
+"_dst": "bmx"
+},
+{
+"id": "US_bb440d1d48",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "Happy birthday, Mexico! Viva México!",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+],
+"_dst": "bmx"
+},
+{
+"id": "GT_0978c77828",
+"voice": "y49lIAGrsmQl8dzq2W93",
+"text": "...We'll call.",
+"language": "en",
+"stability": 0.3,
+"fallback": [
+"iP95p4xoKVk53GoZ742B"
+],
+"_dst": "bmx"
+}
+]
+}
