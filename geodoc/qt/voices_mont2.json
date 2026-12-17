@@ -1,0 +1,881 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "c_col",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Colombia sube a cinco mil setecientos treinta metros con el Pico Cristóbal Colón, a menos de cincuenta kilómetros del mar Caribe. Nieve y playa en la misma foto.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_col",
+"voice": "bnes5tb6xZ5GxqUjhUSq",
+"name": "k_col",
+"text": "¡De la playa a la nieve en un ratico, parce!",
+"stability": 0.5,
+"language": "es",
+"strict": false,
+"owner": "627c5b88d31676850ccff012b5cea743eae63fee6e6f62823b243368422928ee"
+},
+{
+"id": "c_ven",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Venezuela: cuatro mil novecientos setenta y ocho metros, el Pico Bolívar. Y en su selva cae el Salto Ángel, la cascada más alta del mundo.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_bra",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Brasil, el gigante de Sudamérica... sube solo dos mil novecientos noventa y cinco metros. El Pico da Neblina, casi siempre escondido entre las nubes.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_bra",
+"voice": "BECjFqjKpX1jVslC0trK",
+"name": "k_bra",
+"text": "¡Oye, que el tamaño no lo es todo, eh!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_guy",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Guyana: dos mil setecientos setenta y dos, en el Roraima, una meseta que parece de otro planeta.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_sur",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Surinam: mil doscientos ochenta metros, el Julianatop.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_pry",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Paraguay se queda en ochocientos cuarenta y dos metros, con el cerro Peró.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_ury",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Uruguay... quinientos catorce metros, el Cerro Catedral. El más bajito de Sudamérica.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_ury",
+"voice": "AvFwmpNEfWWu5mtNDqhH",
+"name": "k_ury",
+"text": "¿Eso es todo, bo?",
+"stability": 0.5,
+"language": "es",
+"strict": false,
+"owner": "35736384579e4ce4b50502276e9d834cfb3c1146c85157e8770aa3f7c42b3ca5"
+},
+{
+"id": "c_mex",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Subimos a México: cinco mil seiscientos treinta y seis metros con el Pico de Orizaba, el volcán más alto de Norteamérica.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_mex",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"name": "k_mex",
+"text": "¡Órale! ¡Desde aquí arriba se ve hasta Guatemala!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_gtm",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Guatemala: cuatro mil doscientos tres metros, el volcán Tajumulco, el techo de Centroamérica.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_cri",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Costa Rica: tres mil ochocientos veintiún metros, el Chirripó. Desde su cima, en un día despejado, se ven los dos océanos.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_pan",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Panamá: tres mil cuatrocientos setenta y cinco, el volcán Barú.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_hnd",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Honduras: dos mil ochocientos setenta, el cerro Las Minas.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_slv",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "El Salvador, pequeño pero alto: dos mil setecientos treinta, el Cerro El Pital.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_nic",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nicaragua: dos mil ochenta y cinco, el cerro Mogotón, justo en la frontera con Honduras.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_blz",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Belice, el más bajo de la zona: mil ciento veinticuatro metros.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_dom",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Pasamos al Caribe. República Dominicana manda aquí: tres mil ciento un metros con el Pico Duarte, el más alto de todas las islas del Caribe.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_hti",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Su vecino Haití, en la misma isla, llega a dos mil seiscientos ochenta.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_jam",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Jamaica: dos mil doscientos cincuenta y seis, en las Montañas Azules... las del famoso café.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_cub",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Cuba: mil novecientos setenta y cuatro metros, el Pico Turquino.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_cub",
+"voice": "P5oKQC0uccAVbhCpX8GX",
+"name": "k_cub",
+"text": "¡Asere, pero la isla más grande es la mía!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_usa",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Estados Unidos se dispara hasta seis mil ciento noventa metros: el Denali, en Alaska. Más alto que México... pero más bajo que Argentina.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_usa",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"name": "k_usa",
+"text": "¡Tranquilos, que tengo un as bajo la manga... en Hawái!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_mk",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y es verdad: el Mauna Kea, en Hawái, asoma cuatro mil doscientos siete metros sobre el mar... pero medido desde su base, en el fondo del océano, supera los diez mil. Más que el Everest.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_can",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Canadá, justo al lado: cinco mil novecientos cincuenta y nueve, el monte Logan, la segunda montaña más alta de Norteamérica.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_can",
+"voice": "N2lVS1w4EtoT3dr4eOWO",
+"name": "k_can",
+"text": "Sorry, Estados Unidos... casi te alcanzo.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_esp",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Cruzamos el Atlántico. España tiene truco: su punto más alto no está en la península, sino en Canarias, frente a África. El Teide: tres mil setecientos quince metros.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_esp",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"name": "k_esp",
+"text": "¡Gracias, Canarias, que me salváis!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_prt",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Portugal hace lo mismo: su techo está en las Azores. La montaña del Pico, dos mil trescientos cincuenta y un metros.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_and",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Andorra, diminuta pero en pleno Pirineo: dos mil novecientos cuarenta y tres metros. Más alta que Alemania.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_fra",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Francia e Italia comparten el gigante de los Alpes: el Mont Blanc, cuatro mil ochocientos seis metros. Las dos suben a la vez... y se pelean por la cima.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_fra",
+"voice": "Pu9MMuPx0BqjFaVxHf8W",
+"name": "k_fra",
+"text": "La cima es francesa, évidemment.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_ita",
+"voice": "EUB39iBkSWvtMTIGWmNE",
+"name": "k_ita",
+"text": "¿Pero qué dices? ¡Es italiana!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_vat",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Y el Vaticano, en medio de Roma? Setenta y cinco metros, la colina vaticana.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_che",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Suiza: cuatro mil seiscientos treinta y cuatro, la Punta Dufour.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_aut",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Austria: tres mil setecientos noventa y ocho, el Grosglókner.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_deu",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Alemania se queda en dos mil novecientos sesenta y dos, la Tsugspitse, en la frontera con Austria.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_bel",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Bélgica: seiscientos noventa y cuatro, el Siñal de Botransh.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_nld",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Y Países Bajos, el país plano por excelencia? En Europa no pasa de trescientos veintidós metros... pero en el Caribe tiene la isla de Saba, y su monte Scenery le da ochocientos setenta.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_nld",
+"voice": "COD96vfwrPlMeaUXwauW",
+"name": "k_nld",
+"text": "¡Mis montañas están de vacaciones en el Caribe!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_gbr",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Reino Unido: mil trescientos cuarenta y cinco metros, el Ben Nevis, en Escocia.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_gbr",
+"voice": "erjfZbWOeOlXoejyglLN",
+"name": "k_gbr",
+"text": "Pues a mí me parece bastante alto, la verdad.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_irl",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Irlanda: mil treinta y nueve, el Carantúil.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_isl",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Islandia, tierra de hielo y volcanes: dos mil ciento diez metros, el Jvánadalsnúkur... sí, se llama así.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_dnk",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Dinamarca, en cambio, solo ciento setenta y un metros, el Mólejoi... aunque Groenlandia, que forma parte de su reino, sube a tres mil seiscientos noventa y cuatro.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_nor",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Noruega: dos mil cuatrocientos sesenta y nueve, el Galdjópiguen.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_pol",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Polonia: dos mil quinientos metros, el Risi, en los montes Tatras.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_ukr",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ucrania: dos mil sesenta y uno, el Hoverla, en los Cárpatos.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_grc",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Grecia: dos mil novecientos dieciocho, el monte Olimpo, la casa de los dioses.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_geo",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Georgia: cinco mil doscientos tres, el Sjara, en el Cáucaso.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_rus",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Rusia: cinco mil seiscientos cuarenta y dos metros, el Elbrus, en el Cáucaso. La montaña más alta de Europa.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_rus",
+"voice": "XCV7OOxwKwPMAdSwpD4R",
+"name": "k_rus",
+"text": "¡Europa entera, a mis pies!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_tur",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Entramos en Asia. Turquía: cinco mil ciento treinta y siete, el monte Ararat, donde según la tradición se posó el arca de Noé.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_irn",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Irán: cinco mil seiscientos nueve, el Damavand, el volcán más alto de Asia.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_afg",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Afganistán: siete mil cuatrocientos noventa y dos, el Noshak, en el Indu Kush.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_kaz",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Kazajistán: siete mil diez metros, el Jan Tengri.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_kgz",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Kirguistán: siete mil cuatrocientos treinta y nueve, el Yenguish Chokusu.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_tjk",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Tayikistán: siete mil cuatrocientos noventa y cinco, el pico Ismoil Somoni.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_pak",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y ahora, los gigantes de verdad. Pakistán: ocho mil seiscientos once metros, el Ka Dos, la segunda montaña más alta del planeta.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_ind",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "India: ocho mil quinientos ochenta y seis, el Kanchenyunga, la tercera.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_ind",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"name": "k_ind",
+"text": "¡La tercera del mundo! No está mal, ¿eh?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_npl",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y aquí está el techo del mundo. Nepal y China lo comparten: el Everest, ocho mil ochocientos cuarenta y nueve metros. La frontera pasa justo por la cima.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_chn",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"name": "k_chn",
+"text": "La cima es de los dos... pero mi lado es más grande.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_npl",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"name": "k_npl",
+"text": "¡Pero los escaladores vienen todos a mí!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_btn",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Su vecino Bután tiene el Gankar Puensum: siete mil quinientos setenta y uno. La montaña más alta del mundo que nadie ha escalado jamás.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_mmr",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Birmania: cinco mil ochocientos ochenta y uno, el Kakabo Rasi.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_mng",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Mongolia: cuatro mil trescientos cincuenta y seis, el Juiten.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_kor",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Corea del Sur: mil novecientos cuarenta y siete, el Jalasan, un volcán en la isla de Yeyu.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_jpn",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Japón: tres mil setecientos setenta y seis metros, el monte Fuji, un volcán casi perfecto.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_jpn",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"name": "k_jpn",
+"text": "¡Mi montaña sale en todas las fotos!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_phl",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Filipinas: dos mil novecientos cincuenta y cuatro, el monte Apo.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_idn",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Indonesia: cuatro mil ochocientos ochenta y cuatro, el Punchak Yaya, en Nueva Guinea. Ahí arriba hay glaciares... casi en el ecuador.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_mdv",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y el país más bajo del planeta: Maldivas. Su punto más alto mide... cinco metros.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_mdv",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"name": "k_mdv",
+"text": "¿Ya... ya está? ¿Eso es todo?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_mar",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Saltamos a África. Marruecos: cuatro mil ciento sesenta y siete, el Tubkal, en la cordillera del Atlas.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_dza",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Argelia, el país más grande de África: dos mil novecientos ocho metros, el monte Tahat, en pleno Sáhara.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_egy",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Egipto: dos mil seiscientos veintinueve, el monte Santa Catalina, en el Sinaí. Las pirámides, a su lado, se quedan en ciento treinta y ocho.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_nga",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nigeria: dos mil cuatrocientos diecinueve, el Chápal Uádi.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_cmr",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Camerún: cuatro mil cuarenta metros, el monte Camerún, un volcán todavía activo.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_eth",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Etiopía: cuatro mil quinientos cincuenta, el Ras Dashen.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_uga",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Uganda y la República Democrática del Congo se reparten el monte Stánli: cinco mil ciento nueve metros.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_ken",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Kenia: cinco mil ciento noventa y nueve, el monte Kenia... justo al lado del ecuador.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_tza",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Pero la reina de África es Tanzania: cinco mil ochocientos noventa y cinco metros, el Kilimanjaro, la montaña aislada más alta del mundo.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_tza",
+"voice": "3W7TIElBzp1JQ8BxQuXK",
+"name": "k_tza",
+"text": "¡Nieve en África! ¿Quién lo iba a decir?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_mdg",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Madagascar: dos mil ochocientos setenta y seis, el Maromokotro.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_zaf",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Sudáfrica: tres mil cuatrocientos cuarenta y seis metros, el Mafadi.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_lso",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y un récord curioso: Lesoto. Su techo mide tres mil cuatrocientos ochenta y dos metros... y es el único país del mundo que está entero por encima de los mil metros.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_aus",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Terminamos en Oceanía. Australia es casi un continente entero... y su techo, el Kosiusko, mide solo dos mil doscientos veintiocho metros.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_aus",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"name": "k_aus",
+"text": "¡Mate, es que aquí todo es llanito!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_nzl",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Nueva Zelanda: tres mil setecientos veinticuatro, el Aoraki, o monte Cook.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_png",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Papúa Nueva Guinea: cuatro mil quinientos nueve metros, el monte Vílhelm.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "c_fji",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y Fiyi: mil trescientos veinticuatro, el Tomanivi.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "f1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Y así quedaría el mundo. En el podio: Nepal y China con el Everest, Pakistán con el Ka Dos e India con el Kanchenyunga. Y en Latinoamérica manda Argentina.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "f2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Y tu país? ¿Te esperabas que fuera tan alto... o tan bajito? Te leo en los comentarios.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+}
+]
+}
