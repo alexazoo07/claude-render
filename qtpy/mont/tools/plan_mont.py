@@ -94,18 +94,18 @@ def rise(iso, line, extra):
     r.update(extra); return r
 I = L
 rises = [
- rise('ARG', 'n3', {'ldx': 40, 't_lab1': I['n5']['t0'] - 0.3}),
+ rise('ARG', 'n3', {'ldx': 40, 't_lab1': I['k_chl']['t0'] - 0.2}),
  rise('CHL', 'n4', {'ldx': -230, 'ldy': -10, 't_lab1': I['n5']['t0'] - 0.3, 'moods': [[I['k_chl']['t0'], I['k_chl']['t1'] + 0.3, 'proud']]}),
  rise('PER', 'n5', {'face': (-75.2, -11.5), 'ldx': 60, 't_lab1': I['n7']['t0'] - 0.3}),
- rise('BOL', 'n6', {'ldx': 120, 'ldy': 0, 't_lab1': I['n7']['t0'] - 0.3}),
- rise('ECU', 'n7', {'face': (-77.9, -2.9), 'fs': 1.35, 'ldx': -40, 't_lab1': I['n8']['t0'] + 0.3}),
+ rise('BOL', 'n6', {'ldx': 120, 'ldy': 0, 't_lab1': wt('n6', 'paz') - 0.3}),
+ rise('ECU', 'n7', {'face': (-77.9, -2.9), 'fs': 1.35, 'ldx': -40, 't_lab1': I['n8']['t0'] - 0.2}),
 ]
 rises[0]['moods'] = [[I['k_arg']['t0'], I['k_arg']['t1'] + 0.3, 'proud'], [I['k_chl']['t0'], I['k_chl']['t1'] + 0.3, 'angry']]
 rises[4]['moods'] = [[I['k_ecu']['t0'], I['k_ecu']['t1'] + 0.5, 'proud']]
 bubbles = [
  {'iso': 'ARG', 'text': I['k_arg']['text'], 't0': I['k_arg']['t0'], 't1': I['k_arg']['t1'] + 0.45, 'side': 'up', 'dx': 120},
- {'iso': 'CHL', 'text': I['k_chl']['text'], 't0': I['k_chl']['t0'], 't1': I['k_chl']['t1'] + 0.45, 'side': 'up', 'dx': -200},
- {'iso': 'PER', 'text': I['k_per']['text'], 't0': I['k_per']['t0'], 't1': I['k_per']['t1'] + 0.45, 'side': 'up', 'dx': 0},
+ {'iso': 'CHL', 'text': I['k_chl']['text'], 't0': I['k_chl']['t0'], 't1': I['k_chl']['t1'] + 0.45, 'side': 'up', 'dx': -320},
+ {'iso': 'PER', 'text': I['k_per']['text'], 't0': I['k_per']['t0'], 't1': I['k_per']['t1'] + 0.45, 'side': 'down', 'dx': 320},
  {'iso': 'ECU', 'text': I['k_ecu']['text'], 't0': I['k_ecu']['t0'], 't1': I['k_ecu']['t1'] + 0.6, 'side': 'down', 'dx': -160},
 ]
 pins = [{'iso': 'BOL', 'll': (-68.15, -16.50), 'label': 'LA PAZ · 3.640 m', 't0': wt(I and 'n6', 'paz'), 't1': I['n6']['t1'] + 0.6}]

@@ -450,7 +450,8 @@ def frame(t):
         peak_marker(cr, px, py, ms * eob((t - r['t0']) / 0.4))
         if al > 0:
             k = eob((t - r['t0']) / 0.45) * r.get('lk', 1.0)
-            lx = px + r.get('ldx', 0); ly = py - ms - 70 + r.get('ldy', 0)
+            py_f = py - (r['m'] - height_m(a3, t)) * HK * cam.R   # cifra fija a la altura final
+            lx = px + r.get('ldx', 0); ly = py_f - ms - 70 + r.get('ldy', 0)
             lx = cl(lx, 220, W - 220); ly = cl(ly, 110, H - 220)
             labs.append((lx, ly, count_val(a3, t), r['name'], k, al))
     LABS = labs
