@@ -61,7 +61,7 @@ jobs:
         with: {sparse-checkout: qtpy}
       - uses: actions/cache/restore@v4
         with: {path: qtmap, key: "qtmap-${{ hashFiles('qtpy/qt/tools/build_map.py') }}", fail-on-cache-miss: true}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy opencv-python-headless pillow
+      - run: (sudo apt-get update -qq || true) && sudo apt-get install -y -qq ffmpeg && pip install -q numpy opencv-python-headless pillow
       - name: preparar rutas
         run: |
           sudo mkdir -p /home/claude && sudo chown $USER /home/claude
@@ -94,7 +94,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {path: parts, pattern: "part-*", merge-multiple: true}
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          (sudo apt-get update -qq || true) && sudo apt-get install -y -qq ffmpeg
           ls parts | sort | sed "s|^|file 'parts/|; s|$|'|" > list.txt; cat list.txt | wc -l
           ffmpeg -v error -f concat -safe 0 -i list.txt -c copy video.mp4
           ffmpeg -v error -i video.mp4 -i qtpy/${{ needs.cfg.outputs.audio }} -map 0:v -map 1:a -c:v copy -c:a copy -shortest -movflags +faststart final.mp4

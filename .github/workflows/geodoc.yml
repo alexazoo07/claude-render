@@ -37,7 +37,7 @@ jobs:
         with: {ref: "${{ github.ref_name }}"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && pip install -q numpy pillow
+      - run: (sudo apt-get update -qq || true) && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && pip install -q numpy pillow
       - name: discover / fetch
         working-directory: geodoc
         env: {PEXELS_API_KEY: "${{ secrets.PEXELS_API_KEY }}", PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}"}
@@ -68,7 +68,7 @@ jobs:
         with: {ref: "${{ github.ref_name }}"}
       - uses: actions/setup-node@v4
         with: {node-version: "22"}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && npm ci --no-audit --no-fund && npx remotion browser ensure
+      - run: (sudo apt-get update -qq || true) && sudo apt-get install -y -qq ffmpeg && npm ci --no-audit --no-fund && npx remotion browser ensure
       - run: npx remotion bundle src/index.ts --out-dir build --public-dir public
       - run: python3 -I tools/08_render.py public/work/${{ needs.cfg.outputs.project }} --fps ${{ needs.cfg.outputs.fps }} --shard ${{ matrix.i }}/${{ needs.cfg.outputs.machines }} --chunks-only --concurrency 2 ${{ needs.cfg.outputs.args }}
       - uses: actions/upload-artifact@v4
@@ -82,7 +82,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: "${{ github.ref_name }}"}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: (sudo apt-get update -qq || true) && sudo apt-get install -y -qq ffmpeg
       - uses: actions/download-artifact@v4
         with: {path: "geodoc/out/dl", pattern: "chunks-*", merge-multiple: true}
       - run: |
