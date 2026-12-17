@@ -1,1 +1,1 @@
-{"proj": "peru", "script": "render_cabe.py", "frames": 36460, "machines": 20, "audio": "peru/run/audio.m4a", "id": "peru-r1"}
+{"proj": "mont", "script": "render_mont.py", "frames": 4679, "machines": 20, "audio": "mont/run/audio.m4a", "id": "mont-t1"}
