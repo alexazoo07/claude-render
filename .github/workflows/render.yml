@@ -1,0 +1,68 @@
+name: render
+run-name: render ${{ inputs.comp }} (${{ inputs.tag }})
+on:
+  workflow_dispatch:
+    inputs:
+      comp: {required: true, description: comp}
+      frames: {required: true, description: frames}
+      jobs: {default: '18', description: jobs}
+      tag: {required: true, description: tag}
+      only: {default: '', description: only}
+      vb: {default: '5000', description: kbps}
+concurrency: {group: 'render-${{ inputs.tag }}', cancel-in-progress: false}
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    outputs: {matrix: '${{ steps.plan.outputs.matrix }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: npm ci --no-audit --no-fund
+      - run: npx remotion bundle src/index-hw.ts --out-dir=build && tar -cf bundle.tar build
+      - uses: actions/upload-artifact@v4
+        with: {name: bundle, path: bundle.tar, retention-days: 1, compression-level: 0}
+      - id: plan
+        run: |
+          python3 -c "import json; o='${{ inputs.only }}'.strip(); print('matrix=' + json.dumps([int(x) for x in o.split(',')] if o else list(range(int('${{ inputs.jobs }}')))))" >> "$GITHUB_OUTPUT"
+  render:
+    needs: bundle
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: {i: '${{ fromJson(needs.bundle.outputs.matrix) }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with: {name: bundle}
+      - run: tar -xf bundle.tar && npx remotion browser ensure
+      - name: Render del tramo
+        env: {I: '${{ matrix.i }}', N: '${{ inputs.jobs }}', TOTAL: '${{ inputs.frames }}', COMP: '${{ inputs.comp }}', VB: '${{ inputs.vb }}'}
+        run: |
+          set -e
+          PER=$(( (TOTAL + N - 1) / N )); S=$(( I * PER )); E=$(( S + PER - 1 )); [ $E -ge $TOTAL ] && E=$(( TOTAL - 1 ))
+          mkdir -p parts
+          for ((p=S; p<=E; p+=150)); do
+            q=$(( p + 149 )); [ $q -gt $E ] && q=$E
+            f=parts/p$(printf %06d $p).mp4; ok=0
+            for try in 1 2 3; do
+              if npx remotion render build $COMP $f --frames=$p-$q --muted --concurrency=4 --crf=15 --x264-preset=veryfast --jpeg-quality=95 --timeout=120000 --log=error; then
+                n=$(npx remotion ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $f | tr -d '\r'); [ "$n" = "$(( q - p + 1 ))" ] && { ok=1; break; }
+              fi
+              rm -f $f
+            done
+            [ $ok = 1 ] || { echo "::error::fallo $p-$q"; exit 1; }
+            echo "file '$(basename $f)'" >> parts/list.txt; echo "trozo $p-$q ok"
+          done
+          npx remotion ffmpeg -v error -f concat -safe 0 -i parts/list.txt -c copy seg.mp4
+          npx remotion ffmpeg -v error -y -i seg.mp4 -c:v libx264 -preset medium -b:v ${VB}k -pass 1 -passlogfile p2 -an -f mp4 /dev/null
+          npx remotion ffmpeg -v error -y -i seg.mp4 -c:v libx264 -preset medium -b:v ${VB}k -maxrate $((VB*2))k -bufsize $((VB*4))k -pass 2 -passlogfile p2 -pix_fmt yuv420p -an seg2.mp4
+          n=$(npx remotion ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 seg2.mp4 | tr -d '\r'); [ "$n" = "$(( E - S + 1 ))" ] || { echo "::error::$n fotogramas"; exit 1; }
+          openssl rand -hex 32 > k.txt; mkdir -p out; openssl pkeyutl -encrypt -pubin -inkey render_pub.pem -in k.txt -out out/k.enc; openssl enc -aes-256-cbc -pbkdf2 -pass file:k.txt -in seg2.mp4 -out out/seg.bin; rm k.txt; echo "$S $E" > out/range.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: 'seg-${{ matrix.i }}', path: out, retention-days: 3, compression-level: 0}
