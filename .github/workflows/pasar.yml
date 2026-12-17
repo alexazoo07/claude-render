@@ -1,0 +1,22 @@
+name: pasar
+on:
+  workflow_dispatch:
+    inputs:
+      run: {required: true}
+      dest: {required: true}
+permissions:
+  contents: write
+  actions: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.run }}
+          github-token: ${{ github.token }}
+          pattern: seg-*
+          path: s
+      - run: |
+          cd s; ls; git init -q -b x; git add -A; git -c user.name=atlas -c user.email=atlas@users.noreply.github.com commit -qm segs
+          git push -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD:refs/heads/${{ inputs.dest }}
