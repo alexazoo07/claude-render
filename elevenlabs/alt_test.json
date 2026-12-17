@@ -1,0 +1,33 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "HK_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Nepal, con el Everest: ocho mil ochocientos cuarenta y nueve metros.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HK_cnp",
+"voice": "MWqKtvxRYrsfKFZfU1He",
+"text": "¡Estoy en las nubes!",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+},
+{
+"id": "HK_cmv",
+"voice": "hMVIjTMgEWvSbYaHT4k9",
+"text": "¿Alguien me ve?",
+"language": "es",
+"stability": 0.3,
+"fallback": [
+"j1FA2WmkBpQd2hSw1caE"
+]
+}
+]
+}
