@@ -1,0 +1,111 @@
+{
+ "model": "eleven_v4",
+ "plain": true,
+ "lines": [
+  {
+   "id": "h1_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[screaming, flying through the air, excited] ¡Nadie tiene más volcanes que yo!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h1_2",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[screaming, flying through the air, excited] ¡Nadie tiene más volcanes que yo!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h2_1",
+   "voice": "j210dv0vWm7fCknyQpbA",
+   "text": "[proud, shouting, Japanese accent] ¡Yo tengo más de ciento veinte!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_1",
+   "voice": "dlGxemPxFMTY7iXagmOj",
+   "text": "[deep voice, proud, Russian accent] ¡Y yo, ciento diecisiete!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[screaming while flying past, excited] ¡Yo también, ciento diecisiete!",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "a3_1",
+   "voice": "nZDJE2daaH0meWHbWbxh",
+   "text": "[cocky, loud, American accent] ¡Ciento sesenta y cinco, amigos!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[cheerful, laughing, Chilean accent] ¡Noventa y uno, po! ¡En fila!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b2_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[shouting, determined, landing hard] ¡Pero los míos explotan de verdad!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b3_1",
+   "voice": "j210dv0vWm7fCknyQpbA",
+   "text": "[thinking, calm, Japanese accent] ¿Desde mil novecientos sesenta? Cuarenta.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[celebrating, laughing, shouting] ¡Cincuenta y cinco! ¡Gano yo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_2",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[celebrating, laughing, shouting] ¡Cincuenta y cinco! ¡Gano yo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_1",
+   "voice": "nZDJE2daaH0meWHbWbxh",
+   "text": "[coughing, sad, American accent] Treinta y nueve... y lleno de ceniza.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d1_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[teasing, laughing] ¡Tú en número, yo en humo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[curious, friendly, playful] ¿Y en tu país hay volcanes?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_2",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[curious, friendly, playful] ¿Y en tu país hay volcanes?",
+   "language": "es",
+   "stability": 0.5
+  }
+ ]
+}
