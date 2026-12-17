@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.14,
+  "text": " México, casi veintiuna.",
+  "words": [
+   {
+    "w": " México,",
+    "s": 0.0,
+    "e": 0.6
+   },
+   {
+    "w": " casi",
+    "s": 1.16,
+    "e": 1.42
+   },
+   {
+    "w": " veintiuna.",
+    "s": 1.42,
+    "e": 2.14
+   }
+  ]
+ }
+]

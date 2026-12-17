@@ -1,0 +1,34 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.52,
+  "text": " Somos pocos, pero bien agarrados.",
+  "words": [
+   {
+    "w": " Somos",
+    "s": 0.0,
+    "e": 0.5
+   },
+   {
+    "w": " pocos,",
+    "s": 0.5,
+    "e": 1.06
+   },
+   {
+    "w": " pero",
+    "s": 1.26,
+    "e": 1.54
+   },
+   {
+    "w": " bien",
+    "s": 1.54,
+    "e": 1.9
+   },
+   {
+    "w": " agarrados.",
+    "s": 1.9,
+    "e": 2.52
+   }
+  ]
+ }
+]

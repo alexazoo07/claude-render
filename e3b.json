@@ -1,0 +1,74 @@
+[
+ {
+  "start": 0.0,
+  "end": 6.16,
+  "text": " Treinta y nueve mil setecientos setenta y tres, no, por trescientos dos kilómetros.",
+  "words": [
+   {
+    "w": " Treinta",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": " y",
+    "s": 0.48,
+    "e": 0.5
+   },
+   {
+    "w": " nueve",
+    "s": 0.5,
+    "e": 0.86
+   },
+   {
+    "w": " mil",
+    "s": 0.86,
+    "e": 1.1
+   },
+   {
+    "w": " setecientos",
+    "s": 1.1,
+    "e": 1.92
+   },
+   {
+    "w": " setenta",
+    "s": 1.92,
+    "e": 2.32
+   },
+   {
+    "w": " y",
+    "s": 2.32,
+    "e": 2.52
+   },
+   {
+    "w": " tres,",
+    "s": 2.52,
+    "e": 2.98
+   },
+   {
+    "w": " no,",
+    "s": 3.4,
+    "e": 3.74
+   },
+   {
+    "w": " por",
+    "s": 4.14,
+    "e": 4.36
+   },
+   {
+    "w": " trescientos",
+    "s": 4.36,
+    "e": 5.22
+   },
+   {
+    "w": " dos",
+    "s": 5.22,
+    "e": 5.5
+   },
+   {
+    "w": " kilómetros.",
+    "s": 5.5,
+    "e": 6.16
+   }
+  ]
+ }
+]

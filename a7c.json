@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.72,
+  "text": " necesito cuatro primos.",
+  "words": [
+   {
+    "w": " necesito",
+    "s": 0.0,
+    "e": 0.88
+   },
+   {
+    "w": " cuatro",
+    "s": 0.88,
+    "e": 1.26
+   },
+   {
+    "w": " primos.",
+    "s": 1.26,
+    "e": 1.72
+   }
+  ]
+ }
+]
