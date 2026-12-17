@@ -1,0 +1,125 @@
+{
+ "model": "eleven_v4",
+ "plain": true,
+ "lines": [
+  {
+   "id": "h1_1",
+   "voice": "1p905cdbJ1e1JQxhFTGJ",
+   "text": "[shouting, soaking wet, British accent] ¡Nadie se moja más que yo!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h1_2",
+   "voice": "1p905cdbJ1e1JQxhFTGJ",
+   "text": "[shouting, soaking wet, British accent] ¡Nadie se moja más que yo!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h2_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[laughing, teasing, Spain Spanish accent] ¡Si en Londres solo chispea!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_1",
+   "voice": "nZDJE2daaH0meWHbWbxh",
+   "text": "[proud, American accent] Hawái tiene una montaña empapada.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_1",
+   "voice": "NDcVpQJv7Naa7ZKrqtEk",
+   "text": "[laughing, proud, shouting, Indian accent] ¡Ja! ¡Mawsynram, doce metros al año!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_2",
+   "voice": "NDcVpQJv7Naa7ZKrqtEk",
+   "text": "[laughing, proud, shouting, Indian accent] ¡Ja! ¡Mawsynram, doce metros al año!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a3_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[shocked, shouting, Spain Spanish accent] ¿Doce metros? ¡Eso es un edificio!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_1",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[sad, crying a bit, Colombian accent] Yo tengo un pueblo que se llama Lloró.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_2",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[sad, crying a bit, Colombian accent] Yo tengo un pueblo que se llama Lloró.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b2_1",
+   "voice": "1p905cdbJ1e1JQxhFTGJ",
+   "text": "[confused, British accent] ¿Lloró? ¿Y por qué lloró?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b3_1",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[shouting, crying, dramatic, Colombian accent] ¡Porque llueve todavía más!",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "b3_2",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[shouting, crying, dramatic, Colombian accent] ¡Porque llueve todavía más!",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "c1_1",
+   "voice": "NDcVpQJv7Naa7ZKrqtEk",
+   "text": "[offended, shouting, Indian accent] ¡Eso no es oficial!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[relaxed, smug, Chilean accent] Yo en el Atacama ni me mojo, po.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c3_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[laughing, Spain Spanish accent] ¡Chile, pásate un paraguas!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d1_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[shouting, dry, Chilean accent] ¡Que no lo uso nunca!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_1",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[curious, friendly, Colombian accent] ¿Y en tu ciudad? ¿Llueve mucho?",
+   "language": "es",
+   "stability": 0.5
+  }
+ ]
+}
