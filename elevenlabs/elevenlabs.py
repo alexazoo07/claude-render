@@ -146,8 +146,18 @@ def tts(job_path):
         al = d.get('normalized_alignment') or d.get('alignment') or {}
         json.dump({'id': ln['id'], 'text': ln['text'], 'chars': al.get('characters', []), 'start': al.get('character_start_times_seconds', []), 'end': al.get('character_end_times_seconds', [])}, open(f"{OUT}/{ln['id']}.json", 'w'), ensure_ascii=False)
         print(ln['id'], 'ok')
+def history(job_path=None):
+    # historial de generaciones (no gasta nada): voz, fecha y texto
+    out=[]; last=None
+    for _ in range(15):
+        q='/v1/history?page_size=1000'+(f'&start_after_history_item_id={last}' if last else '')
+        d=req('GET', q); it=d.get('history', [])
+        for h in it: out.append({'d': h.get('date_unix'), 'voice_id': h.get('voice_id'), 'voice': h.get('voice_name'), 'model': h.get('model_id'), 't': (h.get('text') or '')[:120]})
+        if not d.get('has_more') or not it: break
+        last=d.get('last_history_item_id')
+    json.dump(out, open(f'{OUT}/history.json','w'), ensure_ascii=False, indent=0); print('history', len(out))
 if __name__ == '__main__':
     if not KEY: sys.exit('ELEVENLABS_API_KEY secret missing')
     print('key length', len(KEY))
     m = sys.argv[1]
-    {'list': lambda: list_voices(), 'check': lambda: check(sys.argv[2]), 'add': lambda: addv(sys.argv[2]), 'search': lambda: search(sys.argv[2]), 'usage': lambda: usage(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else None)}.get(m, lambda: tts(sys.argv[2]))()
+    {'list': lambda: list_voices(), 'history': lambda: history(), 'check': lambda: check(sys.argv[2]), 'add': lambda: addv(sys.argv[2]), 'search': lambda: search(sys.argv[2]), 'usage': lambda: usage(sys.argv[2] if len(sys.argv) > 2 and sys.argv[2] else None)}.get(m, lambda: tts(sys.argv[2]))()
