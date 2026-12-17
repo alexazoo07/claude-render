@@ -1,0 +1,111 @@
+{
+ "model": "eleven_v4",
+ "plain": true,
+ "lines": [
+  {
+   "id": "h1_1",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[screaming, excited, Brazilian accent] ¡Los continentes se van a juntar otra vez!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h1_2",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[screaming, excited, Brazilian accent] ¡Los continentes se van a juntar otra vez!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h2_1",
+   "voice": "nZDJE2daaH0meWHbWbxh",
+   "text": "[confused, laughing, American accent] ¿Juntar? ¡Si estamos lejísimos!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_1",
+   "voice": "lLu7VwiNjffLb7HZ3LFW",
+   "text": "[panicking, shouting, Italian accent] ¡Eh! ¡Que se me seca el Mediterráneo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[panicking, shouting, Spain Spanish accent] ¡África, que me pisas!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_1",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[excited, laughing, Australian accent] ¡Me voy para Asia, colega!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b2_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[screaming, panicking] ¡Que viene Australia, frenaaa!",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "c1_1",
+   "voice": "nZDJE2daaH0meWHbWbxh",
+   "text": "[shocked, shouting, American accent] ¡El Atlántico se está cerrando!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_1",
+   "voice": "BgSuJ0Hy2FCBCixYWq4c",
+   "text": "[nervous, shouting, French accent] ¡América, a dos metros!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c3_1",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[happy, laughing, hugging, Brazilian accent] ¡Hola, África! ¡Cuánto tiempo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c3_2",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[happy, laughing, hugging, Brazilian accent] ¡Hola, África! ¡Cuánto tiempo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c4_1",
+   "voice": "r3iAb8WkyAi3ZFxWKM1K",
+   "text": "[happy, laughing, warm] ¡Desde Pangea sin verte!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[relaxed, amused, Spain Spanish accent] Tranquilos: faltan doscientos cincuenta millones de años.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_1",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[curious, playful, Brazilian accent] ¿Con quién te gustaría chocar?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_2",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[curious, playful, Brazilian accent] ¿Con quién te gustaría chocar?",
+   "language": "es",
+   "stability": 0.5
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "model": "eleven_v4",
+ "plain": true,
+ "lines": [
+  {
+   "id": "h1_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[screaming, panicking] ¡Socorro! ¡No paro de crecer!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h1_2",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[screaming, panicking] ¡Socorro! ¡No paro de crecer!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h2_1",
+   "voice": "NDcVpQJv7Naa7ZKrqtEk",
+   "text": "[proud, shouting, excited] ¡Aparta, que el gigante soy yo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_1",
+   "voice": "uCQe5kObQIjtylU0HL3m",
+   "text": "[laughing, proud, excited] ¡Y yo casi igual de grande!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_1",
+   "voice": "j210dv0vWm7fCknyQpbA",
+   "text": "[ecstatic, shouting, Japanese accent] ¡Japón, cinco veces más grande!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a3_1",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[panicking, shouting, Australian accent] ¿Dónde está mi desierto? ¡Encojo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_1",
+   "voice": "dlGxemPxFMTY7iXagmOj",
+   "text": "[angry, desperate, shouting, Russian accent] ¡Mi tierra! ¡Se me escapa!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b2_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[happy, cheeky, Spain Spanish accent] Yo crezco un poquito, ¡olé!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b3_1",
+   "voice": "htFfPSZGJwjBv1CL0aMD",
+   "text": "[shy, shocked, polite] Perdón... ¿quince veces más pequeño?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_1",
+   "voice": "nZDJE2daaH0meWHbWbxh",
+   "text": "[outraged, shouting, American accent] ¡Eh, que yo también encojo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[sad, whiny, Argentinian accent] ¡Che, me quedé chiquita!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d1_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[laughing, amazed, shouting] ¡Y yo, diecinueve veces más grande!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d1_2",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[laughing, amazed, shouting] ¡Y yo, diecinueve veces más grande!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_1",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[curious, playful] ¿Y tu país? ¿Crece o encoge?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_2",
+   "voice": "6SsnyXR5jQuiqQTyhK2q",
+   "text": "[curious, playful] ¿Y tu país? ¿Crece o encoge?",
+   "language": "es",
+   "stability": 0.5
+  }
+ ]
+}
