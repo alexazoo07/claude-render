@@ -669,7 +669,7 @@
 ],
 "name": "Aconcagua",
 "line": "n3",
-"t_lab1": 25.086
+"t_lab1": 23.356
 },
 {
 "iso": "CHL",
@@ -682,7 +682,7 @@
 ],
 "name": "Ojos del Salado",
 "line": "n4",
-"t_lab1": 36.248,
+"t_lab1": 35.618,
 "ldx": -230
 },
 {
@@ -696,7 +696,7 @@
 ],
 "name": "Huascarán",
 "line": "n5",
-"t_lab1": 46.208,
+"t_lab1": 45.558,
 "face": [
 -75.2,
 -11.5
@@ -744,7 +744,7 @@
 ],
 "name": "Pico Cristóbal Colón",
 "line": "c_col",
-"t_lab1": 90.27
+"t_lab1": 89.46
 },
 {
 "iso": "VEN",
@@ -757,7 +757,7 @@
 ],
 "name": "Pico Bolívar",
 "line": "c_ven",
-"t_lab1": 101.282
+"t_lab1": 98.312
 },
 {
 "iso": "BRA",
@@ -770,7 +770,7 @@
 ],
 "name": "Pico da Neblina",
 "line": "c_bra",
-"t_lab1": 110.658
+"t_lab1": 109.988
 },
 {
 "iso": "GUY",
@@ -783,7 +783,7 @@
 ],
 "name": "Roraima",
 "line": "c_guy",
-"t_lab1": 116.514
+"t_lab1": 116.084
 },
 {
 "iso": "SUR",
@@ -796,7 +796,7 @@
 ],
 "name": "Julianatop",
 "line": "c_sur",
-"t_lab1": 120.88
+"t_lab1": 120.05
 },
 {
 "iso": "PRY",
@@ -809,7 +809,7 @@
 ],
 "name": "Cerro Peró",
 "line": "c_pry",
-"t_lab1": 125.043
+"t_lab1": 124.053
 },
 {
 "iso": "URY",
@@ -822,7 +822,7 @@
 ],
 "name": "Cerro Catedral",
 "line": "c_ury",
-"t_lab1": 134.151
+"t_lab1": 132.981
 },
 {
 "iso": "MEX",
@@ -835,7 +835,7 @@
 ],
 "name": "Pico de Orizaba",
 "line": "c_mex",
-"t_lab1": 144.236
+"t_lab1": 143.406
 },
 {
 "iso": "GTM",
@@ -848,7 +848,7 @@
 ],
 "name": "Volcán Tajumulco",
 "line": "c_gtm",
-"t_lab1": 150.136
+"t_lab1": 149.346
 },
 {
 "iso": "CRI",
@@ -861,7 +861,7 @@
 ],
 "name": "Cerro Chirripó",
 "line": "c_cri",
-"t_lab1": 157.459
+"t_lab1": 156.869
 },
 {
 "iso": "PAN",
@@ -874,7 +874,7 @@
 ],
 "name": "Volcán Barú",
 "line": "c_pan",
-"t_lab1": 161.57
+"t_lab1": 160.9
 },
 {
 "iso": "HND",
@@ -887,7 +887,7 @@
 ],
 "name": "Cerro Las Minas",
 "line": "c_hnd",
-"t_lab1": 167.362
+"t_lab1": 164.912
 },
 {
 "iso": "SLV",
@@ -900,7 +900,7 @@
 ],
 "name": "Cerro El Pital",
 "line": "c_slv",
-"t_lab1": 171.292
+"t_lab1": 170.582
 },
 {
 "iso": "NIC",
@@ -913,7 +913,7 @@
 ],
 "name": "Mogotón",
 "line": "c_nic",
-"t_lab1": 177.934
+"t_lab1": 175.804
 },
 {
 "iso": "BLZ",
@@ -926,7 +926,7 @@
 ],
 "name": "Doyle's Delight",
 "line": "c_blz",
-"t_lab1": 184.865
+"t_lab1": 181.715
 },
 {
 "iso": "DOM",
@@ -939,7 +939,7 @@
 ],
 "name": "Pico Duarte",
 "line": "c_dom",
-"t_lab1": 192.622
+"t_lab1": 190.152
 },
 {
 "iso": "HTI",
@@ -952,7 +952,7 @@
 ],
 "name": "Pic la Selle",
 "line": "c_hti",
-"t_lab1": 194.934
+"t_lab1": 194.584
 },
 {
 "iso": "JAM",
@@ -965,7 +965,7 @@
 ],
 "name": "Blue Mountain",
 "line": "c_jam",
-"t_lab1": 200.696
+"t_lab1": 200.046
 },
 {
 "iso": "CUB",
@@ -978,7 +978,7 @@
 ],
 "name": "Pico Turquino",
 "line": "c_cub",
-"t_lab1": 210.318
+"t_lab1": 209.008
 },
 {
 "iso": "USA",
@@ -1004,7 +1004,7 @@
 ],
 "name": "Monte Logan",
 "line": "c_can",
-"t_lab1": 255.179
+"t_lab1": 247.189
 },
 {
 "iso": "ESP",
@@ -1017,7 +1017,7 @@
 ],
 "name": "Teide",
 "line": "c_esp",
-"t_lab1": 264.659
+"t_lab1": 260.249
 },
 {
 "iso": "PRT",
@@ -1030,7 +1030,7 @@
 ],
 "name": "Montaña del Pico",
 "line": "c_prt",
-"t_lab1": 269.833
+"t_lab1": 267.063
 },
 {
 "iso": "AND",
@@ -1043,7 +1043,11 @@
 ],
 "name": "Coma Pedrosa",
 "line": "c_and",
-"t_lab1": 277.725
+"t_lab1": 273.835,
+"face": [
+1.44,
+42.59
+]
 },
 {
 "iso": "FRA",
@@ -1056,7 +1060,7 @@
 ],
 "name": "Mont Blanc",
 "line": "c_fra",
-"t_lab1": 290.224
+"t_lab1": 288.334
 },
 {
 "iso": "ITA",
@@ -1070,7 +1074,7 @@
 "name": "Mont Blanc",
 "line": "c_fra",
 "nolabel": true,
-"t_lab1": 290.224
+"t_lab1": 288.334
 },
 {
 "iso": "VAT",
@@ -1083,7 +1087,11 @@
 ],
 "name": "Colina Vaticana",
 "line": "c_vat",
-"t_lab1": 293.814
+"t_lab1": 293.204,
+"face": [
+12.453,
+41.902
+]
 },
 {
 "iso": "CHE",
@@ -1096,7 +1104,7 @@
 ],
 "name": "Punta Dufour",
 "line": "c_che",
-"t_lab1": 297.942
+"t_lab1": 297.232
 },
 {
 "iso": "AUT",
@@ -1109,7 +1117,7 @@
 ],
 "name": "Grossglockner",
 "line": "c_aut",
-"t_lab1": 302.07
+"t_lab1": 301.22
 },
 {
 "iso": "DEU",
@@ -1122,7 +1130,7 @@
 ],
 "name": "Zugspitze",
 "line": "c_deu",
-"t_lab1": 307.244
+"t_lab1": 306.554
 },
 {
 "iso": "BEL",
@@ -1135,7 +1143,7 @@
 ],
 "name": "Signal de Botrange",
 "line": "c_bel",
-"t_lab1": 319.202
+"t_lab1": 310.572
 },
 {
 "iso": "NLD",
@@ -1148,7 +1156,7 @@
 ],
 "name": "Monte Scenery (Saba)",
 "line": "c_nld",
-"t_lab1": 324.891
+"t_lab1": 323.961
 },
 {
 "iso": "GBR",
@@ -1161,7 +1169,7 @@
 ],
 "name": "Ben Nevis",
 "line": "c_gbr",
-"t_lab1": 332.901
+"t_lab1": 332.211
 },
 {
 "iso": "IRL",
@@ -1174,7 +1182,7 @@
 ],
 "name": "Carrauntoohil",
 "line": "c_irl",
-"t_lab1": 337.74
+"t_lab1": 335.25
 },
 {
 "iso": "ISL",
@@ -1187,7 +1195,7 @@
 ],
 "name": "Hvannadalshnúkur",
 "line": "c_isl",
-"t_lab1": 344.271
+"t_lab1": 342.821
 },
 {
 "iso": "DNK",
@@ -1200,7 +1208,7 @@
 ],
 "name": "Møllehøj",
 "line": "c_dnk",
-"t_lab1": 352.628
+"t_lab1": 352.098
 },
 {
 "iso": "GRL",
@@ -1213,7 +1221,7 @@
 ],
 "name": "Gunnbjørn",
 "line": "c_dnk",
-"t_lab1": 352.628
+"t_lab1": 352.098
 },
 {
 "iso": "NOR",
@@ -1226,7 +1234,7 @@
 ],
 "name": "Galdhøpiggen",
 "line": "c_nor",
-"t_lab1": 357.004
+"t_lab1": 356.314
 },
 {
 "iso": "POL",
@@ -1239,7 +1247,7 @@
 ],
 "name": "Rysy",
 "line": "c_pol",
-"t_lab1": 361.602
+"t_lab1": 360.892
 },
 {
 "iso": "UKR",
@@ -1252,7 +1260,7 @@
 ],
 "name": "Hoverla",
 "line": "c_ukr",
-"t_lab1": 365.78
+"t_lab1": 365.03
 },
 {
 "iso": "GRC",
@@ -1265,7 +1273,7 @@
 ],
 "name": "Monte Olimpo",
 "line": "c_grc",
-"t_lab1": 371.264
+"t_lab1": 370.594
 },
 {
 "iso": "GEO",
@@ -1278,7 +1286,7 @@
 ],
 "name": "Shkhara",
 "line": "c_geo",
-"t_lab1": 375.578
+"t_lab1": 374.828
 },
 {
 "iso": "RUS",
@@ -1291,7 +1299,7 @@
 ],
 "name": "Elbrus",
 "line": "c_rus",
-"t_lab1": 388.039
+"t_lab1": 386.089
 },
 {
 "iso": "TUR",
@@ -1304,7 +1312,7 @@
 ],
 "name": "Monte Ararat",
 "line": "c_tur",
-"t_lab1": 394.703
+"t_lab1": 394.033
 },
 {
 "iso": "IRN",
@@ -1317,7 +1325,7 @@
 ],
 "name": "Damavand",
 "line": "c_irn",
-"t_lab1": 400.364
+"t_lab1": 399.434
 },
 {
 "iso": "AFG",
@@ -1330,7 +1338,7 @@
 ],
 "name": "Noshaq",
 "line": "c_afg",
-"t_lab1": 405.559
+"t_lab1": 404.649
 },
 {
 "iso": "KAZ",
@@ -1343,7 +1351,7 @@
 ],
 "name": "Khan Tengri",
 "line": "c_kaz",
-"t_lab1": 408.959
+"t_lab1": 408.429
 },
 {
 "iso": "KGZ",
@@ -1356,7 +1364,7 @@
 ],
 "name": "Jengish Chokusu",
 "line": "c_kgz",
-"t_lab1": 413.743
+"t_lab1": 412.873
 },
 {
 "iso": "TJK",
@@ -1369,7 +1377,7 @@
 ],
 "name": "Ismoil Somoni",
 "line": "c_tjk",
-"t_lab1": 420.996
+"t_lab1": 417.886
 },
 {
 "iso": "PAK",
@@ -1382,7 +1390,7 @@
 ],
 "name": "K2",
 "line": "c_pak",
-"t_lab1": 427.352
+"t_lab1": 426.802
 },
 {
 "iso": "IND",
@@ -1395,7 +1403,7 @@
 ],
 "name": "Kangchenjunga",
 "line": "c_ind",
-"t_lab1": 439.235
+"t_lab1": 434.525
 },
 {
 "iso": "NPL",
@@ -1408,7 +1416,7 @@
 ],
 "name": "Everest",
 "line": "c_npl",
-"t_lab1": 452.93
+"t_lab1": 450.46
 },
 {
 "iso": "CHN",
@@ -1422,7 +1430,7 @@
 "name": "Everest",
 "line": "c_npl",
 "nolabel": true,
-"t_lab1": 452.93
+"t_lab1": 450.46
 },
 {
 "iso": "BTN",
@@ -1435,7 +1443,7 @@
 ],
 "name": "Gangkhar Puensum",
 "line": "c_btn",
-"t_lab1": 459.598
+"t_lab1": 458.808
 },
 {
 "iso": "MMR",
@@ -1448,7 +1456,7 @@
 ],
 "name": "Hkakabo Razi",
 "line": "c_mmr",
-"t_lab1": 463.788
+"t_lab1": 463.058
 },
 {
 "iso": "MNG",
@@ -1461,7 +1469,7 @@
 ],
 "name": "Khüiten",
 "line": "c_mng",
-"t_lab1": 467.801
+"t_lab1": 466.891
 },
 {
 "iso": "KOR",
@@ -1474,7 +1482,7 @@
 ],
 "name": "Hallasan",
 "line": "c_kor",
-"t_lab1": 473.158
+"t_lab1": 472.528
 },
 {
 "iso": "JPN",
@@ -1487,7 +1495,7 @@
 ],
 "name": "Monte Fuji",
 "line": "c_jpn",
-"t_lab1": 482.543
+"t_lab1": 481.693
 },
 {
 "iso": "PHL",
@@ -1500,7 +1508,7 @@
 ],
 "name": "Monte Apo",
 "line": "c_phl",
-"t_lab1": 486.658
+"t_lab1": 485.848
 },
 {
 "iso": "IDN",
@@ -1513,7 +1521,7 @@
 ],
 "name": "Puncak Jaya",
 "line": "c_idn",
-"t_lab1": 498.724
+"t_lab1": 493.874
 },
 {
 "iso": "MDV",
@@ -1526,7 +1534,11 @@
 ],
 "name": "Villingili",
 "line": "c_mdv",
-"t_lab1": 506.63
+"t_lab1": 504.4,
+"face": [
+73.15,
+-0.63
+]
 },
 {
 "iso": "MAR",
@@ -1539,7 +1551,7 @@
 ],
 "name": "Toubkal",
 "line": "c_mar",
-"t_lab1": 513.735
+"t_lab1": 511.125
 },
 {
 "iso": "DZA",
@@ -1552,7 +1564,7 @@
 ],
 "name": "Monte Tahat",
 "line": "c_dza",
-"t_lab1": 518.99
+"t_lab1": 518.28
 },
 {
 "iso": "EGY",
@@ -1565,7 +1577,7 @@
 ],
 "name": "Santa Catalina",
 "line": "c_egy",
-"t_lab1": 526.755
+"t_lab1": 526.425
 },
 {
 "iso": "NGA",
@@ -1578,7 +1590,7 @@
 ],
 "name": "Chappal Waddi",
 "line": "c_nga",
-"t_lab1": 531.035
+"t_lab1": 530.405
 },
 {
 "iso": "CMR",
@@ -1591,7 +1603,7 @@
 ],
 "name": "Monte Camerún",
 "line": "c_cmr",
-"t_lab1": 536.554
+"t_lab1": 535.804
 },
 {
 "iso": "ETH",
@@ -1604,7 +1616,7 @@
 ],
 "name": "Ras Dashen",
 "line": "c_eth",
-"t_lab1": 543.633
+"t_lab1": 539.783
 },
 {
 "iso": "UGA",
@@ -1617,7 +1629,7 @@
 ],
 "name": "Monte Stanley",
 "line": "c_uga",
-"t_lab1": 546.455
+"t_lab1": 545.865
 },
 {
 "iso": "COD",
@@ -1631,7 +1643,7 @@
 "name": "Monte Stanley",
 "line": "c_uga",
 "nolabel": true,
-"t_lab1": 546.455
+"t_lab1": 545.865
 },
 {
 "iso": "KEN",
@@ -1644,7 +1656,7 @@
 ],
 "name": "Monte Kenia",
 "line": "c_ken",
-"t_lab1": 553.465
+"t_lab1": 551.375
 },
 {
 "iso": "TZA",
@@ -1657,7 +1669,7 @@
 ],
 "name": "Kilimanjaro",
 "line": "c_tza",
-"t_lab1": 563.68
+"t_lab1": 562.81
 },
 {
 "iso": "MDG",
@@ -1670,7 +1682,7 @@
 ],
 "name": "Maromokotro",
 "line": "c_mdg",
-"t_lab1": 567.784
+"t_lab1": 566.914
 },
 {
 "iso": "ZAF",
@@ -1683,7 +1695,7 @@
 ],
 "name": "Mafadi",
 "line": "c_zaf",
-"t_lab1": 574.049
+"t_lab1": 571.279
 },
 {
 "iso": "LSO",
@@ -1696,7 +1708,7 @@
 ],
 "name": "Thabana Ntlenyana",
 "line": "c_lso",
-"t_lab1": 588.562
+"t_lab1": 582.452
 },
 {
 "iso": "AUS",
@@ -1709,7 +1721,7 @@
 ],
 "name": "Kosciuszko",
 "line": "c_aus",
-"t_lab1": 594.912
+"t_lab1": 593.962
 },
 {
 "iso": "NZL",
@@ -1722,7 +1734,7 @@
 ],
 "name": "Aoraki",
 "line": "c_nzl",
-"t_lab1": 600.351
+"t_lab1": 599.121
 },
 {
 "iso": "PNG",
@@ -1735,7 +1747,7 @@
 ],
 "name": "Monte Wilhelm",
 "line": "c_png",
-"t_lab1": 604.554
+"t_lab1": 603.924
 },
 {
 "iso": "FJI",
@@ -1748,7 +1760,7 @@
 ],
 "name": "Tomanivi",
 "line": "c_fji",
-"t_lab1": 608.225
+"t_lab1": 607.975
 }
 ],
 "bubbles": [
@@ -1933,8 +1945,12 @@
 "text": "¿Ya... ya está? ¿Eso es todo?",
 "t0": 500.3278004535148,
 "t1": 503.1002267573696,
-"side": "up",
-"dx": 0
+"side": "down",
+"dx": 260,
+"face": [
+73.15,
+-0.63
+]
 },
 {
 "iso": "TZA",
@@ -3256,26 +3272,26 @@
 {
 "t": 473.058,
 "ease": "smt",
-"lon": 137.045,
-"lat": 36.286,
-"R": 3600,
-"ox": 39.0,
-"oy": 162.2
+"lon": 135.131,
+"lat": 35.66,
+"R": 1771.1,
+"ox": -15.8,
+"oy": 67.3
 },
 {
 "t": 480.043,
 "ease": "smt",
-"lon": 137.045,
-"lat": 36.286,
-"R": 3600,
-"ox": 39.0,
-"oy": 162.2
+"lon": 135.131,
+"lat": 35.66,
+"R": 1771.1,
+"ox": -15.8,
+"oy": 67.3
 },
 {
 "t": 481.243,
 "ease": "smt",
-"lon": 130.052,
-"lat": 24.1525,
+"lon": 128.923,
+"lat": 23.508,
 "R": 560,
 "ox": 0,
 "oy": 60
@@ -3283,44 +3299,44 @@
 {
 "t": 482.443,
 "ease": "smt",
-"lon": 123.059,
-"lat": 12.019,
-"R": 2628.2,
-"ox": -8.1,
-"oy": 59.4
+"lon": 122.715,
+"lat": 11.356,
+"R": 2539.9,
+"ox": 35.3,
+"oy": 76.1
 },
 {
 "t": 485.328,
 "ease": "smt",
-"lon": 123.059,
-"lat": 12.019,
-"R": 2628.2,
-"ox": -8.1,
-"oy": 59.4
+"lon": 122.715,
+"lat": 11.356,
+"R": 2539.9,
+"ox": 35.3,
+"oy": 76.1
 },
 {
 "t": 486.558,
 "ease": "smt",
-"lon": 135.377,
-"lat": -3.681,
-"R": 3264.9,
-"ox": -33.1,
-"oy": 44.3
+"lon": 119.811,
+"lat": -3.105,
+"R": 1947.3,
+"ox": 52.6,
+"oy": 89.0
 },
 {
 "t": 493.354,
 "ease": "smt",
-"lon": 135.377,
-"lat": -3.681,
-"R": 3264.9,
-"ox": -33.1,
-"oy": 44.3
+"lon": 119.811,
+"lat": -3.105,
+"R": 1947.3,
+"ox": 52.6,
+"oy": 89.0
 },
 {
 "t": 495.989,
 "ease": "smt",
-"lon": 104.24000000000001,
-"lat": -2.145,
+"lon": 96.457,
+"lat": -1.857,
 "R": 560,
 "ox": 0,
 "oy": 60
@@ -3330,8 +3346,8 @@
 "ease": "smt",
 "lon": 73.103,
 "lat": -0.609,
-"R": 3600,
-"ox": -0.1,
+"R": 1500,
+"ox": -0.0,
 "oy": -2.5
 },
 {
@@ -3339,8 +3355,8 @@
 "ease": "smt",
 "lon": 73.103,
 "lat": -0.609,
-"R": 3600,
-"ox": -0.1,
+"R": 1500,
+"ox": -0.0,
 "oy": -2.5
 },
 {
