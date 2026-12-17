@@ -1,0 +1,132 @@
+{
+ "model": "eleven_v4",
+ "plain": true,
+ "lines": [
+  {
+   "id": "h1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[screaming, excited, flying, Spain Spanish accent] ¡Aquí cabe el mundo entero!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h1_2",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[screaming, excited, flying, Spain Spanish accent] ¡Aquí cabe el mundo entero!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h2_1",
+   "voice": "dlGxemPxFMTY7iXagmOj",
+   "text": "[deep voice, proud, shouting, Russian accent] ¿El mundo entero? ¡Empiezo yo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "h2_2",
+   "voice": "dlGxemPxFMTY7iXagmOj",
+   "text": "[deep voice, proud, shouting, Russian accent] ¿El mundo entero? ¡Empiezo yo!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_1",
+   "voice": "htFfPSZGJwjBv1CL0aMD",
+   "text": "[shy, apologetic, polite] Perdón... ¿puedo pasar?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a2_1",
+   "voice": "nZDJE2daaH0meWHbWbxh",
+   "text": "[cocky, loud, American accent] ¡Paso, que soy enorme!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a3_1",
+   "voice": "NDcVpQJv7Naa7ZKrqtEk",
+   "text": "[determined, shouting, Chinese accent] ¡China también cabe!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_1",
+   "voice": "HS7W0ly7cmPolP5WMyz9",
+   "text": "[laughing, party mood, shouting, Brazilian accent] ¡Y Brasil, bebé!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b2_1",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[shouting, cheerful, Australian accent] ¡No os olvidéis de Australia!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[excited, surprised, Spain Spanish accent] ¡Seis países y casi la mitad!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_1",
+   "voice": "qKiF0EEU7wtRm1G2mLMh",
+   "text": "[shouting, excited, Mexican accent] ¡Ahora todos los demás, güey!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c3_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[celebrating, laughing, Argentinian accent] ¡El mundo entero adentro, che!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c3_2",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[celebrating, laughing, Argentinian accent] ¡El mundo entero adentro, che!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d1_1",
+   "voice": "dlGxemPxFMTY7iXagmOj",
+   "text": "[confused, curious, Russian accent] ¿Y ese hueco de ahí?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d2_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[laughing, amazed, Spain Spanish accent] ¡Sobra sitio para otro Canadá!",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "d3_1",
+   "voice": "htFfPSZGJwjBv1CL0aMD",
+   "text": "[shy, then happy, polite] Perdón... ¿otra vez yo?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[curious, excited, Spain Spanish accent] ¿Y en Júpiter? ¿Cuántos caben?",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_2",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[curious, excited, Spain Spanish accent] ¿Y en Júpiter? ¿Cuántos caben?",
+   "language": "es",
+   "stability": 0.5
+  }
+ ]
+}
