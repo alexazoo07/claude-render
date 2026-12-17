@@ -1,0 +1,64 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.12,
+  "text": " Polonia, el bisonte europeo, el animal terrestre más pesado de Europa.",
+  "words": [
+   {
+    "w": " Polonia,",
+    "s": 0.0,
+    "e": 0.84
+   },
+   {
+    "w": " el",
+    "s": 1.14,
+    "e": 1.26
+   },
+   {
+    "w": " bisonte",
+    "s": 1.26,
+    "e": 1.72
+   },
+   {
+    "w": " europeo,",
+    "s": 1.72,
+    "e": 2.44
+   },
+   {
+    "w": " el",
+    "s": 2.7,
+    "e": 2.8
+   },
+   {
+    "w": " animal",
+    "s": 2.8,
+    "e": 3.1
+   },
+   {
+    "w": " terrestre",
+    "s": 3.1,
+    "e": 3.76
+   },
+   {
+    "w": " más",
+    "s": 3.76,
+    "e": 4.12
+   },
+   {
+    "w": " pesado",
+    "s": 4.12,
+    "e": 4.66
+   },
+   {
+    "w": " de",
+    "s": 4.66,
+    "e": 4.92
+   },
+   {
+    "w": " Europa.",
+    "s": 4.92,
+    "e": 5.12
+   }
+  ]
+ }
+]

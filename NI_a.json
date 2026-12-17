@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.22,
+  "text": " Nicaragua, El Guardabarranco.",
+  "words": [
+   {
+    "w": " Nicaragua,",
+    "s": 0.0,
+    "e": 0.88
+   },
+   {
+    "w": " El",
+    "s": 1.3,
+    "e": 1.44
+   },
+   {
+    "w": " Guardabarranco.",
+    "s": 1.44,
+    "e": 2.22
+   }
+  ]
+ }
+]

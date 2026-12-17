@@ -1,0 +1,79 @@
+[
+ {
+  "start": 0.0,
+  "end": 7.08,
+  "text": " 200 kilos desapareció de la naturaleza el siglo pasado sólo quedan descendientes en zoológicos",
+  "words": [
+   {
+    "w": " 200",
+    "s": 0.0,
+    "e": 0.74
+   },
+   {
+    "w": " kilos",
+    "s": 0.74,
+    "e": 1.56
+   },
+   {
+    "w": " desapareció",
+    "s": 1.56,
+    "e": 2.62
+   },
+   {
+    "w": " de",
+    "s": 2.62,
+    "e": 2.78
+   },
+   {
+    "w": " la",
+    "s": 2.78,
+    "e": 3.0
+   },
+   {
+    "w": " naturaleza",
+    "s": 3.0,
+    "e": 3.52
+   },
+   {
+    "w": " el",
+    "s": 3.52,
+    "e": 3.72
+   },
+   {
+    "w": " siglo",
+    "s": 3.72,
+    "e": 3.98
+   },
+   {
+    "w": " pasado",
+    "s": 3.98,
+    "e": 4.6
+   },
+   {
+    "w": " sólo",
+    "s": 4.6,
+    "e": 5.1
+   },
+   {
+    "w": " quedan",
+    "s": 5.1,
+    "e": 5.48
+   },
+   {
+    "w": " descendientes",
+    "s": 5.48,
+    "e": 6.14
+   },
+   {
+    "w": " en",
+    "s": 6.14,
+    "e": 6.42
+   },
+   {
+    "w": " zoológicos",
+    "s": 6.42,
+    "e": 7.08
+   }
+  ]
+ }
+]

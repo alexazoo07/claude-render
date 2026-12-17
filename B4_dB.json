@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.9,
+  "text": " solo estaba calentando.",
+  "words": [
+   {
+    "w": " solo",
+    "s": 0.0,
+    "e": 0.6
+   },
+   {
+    "w": " estaba",
+    "s": 0.6,
+    "e": 1.12
+   },
+   {
+    "w": " calentando.",
+    "s": 1.12,
+    "e": 1.9
+   }
+  ]
+ }
+]

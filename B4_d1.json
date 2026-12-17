@@ -1,0 +1,54 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.7,
+  "text": " carrera sudáfrica contra marruecos la gacela contra el león",
+  "words": [
+   {
+    "w": " carrera",
+    "s": 0.0,
+    "e": 0.92
+   },
+   {
+    "w": " sudáfrica",
+    "s": 0.92,
+    "e": 1.64
+   },
+   {
+    "w": " contra",
+    "s": 1.64,
+    "e": 1.96
+   },
+   {
+    "w": " marruecos",
+    "s": 1.96,
+    "e": 2.82
+   },
+   {
+    "w": " la",
+    "s": 2.82,
+    "e": 3.26
+   },
+   {
+    "w": " gacela",
+    "s": 3.26,
+    "e": 3.8
+   },
+   {
+    "w": " contra",
+    "s": 3.8,
+    "e": 4.16
+   },
+   {
+    "w": " el",
+    "s": 4.16,
+    "e": 4.4
+   },
+   {
+    "w": " león",
+    "s": 4.4,
+    "e": 4.7
+   }
+  ]
+ }
+]

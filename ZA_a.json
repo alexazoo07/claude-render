@@ -1,0 +1,39 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.56,
+  "text": " Sudáfrica, el Springbok, una gacela saltarina.",
+  "words": [
+   {
+    "w": " Sudáfrica,",
+    "s": 0.0,
+    "e": 0.88
+   },
+   {
+    "w": " el",
+    "s": 1.2,
+    "e": 1.38
+   },
+   {
+    "w": " Springbok,",
+    "s": 1.38,
+    "e": 1.98
+   },
+   {
+    "w": " una",
+    "s": 2.44,
+    "e": 2.62
+   },
+   {
+    "w": " gacela",
+    "s": 2.62,
+    "e": 3.06
+   },
+   {
+    "w": " saltarina.",
+    "s": 3.06,
+    "e": 3.56
+   }
+  ]
+ }
+]

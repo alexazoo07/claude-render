@@ -1,0 +1,24 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.96,
+  "text": " Venezuela, El Turpial.",
+  "words": [
+   {
+    "w": " Venezuela,",
+    "s": 0.0,
+    "e": 0.72
+   },
+   {
+    "w": " El",
+    "s": 1.34,
+    "e": 1.46
+   },
+   {
+    "w": " Turpial.",
+    "s": 1.46,
+    "e": 1.96
+   }
+  ]
+ }
+]

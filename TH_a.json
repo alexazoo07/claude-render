@@ -1,0 +1,29 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.52,
+  "text": " Tailandia, el elefante asiático.",
+  "words": [
+   {
+    "w": " Tailandia,",
+    "s": 0.0,
+    "e": 0.9
+   },
+   {
+    "w": " el",
+    "s": 1.28,
+    "e": 1.38
+   },
+   {
+    "w": " elefante",
+    "s": 1.38,
+    "e": 1.98
+   },
+   {
+    "w": " asiático.",
+    "s": 1.98,
+    "e": 2.52
+   }
+  ]
+ }
+]
