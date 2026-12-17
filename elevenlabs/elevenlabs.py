@@ -107,12 +107,15 @@ def tts(job_path):
             try: req('POST', f"/v1/voices/add/{ln['owner']}/{ln['voice']}", {'new_name': ln.get('name', ln['voice'])[:40]})
             except Exception as e: print('add voice (maybe already added)', ln['voice'])
         if job.get('plain'):
-            audio = None
-            for vid in [ln['voice']] + ln.get('fallback', []):
-                for b3 in (dict(body), {k: v for k, v in body.items() if k != 'language_code'}):
-                    try: audio = raw(f"/v1/text-to-speech/{vid}?output_format=mp3_44100_192", b3); break
-                    except Exception as e: print('plain failed', ln['id'], vid, e)
-                if audio: break
+            # nunca cambia de voz: si hay 429/5xx espera y repite la MISMA voz
+            audio = None; import time
+            for att in range(14):
+                try: audio = raw(f"/v1/text-to-speech/{ln['voice']}?output_format=mp3_44100_192", body); break
+                except urllib.error.HTTPError as e:
+                    msg = e.read()[:300].decode('utf8', 'replace'); print('plain failed', ln['id'], ln['voice'], e.code, msg, flush=True)
+                    if e.code in (429, 500, 502, 503, 504): time.sleep(min(60, 6 + att * 5)); continue
+                    break
+                except Exception as e: print('net', ln['id'], e, flush=True); time.sleep(10)
             if not audio: print('SKIPPED', ln['id']); continue
             if job.get('isolate'):
                 open(f"{OUT}/{ln['id']}_raw.mp3", 'wb').write(audio)

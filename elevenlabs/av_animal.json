@@ -1,0 +1,1252 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "HK_1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Y si cada país se convirtiera en su animal nacional?",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HK_2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España, un toro.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HK_3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "China, un panda.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HK_4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Australia, un canguro.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HK_5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Escocia... un unicornio. Va en serio.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HK_c",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "¿Algún problema?",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "HK_6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuarenta y cinco países, cuarenta y cinco animales. Y al final, todos juntos, a tamaño real.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B1_intro",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Primera parada: de México al Caribe. Aquí mandan los pájaros.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "MX_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "México: el águila real, la misma que se come una serpiente en su escudo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "MX_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pesa seis kilos, y en picado supera los doscientos cuarenta kilómetros por hora.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "MX_c",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Órale, ya tengo alas!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "US_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Estados Unidos: el águila calva.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "US_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y es ave nacional desde hace nada: la ley se firmó en diciembre de dos mil veinticuatro.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "US_c",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "¡Yo pensaba que ya lo era!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "CA_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Canadá... un castor.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CA_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Treinta kilos de roedor. Y una de sus presas es tan grande que se ve desde el espacio.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CA_c",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "Perdón, estoy en obras.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "GT_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Guatemala: el quetzal. Hasta su moneda se llama así.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GT_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pesa doscientos gramos, y la cola del macho puede medir casi un metro.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GT_c",
+"voice": "hsPqKgfWI5YayyFu0nuN",
+"text": "¡Mirá qué cola, vos!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "SV_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El Salvador: el torogoz.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SV_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Sesenta y cinco gramos, y una cola con dos raquetas que mueve como un péndulo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SV_c",
+"voice": "9ZVfdvBemUaGEWZgCiv0",
+"text": "¡Tic, tac, tic, tac!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "NI_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Nicaragua: el guardabarranco.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NI_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Te suena? Es exactamente la misma especie que el torogoz. Dos países, un solo pájaro.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NI_c",
+"voice": "7QXA3lh7d25G1SzsIJdv",
+"text": "¡Oye, que ese pájaro es mío!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "HN_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Honduras: el venado cola blanca.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HN_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Hasta ciento treinta kilos. Y cuando se asusta, levanta la cola como una bandera blanca.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "HN_c",
+"voice": "uc1bP8ode9kpUoLa3zdR",
+"text": "¡No me rindo, solo aviso!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "CR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Costa Rica: el perezoso, símbolo nacional desde dos mil veintiuno.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Baja del árbol más o menos una vez por semana... solo para ir al baño.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CR_c",
+"voice": "lwj51hDCMKjaHKMJZirf",
+"text": "Pura... vida...",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "PA_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Panamá: el águila arpía.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PA_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Nueve kilos, y unas garras tan largas como las de un oso.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PA_c",
+"voice": "STFMZniNPVEtF1Ug6b81",
+"text": "¿Alguien dijo pollo?",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "CU_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuba: el tocororo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CU_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Azul, blanco y rojo. Los mismos colores que la bandera cubana.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CU_c",
+"voice": "P5oKQC0uccAVbhCpX8GX",
+"text": "¡Voy vestido de patria, asere!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "DO_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "República Dominicana: la cigua palmera.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "DO_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuarenta y cinco gramos, y construye edificios: nidos gigantes para varias parejas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "DO_c",
+"voice": "9ntP1t8nQlNzqDRvAwtk",
+"text": "¡Yo vivo en un condominio!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "PR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Puerto Rico: el coquí. No es oficial, pero pregúntale a cualquier boricua.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Una rana de tres gramos que canta a casi cien decibelios. Como una moto.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PR_c",
+"voice": "1hB7zCGWj11SeMuBseeI",
+"text": "¡Co-quí! ¡Co-quí!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B1_d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Duelo de águilas! México contra Estados Unidos, en picado.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B1_d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Gana México: doscientos cuarenta por hora, contra ciento sesenta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B1_dA",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Y sin despeinarme!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B1_dB",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "Quiero la revancha.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B1_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El más pesado del bloque: el venado de Honduras. Y ojo, que el castor pesa más que todas las águilas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B2_intro",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Segunda parada: Sudamérica, de los Andes a la selva.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CO_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Colombia: el cóndor de los Andes.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CO_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Quince kilos y tres metros de ala a ala. Puede volar cinco horas sin aletear ni una vez.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CO_c",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "¡Qué chimba de vuelo!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "EC_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ecuador: otra vez el cóndor, que también corona su escudo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "EC_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y es de los pájaros que más viven: puede pasar de los setenta años.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "EC_c",
+"voice": "pUMGuUt2CdIr0gdKAupW",
+"text": "¡Ñaño, vamos vestidos igual!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "VE_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Venezuela: el turpial.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "VE_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Setenta gramos de cara dura: en vez de hacer su nido, se queda con el de otro.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "VE_c",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "¡Epa, que estaba vacío!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "PE_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Perú: la vicuña. Está en su escudo y en sus monedas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PE_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cincuenta kilos, y una de las lanas más finas y más caras del mundo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PE_c",
+"voice": "rf1sPkRymUVJ1nQTuNAm",
+"text": "¡No me toques el abrigo, causa!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "BO_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Bolivia: la llama.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "BO_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Hasta ciento cincuenta kilos. Y si se enfada... escupe.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "BO_c",
+"voice": "M7K7PORtDHQ4jggWnT0E",
+"text": "¡Cuidado, que apunto bien!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "BR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Brasil: el jaguar.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "BR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ciento cincuenta kilos, y una mordida que atraviesa el caparazón de una tortuga.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "BR_c",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "¡Aquí el rey de la selva soy yo!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "PY_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Paraguay: el pájaro campana, ave nacional por ley.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PY_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Doscientos gramos, y su canto suena como un martillo golpeando metal.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PY_c",
+"voice": "TTfJ6x7olNX5yvlMWLyu",
+"text": "¡Tan! ¡Tan! ¡Tan!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "UY_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Uruguay: el tero, que también da nombre a su selección de rugby.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "UY_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Trescientos gramos de mal genio: si te acercas a su nido, se lanza a por ti.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "UY_c",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "¡Salí de acá, bo!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "CL_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Chile: el huemul, el ciervo que aparece en su escudo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CL_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Noventa kilos. Y está en peligro: se calcula que quedan unos dos mil.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CL_c",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "¡Cuídenme, po!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "AR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Argentina: el hornero, elegido en una encuesta a niños de escuela hace casi un siglo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "AR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cincuenta gramos, y se construye una casa de barro con forma de horno.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "AR_c",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡Techo propio, che!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B2_d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡El clásico! Argentina contra Brasil, en la balanza.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B2_d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Harían falta tres mil horneros para pesar lo mismo que un jaguar.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B2_dA",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡Pero la casa es mía!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B2_dB",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"text": "Eso no es un rival, es un aperitivo.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B2_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Arriba hay empate: la llama y el jaguar, ciento cincuenta kilos cada uno.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B3_intro",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Tercera parada: Europa. Y aquí hay uno que ni siquiera existe.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "ES_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España: el toro.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "ES_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Seiscientos kilos. Y el rojo ni lo distingue: lo que le enfada es el movimiento.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "ES_c",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Olé yo!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "PT_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Portugal: el gallo de Barcelos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PT_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuenta la leyenda que un gallo ya asado se levantó y cantó para salvar a un inocente.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PT_c",
+"voice": "rBqbBncz61jpuaOTI1GW",
+"text": "¡Y yo que ya estaba en el plato!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "FR_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Francia: el gallo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "FR_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Viene de un juego de palabras: en latín, gallus significaba gallo... y también galo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "FR_c",
+"voice": "wF7p6L9pwDvZVDoqbRiE",
+"text": "¡Quiquiriquí! Pero con estilo.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "GB_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Reino Unido tiene al león... pero Escocia eligió al unicornio. Sí, en serio.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GB_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Lleva siglos en su escudo. Un animal nacional que no existe.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "GB_c",
+"voice": "QW8xa5nSkGnjOweizoJ3",
+"text": "¡Shhh! Que no se entere.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "DE_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Alemania: el águila.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "DE_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "A la de su Parlamento la llaman, de broma, la gallina gorda. Por lo redonda que es.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "DE_c",
+"voice": "YYSDvkDDnQXWMDjhmB8P",
+"text": "¡No estoy gorda, es el plumaje!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "IT_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Italia: el lobo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "IT_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Treinta y cinco kilos. Según la leyenda, una loba crio a los fundadores de Roma.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "IT_c",
+"voice": "OFrdGXwCzoE56a9sp1fk",
+"text": "¡Mamma mia, qué hambre!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "PL_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Polonia: el bisonte europeo, el animal terrestre más pesado de Europa.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PL_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Hasta novecientos kilos. Se extinguió en libertad hace un siglo... y lo trajeron de vuelta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PL_c",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "¡He vuelto!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "NO_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Noruega: el alce.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NO_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Quinientos kilos sobre patas de zancudo. Y encima, nada como un campeón.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NO_c",
+"voice": "0cheeVA5B3Cv6DGq65cT",
+"text": "¡El agua está buenísima!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "RU_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Rusia: el oso.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "RU_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Quinientos kilos, y aun así corre a cincuenta kilómetros por hora.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "RU_c",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "Hola, amigo. ¿Tienes miel?",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B3_d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Duelo de pesos pesados! España contra Polonia, a la balanza.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B3_d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Gana Polonia: el bisonte le saca trescientos kilos al toro.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B3_dA",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Pero yo tengo más arte!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B3_dB",
+"voice": "xuWkhjhJVDpt7iU0oRDd",
+"text": "Y yo, más cuello.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B3_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Los pesos pesados de Europa: bisonte, toro... y empate entre el alce y el oso.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B4_intro",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuarta parada: África y Oriente Medio.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "MA_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Marruecos: el león del Atlas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "MA_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Doscientos kilos. Desapareció de la naturaleza el siglo pasado: solo quedan descendientes en zoológicos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "MA_c",
+"voice": "A9ATTqUUQ6GHu0coCz8t",
+"text": "¡Por eso mi selección lleva mi nombre!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "ZA_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Sudáfrica: el springbok, una gacela saltarina.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "ZA_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuarenta kilos, y corre a casi noventa kilómetros por hora.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "ZA_c",
+"voice": "JbAJPrBwqw2dm8hxfklG",
+"text": "¡A que no me pillas!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "SA_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Arabia Saudí: el dromedario.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SA_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Seiscientos kilos. Y puede beberse más de cien litros de agua de una sentada.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SA_c",
+"voice": "IES4nrmZdUBHByLBde0P",
+"text": "La joroba es grasa, no agua.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "QA_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Catar: el órix árabe.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "QA_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Setenta kilos. Se extinguió en libertad en los años setenta... y hoy vuelve a correr por el desierto.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "QA_c",
+"voice": "6ZDFxWiAykFxCoe683WK",
+"text": "Dicen que soy medio unicornio.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "MU_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Mauricio: el dodo. Su animal nacional... ya no existe.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "MU_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pesaba unos quince kilos, no volaba, y desapareció en el siglo diecisiete.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "MU_c",
+"voice": "VDgmHvDX3FGlfm5y206M",
+"text": "Yo era muy simpático.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B4_d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Carrera! Sudáfrica contra Marruecos. La gacela contra el león.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B4_d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Se salva por los pelos! Ochenta y ocho por hora, contra ochenta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B4_dA",
+"voice": "JbAJPrBwqw2dm8hxfklG",
+"text": "¡Hoy no hay cena!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B4_dB",
+"voice": "A9ATTqUUQ6GHu0coCz8t",
+"text": "Solo estaba calentando.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B4_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El dromedario gana de calle: pesa el triple que el león.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B5_intro",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Última parada: Asia y Oceanía. Aquí están los más grandes... y los más raros.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "IN_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "India: el tigre de Bengala.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "IN_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Doscientos cincuenta kilos. Y sus rayas son como huellas dactilares: no hay dos iguales.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "IN_c",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "¡A mí nadie me copia!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "CN_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "China: el panda.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CN_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ciento veinte kilos, y pasa unas doce horas al día comiendo bambú.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CN_c",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "Estoy ocupado. Comiendo.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "JP_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Japón: el faisán verde.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "JP_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Un kilo de pájaro que, según la tradición, avisa de los terremotos antes de que lleguen.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "JP_c",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "¡Todos quietos!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "KP_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Corea del Norte: el Chollima, un caballo con alas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "KP_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Según la leyenda, recorre cuatrocientos kilómetros al día, y nadie puede montarlo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "KP_c",
+"voice": "DXmaqevHBKl3Emj5cBp1",
+"text": "Es totalmente real.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "PK_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pakistán: el markhor, la cabra de los cuernos de sacacorchos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PK_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cien kilos, y unos cuernos que pueden pasar del metro y medio.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "PK_c",
+"voice": "ztwZnGFc2Casuvd49Dzj",
+"text": "¡Son naturales, eh!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "ID_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Indonesia: el dragón de Komodo, el lagarto más grande del mundo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "ID_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Noventa kilos, casi tres metros... y un mordisco con veneno.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "ID_c",
+"voice": "gUzzwyvvop8GQmnl2Akf",
+"text": "¿Un abrazo?",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "TH_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Tailandia: el elefante asiático.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "TH_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cuatro mil kilos. Durante casi cien años salió hasta en su bandera.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "TH_c",
+"voice": "Vrq36tpCdncMhfG4OA3m",
+"text": "¿Quién me quitó de la bandera?",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "AU_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Australia: el canguro rojo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "AU_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ochenta y cinco kilos que saltan a más de cincuenta por hora. Y apenas puede ir marcha atrás.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "AU_c",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"text": "¡Siempre hacia delante, amigo!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "NZ_a",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Nueva Zelanda: el kiwi.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NZ_b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Tres kilos, no vuela, y pone uno de los huevos más grandes del mundo para su tamaño.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "NZ_c",
+"voice": "erjfZbWOeOlXoejyglLN",
+"text": "¡Ni me hables del huevo!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B5_d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Último duelo! India contra Tailandia, a la balanza.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B5_d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Un solo elefante pesa como dieciséis tigres.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "B5_dA",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "¡Que me aplasta!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B5_dB",
+"voice": "Vrq36tpCdncMhfG4OA3m",
+"text": "Perdón, no te había visto.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "B5_r",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y el campeón absoluto es Tailandia. Nadie se le acerca.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SK_1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y ahora, todos juntos: cuarenta y cinco animales, a tamaño real, del más ligero al más pesado.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SK_2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Abre el desfile el coquí de Puerto Rico. Cabe encima de una moneda.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SK_3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "A partir de aquí, mejor no acercarse: todos estos ya pesan más que tú.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SK_4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y cierra el elefante de Tailandia: pesa lo mismo que más de un millón de coquíes.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "SK_5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y fuera de concurso... los dos que no existen.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "CL_q",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Cuál te ha tocado a ti?",
+"language": "es",
+"stability": 0.5
+}
+]
+}

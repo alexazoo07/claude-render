@@ -18,8 +18,10 @@ jobs:
           ELEVENLABS_API_KEY: ${{ inputs.cuenta == '1' && secrets.ELEVENLABS_API_KEY || secrets.ELEVENLABS_API_KEY_2 }}
         run: python3 elevenlabs/elevenlabs.py ${{ inputs.mode }} ${{ inputs.job }}
       - uses: actions/upload-artifact@v4
-        with: { name: 'el_${{ inputs.tag }}', path: out, retention-days: 5 }
+        if: always()
+        with: { name: 'el_${{ inputs.tag }}', path: out, retention-days: 90 }
       - name: Push result to branch elevenlabs-out
+        if: always()
         run: |
           mkdir -p /tmp/res && cp -r out /tmp/res/${{ inputs.tag }}
           git config user.name render-bot && git config user.email render-bot@users.noreply.github.com

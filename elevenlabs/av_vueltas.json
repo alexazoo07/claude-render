@@ -1,0 +1,825 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "g1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Cuántas veces puede tu país rodear la Tierra?",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "g2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Dar la vuelta al planeta son cuarenta mil setenta y cinco kilómetros. Y hoy vamos a atarlo con países, hasta dejarlo como un ovillo.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "g3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Antes de empezar, apuesta: ¿cuántas vueltas daría el tuyo? ¿Ninguna? ¿Una? ¿Cien? Escríbelo en los comentarios, y al final lo comprobamos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "g4",
+"voice": "iV6xDQ4wcM3ZcXDx30GB",
+"text": "¿Cien? ¡Que tengo cosquillas!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "r1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "La regla es muy fácil: cada país se convierte en una cuerda. Si los dos extremos se tocan, ha dado la vuelta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "r2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y si se queda corto... no cuenta. Pero en cada ronda, la cuerda cambia.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda uno: en línea recta. Medimos cada país de punta a punta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España: mil ochenta y un kilómetros. Ni un tres por ciento.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a1c",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Pues yo me veía más largo!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "a2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "México: tres mil trescientos sesenta y cinco. Un ocho por ciento.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a2c",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¿Nomás eso? ¡Vuelve a medir!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "a3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Argentina, de norte a sur: tres mil seiscientos noventa y nueve. Un nueve.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Chile, el más flaquito: cuatro mil doscientos setenta y seis. Casi un once.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a4c",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "¡Pero qué largo soy, po!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "a5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Brasil le gana por los pelos: cuatro mil trescientos noventa y nueve.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Canadá: cinco mil quinientos cuarenta y nueve.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Rusia, el más largo del mundo: ocho mil setenta y cinco... y solo llega a una quinta parte.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a7c",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "Necesito cuatro primos.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "a8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Para cerrar la vuelta harían falta cinco Rusias en fila...",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "...diez Chiles... doce Méxicos... o treinta y siete Españas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a10",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Resultado de la ronda uno: en línea recta, no lo consigue nadie. Cero países.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "a11",
+"voice": "iV6xDQ4wcM3ZcXDx30GB",
+"text": "¿Eso es todo? Ni me he enterado.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "b0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda dos: la costa. Estiramos toda la orilla de cada país, con sus playas, sus cabos y sus islas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España sube a cuatro mil novecientos sesenta y cuatro. Un doce por ciento.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b1c",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Y qué playas, oye!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "b2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "México: nueve mil trescientos treinta. Casi un cuarto de vuelta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Reino Unido, con todas sus islas: doce mil cuatrocientos veintinueve.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Australia, una isla gigante: veinticinco mil setecientos sesenta. Más de media vuelta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b4c",
+"voice": "dSX8MUEljgxrFygPwhF5",
+"text": "¡Casi, amigo, casi!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "b5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Concurso: solo uno de estos tres da la vuelta entera. ¿Rusia, Filipinas o Indonesia? Tienes cinco segundos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Primero, Rusia: treinta y siete mil seiscientos cincuenta y tres. ¡Se queda a dos mil cuatrocientos kilómetros!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b6c",
+"voice": "fawH90GsqqfRlrMoVpk5",
+"text": "¡Traigan más costa!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "b7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Filipinas, con más de siete mil islas: treinta y seis mil doscientos ochenta y nueve. ¡Tampoco!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "E Indonesia... cincuenta y cuatro mil setecientos dieciséis. ¡Da la vuelta! Y le sobra un tercio.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b8c",
+"voice": "gUzzwyvvop8GQmnl2Akf",
+"text": "¡Todas mis islas suman!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "b9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Noruega, con todos sus fiordos: ochenta y tres mil doscientos ochenta y uno. ¡Dos vueltas!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b9c",
+"voice": "0cheeVA5B3Cv6DGq65cT",
+"text": "Los fiordos engañan mucho.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "b10",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y el rey de la costa, Canadá: doscientos dos mil ochenta kilómetros. ¡Cinco vueltas!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "b10c",
+"voice": "SIpDYvpsUzCaJ0WmnSA8",
+"text": "Perdón... ¿aprieta mucho?",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "b11",
+"voice": "iV6xDQ4wcM3ZcXDx30GB",
+"text": "¡Me estás dejando sin cintura!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "b12",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En todo el mundo, solo tres países dan la vuelta con su costa.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda tres: de la mano. Todos los habitantes de un país en fila, un metro y medio por persona.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Uruguay, tres millones y pico: un trece por ciento de la vuelta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c1c",
+"voice": "5da4nOCHLuswM3TyAUSo",
+"text": "Somos pocos, pero bien agarrados.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "c2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Chile, casi veinte millones: se queda en tres cuartos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c2c",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"text": "¡Pucha, por poquito!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "c3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Venezuela, veintiocho millones... ¡justo! Una vuelta, y sobra un poquito.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c3c",
+"voice": "6SWw02PF6uT1nNAXGqB8",
+"text": "¡Epa! ¡Que nadie se suelte!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "c4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Perú: una vuelta y cuarto.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Argentina: una coma siete.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España: una coma ocho.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Colombia, por delante de las dos: casi dos vueltas enteras.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c7c",
+"voice": "FA1FBP9TKxnBiw45fHmS",
+"text": "¡Más apretaditos, parce!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "c8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "México, casi ciento treinta millones: ¡casi cinco vueltas!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c8c",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Échenle ganas, que ya casi!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "c9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Y si se da la mano todo el mundo hispano? Veinte países juntos... ¡casi dieciocho vueltas!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c10",
+"voice": "iV6xDQ4wcM3ZcXDx30GB",
+"text": "¡Ay, qué abrazo más bonito!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "c11",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Pero los reyes son dos. China: cincuenta y tres vueltas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c12",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "E India, por muy poco... ¡casi cincuenta y cuatro!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "c12c",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "Pido recuento.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "d0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda cuatro: la despensa. Ponemos en fila la comida favorita de cada país.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "d1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España produce cuarenta y siete millones de jamones al año. En fila... ¡le faltan dos mil y pico kilómetros!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "d1c",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Que alguien traiga más jamón!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "d2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "México, con las tortillas que se come en un solo día: casi tres vueltas. ¡En un día!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "d2c",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Y eso sin contar los tacos!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "d3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Argentina, con los alfajores de un año: seis vueltas y media.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "d3c",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¡Y me comí dos mientras medían!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "d4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y Francia, con seis mil millones de baguettes al año... ¡noventa y siete vueltas!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "d5",
+"voice": "iV6xDQ4wcM3ZcXDx30GB",
+"text": "Mmm... huelo a panadería.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "e0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda cinco: las vías del tren. Y aquí votas tú: ¿da la vuelta, sí o no?",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "e1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Empezamos por España. ¿Sí o no?",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "e1b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "No. Dieciséis mil kilómetros: un cuarenta por ciento.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "e2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "India, la de los trenes llenísimos. ¿Sí o no?",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "e2b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Sí! Setenta mil: una vuelta y tres cuartos.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "e2c",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "¡Suban, que cabe uno más!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "e3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Alemania, famosa por sus trenes. ¿Sí o no?",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "e3b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Treinta y nueve mil setecientos setenta y tres... ¡No! ¡Por trescientos dos kilómetros!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "e3c",
+"voice": "YYSDvkDDnQXWMDjhmB8P",
+"text": "¡Seguro que es un retraso!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "e4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "China, la reina de la alta velocidad. ¿Sí o no?",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "e4b",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¡Sí, y cuatro veces!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "e5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y la red más larga del mundo: Estados Unidos. Cinco vueltas y media.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f0",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y ahora, la ronda final: la que responde a la pregunta. Si te está gustando, dale a me gusta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f0t",
+"voice": "iV6xDQ4wcM3ZcXDx30GB",
+"text": "Sí, dale, a ver si así me aflojan la cuerda.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "f1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ronda final: las carreteras. Todas las de cada país, una detrás de otra. De menos a más.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El Vaticano: nueve kilómetros. Ni se ve.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f2c",
+"voice": "G0q9AYE8QsarSbMtaIEu",
+"text": "Nosotros vamos a pie.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "f3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "El Salvador: casi un cuarto de vuelta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Guatemala: un cuarenta y cuatro por ciento.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "República Dominicana: casi media vuelta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Ecuador... ¡da la vuelta! Cuarenta y tres mil kilómetros.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f6c",
+"voice": "pUMGuUt2CdIr0gdKAupW",
+"text": "¡Y justo por la mitad del mundo, ñaño!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "f7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Uruguay: casi dos vueltas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Chile: dos vueltas, y sobra.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f9",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Perú: cuatro vueltas y pico.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f10",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Colombia: cinco.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f11",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Argentina: ¡seis!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f11c",
+"voice": "jbWMqMKDKL7X0v1DXTHH",
+"text": "¿Paramos a tomar unos mates?",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "f12",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y ahora agárrate, que llega España: seiscientos ochenta y tres mil kilómetros. ¡Diecisiete vueltas!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f12c",
+"voice": "j1FA2WmkBpQd2hSw1caE",
+"text": "¡Y todas con rotonda!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "f13",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "México: casi veintiuna.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f13c",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "¡Y con todos los topes!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "f14",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Japón: treinta.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f15",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Brasil: ¡casi cincuenta!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f16",
+"voice": "iV6xDQ4wcM3ZcXDx30GB",
+"text": "No... puedo... respirar.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "f17",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "China: cinco millones y medio de kilómetros. Ciento treinta y siete vueltas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f18",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y quedan dos: Estados Unidos e India. ¿Quién gana?",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f19",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Estados Unidos: ciento sesenta y cuatro vueltas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f19c",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "¡Nadie me gana en autopistas!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "f20",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "E India... ¡ciento sesenta y siete!",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f20c",
+"voice": "pnoafjwb2T2zx4YYE60H",
+"text": "Por tres vueltas, amigo.",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "f21",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "La respuesta: el país que más veces rodea la Tierra es India. Ciento sesenta y siete veces.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "f22",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Y el tuyo? Busca los kilómetros de sus carreteras y divídelos entre cuarenta mil. ¿Acertaste tu apuesta?",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "h1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Una última cosa. Si juntamos todas las carreteras del mundo, salen mil seiscientas quince vueltas.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "h2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Con eso llegaríamos a la Luna... ciento sesenta y ocho veces.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "h3",
+"voice": "iFhPOZcajR7W3sDL39qJ",
+"text": "¡A mí no me enredéis!",
+"language": "es",
+"stability": 0.3
+},
+{
+"id": "h4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Y al Sol? No llegaríamos ni a la mitad. ¿Quieres verlo? Escribe Sol en los comentarios.",
+"language": "es",
+"stability": 0.5
+},
+{
+"id": "h5",
+"voice": "iV6xDQ4wcM3ZcXDx30GB",
+"text": "Vale, pero antes... ¿quién me desata?",
+"language": "es",
+"stability": 0.3
+}
+]
+}
