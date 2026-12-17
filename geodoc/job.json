@@ -1,1 +1,1 @@
-{"project": "mont", "mode": "script", "args": "mont_info.py", "cuenta": "2", "id": "mont-info1"}
+{"project": "mont", "mode": "script", "args": "mont_voces.py qt/voices_mont1.json mont1", "cuenta": "2", "id": "mont-v1"}

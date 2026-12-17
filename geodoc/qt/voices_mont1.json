@@ -1,0 +1,118 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "n1",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "¿Y si cada país fuera tan alto como su montaña más alta?",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "n2",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Cada país se levanta hasta la altura de su techo. Vamos a recorrer medio mundo... y empezamos por Sudamérica, donde viven los gigantes.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "n3",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Argentina se dispara: seis mil novecientos sesenta y un metros. El Aconcagua, la montaña más alta del planeta fuera de Asia.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_arg",
+"voice": "QK4xDwo9ESPHA4JNUpX3",
+"owner": "c6f68092886bf0a8789a060049e645ea8b1fedd862cc9bc81a674a717a91eb92",
+"name": "k_arg",
+"text": "¡Miren, che! ¡Desde acá arriba veo hasta Brasil!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "n4",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Chile se queda a un paso: seis mil ochocientos noventa y tres metros, con el Ojos del Salado... el volcán más alto del mundo.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_chl",
+"voice": "ClNifCEVq1smkl4M3aTk",
+"owner": "6a293afcea2392ba30f4ff6fc8b488d8ac4a29bfacd75a65372655e642b32029",
+"name": "k_chl",
+"text": "Sesenta y ocho metros más bajo... ¡pero el volcán es mío, po!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "n5",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Perú sube hasta seis mil setecientos sesenta y ocho metros, con el Huascarán: la montaña más alta de todo el trópico.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_per",
+"voice": "I9uZPOVoQkQEhHPStmJz",
+"owner": "SHARED",
+"name": "k_per",
+"text": "¡Asu mare, qué tal vista, causa!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "n6",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Bolivia: seis mil quinientos cuarenta y dos, con el nevado Sajama. Y juega con ventaja: su sede de gobierno, La Paz, ya está a más de tres mil seiscientos metros.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "n7",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "Ecuador llega a seis mil doscientos sesenta y tres, con el Chimborazo. Parece poco al lado de sus vecinos... pero tiene un truco.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "n8",
+"voice": "w495jEjc73YEWOkc3VLu",
+"name": "El Faraon",
+"text": "La Tierra no es una bola perfecta: es más ancha por el ecuador. Así que, medido desde el centro del planeta, la cima del Chimborazo está más lejos que la del Everest. Unos dos kilómetros más.",
+"stability": 0.5,
+"language": "es",
+"strict": false
+},
+{
+"id": "k_ecu",
+"voice": "pUMGuUt2CdIr0gdKAupW",
+"owner": "41f6602581087cb36cff037119b9e4c07e937551f84a0147cc3bdd275521da8c",
+"name": "k_ecu",
+"text": "¡Soy el punto más cercano a las estrellas!",
+"stability": 0.5,
+"language": "es",
+"strict": false
+}
+]
+}
