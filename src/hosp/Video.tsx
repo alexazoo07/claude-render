@@ -111,9 +111,9 @@ export const Video: React.FC<{audioOnly?: boolean}> = ({audioOnly}) => {
   const dlgOp = l.st.sc === 'end' ? 0 : 1;
   const audio = (
     <>
-      {L.map((x) => <Sequence key={x.id} from={Math.max(0, x.a)}><Audio src={staticFile(`hosp/vo/${x.id}.mp3`)} /></Sequence>)}
+      {L.map((x) => <Sequence key={x.id} from={Math.max(0, x.a)} durationInFrames={x.e - x.a + 90}><Audio src={staticFile(`hosp/vo/${x.id}.mp3`)} /></Sequence>)}
       <Audio src={staticFile('music/lib/life_of_riley.mp3')} loop volume={(fr) => { const ff = fr; const li = L[idxAt(ff)]; return li.st.party ? 0.13 : li.st.night ? 0.035 : 0.065; }} />
-      {SFX.map(([fr, s, v], k) => <Sequence key={k} from={fr}><Audio src={staticFile(`sfx2/${s}.wav`)} volume={v} /></Sequence>)}
+      {SFX.map(([fr, s, v], k) => <Sequence key={k} from={fr} durationInFrames={s === 'crowd_roar' ? 400 : 180}><Audio src={staticFile(`sfx2/${s}.wav`)} volume={v} /></Sequence>)}
     </>
   );
   if (audioOnly) return <AbsoluteFill>{audio}</AbsoluteFill>;
@@ -122,7 +122,6 @@ export const Video: React.FC<{audioOnly?: boolean}> = ({audioOnly}) => {
       {fade < 1 && pj >= 0 && <SceneAt i={pj} f={f} />}
       <AbsoluteFill style={{opacity: fade}}><SceneAt i={i} f={f} /></AbsoluteFill>
       {f >= l.s - 12 && <Dlg who={l.who} name={nm} col={col} words={l.w.map((x) => x[0])} shown={Math.max(f >= l.s ? 1 : 0, shown)} story={l.who === 'n'} op={dlgOp} />}
-      {audio}
     </AbsoluteFill>
   );
 };
