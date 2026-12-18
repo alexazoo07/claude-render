@@ -1,9 +1,12 @@
-import {loadFont} from '@remotion/fonts';
-import {staticFile, getInputProps} from 'remotion';
-// fuentes locales (en el render de solo audio no hacen falta y a veces se cuelgan)
-const ao = (() => { try { return !!(getInputProps() as any)?.audioOnly; } catch { return false; } })();
-export const fontsReady = ao ? Promise.resolve() : Promise.all([
-  loadFont({family: 'Lilita', url: staticFile('fonts/lilita.woff2')}),
-  loadFont({family: 'Rubik', url: staticFile('fonts/rubik600.woff2'), weight: '600'}),
-  loadFont({family: 'Rubik', url: staticFile('fonts/rubik800.woff2'), weight: '800'}),
-]);
+import {LILITA, RUBIK600, RUBIK800} from '../engine/fontdata';
+// fuentes incrustadas (data url), sin delayRender -> no se cuelga el render
+if (typeof document !== 'undefined' && !document.getElementById('hospf')) {
+  const el = document.createElement('style'); el.id = 'hospf';
+  el.textContent = [
+    `@font-face{font-family:'Lilita';src:url(${LILITA}) format('woff2');font-display:block}`,
+    `@font-face{font-family:'Rubik';src:url(${RUBIK800}) format('woff2');font-weight:800 900;font-display:block}`,
+    `@font-face{font-family:'Rubik';src:url(${RUBIK600}) format('woff2');font-weight:400 700;font-display:block}`,
+  ].join('\n');
+  document.head.appendChild(el);
+}
+export const fontsReady = Promise.resolve();
