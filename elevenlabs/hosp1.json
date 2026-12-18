@@ -1,0 +1,1116 @@
+{
+"model": "eleven_v4",
+"plain": true,
+"lines": [
+{
+"id": "000_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sad] Tres días en el hospital. ¡Tres! Y ni un solo país ha venido a visitarme.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "001_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[forced cheerful] Pero no pasa nada. Estoy bien. Estoy perfectamente, totalmente bien.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "002_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sighs] ¿Quieres saber cómo acabé aquí? Vale. Estaba lloviendo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "003_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Hace tres días. Madrid. En plena hora punta.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "004_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En la Comunidad de Madrid viven unos siete millones de personas. Y en hora punta, parece que todas van por la M-30.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "005_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[confident] ¿Lluvia? Sin problema. Tengo patinete, chubasquero y una reunión importantísima.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "006_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[excited] ¡Ya veo la oficina! Solo queda un charco. Un charquito de nada.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "007_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[cocky] Mira esto.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "008_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "No era un charquito de nada.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "009_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[crying] Mi pierna. Mi preciosa pierna.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "010_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[friendly] Grüezi, España. Soy tu enfermera. Tienes la pierna rota, pero se curará. Necesitas reposo. Y visitas.",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "011_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[excited] ¿Visitas? ¡Todo el mundo me quiere! Llegarán en cualquier momento.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "012_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[strict] El horario de visitas es de dos a ocho. Ni un minuto más. Soy suiza.",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "013_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[curious] Enfermera, ¿por qué su bandera es un signo de más gigante?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "014_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[proud] Porque soy una persona muy positiva. Y también por la Cruz Roja.",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "015_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. La Cruz Roja se fundó en Ginebra, Suiza, en mil ochocientos sesenta y tres. Su símbolo es la bandera suiza con los colores al revés.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "016_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[playful] ¿Y tú? Sí, tú. ¿Qué país te visitaría primero en el hospital? Comenta tu país, para saber quién viene.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "017_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Te ha llegado una tarjeta. De Japón.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "018_jp",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "[polite, cheerful] Konnichiwa, España. Recupérate pronto. Y cuando estés mejor, ven a ver a la familia Japón de Coria del Río.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "019_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[excited] ¡Mis primos de Coria! ¡Los Japón de Sevilla!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "020_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. En mil seiscientos catorce, una embajada samurái llegó a Coria del Río. Hoy, cientos de vecinos llevan el apellido Japón.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "021_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[hopeful] Una tarjeta. Es un comienzo. Seguro que Japón viene después.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "022_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[playful] Dale like al vídeo si crees que Japón debería venir igualmente.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "023_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las tres menos veinte. Otra tarjeta. De los Países Bajos.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "024_nl",
+"voice": "COD96vfwrPlMeaUXwauW",
+"text": "[friendly] Beterschap, España. Significa que te mejores. Iría a verte, pero todavía no he superado lo de dos mil diez.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "025_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[laughing] ¿Lo de dos mil diez? ¡Pero si fue hace dieciséis años!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "026_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. En la final del Mundial de dos mil diez, en Johannesburgo, Iniesta marcó en el minuto ciento dieciséis. España ganó su primer Mundial.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "027_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[cheeky] Te perdono. La próxima vez, tráeme queso.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "028_nl",
+"voice": "COD96vfwrPlMeaUXwauW",
+"text": "[deadpan] Trato hecho. Te lo mando. Por correo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "029_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las tres.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "030_mx",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[warm, excited] ¡España, mi amigo! ¡Recupérate pronto! Te mandé unos tamalitos. Cómetelos calientitos.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "031_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[happy] ¡México! Siempre estás ahí. ¿Te acuerdas de que te presté el idioma?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "032_mx",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[laughing] ¿Prestar? ¡Si ahora lo hablo más que tú, güey!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "033_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. México es el país con más hispanohablantes del mundo: más de ciento treinta millones. España tiene unos cuarenta y nueve.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "034_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[offended] Ciento treinta millones hablando mi idioma. Y hoy, cero visitas.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "035_mx",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[promising] Voy, te lo prometo. Justo después de la boda de mi prima. Solo dura tres días.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "036_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las tres y media.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "037_us",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "[enthusiastic] ¡Hey, España! Recupérate, amigo. Cuando estés mejor, nos tomamos unas tapas.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "038_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[surprised] ¿Tú conoces las tapas?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "039_us",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "[proud] Claro. Y mi dólar viene de tu moneda.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "040_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. El real de a ocho español, el famoso dólar español, fue moneda legal en Estados Unidos hasta mil ochocientos cincuenta y siete.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "041_us",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "[casual] Así que voy seguro. La semana que viene, o el mes que viene. Te quiero.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "042_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las cuatro.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "043_gb",
+"voice": "1p905cdbJ1e1JQxhFTGJ",
+"text": "[cheerful] Hello, España. Recupérate, mate. Iría a verte, pero ya estoy en tu casa.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "044_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[confused] ¿Estás en España?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "045_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[excited] ¡Pues ven al hospital!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "046_gb",
+"voice": "1p905cdbJ1e1JQxhFTGJ",
+"text": "[relaxed] No puedo. Estoy en Benidorm. Hace un sol...",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "047_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Más de dieciocho millones de británicos visitan España cada año. Más que de cualquier otro país.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "048_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[outraged] ¿Estás en mi playa y no puedes venir a mi hospital?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "049_gb",
+"voice": "1p905cdbJ1e1JQxhFTGJ",
+"text": "[matter-of-fact] Mate, el hospital no tiene sol.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "050_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[skeptical] Cinco tarjetas. Muy bien. ¿Y las visitas?",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "051_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[nervous] Están en un atasco. El atasco de la M-30. Es muy real.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "052_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[dry] Tu monitor acaba de pitar. Eso significa que mientes.",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "053_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[defeated] Es un monitor muy sincero.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "054_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las cinco menos cuarto.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "055_cn",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "[friendly] Ni hao, España. Recupérate pronto. Cuando estés sano, comparamos trenes.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "056_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[proud] ¡Mi AVE! Tengo la red de alta velocidad más grande de Europa.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "057_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. La alta velocidad española empezó en mil novecientos noventa y dos, entre Madrid y Sevilla. Hoy tiene casi cuatro mil kilómetros, la mayor red de Europa.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "058_cn",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "[amused] Muy bonito. Yo tengo más de cuarenta y cinco mil. Además, esta cama la fabriqué yo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "059_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[shocked] ¿La cama también?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "060_cn",
+"voice": "XAV9ErNepIMDFPmlJ3pQ",
+"text": "[calm] Sobre todo la cama.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "061_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las cinco y cuarto.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "062_it",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[dramatic] Ciao, España. Guarisci presto. Iría a verte, pero estoy muy ocupado en mi Barrio Español.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "063_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[surprised] ¿Tienes un barrio con mi nombre?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "064_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. Durante doscientos años, Nápoles formó parte de la Corona española. Por eso tiene los Quartieri Spagnoli, el Barrio Español.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "065_it",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[reassuring] Tranquila. En la ópera, el acto del hospital es cuando todos vienen de visita.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "066_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[hopeful] ¿Entonces vienes?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "067_it",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[theatrical] No. Pero sería muy dramático.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "068_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las seis menos cuarto.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "069_ma",
+"voice": "9UAVSTYiH5TBQxLkaVng",
+"text": "[warm] Salam, España. Recupérate pronto, amigo mío. Te mandé dátiles. Los más dulces.",
+"stability": 0.0,
+"language": "es",
+"owner": "81c2360f8311366705abf6bf0f3e0af0253b7f207865933967bb5fcc4426c480",
+"name": "ma_hosp"
+},
+{
+"id": "070_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[touched] ¡Gracias! Si estamos al lado. Un saltito y ya.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "071_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. En el estrecho de Gibraltar, España y Marruecos están separados por solo catorce kilómetros de mar.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "072_ma",
+"voice": "9UAVSTYiH5TBQxLkaVng",
+"text": "[thoughtful] Tanta gente cruza a visitarme. Esta vez debería cruzar yo. Quizá la semana que viene.",
+"stability": 0.0,
+"language": "es",
+"owner": "81c2360f8311366705abf6bf0f3e0af0253b7f207865933967bb5fcc4426c480",
+"name": "ma_hosp"
+},
+{
+"id": "073_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las seis y diez.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "074_ar",
+"voice": "D09EpJbk4um1HKSpeTSc",
+"text": "[cheerful] ¡Che, España, mejorate! No puedo ir, estoy tomando mate. Mucho mate.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "075_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[proud] ¡Yo también tengo lo mío! ¡El aceite de oliva! ¡Soy el número uno del mundo!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "076_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. En un año normal, España produce casi la mitad de todo el aceite de oliva del mundo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "077_ar",
+"voice": "D09EpJbk4um1HKSpeTSc",
+"text": "[smug] Bueno, pero el mejor asado es el mío.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "078_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sarcastic] El mejor asado. Visitando, no tanto.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "079_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las seis y media.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "080_ph",
+"voice": "XZXkjLOwX1a5QsrVLIzM",
+"text": "[friendly] ¡Hola, España! Mejórate pronto. Quería ir, pero no sé desde cuál de mis siete mil islas salir.",
+"stability": 0.0,
+"language": "es",
+"owner": "18b6f038186ba974fe33d7f281cb40fd9146c95a452425bd6a582689ad9c585e",
+"name": "ph_hosp"
+},
+{
+"id": "081_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[smug] Siete mil islas. Y todas con el nombre de mi rey.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "082_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. Las Filipinas se llaman así por Felipe Segundo de España. Un nombre de mil quinientos cuarenta y tres.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "083_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las siete menos diez.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "084_fr",
+"voice": "BgSuJ0Hy2FCBCixYWq4c",
+"text": "[charming] Bon rétablissement, España. Estoy solo al otro lado de los Pirineos, pero muy ocupado. Recibiendo turistas.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "085_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Es verdad. Francia es el país más visitado del mundo. Y España, el segundo.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "086_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[annoyed] ¿O sea que compites conmigo en turistas, pero a mí no me visitas?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "087_fr",
+"voice": "BgSuJ0Hy2FCBCixYWq4c",
+"text": "[smug] Visitar no suma puntos en el ranking.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "088_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las siete y cuarto.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "089_de",
+"voice": "dlGxemPxFMTY7iXagmOj",
+"text": "[friendly] Gute Besserung, España. ¿Te acuerdas de cuando entraste en Europa?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "090_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "En mil novecientos ochenta y seis, España entró en la Comunidad Europea. El mismo día que Portugal.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "091_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[realizing] Espera. Portugal también estaba. Portugal ni siquiera me ha mandado una tarjeta.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "092_de",
+"voice": "dlGxemPxFMTY7iXagmOj",
+"text": "[shrug] A lo mejor Portugal sigue enfadado por lo del fútbol.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "093_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[proud] Le gané a Portugal limpiamente.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "094_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España ha ganado cuatro Eurocopas. Más que ningún otro país.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "095_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las ocho menos cuarto.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "096_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sad] Doce tarjetas.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "097_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sad] Cero visitas.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "098_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[forced cheerful] No pasa nada. Hablaré con las tarjetas.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "099_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[soft] Hola, tarjeta de Japón.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "100_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[soft] Hoy estás guapísima. Dale like al vídeo si vendrías a verme. Solo para no estar solo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "101_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las ocho. Se acabó el horario de visitas.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "102_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[gentle] Lo siento, España. Se acabaron las visitas. Intenta dormir un poco.",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "103_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[crying] Ni siquiera Portugal. Mi propio vecino. Compartimos península.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "104_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "España y Portugal comparten la península ibérica, y sus idiomas se parecen tanto que casi se entienden sin traductor.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "105_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sad] Discutimos por todo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "106_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sad] El bacalao.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "107_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sad] Las sardinas.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "108_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sad] Cristiano.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "109_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sad] El fútbol.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "110_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[soft] Pero los hermanos discuten.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "111_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[soft, tearful] Y los hermanos también visitan.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "112_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[quiet] Oye, tú. ¿Alguien se ha olvidado de ti alguna vez cuando lo necesitabas? Comenta un corazoncito, para saber que no soy el único.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "113_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Las diez.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "114_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Cayó una tormenta sobre Madrid.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "115_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[sleepy, sad] Hasta la lluvia ha venido a visitarme. Gracias, lluvia.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "116_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y entonces, abajo...",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "117_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[stern] ¡Disculpe! ¡El horario de visitas ha terminado!",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "118_pt",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[breathless] Desculpe, enfermera. Vengo por España. Soy de la familia.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "119_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[shocked] ¿Familia? Está goteando en mi suelo limpísimo.",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "120_pt",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[determined] Crucé la tormenta en patinete. Me enseñó mi hermano.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "121_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[softening] Habitación doce. Cinco minutos. Soy suiza. Los estoy contando.",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "122_pt",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[warm, teasing] Olá, España. Uf, menuda cara tienes.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "123_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[shocked, emotional] ¿Portugal? ¿Has venido? ¡Si ni siquiera me mandaste una tarjeta!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "124_pt",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[casual] Las tarjetas son para los que no vienen. Yo he traído comida.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "125_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[suspicious] ¿Esto es... mi tortilla de patatas?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "126_pt",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[firm] Es nuestra tortilla. Y con cebolla. No empieces.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "127_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "La primera receta escrita de la tortilla de patatas apareció en Navarra en mil ochocientos diecisiete. Y lo de la cebolla, todavía se discute.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "128_pt",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[proud] Y pastéis de nata. Los traje desde Lisboa.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "129_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[touched] Eso es mucho viaje. ¿Por qué cruzaste una tormenta?",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "130_pt",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[sincere] Porque cuando mi hermano está en el hospital, una tarjeta no es suficiente.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "131_pt",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[sincere] Discutimos por el bacalao, por las sardinas, por el fútbol. Pero si te caes, yo vengo. Eso es ser hermanos.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "132_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Hermanos ibéricos. El español y el portugués nacieron del mismo latín, y comparten la mayoría de sus palabras.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "133_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[tearful, laughing] No estoy llorando. Es la lluvia de tu cara.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "134_pt",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[laughing] Esa es de tu cara.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "135_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[happy] Comenta hermanos si tienes un amigo así.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "136_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[strict] Se acabaron los cinco minutos. ¿Qué es ese ruido?",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "137_us",
+"voice": "PbdeBaBBJTgZkIRcTU1J",
+"text": "[excited] ¡Sorpresa! Portugal subió una foto y la vio el mundo entero.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "138_jp",
+"voice": "1naQcvaoaQTXNd36WqlD",
+"text": "[cheerful] Cogí el último tren. Puntualísimo.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "139_gb",
+"voice": "1p905cdbJ1e1JQxhFTGJ",
+"text": "[happy] Dejé la playa. La playa, mate. Por ti.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "140_nl",
+"voice": "COD96vfwrPlMeaUXwauW",
+"text": "[proud] Traje queso. Como prometí. En persona.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "141_mx",
+"voice": "qKiF0EEU7wtRm1G2mLMh",
+"text": "[laughing] La boda puede esperar. Bueno, la sigo por el móvil.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "142_it",
+"voice": "lLu7VwiNjffLb7HZ3LFW",
+"text": "[dramatic] Este es el acto del hospital. Todos vienen.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "143_fr",
+"voice": "BgSuJ0Hy2FCBCixYWq4c",
+"text": "[charming] Lo he recalculado. Visitar sí suma puntos.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "144_ar",
+"voice": "D09EpJbk4um1HKSpeTSc",
+"text": "[excited] ¡Y traje mate! ¡Y tu aceite de oliva!",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "145_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[exasperated] Así no funciona el horario de visitas.",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "146_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[sighs, smiling] Vale. Solo por esta vez. Soy suiza. Soy neutral.",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "147_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[overjoyed] ¡Han venido todos! Voy a necesitar una habitación más grande.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "148_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "Y entre todos, hicieron una tarjeta gigante.",
+"stability": 0.5,
+"language": "es"
+},
+{
+"id": "149_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[touched] Portugal, la escribiste en mi idioma.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "150_pt",
+"voice": "HJmys3t5KLr6DUWl0kSe",
+"text": "[warm] En nuestros idiomas.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "151_es",
+"voice": "d5UAjYhvzEX3wkRfxPTM",
+"text": "[happy] La mejor medicina son los amigos que aparecen.",
+"stability": 0.0,
+"language": "es"
+},
+{
+"id": "152_ch",
+"voice": "uvysWDLbKpA4XvpD3GI6",
+"text": "[dry] En realidad, la mejor medicina es la medicina. Pero sí.",
+"stability": 0.0,
+"language": "es",
+"owner": "9ee7e4b57810b837fdbb1beb0ccffe19d2bb3aa650dbf87ac84ad424a8b1b8fb",
+"name": "ch_hosp"
+},
+{
+"id": "153_n",
+"voice": "w495jEjc73YEWOkc3VLu",
+"text": "¿Qué país visitaría primero al tuyo?",
+"stability": 0.5,
+"language": "es"
+}
+]
+}
