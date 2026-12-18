@@ -1,0 +1,29 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.08,
+  "text": " ¿Juntar? ¡Si estamos lejísimos!",
+  "words": [
+   {
+    "w": " ¿Juntar?",
+    "s": 0.0,
+    "e": 0.8
+   },
+   {
+    "w": " ¡Si",
+    "s": 1.0,
+    "e": 1.2
+   },
+   {
+    "w": " estamos",
+    "s": 1.2,
+    "e": 1.42
+   },
+   {
+    "w": " lejísimos!",
+    "s": 1.42,
+    "e": 2.08
+   }
+  ]
+ }
+]
