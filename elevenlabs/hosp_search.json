@@ -1,0 +1,14 @@
+{"q":[
+ {"tag":"fr","language":"fr","gender":"male","use_cases":"conversational"},
+ {"tag":"fr2","language":"fr","gender":"male"},
+ {"tag":"gb","language":"en","accent":"british","gender":"male","use_cases":"conversational"},
+ {"tag":"it","language":"it","gender":"male"},
+ {"tag":"de","language":"de","gender":"male"},
+ {"tag":"ar","language":"ar","gender":"male"},
+ {"tag":"fil","language":"fil","gender":"male"},
+ {"tag":"tl","language":"tl","gender":"male"},
+ {"tag":"pt","language":"pt","accent":"european portuguese","gender":"male"},
+ {"tag":"pt2","language":"pt","gender":"male","accent":"portuguese"},
+ {"tag":"ch_f","language":"de","gender":"female"},
+ {"tag":"nl","language":"nl","gender":"male"}
+]}
