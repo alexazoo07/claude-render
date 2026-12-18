@@ -1,0 +1,118 @@
+{
+ "model": "eleven_v4",
+ "plain": true,
+ "lines": [
+  {
+   "id": "h1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[excited, shouting, Spain Spanish accent] ¡El veintiuno de junio, el día más largo!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h1_2",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[excited, shouting, Spain Spanish accent] ¡El veintiuno de junio, el día más largo!",
+   "language": "es",
+   "stability": 0.3
+  },
+  {
+   "id": "h2_1",
+   "voice": "Tm8bVnJtlhPQUOb8KzSd",
+   "text": "[unimpressed, shrugging, Ecuadorian accent] ¿Largo? Aquí todos duran doce horas.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "a1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[proud, cocky, Spain Spanish accent] ¡Pues yo tengo quince horas de sol!",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "a2_1",
+   "voice": "1p905cdbJ1e1JQxhFTGJ",
+   "text": "[smug, posh British accent, laughing] Dieciséis y media. Más que tú.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b1_1",
+   "voice": "dlGxemPxFMTY7iXagmOj",
+   "text": "[cocky, Icelandic accent] ¿Solo eso? Yo tengo veintiuna.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "b2_1",
+   "voice": "dlGxemPxFMTY7iXagmOj",
+   "text": "[laughing, Icelandic accent] Y casi ni se hace de noche.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c1_1",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[calm, unimpressed, Norwegian accent] Qué tiernos.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_1",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[slow, dramatic, Norwegian accent] En Svalbard el sol no se pone…",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c2_2",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[slow, dramatic, Norwegian accent] En Svalbard el sol no se pone…",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "c3_1",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[shouting, Norwegian accent] ¡En cuatro meses!",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "d1_1",
+   "voice": "IS9ukcVx7FF1JjqjC96I",
+   "text": "[shocked, worried, Spain Spanish accent] ¿Y cuándo duermes?",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "d2_1",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[exhausted, twitchy, wide awake, Norwegian accent] Desde abril, no duermo.",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "d2_2",
+   "voice": "AFeri81UgDbBRjkBlTZ7",
+   "text": "[exhausted, twitchy, wide awake, Norwegian accent] Desde abril, no duermo.",
+   "language": "es",
+   "stability": 0.4
+  },
+  {
+   "id": "e1_1",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[sad, cold, shivering, Argentinian accent] Y yo en Ushuaia, siete horas, che.",
+   "language": "es",
+   "stability": 0.5
+  },
+  {
+   "id": "e1_2",
+   "voice": "AYsCmpDhPcHnzDaY1aUt",
+   "text": "[sad, cold, shivering, Argentinian accent] Y yo en Ushuaia, siete horas, che.",
+   "language": "es",
+   "stability": 0.5
+  }
+ ]
+}
