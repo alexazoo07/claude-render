@@ -1,0 +1,59 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.78,
+  "text": " ¡Ni hao, España! Recúperate pronto. Cuando estés sano, comparamos trenes.",
+  "words": [
+   {
+    "w": " ¡Ni",
+    "s": 0.0,
+    "e": 0.34
+   },
+   {
+    "w": " hao,",
+    "s": 0.34,
+    "e": 0.6
+   },
+   {
+    "w": " España!",
+    "s": 0.72,
+    "e": 0.92
+   },
+   {
+    "w": " Recúperate",
+    "s": 1.44,
+    "e": 1.94
+   },
+   {
+    "w": " pronto.",
+    "s": 1.94,
+    "e": 2.38
+   },
+   {
+    "w": " Cuando",
+    "s": 2.76,
+    "e": 2.96
+   },
+   {
+    "w": " estés",
+    "s": 2.96,
+    "e": 3.3
+   },
+   {
+    "w": " sano,",
+    "s": 3.3,
+    "e": 3.6
+   },
+   {
+    "w": " comparamos",
+    "s": 3.96,
+    "e": 4.36
+   },
+   {
+    "w": " trenes.",
+    "s": 4.36,
+    "e": 4.78
+   }
+  ]
+ }
+]

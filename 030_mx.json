@@ -1,0 +1,64 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.64,
+  "text": " España mi amigo, recuperate pronto, te mandé unos tamalitos, cómetelos calientitos",
+  "words": [
+   {
+    "w": " España",
+    "s": 0.0,
+    "e": 0.7
+   },
+   {
+    "w": " mi",
+    "s": 0.7,
+    "e": 0.98
+   },
+   {
+    "w": " amigo,",
+    "s": 0.98,
+    "e": 1.54
+   },
+   {
+    "w": " recuperate",
+    "s": 2.06,
+    "e": 2.36
+   },
+   {
+    "w": " pronto,",
+    "s": 2.36,
+    "e": 2.94
+   },
+   {
+    "w": " te",
+    "s": 3.18,
+    "e": 3.28
+   },
+   {
+    "w": " mandé",
+    "s": 3.28,
+    "e": 3.5
+   },
+   {
+    "w": " unos",
+    "s": 3.5,
+    "e": 3.66
+   },
+   {
+    "w": " tamalitos,",
+    "s": 3.66,
+    "e": 4.28
+   },
+   {
+    "w": " cómetelos",
+    "s": 4.52,
+    "e": 4.98
+   },
+   {
+    "w": " calientitos",
+    "s": 4.98,
+    "e": 5.64
+   }
+  ]
+ }
+]

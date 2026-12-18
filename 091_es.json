@@ -1,0 +1,69 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.04,
+  "text": " Espera, Portugal también estaba. Portugal ni siquiera me ha mandado una tarjeta.",
+  "words": [
+   {
+    "w": " Espera,",
+    "s": 0.0,
+    "e": 0.98
+   },
+   {
+    "w": " Portugal",
+    "s": 1.3,
+    "e": 1.6
+   },
+   {
+    "w": " también",
+    "s": 1.6,
+    "e": 1.96
+   },
+   {
+    "w": " estaba.",
+    "s": 1.96,
+    "e": 2.44
+   },
+   {
+    "w": " Portugal",
+    "s": 2.98,
+    "e": 3.3
+   },
+   {
+    "w": " ni",
+    "s": 3.3,
+    "e": 3.5
+   },
+   {
+    "w": " siquiera",
+    "s": 3.5,
+    "e": 3.88
+   },
+   {
+    "w": " me",
+    "s": 3.88,
+    "e": 4.0
+   },
+   {
+    "w": " ha",
+    "s": 4.0,
+    "e": 4.1
+   },
+   {
+    "w": " mandado",
+    "s": 4.1,
+    "e": 4.34
+   },
+   {
+    "w": " una",
+    "s": 4.34,
+    "e": 4.56
+   },
+   {
+    "w": " tarjeta.",
+    "s": 4.56,
+    "e": 5.04
+   }
+  ]
+ }
+]

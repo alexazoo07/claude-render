@@ -1,0 +1,44 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.24,
+  "text": " y entre todos hicieron una tarjeta gigante.",
+  "words": [
+   {
+    "w": " y",
+    "s": 0.0,
+    "e": 0.3
+   },
+   {
+    "w": " entre",
+    "s": 0.3,
+    "e": 0.52
+   },
+   {
+    "w": " todos",
+    "s": 0.52,
+    "e": 0.96
+   },
+   {
+    "w": " hicieron",
+    "s": 0.96,
+    "e": 1.58
+   },
+   {
+    "w": " una",
+    "s": 1.58,
+    "e": 1.82
+   },
+   {
+    "w": " tarjeta",
+    "s": 1.82,
+    "e": 2.6
+   },
+   {
+    "w": " gigante.",
+    "s": 2.6,
+    "e": 3.24
+   }
+  ]
+ }
+]

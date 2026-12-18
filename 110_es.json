@@ -1,0 +1,29 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.64,
+  "text": " Pero los hermanos discuten.",
+  "words": [
+   {
+    "w": " Pero",
+    "s": 0.0,
+    "e": 0.34
+   },
+   {
+    "w": " los",
+    "s": 0.34,
+    "e": 0.62
+   },
+   {
+    "w": " hermanos",
+    "s": 0.62,
+    "e": 1.1
+   },
+   {
+    "w": " discuten.",
+    "s": 1.1,
+    "e": 1.64
+   }
+  ]
+ }
+]

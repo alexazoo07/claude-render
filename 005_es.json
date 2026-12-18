@@ -1,0 +1,59 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.48,
+  "text": " Lluvia? Sin problema. Tengo patinete, chubasquero y una reunión importantísima.",
+  "words": [
+   {
+    "w": " Lluvia?",
+    "s": 0.0,
+    "e": 0.54
+   },
+   {
+    "w": " Sin",
+    "s": 0.82,
+    "e": 1.0
+   },
+   {
+    "w": " problema.",
+    "s": 1.0,
+    "e": 1.5
+   },
+   {
+    "w": " Tengo",
+    "s": 1.9,
+    "e": 2.16
+   },
+   {
+    "w": " patinete,",
+    "s": 2.16,
+    "e": 2.74
+   },
+   {
+    "w": " chubasquero",
+    "s": 2.88,
+    "e": 3.42
+   },
+   {
+    "w": " y",
+    "s": 3.42,
+    "e": 3.74
+   },
+   {
+    "w": " una",
+    "s": 3.74,
+    "e": 3.98
+   },
+   {
+    "w": " reunión",
+    "s": 3.98,
+    "e": 4.44
+   },
+   {
+    "w": " importantísima.",
+    "s": 4.44,
+    "e": 5.48
+   }
+  ]
+ }
+]

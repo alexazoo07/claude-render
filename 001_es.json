@@ -1,0 +1,59 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.3,
+  "text": " Pero no pasa nada, estoy bien, estoy perfectamente, totalmente bien.",
+  "words": [
+   {
+    "w": " Pero",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "w": " no",
+    "s": 0.4,
+    "e": 0.76
+   },
+   {
+    "w": " pasa",
+    "s": 0.76,
+    "e": 0.98
+   },
+   {
+    "w": " nada,",
+    "s": 0.98,
+    "e": 1.36
+   },
+   {
+    "w": " estoy",
+    "s": 1.9,
+    "e": 2.0
+   },
+   {
+    "w": " bien,",
+    "s": 2.0,
+    "e": 2.46
+   },
+   {
+    "w": " estoy",
+    "s": 2.92,
+    "e": 3.12
+   },
+   {
+    "w": " perfectamente,",
+    "s": 3.12,
+    "e": 4.16
+   },
+   {
+    "w": " totalmente",
+    "s": 4.26,
+    "e": 4.96
+   },
+   {
+    "w": " bien.",
+    "s": 4.96,
+    "e": 5.3
+   }
+  ]
+ }
+]
